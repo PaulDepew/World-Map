@@ -68,11 +68,12 @@ export function createMap(atlas, card) {
   const pins = new Map();
   let hot = null;
   let open = null;
+  let chosenOnMap = false;
 
   const elementsOf = ({ type, id }) => (type === 'region' ? [shapes.get(id)?.getElement()] : [pins.get(id)?.getElement()]).filter(Boolean);
   const mark = (target, name, on) => target && elementsOf(target).forEach((element) => element.classList.toggle(name, on));
   const heat = (target) => { mark(hot, 'is-hot', false); hot = target; mark(hot, 'is-hot', true); };
-  const go = (type, id) => { card.hide(); location.hash = routeTo({ view: type, id }); };
+  const go = (type, id) => { card.hide(); chosenOnMap = true; location.hash = routeTo({ view: type, id }); };
 
   const stagePoint = (latlng) => {
     const point = map.latLngToContainerPoint(latlng);
@@ -89,7 +90,9 @@ export function createMap(atlas, card) {
     element.setAttribute('role', 'button');
     element.setAttribute('tabindex', '-1');
     element.setAttribute('aria-label', `${item.name}, ${type === 'place' ? atlas.kind(item).toLowerCase() : item.type === 'water' ? 'water' : 'region'}`);
-    element.addEventListener('pointerenter', (event) => { if (event.pointerType === 'mouse' && !event.buttons && !card.isDismissed(event)) show(); });
+    const consider = (event) => { if (event.pointerType === 'mouse' && !event.buttons) card.consider(type, item, event, () => show()); };
+    element.addEventListener('pointerenter', consider);
+    element.addEventListener('pointermove', consider);
     element.addEventListener('pointerleave', card.hideSoon);
     element.addEventListener('focus', () => { if (element.matches(':focus-visible')) { reveal(target.latlng); show(); } setStop(target); });
     element.addEventListener('blur', card.hideSoon);
@@ -104,8 +107,8 @@ export function createMap(atlas, card) {
     if (!region.shapes.length) continue;
     const shape = L.polygon(region.shapes.map((ring) => [ring.map(toLatLng)]), { className: 'region', smoothFactor: 0.6, bubblingMouseEvents: true }).addTo(map);
     shape.getElement().setAttribute('aria-hidden', 'true');
-    shape.on('mouseover', () => { shape.getElement().classList.add('is-hot'); });
-    shape.on('mouseout', () => { if (hot?.id !== region.id) shape.getElement().classList.remove('is-hot'); });
+    shape.on('mouseover', () => { shape.getElement().classList.add('is-over'); });
+    shape.on('mouseout', () => { shape.getElement().classList.remove('is-over'); });
     shape.on('click', (event) => { L.DomEvent.stopPropagation(event); go('region', region.id); });
     shapes.set(region.id, shape);
   }
@@ -234,7 +237,7 @@ export function createMap(atlas, card) {
 
   map.on('move zoom viewreset', drawFurniture);
   map.on('zoomend', drawZoom);
-  map.on('movestart zoomstart', () => { if (!document.activeElement?.closest?.('#map [role="button"]')) card.hide(); });
+  map.on('movestart zoomstart', () => { if (!document.activeElement?.closest?.('#map [role="button"]')?.matches(':focus-visible')) card.quiet(); });
   map.on('mousemove', ({ latlng }) => { $('#readout').textContent = gridRef(latlng.lng, -latlng.lat); });
   map.on('mouseout', () => { $('#readout').textContent = ''; });
 
@@ -270,8 +273,12 @@ export function createMap(atlas, card) {
       mark(open, 'is-open', false);
       open = item && { type, id: item.id };
       mark(open, 'is-open', true);
+      const near = chosenOnMap;
+      chosenOnMap = false;
       if (!item) { map.panInsideBounds(map.options.maxBounds, { animate: !calmMotion() }); return; }
-      if (type === 'place') flyTo(toLatLng([item.x, item.y]), Math.max(map.getZoom(), 0));
+      // Something picked on the map is already in sight, so hold the view still and only slide it clear of the panel.
+      if (near) reveal(targets.find((target) => target.type === type && target.id === item.id).latlng);
+      else if (type === 'place') flyTo(toLatLng([item.x, item.y]), Math.max(map.getZoom(), 0));
       else flyTo(toLatLng(atlas.center(item)), Math.max(map.getZoom(), -0.8));
     },
     /** Called whenever the panel opens, closes or widens. */

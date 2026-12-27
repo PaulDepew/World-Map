@@ -166,12 +166,13 @@ test('hostile or broken addresses are harmless', async ({ page }) => {
 test('the hover card stays on screen for every place', async ({ page }) => {
   test.setTimeout(120_000);
   await open(page);
+  await page.keyboard.press('Tab');
   const count = await page.locator('#map [role="button"]').count();
   const off = await page.evaluate(async () => {
     const out = [];
     const stage = document.querySelector('#stage').getBoundingClientRect();
     for (const target of document.querySelectorAll('#map [role="button"]')) {
-      target.dispatchEvent(new PointerEvent('pointerenter', { pointerType: 'mouse' }));
+      target.focus();
       const card = document.querySelector('#card').getBoundingClientRect();
       if (!card.height || card.left < stage.left || card.right > stage.right || card.top < stage.top || card.bottom > stage.bottom) out.push(target.getAttribute('aria-label'));
     }

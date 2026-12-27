@@ -28,9 +28,16 @@ export function createPanel(views) {
   const closeButton = (label, action) => h('button', { type: 'button', class: 'close', 'aria-label': label, onclick: action },
     svg('svg', { viewBox: '0 0 18 18', 'aria-hidden': 'true' }, svg('path', { d: 'M3 3l12 12M15 3L3 15' })));
 
+  /** The bar stays put while the leaf scrolls, so closing is always one click away. */
+  function topBar(title, close, back) {
+    return h('div', { class: 'leaf-bar' }, back, h('span', { class: 'leaf-title', 'aria-hidden': 'true' }, title), close);
+  }
+  for (const leaf of [entry, tale]) leaf.addEventListener('scroll', () => leaf.classList.toggle('is-scrolled', leaf.scrollTop > 40), { passive: true });
+
   function fill(leaf, nodes) {
     leaf.replaceChildren(...nodes.flat(Infinity).filter(Boolean));
     leaf.scrollTop = 0;
+    leaf.classList.remove('is-scrolled');
   }
 
   entry.addEventListener('click', async (event) => {
@@ -67,12 +74,12 @@ export function createPanel(views) {
           }
           entry.scrollTop = scroll;
         } else {
-          fill(entry, [closeButton('Close entry', () => { location.hash = routeTo(); }), page.nodes]);
+          fill(entry, [topBar(page.title, closeButton('Close entry', () => { location.hash = routeTo(); })), page.nodes]);
         }
         if (!sameTale) {
           if (story) {
             const leave = () => { location.hash = routeTo({ view: route.view, id: route.id }); };
-            fill(tale, [closeButton('Close tale', leave), h('button', { type: 'button', class: 'button back', onclick: leave }, `Back to ${page.title}`), story.nodes]);
+            fill(tale, [topBar(story.title, closeButton('Close tale', leave), h('button', { type: 'button', class: 'button back', onclick: leave }, `Back to ${page.title}`)), story.nodes]);
           } else if (tale.contains(document.activeElement) || !focusInEntry) {
             const opener = [...entry.querySelectorAll('.link[href]')].find((link) => link.getAttribute('href') === routeTo(shown));
             setTimeout(() => (opener ?? entry).focus({ preventScroll: !isNarrow() }));

@@ -2,11 +2,16 @@ import { $, h, formatNumber } from './dom.js';
 import { gridRef } from './atlas.js';
 import { routeTo } from './router.js';
 
+// How long the pointer must rest before a summary opens, in milliseconds.
+const REST = { place: 260, region: 480 };
+const REST_WHILE_OPEN = 180;
+
 /** The small summary that appears beside a place while it is hovered or focused. */
 export function createCard(atlas) {
   const card = $('#card');
   const stage = $('#stage');
   let timer = 0;
+  let waiting = null;
   let current = null;
   let pointer = '';
   let dismissedAt = null;
@@ -58,14 +63,20 @@ export function createCard(atlas) {
 
   function hide() {
     clearTimeout(timer);
+    clearTimeout(waiting?.timer);
+    waiting = null;
     current?.onHide?.();
     current = null;
     card.hidden = true;
+    card.classList.remove('is-leaving');
   }
 
   const api = {
     show(type, item, point, { clearance = 16, onHide } = {}) {
       clearTimeout(timer);
+      clearTimeout(waiting?.timer);
+      waiting = null;
+      card.classList.remove('is-leaving');
       if (current?.item !== item) {
         current?.onHide?.();
         card.replaceChildren(...content(type, item).filter(Boolean));
@@ -74,19 +85,36 @@ export function createCard(atlas) {
       card.hidden = false;
       position(point, clearance);
     },
-    /** After Escape, whatever lies under a resting pointer must not bring the card straight back. */
-    isDismissed({ clientX, clientY }) { return dismissedAt === `${clientX},${clientY}`; },
-    hideSoon() { clearTimeout(timer); timer = setTimeout(hide, 160); },
+    /** Open once the pointer comes to rest on something. Passing over it does nothing. */
+    consider(type, item, { clientX, clientY }, open) {
+      if (dismissedAt === `${clientX},${clientY}`) return;
+      if (current?.item === item) { clearTimeout(timer); card.classList.remove('is-leaving'); return; }
+      if (waiting?.item === item && Math.hypot(clientX - waiting.x, clientY - waiting.y) < 5) return;
+      clearTimeout(waiting?.timer);
+      waiting = { item, x: clientX, y: clientY, timer: setTimeout(open, current ? REST_WHILE_OPEN : REST[type]) };
+    },
+    /** After Escape or a move of the map, stay quiet until the pointer itself moves again. */
+    quiet() { dismissedAt = pointer; hide(); },
+    hideSoon() {
+      clearTimeout(waiting?.timer);
+      waiting = null;
+      clearTimeout(timer);
+      if (!current) return;
+      timer = setTimeout(() => {
+        card.classList.add('is-leaving');
+        timer = setTimeout(hide, 140);
+      }, 200);
+    },
     hide,
   };
 
   // The pointer may travel onto the card without losing it, and Escape always dismisses it.
-  card.addEventListener('pointerenter', () => clearTimeout(timer));
+  card.addEventListener('pointerenter', () => { clearTimeout(timer); card.classList.remove('is-leaving'); });
   card.addEventListener('pointerleave', api.hideSoon);
   card.addEventListener('click', () => { if (current) { location.hash = routeTo({ view: current.type, id: current.item.id }); hide(); } });
   document.addEventListener('pointermove', ({ clientX, clientY }) => { pointer = `${clientX},${clientY}`; }, { capture: true, passive: true });
   document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && !card.hidden) { dismissedAt = pointer; hide(); event.stopImmediatePropagation(); }
+    if (event.key === 'Escape' && !card.hidden) { api.quiet(); event.stopImmediatePropagation(); }
   }, true);
   return api;
 }
