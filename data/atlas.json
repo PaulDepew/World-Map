@@ -1,0 +1,107 @@
+{
+  "realms": {
+    "high-kingdom": {
+      "name": "The High Kingdom of Caledon",
+      "short": "High Kingdom"
+    },
+    "free-cities": {
+      "name": "The Free Cities of Epros",
+      "short": "Free Cities"
+    },
+    "empire-of-dawn": {
+      "name": "The Empire of Dawn",
+      "short": "Empire of Dawn"
+    },
+    "none": {
+      "name": "Beyond the crowns",
+      "short": "Unaligned"
+    }
+  },
+  "kingdom": {
+    "title": "The Grand Design",
+    "lead": "How the High Kingdom of Caledon holds together, and where it is coming apart.",
+    "body": [
+      "The High Kingdom was made for one purpose: to keep order and peace, and to stand against the Dread. Artorious joined the nations of the west into one realm, and every High King since has held it by balancing what each land gives against what it wants.",
+      "The long peace has made its lords petty and restless. With the throne empty, that balance has no hand on it. The table shows what each region puts in and what it takes out."
+    ],
+    "factions": [
+      {
+        "name": "The Traditionalists",
+        "who": "Central lords of the Crownlands and the Grassbelly",
+        "want": "Another Caledon on the throne, and nothing else changed."
+      },
+      {
+        "name": "The Progressives",
+        "who": "Southern lords under the Duchess of Dimans",
+        "want": "A crown bound by a strong parliament."
+      },
+      {
+        "name": "The Revisionists",
+        "who": "The Kings of Meren and their allies",
+        "want": "The crown for the strongest defender: themselves."
+      },
+      {
+        "name": "The Blades of Grass",
+        "who": "Peasant revolutionaries",
+        "want": "No crown."
+      },
+      {
+        "name": "Those drifting away",
+        "who": "The Shattered Islands, the frontier, the Wildmoors, the Free Cities",
+        "want": "To be left alone, or to be paid."
+      }
+    ],
+    "order": [
+      "scarlet-fields",
+      "grassbelly",
+      "rivermire",
+      "aerie",
+      "ashpeaks",
+      "redhill",
+      "stormheath",
+      "far-coast",
+      "highfast",
+      "highwood",
+      "shattered-isles",
+      "epros",
+      "wildmoors"
+    ],
+    "tales": [
+      "triumph",
+      "choosing",
+      "king-is-dead"
+    ]
+  },
+  "eras": [
+    {
+      "id": "eternal",
+      "name": "Out of Time",
+      "note": "Told as if it were always true"
+    },
+    {
+      "id": "dragons",
+      "name": "Age of Dragons",
+      "note": "Empire, chains and rebellion"
+    },
+    {
+      "id": "stars",
+      "name": "Age of Stars",
+      "note": "The Aelves and their fall"
+    },
+    {
+      "id": "forgotten",
+      "name": "The Forgotten Age",
+      "note": "The Dread, and the man who stood against it"
+    },
+    {
+      "id": "men",
+      "name": "Age of Men",
+      "note": "Kings, saints and heresies"
+    },
+    {
+      "id": "present",
+      "name": "The present",
+      "note": "An empty throne"
+    }
+  ]
+}

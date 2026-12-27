@@ -1,0 +1,399 @@
+[
+  {
+    "id": "solaris",
+    "title": "The Ballad of the Solaris and the Celestia",
+    "era": "stars",
+    "when": "Before the Aelves",
+    "teaser": "The sun loved the moon, and could never come near her again.",
+    "body": [
+      "The Aelves say they were born of a love story. Taelos, the Sun, fell in love with Selene, the Moon, and for a time they danced together through the heavens.",
+      "A jealous shadow rose to part them. Taelos fought it and won, but he had burned so brightly in the fight that Selene could no longer bear to be near him. She fled to the far side of the sky, and he has followed her ever since.",
+      "Of their brief union came a line of stars, and the Empire of Stars took its name and its right to rule from that inheritance. Each generation it crowned a Solaris and a Celestia in their memory."
+    ],
+    "told": "As the bards of the Aelves sing it."
+  },
+  {
+    "id": "unity-accord",
+    "title": "The Unity Accord",
+    "era": "dragons",
+    "when": "The first days",
+    "teaser": "Three peoples woke into a world of spirits, and one Broadfoot proposed manners.",
+    "body": [
+      "When the wyrds first came and the Broadfeet, the Velkin and the Dova awoke, all of them were afraid. There was fighting, because no one knew what else to do.",
+      "Kel'leron the Blessed, a Broadfoot, forged an accord of harmony between mortals and wyrds, built on hospitality, service and community. The Dova made it the center of their lives. The Broadfeet made it a set of rules.",
+      "At some point the Broadfeet quarreled and split into three peoples: the Bannermen, the Riverkin and the Rockeaters. Each clan remembers the reason. No two of them remember the same one, and all of them are right."
+    ],
+    "told": "As it is told in the Grassbelly."
+  },
+  {
+    "id": "dragon-empress",
+    "title": "The Empress of Dawn",
+    "era": "dragons",
+    "when": "The Age of Dragons",
+    "teaser": "A child was kind to an old hermit, and the world was given an empress.",
+    "body": [
+      "It is said that a goddess once walked the world disguised as an old hermit, and that a child showed her mercy. In thanks she gave the girl the Life Seed, a living crystal of creation.",
+      "That child became the Empress of Dawn. She called twelve Dragon Sages to rule beside her, each the master of one element, and under them the world bloomed. Then her rule became absolute, and every people in the world wore chains.",
+      "Heroes who were said to have fallen from the stars raised a rebellion. The Knight slew the golden dragon Dymmale. The Empress was defeated, her dragons vanished with her, and the Life Seed was lost. In the west they call this a deliverance. In the east they are still waiting for her to come home."
+    ],
+    "told": "As it is commonly told. The east and the west disagree on nearly all of it."
+  },
+  {
+    "id": "ingonyame",
+    "title": "Ingonyame, King of Beasts",
+    "era": "dragons",
+    "when": "The Age of Dragons",
+    "teaser": "He was born in chains to entertain an empire. He studied it instead.",
+    "body": [
+      "The first Ingonyame was a pit fighter in the Empire of Dawn. The court watched him tear through beasts and men, and applauded. While they watched him, he learned how they thought, how they ruled and how they might fall.",
+      "When the time came he did not only fight. He led. The Empire's answer was merciless, and still his warriors would not break. When it was over he took them beyond the Empire's reach, into the Pridelands, and declared them free.",
+      "The title has passed ever since by conquest, never by birth. The last to hold it has died of old age, though there are questions about his health before the end. The clans have called the Challenge."
+    ],
+    "told": "As the Abantu tell it."
+  },
+  {
+    "id": "great-hunt",
+    "title": "The Great Hunt",
+    "era": "stars",
+    "when": "The Age of Stars",
+    "teaser": "A prince of the Aelves rode out to prove himself, and something in the wood was waiting.",
+    "body": [
+      "The Empire of Stars held its Great Hunt to honor the balance between civilization and the wild. A young heir would ride out with a small company, on does and stags of impressive size, to win his place.",
+      "One such prince, Silvaris, rode out from T'Arhriel on a stag named Kudaa. He did not want the crown, and he asked his companions why the seed of heaven had chosen him and not one of his cleverer or stronger brothers.",
+      "In the deep groves they met a shade, a thing of hunger and shadow. The songs say what the hunt cost. They do not agree on what came home."
+    ],
+    "told": "From an old Aelvish account, incomplete."
+  },
+  {
+    "id": "black-stars",
+    "title": "The Sky of Black Stars",
+    "era": "stars",
+    "when": "The fall of the Empire of Stars",
+    "teaser": "The heavens turned black, and fire fell on the greatest city in the world.",
+    "body": [
+      "The Aelves had built an empire on Aether, artistry and the labor of others. Some among them sought to go beyond mortality itself.",
+      "Then came the day the heavens turned black. Vast pillars of black fire fell on T'Arhriel and ended it. The Dread came after, and the First Dread War began.",
+      "Those Aelves who lived on Aelorion closed the island behind them. Those who were abroad found the door shut. They became the Vanwa, the Lost People, and their children's children still carry blades and embroidered sigils from houses that no longer exist."
+    ],
+    "told": "Few records survive."
+  },
+  {
+    "id": "raise-the-banner",
+    "title": "Raise the Banner",
+    "era": "forgotten",
+    "when": "The First Dread War",
+    "teaser": "When men rose, the smallest people in the valley picked up halberds and came along.",
+    "body": [
+      "The Broadfeet had long been slaves of the Aelves. When humans rose, and when the Dread came, the Bannermen of the Grassbelly were among the few peoples who took up arms beside them.",
+      "Their friendship with the High Kingdom and the Church has never broken. Bannermen still wear the badges and sashes of the armies they marched with. And the side sword that every Caledonian wears at the hip was a Bannerman's custom first."
+    ],
+    "told": "As it is told at every wedding in Fivepoints."
+  },
+  {
+    "id": "triumph",
+    "title": "In the Name of the High King",
+    "era": "forgotten",
+    "when": "The end of the First Dread War",
+    "teaser": "Artorious was only a man when he took up the Mother's mantle.",
+    "body": [
+      "High King Artorious was just a man when, with the blessing of the Reverent Mother, he stood against the Dread. His Oathbound knights carried the Relics of the First Crown, artifacts of immense power, and together they broke the darkness and brought order to a ruined world.",
+      "He joined the nations into one High Kingdom. The Days of Triumph celebrate him still, with a month of feasts, tournaments and charity.",
+      "The Church teaches that he was the first of the Mother's chosen sons. His blood is said to run with starlight."
+    ],
+    "told": "As the Church teaches it."
+  },
+  {
+    "id": "great-climb",
+    "title": "The Great Climb",
+    "era": "forgotten",
+    "when": "After the fall of the Empire of Stars",
+    "teaser": "Five days up a mountain no one had climbed, to be judged by griffons.",
+    "body": [
+      "Viktor Dimans went up into the Aerie Mountains to escape the ruin of the Empire of Stars. The peaks were thought impossible. He climbed for five days.",
+      "At the top he found a vast plateau crowned by an ancient Hirdtree, with griffons gathered around it in silent judgment. Only when he had proved his will did their matriarch, Elenata, offer him the first bond between griffon and rider.",
+      "The Aeriemen built a city there, and a philosophy with it: progress is won by struggle, ambition and curiosity. The outcasts of the world have been climbing after him ever since."
+    ],
+    "told": "The founding legend of Dimans."
+  },
+  {
+    "id": "saint-lysara",
+    "title": "The Founding Fires",
+    "era": "men",
+    "when": "0–150 AA",
+    "teaser": "In the ruins, a woman began to gather people around a story.",
+    "body": [
+      "The kingdoms lay broken and the old gods had fallen silent. Saint Lysara of the Red Veil claimed visions of the Reverent Mother, who was born of sorrow and not of stars. She gathered survivors, healed the wounded and bound them together with ritual and hope.",
+      "From that came the Church, and the Paragons it honors. In the same years a quieter fire was lit in burned-out keeps, where scholars and natural philosophers began to ask whether the divine was only truth that had not been discovered yet. They became the Collegium Arcanum.",
+      "The Church, fearing a second fall, was quick to denounce them."
+    ]
+  },
+  {
+    "id": "broken-oath",
+    "title": "The Broken Oath",
+    "era": "men",
+    "when": "The death of Artorious",
+    "teaser": "The greatest knights in the world killed the king they had sworn to serve.",
+    "body": [
+      "The Oathbound had given up their names, their families and every claim in order to serve the High King. Then they murdered him.",
+      "No reason was ever offered that the Church would repeat. It named them heretics and villains in the long war between good and evil, and declared that Artorious had ascended to the Mother's Garden. He was among its first saints.",
+      "The Oathbound were cast out. They are not hunted, but they live in shame. Some are said to keep their relics still."
+    ],
+    "told": "As the Church teaches it."
+  },
+  {
+    "id": "war-of-petals",
+    "title": "The War of Petals",
+    "era": "men",
+    "when": "148–155 AA",
+    "teaser": "Two brothers, one throne, and a faith not yet whole.",
+    "body": [
+      "High King Artorious left two sons. Rhondys, the elder, was a warrior of grim honor, and his followers wore white roses for lineage and law. Rhemius, the younger, was clever, radiant and loved by the people, and his followers wore red petals for renewal and passion.",
+      "The war lasted seven years. Temples became strongholds, and brothers killed brothers beneath stained glass. At the Blooming Pyre, more than three thousand of the Red Petals burned in a ruined cathedral, and their ashes blew across the hills on a red wind.",
+      "Rhondys won at the Siege of Caervaryn. The clergy begged him to spare his brother, so Rhemius was exiled to Thorngate. There he renounced the rose, took up the thorn and preached that the Church had already fallen to bureaucracy.",
+      "The white rose is the Church's flower to this day. The red rose is forbidden to every loyal house. In cellars and lonely monasteries, they say his line is waiting. They speak of Aeryn, the Red Thorn."
+    ]
+  },
+  {
+    "id": "scouring",
+    "title": "The Scouring",
+    "era": "men",
+    "when": "After the Broken Oath",
+    "teaser": "The Church set out to purify the world. It stopped at the edge of the trees.",
+    "body": [
+      "With the Oathbound disgraced, the Church began a crusade to cleanse the kingdom of heretical beliefs, forbidden technology and inconvenient history. Much that the world once knew was burned.",
+      "It pushed into every land that called itself civilized. In the Wildmoors it met the shamans of the wyrds, and it did not get far. In time the Church found it wiser to call some of the old beliefs its own, and a quiet peace has held."
+    ]
+  },
+  {
+    "id": "dissonance",
+    "title": "The First Dissonance",
+    "era": "men",
+    "when": "167–203 AA",
+    "teaser": "A scholar wrote that the saints were people. They burned him for it.",
+    "body": [
+      "Magister Falric of Thallumis published his Letters of Ascendancy, in which he argued that the Paragons were historical figures, heroes who had been made holy by later hands.",
+      "He was burned in a public square. His last words were that ash would be his proof. What followed was a quiet purge: colleges shut, lectures banned, scripts destroyed.",
+      "The Collegium withdrew into secrecy and made its headquarters in the one city the Church could not simply walk into. That city was Dimans."
+    ]
+  },
+  {
+    "id": "smoldering",
+    "title": "The Smoldering of Stars",
+    "era": "men",
+    "when": "278–284 AA",
+    "teaser": "On the mountain they found books, bones and blood, and no sorcery at all.",
+    "body": [
+      "During the Wyrd Purge the Church hunted druids, woodland heresies and anyone who kept lore from before the Paragons. Some apprentices of the Collegium fled north to the Starfall Mountains. With local druids they founded a small school of herb-craft, weather-lore and forgotten rites.",
+      "High Shepherd Aldros the Steadfast ordered the mountain purged. No stone was left standing. The Church remembers a triumph. The Collegium remembers a martyrdom."
+    ]
+  },
+  {
+    "id": "red-knight",
+    "title": "The Crusade of the True Sons",
+    "era": "men",
+    "when": "467 AA",
+    "teaser": "An order of knights claimed the blood of heaven, and followed a man in red.",
+    "body": [
+      "A rogue order of knights declared themselves descended from the Knight and the Reverent Mother. Their champion was called the Red Knight. The Church declared war.",
+      "The True Sons were crushed but never entirely destroyed. Soldiers all over the world still tell stories about the Red Knight, usually late and usually quietly."
+    ]
+  },
+  {
+    "id": "highwood",
+    "title": "A Wood for Kings",
+    "era": "men",
+    "when": "The reign of High King Rhonald",
+    "teaser": "One king loved the forest enough to forbid it to everyone else.",
+    "body": [
+      "High King Rhonald Caledon set the Highwood aside for royal hunting and quiet retreat. One village was allowed inside it, to keep the lodge and the deer.",
+      "The last High King, Rhys, loved the place. On the day of his final court he was impatient for the trial to end, because he had planned to ride there in the morning."
+    ]
+  },
+  {
+    "id": "invasion-of-dawn",
+    "title": "The Invasion of Dawn",
+    "era": "men",
+    "when": "Within the memory of old families",
+    "teaser": "The Empire crossed the wall, and it took something worse to stop the war.",
+    "body": [
+      "The Empire of Dawn invaded in the name of the old order, against the new ways of the Church. The High Kingdom held, though barely.",
+      "The war did not end in victory for anyone. The Dread broke into the world again, and the quarrels of kings and emperors suddenly seemed small. Nations that had been killing one another had to stand together.",
+      "The peace that followed is still called a peace. Raids on the Free Cities have made several captains famous, and one of them, Mattias Le'Guin, may be the next High King."
+    ]
+  },
+  {
+    "id": "grand-discovery",
+    "title": "The Grand Discovery",
+    "era": "men",
+    "when": "The rise of Meren",
+    "teaser": "Every Merenese child learns how the ports became an empire. The lesson skips a page.",
+    "body": [
+      "Meren measures success by wealth, reach and refinement. Its people believe that to sail beyond the known world, and claim what others cannot even dream of, is the highest mark of a Merenese soul.",
+      "Its first kings turned a string of small ports into a maritime empire with ships driven by crystal. They called it the Grand Discovery. What exactly was discovered, and where, is described differently in every telling.",
+      "Dockside, there is a story about a pit in the dark, and about prisoners who go into it. It is told quietly, and never to customs officers."
+    ],
+    "told": "As it is told in Meren, and as it is told on the docks."
+  },
+  {
+    "id": "last-voyage",
+    "title": "The Last Voyage",
+    "era": "men",
+    "when": "Every year",
+    "teaser": "One boat, one way, and no one has ever come back to say what is there.",
+    "body": [
+      "The Explorer left the shore and never returned. Some say he sits on a beach at the end of the horizon. Others say he is still looking for his treasure.",
+      "Sailors who follow him save for a lifetime to buy or steal one last boat. When they feel the wind change, they set out across the Endless Ocean for the Horizon's End. None return. Their names are spoken with reverence.",
+      "Those who give up the horizon and die with the promise unkept become Drowned Men, bound to the waves they once sailed."
+    ],
+    "told": "As the Saltlicks tell it."
+  },
+  {
+    "id": "committee-points",
+    "title": "A Competition as Old as Time",
+    "era": "men",
+    "when": "Every spring",
+    "teaser": "No one knows who invented the points. Everyone knows the score.",
+    "body": [
+      "The Central Committee gives points to the communities of the Grassbelly, and takes them away. Tidy verges help. Rudeness does not. At the spring festival the totals are read, and the winners are crowned Lords of the Green for the year.",
+      "The custom is said to go back to Kel'leron and the Unity Accord. Most of the details have been forgotten, and it is considered poor form to ask."
+    ],
+    "told": "As it is told in every village that did not win."
+  },
+  {
+    "id": "centennial",
+    "title": "The Centennial Gathering",
+    "era": "present",
+    "when": "This year",
+    "teaser": "Every great Broadfoot family will be there. The last one was a disaster.",
+    "body": [
+      "Once in a hundred years the Broadfeet of every clan gather for games, prizes, feasts and contests. This is the year. Families are repairing fences and polishing heirlooms so that they will be seen as the best of their community.",
+      "The last Gathering was held in Dewrun, and it failed. This one will be held in a Bannermen town. The Riverkin have noticed."
+    ]
+  },
+  {
+    "id": "veyra",
+    "title": "Lady Veyra's Ride",
+    "era": "men",
+    "when": "A tavern favorite",
+    "teaser": "She crossed the Glass Wastes alone and came back with five treaties and a glowing horse.",
+    "body": [
+      "Lady Veyra Caledon rode into the Desert of Glass by herself. She came back with five peace treaties, three proposals of marriage and a horse that glowed.",
+      "The treaties are in the royal archive. The proposals were declined. The horse, some say, now runs a town."
+    ],
+    "told": "As it is told in the Soggy Feather, a dockside tavern in Caervaryn."
+  },
+  {
+    "id": "silverroots",
+    "title": "Silverroots and Starlight",
+    "era": "men",
+    "when": "Overheard in Caervaryn",
+    "teaser": "What the common folk believe about the blood of Caledon.",
+    "body": [
+      "Caledons are born with hair as black as ink. As the years and the burdens gather, it pales to silver from the roots, and people read the color of the crown on a Caledon's head as closely as the one made of gold.",
+      "Their eyes shimmer in darkness like calm water under stars. Some carry the Bloom, a faint silver birthmark, said to be the place where the Reverent Mother touched them. Whether she meant to guide them or to silence them is debated.",
+      "Drinkers will also tell you about the thorn-child: in every generation, they say, the line gives birth to one who will betray the rest."
+    ],
+    "told": "From a table of regulars who had been there some time."
+  },
+  {
+    "id": "black-mage",
+    "title": "The Black Mage",
+    "era": "present",
+    "when": "Within living memory",
+    "teaser": "Basten Grimm went to Taloa a scholar. People disagree about what came back.",
+    "body": [
+      "Basten Grimm was a famed explorer. After an expedition to the far continent of Taloa he shut himself in his study. His friends begged him to be rid of something he had found.",
+      "His house was destroyed in an explosion and he was declared dead. House Grimm had already been struck from the rolls. The last honest sighting of him was in Blackvale, on the road west.",
+      "The tower called Ebongarde teaches in his name: freedom of magic, and the study of what the Dread left behind."
+    ],
+    "told": "Assembled from rumor."
+  },
+  {
+    "id": "echo-tree",
+    "title": "The Echo Tree",
+    "era": "eternal",
+    "when": "Always",
+    "teaser": "Under the blue water, a tree of starlight whose roots reach every land.",
+    "body": [
+      "The shamans say a glowing tree stands deep under the Hirdwell, and that its roots run through the whole world. Each echotree is a part of it. Together they draw Aether in and give it back, and that is why the seasons turn.",
+      "The Echowytches drink from the well to see what the trees have seen. The visions break most minds. Those who can hold them come back changed, and are listened to."
+    ],
+    "told": "As the Echowytches teach it."
+  },
+  {
+    "id": "wild-hunt",
+    "title": "The Wild Hunt",
+    "era": "eternal",
+    "when": "Foretold",
+    "teaser": "A great king of the forest is gathering his hunt, and civilization is the quarry.",
+    "body": [
+      "The legend says that the forests have a king greater than Ingonyame. He is the Huntsman, and he is calling his chosen to the great Mossrock: second sons, angry daughters, the young who have been told there is no place for them.",
+      "When enough have come, the Hunt will ride. It will cross every land and leave it as it was before walls, roads and crowns.",
+      "The Echowytches also want the wild preserved, but in peace and harmony. They have not persuaded the young."
+    ],
+    "told": "As it is told in the Wildmoors, more often lately."
+  },
+  {
+    "id": "ice-and-lineage",
+    "title": "A Prophecy of Ice and Lineage",
+    "era": "present",
+    "when": "Whispered in taverns",
+    "teaser": "They say the last queen went home to the snow, and was not alone.",
+    "body": [
+      "High King Rhys's late wife was a woman of the Wildmoors. Drunks in northern taverns will tell you that in her last days she went home to her village and gave birth to a son.",
+      "If that were true, he would be heir to Caledon and Huntsman of the wilds both. The people who tell it do not agree on his name, his age or whether he exists."
+    ],
+    "told": "Tavern rumor."
+  },
+  {
+    "id": "sky-war",
+    "title": "The War in the Sky",
+    "era": "present",
+    "when": "Now",
+    "teaser": "The birds hold that the sky is free. The storms do not agree.",
+    "body": [
+      "There is a war being fought above everyone's heads. The birds, under Kooshroo, King of the Birds, say that the sky belongs to anyone who can ride the wind. The Furies of the storm say that it belongs to the wyrds alone.",
+      "Those on the ground see only bad weather, and more of it each year."
+    ],
+    "told": "As the watchers of Stormheath tell it."
+  },
+  {
+    "id": "byrch",
+    "title": "The Lord Who Left the Banquet",
+    "era": "present",
+    "when": "Soon after the king's death",
+    "teaser": "A minor lord went to dine with a king. Only his wedding ring was ever found.",
+    "body": [
+      "Lord Gwydion Byrch of Dewrun called in a great many favors to win a seat at the King of Meren's table. He hoped to talk about shipping. He wore pale blue, with a white ostrich feather in his hat.",
+      "He never reached the king. He was seen leaving with a young woman in a cream dress. He did not board his ship in the morning, and it was his landlord, writing to ask for the rent, who told his wife that he was gone.",
+      "Dewrun has done rather well since."
+    ],
+    "told": "As it is told in the Rivermire."
+  },
+  {
+    "id": "king-is-dead",
+    "title": "The King Is Dead",
+    "era": "present",
+    "when": "Recent",
+    "teaser": "High King Rhys is gone. No one agrees on how, and no heir has come forward.",
+    "body": [
+      "King Rhys Caledon, last of the direct line, is dead. Some blame an assassin of the Empire and some see the hand of heaven. A grand funeral was held, but those who look for his tomb among the High Kings do not find it.",
+      "Soon afterward the Church named a young squire as Saint Jaspers the Pathseeker. They say he lost his sight in the attack, and struck down the assassin with a sword of light, guided by the Mother.",
+      "Rhys left no legitimate children. His brother Rhodryn gave up his claim and vanished into exile years ago. The crown has never been without a Caledon before."
+    ],
+    "told": "What is known in public."
+  },
+  {
+    "id": "choosing",
+    "title": "The Choosing of the High King",
+    "era": "present",
+    "when": "Now",
+    "teaser": "One throne, and too many reasons to want it.",
+    "body": [
+      "A new High King must be crowned before the kingdom comes apart. The lords have always chosen a Caledon. This time they may not.",
+      "The Traditionalists, central lords of the Crownlands and the Grassbelly, want the line of Caledon to continue. The name spoken most often is Lord-Captain Mattias Le'Guin, a cousin of the late king.",
+      "The Progressives, led by the Duchess of Dimans, want a crown bound by a strong parliament. The Revisionists, led by the Kings of Meren, say the crown belongs to those who can defend the kingdom, and they offer Prince-Admiral Marius.",
+      "Around them stand all those who would be glad to go their own way: the Shattered Islands, the frontier, the druids of the Wildmoors and the Free Cities. In the villages, the Blades of Grass ask why there should be a throne at all."
+    ]
+  }
+]

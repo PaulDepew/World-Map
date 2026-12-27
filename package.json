@@ -1,0 +1,18 @@
+{
+  "name": "aeterno-world-map",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An interactive encyclopedic atlas of Aeterno.",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "build:sigils": "node tools/build-sigils.mjs",
+    "check": "node tools/check-data.mjs",
+    "test": "node tools/check-data.mjs && playwright test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "@iconify-json/game-icons": "^1.2.0",
+    "@playwright/test": "^1.50.0"
+  }
+}

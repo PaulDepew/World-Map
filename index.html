@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Aeterno: The World Map</title>
+  <meta name="description" content="An interactive atlas of Aeterno. Explore the cities, regions, noble houses and histories of the High Kingdom and the lands beyond it.">
+  <meta name="theme-color" content="#0a0d0f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aeterno: The World Map">
+  <meta property="og:description" content="Explore the cities, regions, noble houses and histories of Aeterno.">
+  <meta property="og:image" content="assets/map/aeterno-map-preview.webp">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="assets/fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/map/aeterno-map-preview.webp" as="image">
+  <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/map.css">
+  <link rel="stylesheet" href="css/panel.css">
+  <script src="assets/vendor/leaflet/leaflet.js" defer></script>
+  <script src="js/main.js" type="module"></script>
+</head>
+<body>
+  <header class="bar">
+    <a class="skip" href="#/index">Skip the map and open the index of places</a>
+    <h1 class="brand"><a href="#/" aria-label="Aeterno, back to the world map">Aeterno</a></h1>
+
+    <div class="search" role="search">
+      <label class="sr" for="search">Search places, regions, houses and tales</label>
+      <svg class="search-icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 5 5"/></svg>
+      <input id="search" type="text" placeholder="Search the atlas" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="60"
+        role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list">
+      <ul id="search-results" role="listbox" aria-label="Search results" hidden></ul>
+    </div>
+
+    <nav class="nav" aria-label="Atlas">
+      <a href="#/index">Index</a>
+      <a href="#/chronicle">Chronicle</a>
+      <a href="#/houses">Houses</a>
+      <a href="#/kingdom">Grand Design</a>
+      <a href="#/about">About</a>
+    </nav>
+  </header>
+
+  <main id="stage" class="stage">
+    <h2 class="sr">Map of the world</h2>
+    <p id="map-help" class="sr">Drag or use the arrow keys to move the map. Use plus and minus to zoom. Press Tab to reach the places on the map, then the arrow keys to step between them and Enter to open one. The index lists every place as text.</p>
+    <div id="map" class="map"></div>
+    <div id="ruler-y" class="ruler ruler-y" aria-hidden="true"></div>
+    <div id="ruler-x" class="ruler ruler-x" aria-hidden="true"></div>
+    <div id="card" class="card" hidden></div>
+
+    <div class="tools" role="group" aria-label="Map controls">
+      <button type="button" id="zoom-in" aria-label="Zoom in"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14"/></svg></button>
+      <button type="button" id="zoom-out" aria-label="Zoom out"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14"/></svg></button>
+      <button type="button" id="zoom-fit" aria-label="Show the whole world"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4"/></svg></button>
+      <button type="button" id="toggle-arms" aria-pressed="true" aria-label="Show coats of arms"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h12v7c0 4-3 6-6 7.5C7 16 4 14 4 10Z"/></svg></button>
+      <button type="button" id="toggle-borders" aria-pressed="false" aria-label="Show region borders"><svg viewBox="0 0 20 20" aria-hidden="true"><path stroke-dasharray="3 2.4" d="M3 5l6-2 8 3v9l-7 2-7-3Z"/></svg></button>
+    </div>
+
+    <div class="readout" aria-hidden="true"><span id="scale-bar"></span><span id="readout"></span></div>
+    <p id="notice" class="notice" role="alert" hidden></p>
+    <noscript><p class="notice">This atlas needs JavaScript to draw the map.</p></noscript>
+  </main>
+
+  <aside id="panel" class="panel" aria-label="Atlas entry" hidden>
+    <section id="tale" class="leaf leaf-tale" aria-label="Tale" tabindex="-1" hidden></section>
+    <section id="entry" class="leaf leaf-entry" aria-label="Entry" tabindex="-1"></section>
+  </aside>
+
+  <div id="live" class="sr" role="status"></div>
+</body>
+</html>
