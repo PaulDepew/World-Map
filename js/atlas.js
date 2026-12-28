@@ -1,3 +1,5 @@
+import { createLinker, linkTargets } from './linker.js';
+
 /** Loads the data files and answers questions about them. */
 
 // The printed grid, in the pixel space of the original 3582 x 1971 map.
@@ -24,29 +26,39 @@ export function settlementSize(population) {
   return { size: 'City', price: '200,000 GP' };
 }
 
+const TYPES = ['place', 'region', 'house', 'tale', 'lore', 'story'];
+// Fields that hold ids, file names and the like, and not writing.
+const SILENT = new Set(['id', 'name', 'alias', 'match', 'image', 'alt', 'thumb', 'color', 'link', 'sigil', 'cat', 'group', 'see', 'lore', 'tales', 'stories', 'house', 'seat', 'realm', 'region', 'kind', 'draft', 'lead', 'title', 'era', 'latin', 'rank', 'element', 'sage']);
+
 const byId = (list) => new Map(list.map((item) => [item.id, item]));
 const fold = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '').toLowerCase();
 
 export async function loadAtlas() {
-  const files = ['atlas', 'places', 'regions', 'houses', 'tales'];
-  const [meta, places, regions, houses, tales] = await Promise.all(files.map(async (name) => {
+  const files = ['atlas', 'places', 'regions', 'houses', 'tales', 'lore', 'stories'];
+  const [meta, places, regions, houses, tales, lore, stories] = await Promise.all(files.map(async (name) => {
     const response = await fetch(`data/${name}.json`);
     if (!response.ok) throw new Error(`data/${name}.json returned ${response.status}`);
     return response.json();
   }));
-  return new Atlas(meta, places, regions, houses, tales);
+  return new Atlas({ meta, places, regions, houses, tales, entries: lore, stories });
 }
 
 export class Atlas {
-  constructor(meta, places, regions, houses, tales) {
-    Object.assign(this, { meta, places, regions, houses, tales });
+  constructor(data) {
+    Object.assign(this, data);
+    const { places, regions, houses, tales, entries, stories } = this;
     this.place = byId(places);
     this.region = byId(regions);
     this.house = byId(houses);
     this.tale = byId(tales);
+    this.lore = byId(entries);
+    this.story = byId(stories);
+    this.link = createLinker(linkTargets({ ...this, lore: entries }));
   }
 
-  get(type, id) { return this[type]?.get?.(id); }
+  get(type, id) { return TYPES.includes(type) ? this[type].get(id) : undefined; }
+  name(type, id) { const item = this.get(type, id); return item.name ?? item.title; }
+  category(id) { return this.meta.categories.find((item) => item.id === id); }
   sigil(item) { return `assets/sigils/${item.sigil ?? 'unrecorded'}.svg`; }
   kind(place) { return KINDS[place.kind]; }
   realm(item) { return this.meta.realms[item.realm]; }
@@ -67,6 +79,45 @@ export class Atlas {
     ];
   }
 
+  /** Everything that names or lists each thing, as a map from "type/id" to [{ type, id }]. Built once, when first needed. */
+  get mentions() {
+    this.graph ??= this.buildMentions();
+    return this.graph;
+  }
+
+  buildMentions() {
+    const graph = new Map();
+    const add = (type, id, from) => {
+      const mark = `${type}/${id}`;
+      if (mark === `${from.type}/${from.id}`) return;
+      if (!graph.has(mark)) graph.set(mark, new Map());
+      graph.get(mark).set(`${from.type}/${from.id}`, from);
+    };
+    const texts = (value, field) => {
+      if (typeof value === 'string') return SILENT.has(field) ? [] : [value];
+      if (field === 'stats') return value.map(([, text]) => text); // the terms are labels
+      if (Array.isArray(value)) return value.flatMap((each) => texts(each, field));
+      return value && typeof value === 'object' ? Object.entries(value).flatMap(([name, each]) => texts(each, name)) : [];
+    };
+    for (const [type, list] of [['lore', this.entries], ['place', this.places], ['region', this.regions], ['house', this.houses], ['tale', this.tales]]) {
+      for (const item of list) {
+        const from = { type, id: item.id };
+        const seen = new Set();
+        for (const text of [...texts(item), ...(item.people ?? []).map(({ name }) => name)]) for (const part of this.link(text, seen)) if (part.id) add(part.type, part.id, from);
+        for (const id of [...(item.lore ?? []), ...(item.see ?? [])]) add('lore', id, from);
+        for (const id of item.tales ?? []) add('tale', id, from);
+        if (item.house) add('house', item.house, from);
+      }
+    }
+    for (const story of this.stories) {
+      const from = { type: 'story', id: story.id };
+      for (const mark of story.mentions) add(...mark.split('/'), from);
+    }
+    return graph;
+  }
+
+  mentionsOf(type, id) { return [...(this.mentions.get(`${type}/${id}`)?.values() ?? [])]; }
+
   search(query) {
     const needle = fold(query.trim());
     if (!needle) return [];
@@ -83,11 +134,12 @@ export class Atlas {
     for (const item of this.places) add('place', item, [item.name, ...(item.alias ?? [])], `${this.kind(item)}, ${this.region.get(item.region).name}`, this.sigil(item));
     for (const item of this.regions) add('region', item, [item.name.replace(/^The /, ''), item.name, ...(item.alias ?? [])], item.type === 'water' ? 'Water' : 'Region');
     for (const item of this.houses) add('house', item, [item.name.replace(/^House /, ''), item.name], item.rank === 'imperial' ? 'Imperial House' : 'Noble house', this.sigil(item));
-    for (const item of this.tales) add('tale', item, [item.title], 'Tale');
+    for (const item of this.tales) add('tale', item, [item.title], 'History');
+    for (const item of this.entries) add('lore', item, [item.name.replace(/^The /, ''), item.name, ...(item.alias ?? [])], `${item.kind}, ${this.category(item.cat).name}`, item.thumb && `assets/lore/${item.thumb}`);
+    for (const item of this.stories) add('story', item, [item.title.replace(/^The /, ''), item.title, ...item.cast.map(([name]) => name)], 'Story');
     for (const result of results) {
-      if (result.type === 'region') result.name = this.region.get(result.id).name;
-      if (result.type === 'house') result.name = this.house.get(result.id).name;
+      result.name = this.name(result.type, result.id);
     }
-    return results.sort((a, b) => a.score - b.score || a.name.localeCompare(b.name)).slice(0, 9);
+    return results.sort((a, b) => a.score - b.score || a.name.localeCompare(b.name)).slice(0, 12);
   }
 }

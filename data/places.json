@@ -85,6 +85,20 @@
     "shield": [
       0,
       -52
+    ],
+    "lore": [
+      "caledon-blood",
+      "oathbound",
+      "anointing",
+      "high-throne",
+      "relics",
+      "ashguard",
+      "factions",
+      "days-of-triumph",
+      "honor-duels",
+      "church-reverent-mother",
+      "saint-jaspers",
+      "rhys"
     ]
   },
   {
@@ -205,6 +219,10 @@
     "shield": [
       32,
       -12
+    ],
+    "lore": [
+      "rhys",
+      "rahan"
     ]
   },
   {
@@ -271,6 +289,9 @@
     "shield": [
       -16,
       -32
+    ],
+    "lore": [
+      "basten-grimm"
     ]
   },
   {
@@ -431,6 +452,11 @@
     "shield": [
       16,
       -32
+    ],
+    "lore": [
+      "kooshroo",
+      "muses",
+      "tempus"
     ]
   },
   {
@@ -514,6 +540,15 @@
     "shield": [
       36,
       -12
+    ],
+    "lore": [
+      "collegium-arcanum",
+      "aeriemen",
+      "thunderstrikers",
+      "griffons",
+      "duchess-of-dimans",
+      "falric",
+      "sparkpowder"
     ]
   },
   {
@@ -568,6 +603,9 @@
     "shield": [
       0,
       -32
+    ],
+    "lore": [
+      "basten-grimm"
     ]
   },
   {
@@ -787,6 +825,13 @@
     "shield": [
       -8,
       44
+    ],
+    "lore": [
+      "central-committee",
+      "bannermen",
+      "hospitality",
+      "unity-accord-faith",
+      "kelleron"
     ]
   },
   {
@@ -840,6 +885,10 @@
     "shield": [
       8,
       -32
+    ],
+    "lore": [
+      "central-committee",
+      "bannermen"
     ]
   },
   {
@@ -901,6 +950,10 @@
     "shield": [
       -4,
       -32
+    ],
+    "lore": [
+      "unity-accord-faith",
+      "bannermen"
     ]
   },
   {
@@ -962,6 +1015,10 @@
     "shield": [
       0,
       -32
+    ],
+    "lore": [
+      "yellowhats",
+      "bannermen"
     ]
   },
   {
@@ -1084,6 +1141,10 @@
     "shield": [
       -12,
       -32
+    ],
+    "lore": [
+      "ragtails",
+      "central-committee"
     ]
   },
   {
@@ -1152,6 +1213,9 @@
     "shield": [
       -4,
       -32
+    ],
+    "lore": [
+      "riverkin"
     ]
   },
   {
@@ -1255,6 +1319,10 @@
     "shield": [
       0,
       -36
+    ],
+    "lore": [
+      "longwatch",
+      "frontiersmen"
     ]
   },
   {
@@ -1350,7 +1418,8 @@
     "shield": [
       12,
       -36
-    ]
+    ],
+    "nolink": true
   },
   {
     "id": "oraci",
@@ -1380,7 +1449,8 @@
     "shield": [
       0,
       -32
-    ]
+    ],
+    "nolink": true
   },
   {
     "id": "tarhriel",
@@ -1418,6 +1488,15 @@
     "shield": [
       32,
       -8
+    ],
+    "lore": [
+      "empire-of-stars",
+      "aelves",
+      "silvaris",
+      "joriel",
+      "the-hajra",
+      "solaris-celestia",
+      "heartrunner"
     ]
   },
   {
@@ -1449,6 +1528,11 @@
     "shield": [
       -12,
       -36
+    ],
+    "lore": [
+      "wyrds",
+      "grand-hunt",
+      "hirdmen"
     ]
   },
   {
@@ -1500,6 +1584,10 @@
     "shield": [
       8,
       -32
+    ],
+    "lore": [
+      "hirdmen",
+      "rhys"
     ]
   },
   {
@@ -1562,6 +1650,12 @@
     "shield": [
       0,
       -32
+    ],
+    "lore": [
+      "wytches",
+      "hirdtree",
+      "wyldwalkers",
+      "hirdmen"
     ]
   },
   {
@@ -1623,6 +1717,11 @@
     "shield": [
       0,
       -36
+    ],
+    "lore": [
+      "kudaa",
+      "wyrds",
+      "hirdmen"
     ]
   },
   {
@@ -1682,7 +1781,11 @@
       "people",
       "hooks"
     ],
-    "sigil": null
+    "sigil": null,
+    "lore": [
+      "yellowhats",
+      "hirdmen"
+    ]
   },
   {
     "id": "fardock",
@@ -1747,6 +1850,9 @@
     "shield": [
       0,
       -32
+    ],
+    "lore": [
+      "wytches"
     ]
   },
   {
@@ -1826,6 +1932,13 @@
     "shield": [
       28,
       -20
+    ],
+    "lore": [
+      "merenese",
+      "crystal-navy",
+      "marius",
+      "moonless",
+      "horizons-end-creed"
     ]
   },
   {
@@ -1895,6 +2008,9 @@
     "shield": [
       -28,
       -12
+    ],
+    "lore": [
+      "saber-corps"
     ]
   },
   {
@@ -1910,7 +2026,8 @@
     "shield": [
       28,
       -12
-    ]
+    ],
+    "nolink": true
   },
   {
     "id": "flotsam",
@@ -1925,7 +2042,8 @@
     "shield": [
       16,
       -32
-    ]
+    ],
+    "nolink": true
   },
   {
     "id": "jetsam",
@@ -1940,7 +2058,8 @@
     "shield": [
       4,
       -32
-    ]
+    ],
+    "nolink": true
   },
   {
     "id": "brittletide",
@@ -2034,6 +2153,12 @@
     "shield": [
       12,
       -40
+    ],
+    "lore": [
+      "horizons-end-creed",
+      "the-explorer",
+      "captain-sykes",
+      "saltlicks"
     ]
   },
   {
@@ -2049,7 +2174,8 @@
     "shield": [
       8,
       -32
-    ]
+    ],
+    "nolink": true
   },
   {
     "id": "mercielo",
@@ -2110,6 +2236,12 @@
     "shield": [
       -28,
       -4
+    ],
+    "lore": [
+      "rhemius",
+      "thorned-path",
+      "red-rose",
+      "aeryn"
     ]
   },
   {
@@ -2173,6 +2305,11 @@
     "shield": [
       0,
       -32
+    ],
+    "lore": [
+      "eprosi",
+      "eprosi-senate",
+      "azure-cigarettes"
     ]
   },
   {
@@ -2234,6 +2371,10 @@
     "shield": [
       16,
       -32
+    ],
+    "lore": [
+      "eprosi",
+      "sunwalkers"
     ]
   },
   {
@@ -2249,7 +2390,8 @@
     "shield": [
       16,
       -36
-    ]
+    ],
+    "nolink": true
   },
   {
     "id": "tikradi",
@@ -2386,6 +2528,9 @@
     "shield": [
       0,
       -32
+    ],
+    "lore": [
+      "rhodryn"
     ]
   },
   {
@@ -2498,6 +2643,11 @@
     "shield": [
       20,
       -32
+    ],
+    "lore": [
+      "pridelands-abantu",
+      "ingonyame-wyrd",
+      "the-challenge"
     ]
   },
   {
@@ -2600,8 +2750,9 @@
       "Imperial workshops"
     ],
     "body": [
-      "The Dragon Palace looks out over the Sea of Stars. The mummified Dragon Emperor sits enthroned within it, and the eleven Imperial Houses govern in his name, each with its own office and its own secrets.",
-      "Here the Dragon Sages are the great gods and the wyrds the lesser ones. Red belongs to the Throne. The Church of the Reverent Mother is forbidden, and its people are killed if they are found."
+      "The capital stands on the eastern coast, on the shore of the Sea of Stars, where the sun arrives first. The Dragon Palace rises at its heart, and the city spreads below it in ordered rings. The higher you live, the earlier you see the light.",
+      "At the center of the palace, in a hall of red pillars, the Dragon Emperor sits in state. The eleven Imperial Houses govern in his name, each with its own office and its own secrets. Each watches the other ten without blinking.",
+      "Here the Dragon Sages are the great gods and the wyrds the lesser ones. Red belongs to the Throne. The Church of the Reverent Mother is outlawed, and its people are killed if they are found."
     ],
     "govern": "Empire, administered by the eleven princes of the Imperial Houses.",
     "leader": "The Dragon Emperor in name.",
@@ -2625,6 +2776,18 @@
     "shield": [
       24,
       -44
+    ],
+    "lore": [
+      "empire-of-dawn-history",
+      "dragon-throne",
+      "imperial-sorcery",
+      "empire-faith",
+      "rank-and-silk",
+      "imperial-emblems",
+      "tea-house-rumors",
+      "child-of-the-dawn",
+      "empire-abantu",
+      "cyrene"
     ]
   },
   {
@@ -2635,26 +2798,34 @@
     "y": 786,
     "kind": "fort",
     "alias": [
-      "Dawn Gate"
+      "The Dawn Gate"
     ],
     "realm": "empire-of-dawn",
     "arms": "The arms of the Palace of Dawn: a great dragon that resembles the sun.",
     "sigil": "sun-dragon",
-    "lead": "The gate in the Dragon Wall.",
+    "lead": "The only way through the Dragon Wall.",
     "body": [
-      "The Dawn Gate is the way through the Dragon Wall, and so the way into the Empire. The road from Epros climbs to it, and every traveler who passes is counted."
+      "The great gate in the Dragon Wall, and the only way through it. Papers are checked three times. Weapons are tied with red cord, and a broken cord is a confession."
     ],
     "role": "The line where the High Kingdom's war with the Empire has always begun.",
     "tales": [
       "invasion-of-dawn"
     ],
     "draft": [
-      "body",
       "role"
     ],
     "shield": [
       0,
       -36
+    ],
+    "lore": [
+      "empire-of-dawn-history",
+      "dragon-throne"
+    ],
+    "match": [
+      "the Dawn Gate",
+      "Dawn Gate",
+      "Dawngate"
     ]
   },
   {
@@ -2673,6 +2844,14 @@
     "shield": [
       0,
       -36
+    ],
+    "lead": "The high fortress of the Wall, looking west over the glass.",
+    "body": [
+      "The high fortress of the Wall itself, looking west over the Sea of Glass. A second Daoshan stands at the Wall’s far southern end, and letters go to the wrong one daily."
+    ],
+    "lore": [
+      "empire-of-dawn-history",
+      "rank-and-silk"
     ]
   },
   {
@@ -2688,6 +2867,14 @@
     "shield": [
       0,
       -36
+    ],
+    "lead": "Its people tell the weather by the sound the stone makes.",
+    "body": [
+      "A mountain-foot city beneath the central Wall. Its people say they can tell the weather by the sound the stone makes."
+    ],
+    "lore": [
+      "empire-of-dawn-history",
+      "rank-and-silk"
     ]
   },
   {
@@ -2706,6 +2893,14 @@
     "shield": [
       -28,
       -12
+    ],
+    "lead": "The southern stronghold, facing the Pridelands.",
+    "body": [
+      "The southern stronghold of the Wall faces the Pridelands. Its garrison has not been told what to do if the free Abantu ever knock."
+    ],
+    "lore": [
+      "empire-of-dawn-history",
+      "rank-and-silk"
     ]
   },
   {
@@ -2724,6 +2919,14 @@
     "shield": [
       0,
       -36
+    ],
+    "lead": "The other Daoshan. It has your letters.",
+    "body": [
+      "This Daoshan stands at the far southern end of the Dragon Wall. The better-known fortress of the same name is a long ride north, and letters go to the wrong one daily."
+    ],
+    "lore": [
+      "empire-of-dawn-history",
+      "rank-and-silk"
     ]
   },
   {
@@ -2739,6 +2942,14 @@
     "shield": [
       0,
       -36
+    ],
+    "lead": "Where the caravans gather before the long road south.",
+    "body": [
+      "The northern city of the Empire lies below the Jadestone peaks. Caravans gather here before the long road south."
+    ],
+    "lore": [
+      "empire-of-dawn-history",
+      "rank-and-silk"
     ]
   },
   {
@@ -2754,6 +2965,14 @@
     "shield": [
       8,
       -32
+    ],
+    "lead": "Everything for sale in the Empire passes through it.",
+    "body": [
+      "A crossroads on the inner plain, where the roads from the Wall meet the road to the capital. Everything for sale in the Empire passes through it."
+    ],
+    "lore": [
+      "empire-of-dawn-history",
+      "rank-and-silk"
     ]
   },
   {
@@ -2766,7 +2985,7 @@
     "realm": "empire-of-dawn",
     "arms": "The arms of the Palace of Dawn: a great dragon that resembles the sun.",
     "sigil": "sun-dragon",
-    "lead": "A coastal city known abroad for its gem cutters.",
+    "lead": "A harbor on the Sea of Stars, known abroad for its gem cutters.",
     "pop": 34000,
     "people": [
       {
@@ -2792,6 +3011,7 @@
       "Temple crafts"
     ],
     "body": [
+      "Haesan lies on the coast north of the capital. Its fishing fleets leave before dawn, and do not speak until they are out of sight of land.",
       "Long-eared gem cutters in Haesan know how to make an aether gem recover its charge in the space of a breath. At least one hunter from the west has built his life around what one of them taught him."
     ],
     "role": "Proof that knowledge crosses the Dragon Wall even when armies cannot.",
@@ -2808,6 +3028,10 @@
     "shield": [
       28,
       -20
+    ],
+    "lore": [
+      "empire-of-dawn-history",
+      "rank-and-silk"
     ]
   },
   {
@@ -2857,6 +3081,12 @@
     "shield": [
       -12,
       -32
+    ],
+    "lore": [
+      "ebongarde-school",
+      "basten-grimm",
+      "malicor",
+      "black-wyrm"
     ]
   },
   {
@@ -2908,6 +3138,10 @@
     "shield": [
       -16,
       -32
+    ],
+    "lore": [
+      "nightfangs",
+      "saber-corps"
     ]
   },
   {

@@ -103,5 +103,52 @@
       "name": "The present",
       "note": "An empty throne"
     }
+  ],
+  "categories": [
+    {
+      "id": "kingdom",
+      "name": "Crown and Kingdom",
+      "note": "The royal blood, the Oathbound and their prayer, the empty throne and the customs of the realm"
+    },
+    {
+      "id": "faiths",
+      "name": "Faiths",
+      "note": "The Church, its adversaries, the old ways, the arch-wyrds and the Dragon Sages"
+    },
+    {
+      "id": "peoples",
+      "name": "Peoples",
+      "note": "Ten species, nine human cultures, and what each gives its children"
+    },
+    {
+      "id": "aether",
+      "name": "Aether",
+      "note": "The twelve affinities, pure Aether, Malicor and older powers"
+    },
+    {
+      "id": "empire",
+      "name": "The Empire of Dawn",
+      "note": "Throne, sorcery, shrines and silk"
+    },
+    {
+      "id": "orders",
+      "name": "Orders and Factions",
+      "note": "Schools, soldiers, movements and whispers"
+    },
+    {
+      "id": "figures",
+      "name": "Figures",
+      "note": "Kings, saints, heretics and travelers"
+    },
+    {
+      "id": "wilds",
+      "name": "Spirits, Beasts and Curiosities",
+      "note": "What lives beside us, and what is sold at the docks"
+    },
+    {
+      "id": "world",
+      "name": "Ages and Mysteries",
+      "note": "How the world was made, and what is missing from the story"
+    }
   ]
 }

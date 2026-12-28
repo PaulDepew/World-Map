@@ -5,9 +5,12 @@ import { createMap } from './map.js';
 import { createPanel } from './panel.js';
 import { createSearch } from './search.js';
 import { createViews } from './views.js';
-import { parseRoute, routeTo } from './router.js';
+import { parseRoute, routeTo, sameAside } from './router.js';
 
 const HOME_TITLE = document.title;
+const NAMED = ['place', 'region', 'house', 'lore', 'story'];
+const ALONE = ['story', 'stories', 'encyclopedia']; // pages that never have another unfolded beside them
+const SECTION = { house: 'houses', lore: 'encyclopedia', kingdom: 'encyclopedia', story: 'stories', place: 'index', region: 'index' };
 
 function fail(error) {
   console.error(error);
@@ -28,19 +31,21 @@ function start(atlas) {
   function navigate() {
     const route = parseRoute();
     // Drop anything in the address that does not name something real.
-    if (['place', 'region', 'house'].includes(route.view) && !atlas.get(route.view, route.id)) { route.view = route.tale ? 'chronicle' : null; route.id = null; }
-    if (!['place', 'region', 'house'].includes(route.view)) route.id = null;
-    if (route.tale && !atlas.tale.has(route.tale)) route.tale = null;
+    if (NAMED.includes(route.view) && !atlas.get(route.view, route.id)) { route.view = route.aside ? 'chronicle' : null; route.id = null; }
+    if (route.view === 'encyclopedia' && !atlas.category(route.id)) route.id = null;
+    if (!NAMED.includes(route.view) && route.view !== 'encyclopedia') route.id = null;
+    if (route.part && !(route.part <= atlas.get('story', route.id)?.parts.length && route.part > 0)) route.part = null;
+    if (route.aside && (ALONE.includes(route.view) || !atlas.get(route.aside.kind, route.aside.id))) route.aside = null;
 
     const title = panel.render(route);
     document.title = title ? `${title} | Aeterno` : HOME_TITLE;
     for (const link of document.querySelectorAll('.nav a')) {
-      const here = link.getAttribute('href') === `#/${route.view === 'house' ? 'houses' : route.view}`;
+      const here = link.getAttribute('href') === `#/${SECTION[route.view] ?? route.view}`;
       if (here) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current');
     }
     const onMap = ['place', 'region'].includes(route.view);
     const moved = route.view !== last.view || route.id !== last.id;
-    if (moved || route.tale !== last.tale) {
+    if (moved || !sameAside(route.aside, last.aside)) {
       world.makeRoom(true);
       if (moved) world.select(onMap ? route.view : null, onMap ? atlas.get(route.view, route.id) : null);
       else world.makeRoom(false);
@@ -52,7 +57,7 @@ function start(atlas) {
   addEventListener('hashchange', navigate);
   document.addEventListener('keydown', (event) => {
     if (event.key !== 'Escape' || event.defaultPrevented || !last.view) return;
-    location.hash = last.tale && last.view !== 'chronicle' ? routeTo({ view: last.view, id: last.id }) : routeTo();
+    location.hash = last.aside ? routeTo({ view: last.view, id: last.id }) : routeTo();
   });
   navigate();
   document.documentElement.dataset.ready = 'true';

@@ -1,6 +1,6 @@
 # Aeterno: The World Map
 
-An interactive atlas of Aeterno. Point at a city or region for a summary, select it for the full entry, and open its histories in a page that unfolds beside it.
+An interactive atlas of Aeterno. Point at a city or region for a summary, select it for the full entry, and open its histories and lore in a page that unfolds beside it. An encyclopedia and ten stories are linked to the map and to each other.
 
 **Live site:** https://pauldepew.github.io/World-Map/
 
@@ -27,16 +27,23 @@ All the writing is in `data/`. Edit the files on GitHub or in any text editor.
 | `places.json` | Cities, towns, ruins and other sites |
 | `regions.json` | Lands and waters, with their borders |
 | `houses.json` | Noble, traitor and Imperial Houses |
-| `tales.json` | Histories and legends |
-| `atlas.json` | Realms, ages and the Grand Design page |
+| `lore.json` | The encyclopedia: faiths, peoples, Aether, orders, figures and the rest |
+| `stories.json` | Title, cast, notes and places for each story |
+| `stories/*.json` | The full text of each story, in parts |
+| `tales.json` | Short histories and legends |
+| `atlas.json` | Realms, ages, encyclopedia categories and the Grand Design page |
 
 - **Fill in a place that is in process.** Add a `body`, which is a list of paragraphs. The entry and its map marker change by themselves.
 - **Every other field is optional.** `lead`, `pop`, `people`, `trades`, `govern`, `leader`, `defenses`, `faith`, `fame`, `role` and `hooks` appear when they are present.
-- **Attach a tale.** Add it to `tales.json`, then put its `id` in the `tales` list of any place or region.
+- **Add to the encyclopedia.** An entry in `lore.json` needs an `id`, `name`, `cat` (a category from `atlas.json`), `group`, `kind`, `lead` and `body`. It may also have `sections`, `stats`, `quote`, `table`, `see` and a picture from `assets/lore`.
+- **Links make themselves.** Write plain text. The first mention of any known name on a page becomes a link, and the page it leads to lists it under “Mentioned in”. If an entry goes by other names, list the exact phrases in its `match`. To stop a name from linking, add `"nolink": true`.
+- **Feature a page on a city.** Put its `id` in the city's `lore` list. For a short history, use the `tales` list.
 - **Approve a drafted detail.** Fields named in an entry's `draft` list show a ✦. Remove the name from the list to remove the mark.
 - **Position.** `x` and `y` are pixels on the original 3582 × 1971 map. `shield` is how far the sigil sits from the marker.
 
-Then run `npm run check`, which finds broken links between entries.
+After changing a story or adding an entry, run `npm run index` to find what each story mentions. Then run `npm run check`, which finds broken links.
+
+This repository is public. Anything written here, including in files the site does not show, can be read by your players.
 
 ## Sigils
 
@@ -50,7 +57,7 @@ npx playwright install chromium
 npm test
 ```
 
-The tests cover hovering, zooming, panning, search, keyboard use, phones, WCAG 2.2 AA checks, hostile addresses, and every entry and tale.
+The tests cover hovering, zooming, panning, search, keyboard use, phones, WCAG 2.2 AA checks, hostile addresses, every entry and story, and every link between them.
 
 ## Security
 

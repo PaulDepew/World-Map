@@ -141,7 +141,7 @@ test('search finds places, aliases, houses and tales', async ({ page }) => {
   await page.keyboard.press('Enter');
   await expect(page.locator('.house.is-target')).toContainText('House Redhart');
   await box.fill('zzzz');
-  await expect(page.getByRole('option')).toContainText('No place');
+  await expect(page.getByRole('option')).toContainText('Nothing in the atlas');
 });
 
 test('the index filters', async ({ page }) => {
@@ -154,7 +154,7 @@ test('the index filters', async ({ page }) => {
 
 test('hostile or broken addresses are harmless', async ({ page }) => {
   await page.addInitScript(() => { window.alert = () => { window.breached = true; }; });
-  for (const bad of ['#/place/%3Cimg%20src=x%20onerror=alert(1)%3E', '#/place/constructor', '#/house/__proto__', '#/tale/toString', '#/%E0%A4%A', '#/place/dimans/tale/nope', '#/region']) {
+  for (const bad of ['#/place/%3Cimg%20src=x%20onerror=alert(1)%3E', '#/place/constructor', '#/house/__proto__', '#/tale/toString', '#/lore/__proto__', '#/story/constructor', '#/story/the-wall/99', '#/place/dimans/lore/%3Cscript%3E', '#/encyclopedia/hasOwnProperty', '#/%E0%A4%A', '#/place/dimans/tale/nope', '#/region']) {
     await page.goto('about:blank');
     await open(page, bad);
     expect(await page.evaluate(() => window.breached)).toBeUndefined();

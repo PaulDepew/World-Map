@@ -8,7 +8,8 @@
     "start": "node tools/serve.mjs",
     "build:sigils": "node tools/build-sigils.mjs",
     "check": "node tools/check-data.mjs",
-    "test": "node tools/check-data.mjs && playwright test"
+    "test": "node tools/check-data.mjs && playwright test",
+    "index": "node tools/index-stories.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.10.0",

@@ -29,7 +29,7 @@
     <h1 class="brand"><a href="#/" aria-label="Aeterno, back to the world map">Aeterno</a></h1>
 
     <div class="search" role="search">
-      <label class="sr" for="search">Search places, regions, houses and tales</label>
+      <label class="sr" for="search">Search places, houses, lore and stories</label>
       <svg class="search-icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 5 5"/></svg>
       <input id="search" type="text" placeholder="Search the atlas" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="60"
         role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list">
@@ -37,10 +37,11 @@
     </div>
 
     <nav class="nav" aria-label="Atlas">
-      <a href="#/index">Index</a>
+      <a href="#/index">Places</a>
+      <a href="#/encyclopedia">Encyclopedia</a>
+      <a href="#/stories">Stories</a>
       <a href="#/chronicle">Chronicle</a>
       <a href="#/houses">Houses</a>
-      <a href="#/kingdom">Grand Design</a>
       <a href="#/about">About</a>
     </nav>
   </header>
@@ -67,7 +68,7 @@
   </main>
 
   <aside id="panel" class="panel" aria-label="Atlas entry" hidden>
-    <section id="tale" class="leaf leaf-tale" aria-label="Tale" tabindex="-1" hidden></section>
+    <section id="tale" class="leaf leaf-tale" aria-label="History" tabindex="-1" hidden></section>
     <section id="entry" class="leaf leaf-entry" aria-label="Entry" tabindex="-1"></section>
   </aside>
 

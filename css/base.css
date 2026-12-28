@@ -21,6 +21,8 @@
   --sea-light: #9cc5cd;
   --grass: #a5cf7f;
   --route: #ff8a6b;
+  --hover: #26333a;
+  --control: #62757c;
   --text: #e8ece6;
   --muted: #a9b9ba;
   --title: "Chakra Petch", "Trebuchet MS", sans-serif;
@@ -71,20 +73,22 @@ a { color: var(--yellow); }
 .search input:focus { outline: none; border-color: var(--yellow); box-shadow: 0 0 0 1px var(--yellow); }
 .search ul { position: absolute; top: 46px; left: 0; width: max(100%, 330px); max-height: min(60vh, 440px); margin: 0; padding: 4px; overflow: auto; list-style: none; background: var(--ink-2); border: 1px solid var(--yellow); }
 .search li { display: grid; grid-template-columns: 30px 1fr; gap: 0 12px; align-items: center; padding: 7px 10px; cursor: pointer; }
+.search li img[src*="lore"] { border-radius: 50%; }
 .search li img { grid-row: span 2; width: 30px; height: 34px; object-fit: contain; }
 .search li strong { grid-column: 2; font-weight: 700; line-height: 1.2; }
 .search li span { grid-column: 2; color: var(--muted); font-size: .9375rem; line-height: 1.25; }
 .search li[aria-selected="true"] { background: var(--ink-3); box-shadow: inset 3px 0 var(--yellow); }
 .search li.none { display: block; color: var(--muted); cursor: default; }
 
+@media (max-width: 1240px) { .bar { gap: 14px; } .nav a { padding-inline: 8px; font-size: 1.125rem; } }
 @media (max-width: 860px) {
   :root { --bar: 98px; --ruler: 20px; }
   .bar { flex-wrap: wrap; gap: 0 14px; padding: 6px 12px 0; align-content: start; }
   .brand { font-size: 1.5rem; }
   .search { flex: 1 1 0; }
   .search ul { position: fixed; top: 52px; left: 12px; right: 12px; width: auto; }
-  .nav { order: 3; width: 100%; margin: 4px -12px 0; padding: 0 6px; overflow-x: auto; scrollbar-width: none; justify-content: space-between; }
-  .nav a { padding: 2px 8px 0; font-size: 1.125rem; }
+  .nav { order: 3; width: calc(100% + 24px); margin: 4px -12px 0; padding: 0 6px; overflow-x: auto; scrollbar-width: none; justify-content: space-between; }
+  .nav a { padding: 2px 5px 0; font-size: 1.0625rem; letter-spacing: .02em; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; scroll-behavior: auto !important; }

@@ -14,7 +14,7 @@ export function createSearch(atlas) {
     input.value = '';
     close();
     input.blur();
-    location.hash = type === 'tale' ? routeTo({ view: 'chronicle', tale: id }) : routeTo({ view: type, id });
+    location.hash = type === 'tale' ? routeTo({ view: 'chronicle', aside: { kind: 'tale', id } }) : routeTo({ view: type, id });
   };
 
   function highlight(index) {
@@ -33,7 +33,7 @@ export function createSearch(atlas) {
     list.replaceChildren(...(results.length
       ? results.map((result, index) => h('li', { role: 'option', id: `result-${index}`, 'aria-selected': 'false', onpointerdown: (event) => event.preventDefault(), onclick: () => choose(index) },
         result.sigil && h('img', { src: result.sigil, alt: '' }), h('strong', {}, result.name), h('span', {}, result.note)))
-      : [h('li', { class: 'none', role: 'option', 'aria-disabled': 'true', 'aria-selected': 'false' }, 'No place, house or tale by that name.')]));
+      : [h('li', { class: 'none', role: 'option', 'aria-disabled': 'true', 'aria-selected': 'false' }, 'Nothing in the atlas by that name.')]));
     list.hidden = false;
     input.setAttribute('aria-expanded', 'true');
   }

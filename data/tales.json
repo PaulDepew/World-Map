@@ -10,7 +10,10 @@
       "A jealous shadow rose to part them. Taelos fought it and won, but he had burned so brightly in the fight that Selene could no longer bear to be near him. She fled to the far side of the sky, and he has followed her ever since.",
       "Of their brief union came a line of stars, and the Empire of Stars took its name and its right to rule from that inheritance. Each generation it crowned a Solaris and a Celestia in their memory."
     ],
-    "told": "As the bards of the Aelves sing it."
+    "told": "As the bards of the Aelves sing it.",
+    "stories": [
+      "ballad"
+    ]
   },
   {
     "id": "unity-accord",
@@ -62,7 +65,10 @@
       "One such prince, Silvaris, rode out from T'Arhriel on a stag named Kudaa. He did not want the crown, and he asked his companions why the seed of heaven had chosen him and not one of his cleverer or stronger brothers.",
       "In the deep groves they met a shade, a thing of hunger and shadow. The songs say what the hunt cost. They do not agree on what came home."
     ],
-    "told": "From an old Aelvish account, incomplete."
+    "told": "From an old Aelvish account, incomplete.",
+    "stories": [
+      "the-great-hunt"
+    ]
   },
   {
     "id": "black-stars",
@@ -293,7 +299,10 @@
       "Their eyes shimmer in darkness like calm water under stars. Some carry the Bloom, a faint silver birthmark, said to be the place where the Reverent Mother touched them. Whether she meant to guide them or to silence them is debated.",
       "Drinkers will also tell you about the thorn-child: in every generation, they say, the line gives birth to one who will betray the rest."
     ],
-    "told": "From a table of regulars who had been there some time."
+    "told": "From a table of regulars who had been there some time.",
+    "stories": [
+      "silverroots-and-starlight"
+    ]
   },
   {
     "id": "black-mage",
@@ -306,7 +315,11 @@
       "His house was destroyed in an explosion and he was declared dead. House Grimm had already been struck from the rolls. The last honest sighting of him was in Blackvale, on the road west.",
       "The tower called Ebongarde teaches in his name: freedom of magic, and the study of what the Dread left behind."
     ],
-    "told": "Assembled from rumor."
+    "told": "Assembled from rumor.",
+    "stories": [
+      "the-wall",
+      "open-eyes"
+    ]
   },
   {
     "id": "echo-tree",
@@ -368,7 +381,10 @@
       "He never reached the king. He was seen leaving with a young woman in a cream dress. He did not board his ship in the morning, and it was his landlord, writing to ask for the rent, who told his wife that he was gone.",
       "Dewrun has done rather well since."
     ],
-    "told": "As it is told in the Rivermire."
+    "told": "As it is told in the Rivermire.",
+    "stories": [
+      "from-shadows"
+    ]
   },
   {
     "id": "king-is-dead",
@@ -381,7 +397,10 @@
       "Soon afterward the Church named a young squire as Saint Jaspers the Pathseeker. They say he lost his sight in the attack, and struck down the assassin with a sword of light, guided by the Mother.",
       "Rhys left no legitimate children. His brother Rhodryn gave up his claim and vanished into exile years ago. The crown has never been without a Caledon before."
     ],
-    "told": "What is known in public."
+    "told": "What is known in public.",
+    "stories": [
+      "the-weight-of-duty"
+    ]
   },
   {
     "id": "choosing",

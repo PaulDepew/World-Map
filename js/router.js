@@ -1,27 +1,32 @@
 /**
  * Every view has an address, so entries can be linked, bookmarked and reached with the Back button.
- *   #/place/dimans            an entry
- *   #/place/dimans/tale/black-mage   an entry with a tale unfolded beside it
+ *   #/place/dimans                     an entry
+ *   #/place/dimans/tale/black-mage     an entry with a history unfolded beside it
+ *   #/place/caervaryn/lore/oathbound   an entry with a page of the encyclopedia unfolded beside it
+ *   #/encyclopedia/faiths              a category
+ *   #/story/the-wall/3                 a story, opened at its third part
  */
-const VIEWS = new Set(['place', 'region', 'house', 'index', 'chronicle', 'houses', 'kingdom', 'about']);
+const VIEWS = new Set(['place', 'region', 'house', 'lore', 'story', 'index', 'encyclopedia', 'stories', 'chronicle', 'houses', 'kingdom', 'about']);
+const ASIDES = ['tale', 'lore'];
 
 export function parseRoute(hash = location.hash) {
   const parts = hash.replace(/^#\/?/, '').split('/').filter(Boolean).map((part) => {
     try { return decodeURIComponent(part); } catch { return ''; }
   });
-  const route = { view: null, id: null, tale: null };
-  const at = parts.indexOf('tale');
-  if (at >= 0) route.tale = parts[at + 1] ?? null;
-  const base = at >= 0 ? parts.slice(0, at) : parts;
-  if (VIEWS.has(base[0])) { route.view = base[0]; route.id = base[1] ?? null; }
-  if (route.tale && !route.view) route.view = 'chronicle';
+  const route = { view: null, id: null, part: null, aside: null };
+  if (parts[0] === 'tale') parts.unshift('chronicle');
+  if (!VIEWS.has(parts[0])) return route;
+  route.view = parts[0];
+  const at = parts.findIndex((part, index) => index > 0 && ASIDES.includes(part));
+  if (at > 0) route.aside = { kind: parts[at], id: parts[at + 1] ?? null };
+  if (at !== 1) route.id = parts[1] ?? null;
+  if (route.view === 'story' && /^\d{1,2}$/.test(parts[2] ?? '')) route.part = Number(parts[2]);
   return route;
 }
 
-export function routeTo({ view, id, tale } = {}) {
-  let hash = '#/';
-  if (view) hash += view;
-  if (id) hash += `/${encodeURIComponent(id)}`;
-  if (tale) hash += `/tale/${encodeURIComponent(tale)}`;
-  return hash;
+export function routeTo({ view, id, part, aside } = {}) {
+  const parts = [view, id, part, ...(aside ? [aside.kind, aside.id] : [])].filter((each) => each !== null && each !== undefined);
+  return `#/${parts.map(encodeURIComponent).join('/')}`;
 }
+
+export const sameAside = (a, b) => a?.kind === b?.kind && a?.id === b?.id;

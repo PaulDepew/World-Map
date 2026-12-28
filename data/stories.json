@@ -1,0 +1,578 @@
+[
+ {
+  "id": "ballad",
+  "era": "stars",
+  "title": "The Ballad of the Solaris and Celestia",
+  "lead": "A song, the lie it became, and the truth sealed in a tower.",
+  "cast": [
+   [
+    "Taelos",
+    "the Sun"
+   ],
+   [
+    "Selene",
+    "the Moon"
+   ],
+   [
+    "Lycius",
+    "lord of the Shadows"
+   ],
+   [
+    "Serandith Aelior",
+    "first of the Aelves"
+   ]
+  ],
+  "notes": [],
+  "spoiler": "The last part, “The Truth”, is a sealed confession. No bard, priest or player character would know what it says.",
+  "places": [
+   "tarhriel"
+  ],
+  "tale": "solaris",
+  "words": 2068,
+  "parts": [
+   "The Ballad",
+   "The Lie",
+   "The Truth"
+  ],
+  "mentions": [
+   "lore/aelves",
+   "lore/reverent-mother",
+   "lore/solaris-celestia",
+   "lore/the-librarian",
+   "place/tarhriel"
+  ]
+ },
+ {
+  "id": "the-great-hunt",
+  "era": "stars",
+  "title": "The Great Hunt",
+  "lead": "A reluctant prince rides out for a festival gift, five days before the end of his world.",
+  "cast": [
+   [
+    "Silvaris Lafey",
+    "crown prince of the Empire of Stars"
+   ],
+   [
+    "Thalion Brightleaf",
+    "his oldest friend"
+   ],
+   [
+    "Joriel Brightleaf",
+    "general, teacher and Thalion’s father"
+   ],
+   [
+    "Dahlia Silver",
+    "an echowytch"
+   ],
+   [
+    "Elara Dew",
+    "a monk of Alryc"
+   ],
+   [
+    "Kudaa",
+    "a great red stag"
+   ]
+  ],
+  "notes": [
+   "Graphic violence",
+   "Sexual coercion",
+   "Cruelty from a parent"
+  ],
+  "places": [
+   "tarhriel"
+  ],
+  "tale": "great-hunt",
+  "words": 15962,
+  "parts": [
+   "Part One",
+   "Part Two",
+   "Part Three",
+   "Part Four",
+   "Part Five"
+  ],
+  "mentions": [
+   "lore/aelves",
+   "lore/aether",
+   "lore/black-wyrm",
+   "lore/dread-father",
+   "lore/empire-of-stars",
+   "lore/heartrunner",
+   "lore/joriel",
+   "lore/kudaa",
+   "lore/malicor",
+   "lore/shades",
+   "lore/silvaris",
+   "lore/solaris-celestia",
+   "lore/star-pacts",
+   "lore/the-hajra",
+   "lore/wytches",
+   "place/tarhriel"
+  ]
+ },
+ {
+  "id": "the-weight-of-duty",
+  "era": "present",
+  "title": "The Weight of Duty",
+  "lead": "The last day of High King Rhys, and what a squire found in his chambers.",
+  "cast": [
+   [
+    "High King Rhys",
+    "of Caledon"
+   ],
+   [
+    "Minerva Knight",
+    "an old friend, who comes and goes"
+   ],
+   [
+    "Jaspers Ash",
+    "a squire"
+   ],
+   [
+    "Lady Rowena",
+    "of the court"
+   ],
+   [
+    "Baron Tycho Farwell",
+    "a frontier lord, on trial"
+   ]
+  ],
+  "notes": [
+   "Graphic violence",
+   "Body horror"
+  ],
+  "spoiler": "It shows what truly happened to the High King. In the world, nobody knows.",
+  "places": [
+   "caervaryn",
+   "kingsreach"
+  ],
+  "tale": "king-is-dead",
+  "words": 7932,
+  "parts": [
+   "Part One",
+   "Part Two"
+  ],
+  "mentions": [
+   "lore/artorious",
+   "lore/caledon-blood",
+   "lore/dread-father",
+   "lore/duchess-of-dimans",
+   "lore/elysium",
+   "lore/high-throne",
+   "lore/mattias",
+   "lore/nocturne",
+   "lore/oathbound",
+   "lore/point-of-oblivion",
+   "lore/rahan",
+   "lore/rashel",
+   "lore/relics",
+   "lore/reverent-mother",
+   "lore/rhys",
+   "lore/saint-jaspers",
+   "lore/tartarus",
+   "lore/the-dread",
+   "lore/twilight-council",
+   "lore/wyldwalkers",
+   "place/caervaryn",
+   "place/dimans",
+   "place/kingsreach",
+   "place/meren",
+   "region/empire-of-dawn",
+   "region/epros",
+   "region/highwood",
+   "region/shattered-isles",
+   "region/wildmoors"
+  ]
+ },
+ {
+  "id": "the-dark-lord-of-destruction",
+  "era": "present",
+  "title": "The Dark Lord of Destruction",
+  "lead": "A boy steals a loaf of bread, and is the only one in his village left to be sorry for it.",
+  "cast": [
+   [
+    "Rupert Ebb",
+    "a boy of the Rivermire"
+   ],
+   [
+    "Lytha Ebb",
+    "his mother"
+   ],
+   [
+    "Tyberius Cottonfluff",
+    "mage, exile and almiraj"
+   ]
+  ],
+  "notes": [
+   "Violence against a family, including a child",
+   "Domestic abuse",
+   "Grief"
+  ],
+  "places": [
+   "dewrun",
+   "ebongarde"
+  ],
+  "words": 6038,
+  "parts": [
+   "Part One",
+   "Part Two",
+   "Part Three"
+  ],
+  "mentions": [
+   "lore/malicor",
+   "lore/tartarus",
+   "lore/the-dread",
+   "lore/twilight-council",
+   "lore/wyldwalkers",
+   "place/dewrun",
+   "place/ebongarde",
+   "region/rivermire"
+  ]
+ },
+ {
+  "id": "from-shadows",
+  "era": "present",
+  "title": "From Shadows",
+  "lead": "A minor lord goes to a banquet in Meren. For an instant, every color in the room inverts.",
+  "cast": [
+   [
+    "Lord Gwydion Byrch",
+    "of Dewrun"
+   ],
+   [
+    "Minerva Knight",
+    "an agent, long out of the field"
+   ],
+   [
+    "Isen Grimm",
+    "her partner"
+   ],
+   [
+    "Madame Lebeaux",
+    "a lady with deep blue eyes"
+   ]
+  ],
+  "notes": [
+   "Graphic violence"
+  ],
+  "spoiler": "It follows a secret order that the people of Aeterno do not know is real.",
+  "places": [
+   "meren",
+   "dewrun"
+  ],
+  "tale": "byrch",
+  "words": 5978,
+  "parts": [
+   "Part One",
+   "Part Two",
+   "Part Three"
+  ],
+  "mentions": [
+   "lore/artorious",
+   "lore/crystal-navy",
+   "lore/duchess-of-dimans",
+   "lore/high-throne",
+   "lore/humans",
+   "lore/mattias",
+   "lore/nocturne",
+   "lore/prime-order",
+   "lore/rahan",
+   "lore/reverent-mother",
+   "lore/rhodryn",
+   "lore/rhys",
+   "lore/sparkpowder",
+   "lore/tartarus",
+   "lore/thunderstrikers",
+   "lore/twilight-council",
+   "lore/wyldwalkers",
+   "place/adad",
+   "place/dewrun",
+   "place/dimans",
+   "place/hamerat",
+   "place/hirdwell",
+   "place/meren",
+   "place/port-artorious",
+   "region/empire-of-dawn",
+   "region/epros",
+   "region/rivermire",
+   "region/stormheath",
+   "region/wildmoors"
+  ]
+ },
+ {
+  "id": "the-wall",
+  "era": "present",
+  "title": "The Wall",
+  "lead": "A girl who cannot stop burning goes looking for a school with no door.",
+  "cast": [
+   [
+    "Solthaie",
+    "called Soli"
+   ],
+   [
+    "Petrik",
+    "a trapper of Endmonte"
+   ],
+   [
+    "Tylus",
+    "a traveler, who has breakfast"
+   ],
+   [
+    "Taelos",
+    "the Sun"
+   ]
+  ],
+  "notes": [
+   "Graphic violence",
+   "Body horror",
+   "Starvation"
+  ],
+  "places": [
+   "blackstone",
+   "fardock",
+   "ebongarde",
+   "adad"
+  ],
+  "tale": "black-mage",
+  "words": 9325,
+  "parts": [
+   "Part One",
+   "Part Two",
+   "Part Three",
+   "Part Four",
+   "Part Five"
+  ],
+  "mentions": [
+   "lore/abantu",
+   "lore/azure-cigarettes",
+   "lore/black-wyrm",
+   "lore/mattias",
+   "lore/reverent-mother",
+   "lore/tartarus",
+   "lore/twilight-council",
+   "place/adad",
+   "place/blackstone",
+   "place/ebongarde",
+   "place/fardock",
+   "place/valego",
+   "region/epros",
+   "region/lost-coast"
+  ]
+ },
+ {
+  "id": "open-eyes",
+  "era": "present",
+  "title": "Open Eyes",
+  "lead": "A man made of smoke stands across the street from the house he ran away from.",
+  "cast": [
+   [
+    "Indigo",
+    "a Lamplighter, once called Etan"
+   ],
+   [
+    "Hestin",
+    "his brother"
+   ],
+   [
+    "Basten Grimm",
+    "their father"
+   ],
+   [
+    "Skylark",
+    "the voice in his ear"
+   ]
+  ],
+  "notes": [
+   "Child abuse",
+   "Body horror",
+   "Graphic violence"
+  ],
+  "places": [
+   "grimfort",
+   "san-sorellia",
+   "valego"
+  ],
+  "tale": "black-mage",
+  "words": 6127,
+  "parts": [
+   "Part One",
+   "Part Two",
+   "Part Three",
+   "Part Four"
+  ],
+  "mentions": [
+   "lore/azure-cigarettes",
+   "lore/basten-grimm",
+   "lore/dread-father",
+   "lore/lamplighters",
+   "place/grimfort",
+   "place/san-sorellia",
+   "place/valego"
+  ]
+ },
+ {
+  "id": "lucky-and-blues",
+  "era": "present",
+  "title": "Lucky & Blue’s",
+  "lead": "There is a tavern on the roads of the Shadows. A peddler brings it something expensive.",
+  "cast": [
+   [
+    "Bodgkin Copperblack",
+    "a Velkin peddler"
+   ],
+   [
+    "Blue Maclear",
+    "who keeps the bar"
+   ],
+   [
+    "Lucky",
+    "who sleeps on it"
+   ],
+   [
+    "Isaac",
+    "an old friend, who whistles"
+   ]
+  ],
+  "notes": [
+   "Graphic violence"
+  ],
+  "spoiler": "It leaves the world of the map, and it hints at who is behind a great deal.",
+  "places": [
+   "tikradi"
+  ],
+  "words": 8757,
+  "parts": [
+   "Part One",
+   "Part Two",
+   "Part Three"
+  ],
+  "mentions": [
+   "lore/aelves",
+   "lore/captain-sykes",
+   "lore/cyrene",
+   "lore/dymmale",
+   "lore/elysium",
+   "lore/eprosi",
+   "lore/kelleron",
+   "lore/tartarus",
+   "lore/temple-of-blades",
+   "lore/the-dread",
+   "lore/the-hajra",
+   "lore/the-knight",
+   "lore/the-shadows",
+   "lore/the-watcher",
+   "lore/unity-accord-faith",
+   "lore/velkin",
+   "lore/whistlers",
+   "place/tikradi",
+   "region/empire-of-dawn",
+   "region/epros"
+  ]
+ },
+ {
+  "id": "a-heart-that-loved-her",
+  "era": "present",
+  "title": "A Heart That Loved Her",
+  "lead": "A fox, a hunter and a cup of tea with a saucer laid on top.",
+  "cast": [
+   [
+    "Shiruku",
+    "one of the Moonless"
+   ],
+   [
+    "Drift",
+    "of the Saber Corps"
+   ],
+   [
+    "Rain",
+    "her partner"
+   ],
+   [
+    "Bedlam",
+    "a senior hunter"
+   ],
+   [
+    "Silver",
+    "the Sister"
+   ]
+  ],
+  "notes": [
+   "Sexual content",
+   "Graphic violence",
+   "Death of a partner"
+  ],
+  "places": [
+   "meren",
+   "blackstone",
+   "chemsk"
+  ],
+  "words": 8129,
+  "parts": [
+   "Part One",
+   "Part Two"
+  ],
+  "mentions": [
+   "lore/aether",
+   "lore/ingonyame-wyrd",
+   "lore/malicor",
+   "lore/merenese",
+   "lore/moonless",
+   "lore/otsukimi",
+   "lore/reverent-mother",
+   "lore/saber-corps",
+   "lore/tartarus",
+   "lore/twilight-council",
+   "lore/velkin",
+   "place/blackstone",
+   "place/chemsk",
+   "place/dimans",
+   "place/meren",
+   "place/port-artorious",
+   "region/empire-of-dawn"
+  ],
+  "unlisted": [
+   "lore/shades"
+  ]
+ },
+ {
+  "id": "silverroots-and-starlight",
+  "era": "present",
+  "title": "Silverroots and Starlight",
+  "lead": "A conversation overheard in the Soggy Feather, a dockside tavern in the lower wards of Caervaryn.",
+  "cast": [
+   [
+    "Bren",
+    "and his friends"
+   ],
+   [
+    "Old Henn",
+    "who has not spoken in half an hour"
+   ],
+   [
+    "A cloaked figure",
+    "in the corner"
+   ]
+  ],
+  "notes": [],
+  "places": [
+   "caervaryn"
+  ],
+  "tale": "silverroots",
+  "words": 689,
+  "parts": [
+   "The Soggy Feather"
+  ],
+  "mentions": [
+   "house/thorne",
+   "lore/aeryn",
+   "lore/caledon-blood",
+   "lore/griffons",
+   "lore/lady-veyra",
+   "lore/rhemius",
+   "lore/rhondys",
+   "lore/the-dread",
+   "place/caervaryn",
+   "place/thorngate",
+   "region/sea-of-glass"
+  ]
+ }
+]

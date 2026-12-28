@@ -9,7 +9,17 @@
     "latin": "Stellae Meminerunt",
     "patron": "The Knight",
     "arms": "A golden sword wreathed in flame between three crowns, on crimson, within a white border.",
-    "text": "The line of Artorious, High Kings since the kingdom was made. Tall, grey-eyed and touched by starlight, they are fierce in war and raised among poetry and ritual. The direct line has ended, or seems to have."
+    "text": "The line of Artorious, High Kings since the kingdom was made. Tall, grey-eyed and touched by starlight, they are fierce in war and raised among poetry and ritual. The direct line has ended, or seems to have.",
+    "lore": [
+      "caledon-blood",
+      "artorious",
+      "rhys",
+      "rhondys",
+      "rhemius",
+      "lady-veyra",
+      "high-throne",
+      "oathbound"
+    ]
   },
   {
     "id": "dimans",
@@ -21,7 +31,14 @@
     "latin": "Semper Ascendens",
     "patron": "The Librarian",
     "arms": "A two-headed gryphon on black and purple diamonds.",
-    "text": "Dukes of the Aerie, descended from Viktor Dimans and the first griffon bond. Their Duchess leads the Progressives, and her workshops arm half the kingdom."
+    "text": "Dukes of the Aerie, descended from Viktor Dimans and the first griffon bond. Their Duchess leads the Progressives, and her workshops arm half the kingdom.",
+    "lore": [
+      "duchess-of-dimans",
+      "aeriemen",
+      "thunderstrikers",
+      "griffons",
+      "collegium-arcanum"
+    ]
   },
   {
     "id": "meren",
@@ -33,7 +50,12 @@
     "latin": "Toujours Au-Delà",
     "patron": "The Painter",
     "arms": "A jeweled crown on ocean blue above a pearled shell on gold.",
-    "text": "Kings of Meren and masters of the Crystal Navy. They have opposed Caledon's rule since the founding, and they keep their motto in their own tongue to make the point."
+    "text": "Kings of Meren and masters of the Crystal Navy. They have opposed Caledon's rule since the founding, and they keep their motto in their own tongue to make the point.",
+    "lore": [
+      "merenese",
+      "marius",
+      "crystal-navy"
+    ]
   },
   {
     "id": "tarliegh",
@@ -45,7 +67,11 @@
     "latin": "Radix Tenet",
     "patron": "The Crone",
     "arms": "A golden oak on green over brown.",
-    "text": "Wardens of the Highfast, and frontiersmen at heart."
+    "text": "Wardens of the Highfast, and frontiersmen at heart.",
+    "lore": [
+      "longwatch",
+      "frontiersmen"
+    ]
   },
   {
     "id": "redhart",
@@ -116,7 +142,11 @@
     "latin": "Loyal Au Sang",
     "patron": "The Knight",
     "arms": "The arms of Caledon within a border of white and blue.",
-    "text": "A cadet branch of Caledon. Its head, Lord-Captain Mattias, won his name fighting the Army of Dawn in Epros, and his fortune on the Farbank, where dried bog sludge is dug for the powder-makers of Dimans."
+    "text": "A cadet branch of Caledon. Its head, Lord-Captain Mattias, won his name fighting the Army of Dawn in Epros, and his fortune on the Farbank, where dried bog sludge is dug for the powder-makers of Dimans.",
+    "lore": [
+      "mattias",
+      "sparkpowder"
+    ]
   },
   {
     "id": "loren",
@@ -169,7 +199,11 @@
     "motto": "In Shadow We See",
     "latin": "In Umbra Videmus",
     "arms": "A black wolf holding a red rose, on grey. The Crown records the shield reversed.",
-    "text": "Struck from the rolls. The Black Mage, Basten Grimm, was the last of them to be spoken of in public."
+    "text": "Struck from the rolls. The Black Mage, Basten Grimm, was the last of them to be spoken of in public.",
+    "lore": [
+      "basten-grimm",
+      "ebongarde-school"
+    ]
   },
   {
     "id": "martin",
@@ -190,7 +224,13 @@
     "motto": "From Thorns, Truth",
     "latin": "Ex Spinis, Veritas",
     "arms": "A withered red rose twisted in black iron, on white. The Crown records the shield reversed.",
-    "text": "The line of Rhemius Caledon, exile of the War of Petals. It carries the creed of the Hidden Church as its arms. Aeryn, the Red Thorn, is said to lead it now."
+    "text": "The line of Rhemius Caledon, exile of the War of Petals. It carries the creed of the Hidden Church as its arms. Aeryn, the Red Thorn, is said to lead it now.",
+    "lore": [
+      "rhemius",
+      "aeryn",
+      "thorned-path",
+      "red-rose"
+    ]
   },
   {
     "id": "imperial-hoshizora",
@@ -199,8 +239,26 @@
     "sigil": "imperial-hoshizora",
     "meaning": "Starry Sky",
     "prince": "Prince Shiro",
-    "office": "Chief Strategist",
-    "sign": "Rat"
+    "office": "Chief Strategist and Administrator of Economic Affairs",
+    "sign": "Rat",
+    "words": "Every Star, Counted.",
+    "element": "nox",
+    "sage": "noxaris",
+    "colors": "Black and silver",
+    "text": "Nothing in the Empire is decided by chance while a Hoshizora is awake. The house plans its wars, balances its grain, and knows to the cartload what a winter campaign will cost. Rivals joke that Hoshizora counts the stars at night so the sky cannot surprise it by morning.",
+    "ruler": "Prince Shiro was a prodigy of war and politics before he was grown. Then a tragic accident took his sibling, and the bright boy became a quiet man. He speaks softly, attends every council, and is always the last to leave.",
+    "gift": "Hoshizora sorcerers draw darkness around themselves like a sleeve. Lamps gutter when they are displeased, and luck has a way of leaning in their favor.",
+    "whispers": [
+      "The prince pays well for news of children who play with fire and are not burned.",
+      "No portrait of the lost sibling hangs anywhere in the house."
+    ],
+    "seat": "palace-of-dawn",
+    "lore": [
+      "nox",
+      "noxaris",
+      "imperial-sorcery",
+      "dragon-throne"
+    ]
   },
   {
     "id": "imperial-kori",
@@ -210,7 +268,25 @@
     "meaning": "Mist",
     "prince": "Prince Takeshi",
     "office": "Commander of the Imperial Army",
-    "sign": "Ox"
+    "sign": "Ox",
+    "words": "Unbroken Beneath the Yoke.",
+    "element": "adamas",
+    "sage": "adamantis",
+    "colors": "Ochre and iron-black",
+    "text": "House Kōri does not retreat, and it does not apologize. Its sons learn to stand in formation before they learn to read, and its name is carved into every border fort along the Dragon Wall. When the Empire marches, it marches in Kōri step.",
+    "ruler": "Prince Takeshi commands the Imperial Army in his brother’s shadow. The elder died a hero in battle, and songs about him are still sung in the barracks. Takeshi knows every verse.",
+    "gift": "Kōri sorcerers harden. Blades skid from their skin, crystal climbs their gauntlets, and a shield-line with one of them at its center has never been broken.",
+    "whispers": [
+      "Takeshi believes the next Emperor must be a great warrior, yet he votes against naming one at every council.",
+      "His brother’s armor was returned from the battlefield without a scratch on it."
+    ],
+    "seat": "palace-of-dawn",
+    "lore": [
+      "adamas",
+      "adamantis",
+      "imperial-sorcery",
+      "dragon-throne"
+    ]
   },
   {
     "id": "imperial-yugan",
@@ -219,8 +295,26 @@
     "sigil": "imperial-yugan",
     "meaning": "Dusk",
     "prince": "Prince Kazuki",
-    "office": "Head of the Imperial Guard",
-    "sign": "Tiger"
+    "office": "Head of the Imperial Guard and Keeper of Justice",
+    "sign": "Tiger",
+    "words": "Justice Keeps No Hours.",
+    "element": "tempus",
+    "sage": "tempesthor",
+    "colors": "Deep green and dusk-violet",
+    "text": "House Yūgan guards the Dragon Emperor’s person and judges those who offend against his law. Its guards are silent, its trials are swift, and its verdicts are feared because they cannot be bought.",
+    "ruler": "Prince Kazuki saw the Dova brutalized when he was a child, and lost a close friend in a clash with rebels soon after. He has been trying ever since to be fair to both memories. Servants bow lower to him than they must.",
+    "gift": "Yūgan sorcerers carry the storm, but they never waste it. A single measured stroke of lightning is the house’s signature, and its last word.",
+    "whispers": [
+      "The prince has been seen in the lower city without his guards.",
+      "A Yūgan judge once freed a Dova thief and was reassigned within the week."
+    ],
+    "seat": "palace-of-dawn",
+    "lore": [
+      "tempus",
+      "tempesthor",
+      "imperial-sorcery",
+      "dragon-throne"
+    ]
   },
   {
     "id": "imperial-ayatsuri",
@@ -230,7 +324,25 @@
     "meaning": "Puppeteer",
     "prince": "Prince Hikaru",
     "office": "Minister of Culture and the Arts",
-    "sign": "Rabbit"
+    "sign": "Rabbit",
+    "words": "The Hand Unseen, the Art Unending.",
+    "element": "pir",
+    "sage": "vesuvian",
+    "colors": "Spring green and white",
+    "text": "Ayatsuri owns the Empire’s stages. Its masters train the dancers, puppeteers and players of every great festival, and its plays teach the people their own history. A house that decides which stories are told rarely needs to raise its voice.",
+    "ruler": "Prince Hikaru was once the finest artist of his age. A long illness took the skill from his hands, and all of his children are dead. He now preserves the works he can no longer make. He attends every premiere and is said to weep at none of them.",
+    "gift": "Ayatsuri sorcerers shape flame into figures: burning birds, dancing warriors, whole battles acted out in smoke above a silent crowd.",
+    "whispers": [
+      "The prince keeps a locked studio, and light is seen under its door.",
+      "The oldest Ayatsuri play has a final scene that is never performed."
+    ],
+    "seat": "palace-of-dawn",
+    "lore": [
+      "pir",
+      "vesuvian",
+      "imperial-sorcery",
+      "dragon-throne"
+    ]
   },
   {
     "id": "imperial-kumochi",
@@ -239,8 +351,26 @@
     "sigil": "imperial-kumochi",
     "meaning": "Spider",
     "prince": "Prince Renji",
-    "office": "Head of Intelligence and Religion",
-    "sign": "Snake"
+    "office": "Head of Spies, Intelligence and Religion",
+    "sign": "Snake",
+    "words": "Every Thread Ends in Our Hand.",
+    "element": "interitus",
+    "sage": "interithor",
+    "colors": "Black and rust",
+    "text": "House Kumochi keeps the Empire’s shrines and the Empire’s secrets, and sees no difference between the two. Its priest-scholars alone may perform the Rite of First Light, and grateful families are generous with their alms. To be invited to tea by a Kumochi is an honor nobody has ever enjoyed.",
+    "ruler": "Prince Renji was raised in a hidden order of spies and assassins, where he learned to lie before he learned to trust. He is courteous, patient and devoted to keeping the Empire exactly as it is.",
+    "gift": "Kumochi sorcerers speak to endings. Ropes fray, locks rust and flowers bow their heads as they pass. It is said they can taste a dead man’s last thought.",
+    "whispers": [
+      "Renji has not aged in the memory of his oldest servant.",
+      "For a house of humble scholars, Kumochi has a great deal of money."
+    ],
+    "seat": "palace-of-dawn",
+    "lore": [
+      "interitus",
+      "interithor",
+      "imperial-sorcery",
+      "dragon-throne"
+    ]
   },
   {
     "id": "imperial-kasumi",
@@ -249,8 +379,26 @@
     "sigil": "imperial-kasumi",
     "meaning": "Veil",
     "prince": "Prince Haruki",
-    "office": "Grand Ambassador",
-    "sign": "Horse"
+    "office": "Grand Ambassador and Diplomat",
+    "sign": "Horse",
+    "words": "The Road Between Is Ours.",
+    "element": "hydor",
+    "sage": "hydranor",
+    "colors": "Persimmon and pale mist-grey",
+    "text": "Foreigners who say they have met the Empire have usually met House Kasumi. Its envoys carry the imperial seal through the Dawn Gate to the Free Cities and beyond, and they have ended more wars than the army has won. They travel light, smile easily and promise nothing.",
+    "ruler": "Prince Haruki comes from a line of renowned peacekeepers. As a boy he survived a mission that failed: a treaty collapsed, and it cost him his family. He will sit at a table for days if it keeps swords in their sheaths.",
+    "gift": "Kasumi sorcerers move water and mood alike. Tempers cool in their presence. Grief lifts. Those who leave a Kasumi audience often cannot say why they agreed.",
+    "whispers": [
+      "A Kasumi envoy is always present when a foreign lord changes his mind.",
+      "Haruki sends letters abroad that never pass through the imperial post."
+    ],
+    "seat": "palace-of-dawn",
+    "lore": [
+      "hydor",
+      "hydranor",
+      "imperial-sorcery",
+      "dragon-throne"
+    ]
   },
   {
     "id": "imperial-nagomu",
@@ -259,8 +407,26 @@
     "sigil": "imperial-nagomu",
     "meaning": "Serenity",
     "prince": "Prince Kiyoshi",
-    "office": "Minister of Education and Welfare",
-    "sign": "Sheep"
+    "office": "Minister of Education and Social Welfare",
+    "sign": "Sheep",
+    "words": "Peace Is a Field Tended.",
+    "element": "gaea",
+    "sage": "gaearis",
+    "colors": "Ochre and soft white",
+    "text": "House Nagomu feeds the hungry, teaches the young and tends the sick. Its halls are open and its gardens are famous. The other houses find it charming, useful and a little naive, which suits Nagomu well.",
+    "ruler": "Prince Kiyoshi speaks for the common people in a council that would rather not hear of them. He argues for schools, for fair rations and for an end to old cruelties, always gently and always again.",
+    "gift": "Nagomu sorcerers make things live. Barren fields green under their feet, wounds close, and old trees lean toward them as if to listen.",
+    "whispers": [
+      "Certain Nagomu schools teach servants to read laws they are not meant to know.",
+      "The deepest garden is locked at night, and it is not to keep people out."
+    ],
+    "seat": "palace-of-dawn",
+    "lore": [
+      "gaea",
+      "gaearis",
+      "imperial-sorcery",
+      "dragon-throne"
+    ]
   },
   {
     "id": "imperial-meirei",
@@ -269,8 +435,26 @@
     "sigil": "imperial-meirei",
     "meaning": "Command",
     "prince": "Prince Piero",
-    "office": "Minister of Technology",
-    "sign": "Monkey"
+    "office": "Minister of Technology and Innovation",
+    "sign": "Monkey",
+    "words": "What Is Made Obeys.",
+    "element": "est",
+    "sage": "essalron",
+    "colors": "White and bronze",
+    "text": "The workshops of House Meirei never go dark. Bridges, siege engines, clockwork birds for a princess’s birthday: if it moves and was not born, Meirei probably built it. The house believes that the world is unfinished and that finishing it is a duty.",
+    "ruler": "Prince Piero is a brilliant inventor and a poor dinner guest. He forgets meals, names and sleep. An old mistake cost him someone he loved, and he has buried himself in his work since.",
+    "gift": "Meirei sorcerers persuade matter to change its mind. Iron flows like wax, stone folds like paper, and broken things remember being whole.",
+    "whispers": [
+      "The oldest Meirei blueprints are missing a page, and everyone in the house knows which one.",
+      "Piero has started answering questions before they are asked."
+    ],
+    "seat": "palace-of-dawn",
+    "lore": [
+      "est",
+      "essalron",
+      "imperial-sorcery",
+      "dragon-throne"
+    ]
   },
   {
     "id": "imperial-kagayaku",
@@ -280,7 +464,25 @@
     "meaning": "Radiance",
     "prince": "Prince Ashra",
     "office": "Chief Scholar and Historian",
-    "sign": "Rooster"
+    "sign": "Rooster",
+    "words": "First to the Light.",
+    "element": "aer",
+    "sage": "aeriodon",
+    "colors": "White and pale gold",
+    "text": "House Kagayaku writes down what happened. Its scholars keep the Imperial Library and compile the official histories, and no treaty, birth or battle is real until a Kagayaku brush has recorded it. The house is revered for its learning and resented for its corrections.",
+    "ruler": "Prince Ashra was raised by a father who accepted only excellence. He is exacting with facts and careful with people, and he will cross the city in the rain to save one damaged scroll.",
+    "gift": "Kagayaku sorcerers listen to the wind. Voices from three rooms away reach them clearly, and a page they are looking for tends to turn itself.",
+    "whispers": [
+      "There is a reading room in the Library that appears on no plan.",
+      "Two copies of the oldest chronicle exist, and they do not agree."
+    ],
+    "seat": "palace-of-dawn",
+    "lore": [
+      "aer",
+      "aeriodon",
+      "imperial-sorcery",
+      "dragon-throne"
+    ]
   },
   {
     "id": "imperial-koan",
@@ -290,7 +492,25 @@
     "meaning": "Public Peace",
     "prince": "Prince Masayoshi",
     "office": "Head of the Imperial Police",
-    "sign": "Dog"
+    "sign": "Dog",
+    "words": "The Gate Is Watched.",
+    "element": "kryos",
+    "sage": "kyronax",
+    "colors": "Ochre and slate",
+    "text": "House Kōan keeps order in the capital. Its officers walk every street, know every lock and write down every name. Citizens sleep soundly because of them, and speak quietly for the same reason.",
+    "ruler": "Prince Masayoshi believes in the law the way others believe in the Sages. He is plain, tireless and hard to flatter. He wants the people of the Empire to be safe, and until recently he was certain that the Empire wanted the same.",
+    "gift": "Kōan sorcerers bring the cold. Breath smokes when they enter a room, running feet freeze to the paving, and nobody lies to them for long.",
+    "whispers": [
+      "Masayoshi has begun keeping his case notes at home.",
+      "He and the Prince of Yūgan, who agree on nothing, were seen talking on the outer wall."
+    ],
+    "seat": "palace-of-dawn",
+    "lore": [
+      "kryos",
+      "kyronax",
+      "imperial-sorcery",
+      "dragon-throne"
+    ]
   },
   {
     "id": "imperial-takara",
@@ -300,6 +520,24 @@
     "meaning": "Treasure",
     "prince": "Prince Hiroshi",
     "office": "Treasurer of the Empire",
-    "sign": "Pig"
+    "sign": "Pig",
+    "words": "Abundance Is Order.",
+    "element": "non",
+    "sage": "nonkar",
+    "colors": "Black and gold",
+    "text": "House Takara manages the treasury, and lives as though the treasury were its pantry. Its banquets last for days. Its robes are stiff with gold. It has forgotten what bread costs, but it can tell you to the coin what your loyalty does.",
+    "ruler": "Prince Hiroshi is generous, loud and far cleverer than he looks. He was born into splendor and means to die in it. He sincerely believes that when the great houses prosper, the Empire prospers.",
+    "gift": "Takara sorcerers command emptiness. Sound dies around them. Flames shrink. A coin placed in a Takara palm may simply stop being there.",
+    "whispers": [
+      "The prince has stopped finishing his meals, and stopped sleeping after them.",
+      "Three imperial accounts are listed only as “alms”, and they are never closed."
+    ],
+    "seat": "palace-of-dawn",
+    "lore": [
+      "non",
+      "nonkar",
+      "imperial-sorcery",
+      "dragon-throne"
+    ]
   }
 ]

@@ -42,7 +42,7 @@ export function createCard(atlas) {
         h('div', {}, h('p', { class: 'card-name' }, item.name), h('p', { class: 'card-sub' }, place))),
       h('p', { class: 'card-lead' }, item.lead ?? item.arms ?? 'Its story is still being written.'),
       h('dl', {}, facts),
-      h('p', { class: 'card-more' }, atlas.isStub(item) ? 'Entry in process.' : tales ? `Select for the full entry and ${tales === 1 ? 'one tale' : `${tales} tales`}.` : 'Select for the full entry.'),
+      h('p', { class: 'card-more' }, atlas.isStub(item) ? 'Entry in process.' : tales ? `Select for the full entry and ${tales === 1 ? 'one history' : `${tales} histories`}.` : 'Select for the full entry.'),
     ];
   }
 

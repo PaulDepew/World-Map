@@ -1,10 +1,11 @@
 // Checks the data files for broken links and missing fields: npm run check
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { indexStories } from './index-stories.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = (name) => JSON.parse(readFileSync(`${root}data/${name}.json`, 'utf8'));
-const [atlas, places, regions, houses, tales] = ['atlas', 'places', 'regions', 'houses', 'tales'].map(read);
+const [atlas, places, regions, houses, tales, lore, stories] = ['atlas', 'places', 'regions', 'houses', 'tales', 'lore', 'stories'].map(read);
 const problems = [];
 const expect = (ok, message) => { if (!ok) problems.push(message); };
 const ids = (list, name) => {
@@ -16,11 +17,32 @@ const ids = (list, name) => {
   }
   return set;
 };
-const known = { region: ids(regions, 'regions'), house: ids(houses, 'houses'), tale: ids(tales, 'tales'), place: ids(places, 'places'), era: ids(atlas.eras, 'eras') };
+const known = { region: ids(regions, 'regions'), house: ids(houses, 'houses'), tale: ids(tales, 'tales'), place: ids(places, 'places'), era: ids(atlas.eras, 'eras'), lore: ids(lore, 'lore'), story: ids(stories, 'stories'), category: ids(atlas.categories, 'categories') };
 const kinds = ['capital', 'city', 'town', 'village', 'fort', 'ruin', 'landmark'];
 const sigil = (item, where) => { if (item.sigil) expect(existsSync(`${root}assets/sigils/${item.sigil}.svg`), `${where}: missing sigil ${item.sigil}.svg`); };
 const inside = ([x, y]) => x >= 110 && x <= 3469 && y >= 127 && y <= 1846;
 const talesExist = (item, where) => item.tales?.forEach((id) => expect(known.tale.has(id), `${where}: no tale "${id}"`));
+
+const loreExists = (item, where) => [...(item.lore ?? []), ...(item.see ?? [])].forEach((id) => expect(known.lore.has(id), `${where}: no lore "${id}"`));
+for (const [name, list] of [['places', places], ['regions', regions], ['houses', houses], ['lore', lore]]) for (const item of list) loreExists(item, `${name}/${item.id}`);
+
+for (const entry of lore) {
+  const where = `lore/${entry.id}`;
+  expect(known.category.has(entry.cat), `${where}: no category "${entry.cat}"`);
+  expect(entry.name && entry.kind && entry.group && entry.lead && entry.body?.length, `${where}: name, kind, group, lead and body are all needed`);
+  for (const file of [entry.image, entry.thumb]) expect(!file || existsSync(`${root}assets/lore/${file}`), `${where}: missing picture ${file}`);
+  expect(!entry.image || entry.alt, `${where}: a picture needs alt text`);
+  expect(!entry.link || /^https:\/\//.test(entry.link[0]), `${where}: a link must start with https://`);
+}
+const indexed = indexStories();
+stories.forEach((story, at) => {
+  const where = `stories/${story.id}`;
+  expect(existsSync(`${root}data/stories/${story.id}.json`), `${where}: no text file`);
+  expect(known.era.has(story.era), `${where}: no era "${story.era}"`);
+  expect(!story.tale || known.tale.has(story.tale), `${where}: no tale "${story.tale}"`);
+  story.places.forEach((id) => expect(known.place.has(id), `${where}: no place "${id}"`));
+  expect(JSON.stringify(story.mentions) === JSON.stringify(indexed[at].mentions), `${where}: its list of mentions is out of date. Run "npm run index"`);
+});
 
 for (const place of places) {
   const where = `places/${place.id}`;
@@ -54,6 +76,7 @@ for (const house of houses) {
 }
 for (const tale of tales) {
   expect(known.era.has(tale.era), `tales/${tale.id}: no era "${tale.era}"`);
+  tale.stories?.forEach((id) => expect(known.story.has(id), `tales/${tale.id}: no story "${id}"`));
   expect(tale.title && tale.when && tale.teaser && tale.body?.length, `tales/${tale.id}: title, when, teaser and body are all needed`);
 }
 talesExist(atlas.kingdom, 'atlas/kingdom');
@@ -63,4 +86,4 @@ const used = new Set([...places, ...houses].map((item) => item.sigil).concat('un
 const unused = readdirSync(`${root}assets/sigils`).map((name) => name.replace('.svg', '')).filter((name) => !used.has(name));
 if (unused.length) console.log(`Note: unused sigils: ${unused.join(', ')}`);
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
-console.log(`Data is sound: ${places.length} places, ${regions.length} regions, ${houses.length} houses, ${tales.length} tales.`);
+console.log(`Data is sound: ${places.length} places, ${regions.length} regions, ${houses.length} houses, ${tales.length} histories, ${lore.length} encyclopedia entries, ${stories.length} stories.`);
