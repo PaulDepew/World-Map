@@ -151,6 +151,24 @@ a.button { display: inline-grid; place-items: center; }
 .leaf h3[id], .leaf h3[tabindex] { scroll-margin-top: 4px; }
 .leaf h3:focus, .leaf h4:focus { outline: none; }
 
+/* Quizzes: a picture above the words, or beside them where there is room */
+.quizzes { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.leaf a.quiz { display: grid; grid-template-rows: auto 1fr; height: 100%; background: var(--ink-3); border: 1px solid var(--yellow-dim); color: var(--text); line-height: 1.35; text-decoration: none; }
+.quiz:hover { background: var(--hover); border-color: var(--yellow); }
+.quiz img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.quiz-text { display: grid; grid-template-rows: auto 1fr auto auto; gap: 6px; padding: 14px 16px 16px; }
+.quiz strong { color: var(--yellow); font: 400 1.375rem/1.1 var(--display); text-wrap: balance; }
+.quiz small { color: var(--sea-light); font-size: .9375rem; }
+.quiz-go { justify-self: start; display: grid; place-items: center; min-height: 40px; margin-top: 4px; padding: 4px 14px 2px; border: 1px solid var(--yellow); color: var(--yellow); font: 400 1.125rem/1 var(--label); letter-spacing: .04em; }
+.quiz:hover .quiz-go { background: var(--yellow); color: var(--leaf); }
+.quiz-slot { container-type: inline-size; margin: 22px 0; }
+.rule + .quiz-slot { margin-top: 0; }
+.leaf .quiz-slot a.quiz { grid-template: auto / 108px 1fr; }
+.quiz-slot .quiz img { height: 100%; aspect-ratio: auto; min-height: 0; }
+@container (min-width: 500px) {
+  .leaf .quiz-slot a.quiz { grid-template-columns: 230px 1fr; }
+}
+
 /* Stories */
 .panel[data-width="reader"] .leaf-entry { --pad: max(32px, calc((min(860px, 74vw) - 640px) / 2)); width: min(860px, 74vw); }
 .panel[data-width="reader"] .leaf-entry h2 { font-size: 2.75rem; }

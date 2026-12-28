@@ -62,3 +62,36 @@ test('a story that cannot be fetched says so', async ({ page }) => {
   await page.evaluate(() => { console.error = () => {}; location.hash = '#/story/open-eyes'; });
   await expect(page.getByRole('alert').filter({ hasText: 'could not be opened' })).toBeVisible();
 });
+
+test('the quizzes are offered on the encyclopedia, their categories, their entries and in search', async ({ page }) => {
+  const sites = ['Aether-Affinity', 'Suggested-Culture-Aeterno', 'Faiths-of-Aeterno'].map((name) => `https://pauldepew.github.io/${name}/`);
+  const quizzes = page.locator('#entry .quiz');
+  const hrefs = () => quizzes.evaluateAll((all) => all.map(({ href }) => href));
+  await open(page, '#/encyclopedia');
+  await page.getByRole('button', { name: 'Quizzes' }).click();
+  await expect(page.locator('#quizzes')).toBeFocused();
+  await expect(quizzes.first()).toBeInViewport();
+  expect(await hrefs()).toEqual(sites);
+  for (const [route, at] of [['encyclopedia/aether', 0], ['encyclopedia/peoples', 1], ['encyclopedia/faiths', 2], ['lore/hydor', 0], ['lore/velkin', 1], ['lore/dragon-sages', 2]]) {
+    await page.evaluate((to) => { location.hash = to; }, `#/${route}`);
+    await expect(quizzes).toHaveCount(1);
+    expect(await hrefs(), route).toEqual([sites[at]]);
+  }
+  await open(page, '#/encyclopedia/orders');
+  await expect(quizzes).toHaveCount(0);
+});
+
+test('a quiz opens from its card and from search, and Back returns to the atlas', async ({ browser }) => {
+  const page = await browser.newPage();
+  await page.route('https://pauldepew.github.io/**', (route) => route.fulfill({ contentType: 'text/html', body: '<title>Quiz</title>' }));
+  await open(page, '#/lore/velkin');
+  await page.getByRole('link', { name: /Take the culture quiz$/ }).click();
+  await expect(page).toHaveURL('https://pauldepew.github.io/Suggested-Culture-Aeterno/');
+  await page.goBack();
+  await expect(page).toHaveTitle('Velkin | Aeterno');
+  await page.getByRole('combobox').fill('quiz');
+  await expect(page.getByRole('option')).toHaveCount(3);
+  await page.getByRole('option', { name: /^Faith quiz/ }).click();
+  await expect(page).toHaveURL('https://pauldepew.github.io/Faiths-of-Aeterno/');
+  await page.close();
+});

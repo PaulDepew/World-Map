@@ -28,7 +28,7 @@ export function settlementSize(population) {
 
 const TYPES = ['place', 'region', 'house', 'tale', 'lore', 'story'];
 // Fields that hold ids, file names and the like, and not writing.
-const SILENT = new Set(['id', 'name', 'alias', 'match', 'image', 'alt', 'thumb', 'color', 'link', 'sigil', 'cat', 'group', 'see', 'lore', 'tales', 'stories', 'house', 'seat', 'realm', 'region', 'kind', 'draft', 'lead', 'title', 'era', 'latin', 'rank', 'element', 'sage']);
+const SILENT = new Set(['id', 'name', 'alias', 'match', 'image', 'alt', 'thumb', 'color', 'quiz', 'sigil', 'cat', 'group', 'see', 'lore', 'tales', 'stories', 'house', 'seat', 'realm', 'region', 'kind', 'draft', 'lead', 'title', 'era', 'latin', 'rank', 'element', 'sage']);
 
 const byId = (list) => new Map(list.map((item) => [item.id, item]));
 const fold = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '').toLowerCase();
@@ -59,6 +59,7 @@ export class Atlas {
   get(type, id) { return TYPES.includes(type) ? this[type].get(id) : undefined; }
   name(type, id) { const item = this.get(type, id); return item.name ?? item.title; }
   category(id) { return this.meta.categories.find((item) => item.id === id); }
+  quiz(id) { return this.meta.quizzes.find((item) => item.id === id); }
   sigil(item) { return `assets/sigils/${item.sigil ?? 'unrecorded'}.svg`; }
   kind(place) { return KINDS[place.kind]; }
   realm(item) { return this.meta.realms[item.realm]; }
@@ -137,8 +138,9 @@ export class Atlas {
     for (const item of this.tales) add('tale', item, [item.title], 'History');
     for (const item of this.entries) add('lore', item, [item.name.replace(/^The /, ''), item.name, ...(item.alias ?? [])], `${item.kind}, ${this.category(item.cat).name}`, item.thumb && `assets/lore/${item.thumb}`);
     for (const item of this.stories) add('story', item, [item.title.replace(/^The /, ''), item.title, ...item.cast.map(([name]) => name)], 'Story');
+    for (const item of this.meta.quizzes) add('quiz', item, [item.name, item.title, `${this.category(item.cat).name} quiz`], `Opens the ${item.questions}-question quiz`, `assets/lore/${item.image}`);
     for (const result of results) {
-      result.name = this.name(result.type, result.id);
+      if (result.type !== 'quiz') result.name = this.name(result.type, result.id);
     }
     return results.sort((a, b) => a.score - b.score || a.name.localeCompare(b.name)).slice(0, 12);
   }

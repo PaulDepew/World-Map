@@ -17,7 +17,7 @@ const ids = (list, name) => {
   }
   return set;
 };
-const known = { region: ids(regions, 'regions'), house: ids(houses, 'houses'), tale: ids(tales, 'tales'), place: ids(places, 'places'), era: ids(atlas.eras, 'eras'), lore: ids(lore, 'lore'), story: ids(stories, 'stories'), category: ids(atlas.categories, 'categories') };
+const known = { region: ids(regions, 'regions'), house: ids(houses, 'houses'), tale: ids(tales, 'tales'), place: ids(places, 'places'), era: ids(atlas.eras, 'eras'), lore: ids(lore, 'lore'), story: ids(stories, 'stories'), category: ids(atlas.categories, 'categories'), quiz: ids(atlas.quizzes, 'quizzes') };
 const kinds = ['capital', 'city', 'town', 'village', 'fort', 'ruin', 'landmark'];
 const sigil = (item, where) => { if (item.sigil) expect(existsSync(`${root}assets/sigils/${item.sigil}.svg`), `${where}: missing sigil ${item.sigil}.svg`); };
 const inside = ([x, y]) => x >= 110 && x <= 3469 && y >= 127 && y <= 1846;
@@ -32,7 +32,14 @@ for (const entry of lore) {
   expect(entry.name && entry.kind && entry.group && entry.lead && entry.body?.length, `${where}: name, kind, group, lead and body are all needed`);
   for (const file of [entry.image, entry.thumb]) expect(!file || existsSync(`${root}assets/lore/${file}`), `${where}: missing picture ${file}`);
   expect(!entry.image || entry.alt, `${where}: a picture needs alt text`);
-  expect(!entry.link || /^https:\/\//.test(entry.link[0]), `${where}: a link must start with https://`);
+  expect(!entry.quiz || known.quiz.has(entry.quiz), `${where}: no quiz "${entry.quiz}"`);
+}
+for (const quiz of atlas.quizzes) {
+  const where = `quizzes/${quiz.id}`;
+  expect(/^https:\/\//.test(quiz.href), `${where}: href must start with https://`);
+  expect(known.category.has(quiz.cat), `${where}: no category "${quiz.cat}"`);
+  expect(existsSync(`${root}assets/lore/${quiz.image}`), `${where}: missing picture ${quiz.image}`);
+  expect(quiz.name && quiz.title && quiz.lead && quiz.questions && quiz.minutes, `${where}: name, title, lead, questions and minutes are all needed`);
 }
 const indexed = indexStories();
 stories.forEach((story, at) => {

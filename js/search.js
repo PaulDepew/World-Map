@@ -14,6 +14,7 @@ export function createSearch(atlas) {
     input.value = '';
     close();
     input.blur();
+    if (type === 'quiz') { location.href = atlas.quiz(id).href; return; }
     location.hash = type === 'tale' ? routeTo({ view: 'chronicle', aside: { kind: 'tale', id } }) : routeTo({ view: type, id });
   };
 

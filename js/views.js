@@ -20,6 +20,16 @@ export function createViews(atlas) {
     return type === 'lore' && item.thumb ? `assets/lore/${item.thumb}` : null;
   };
 
+  /** A quiz lives on its own site and opens in the same tab, so the Back button returns to this page. */
+  const quizCard = (quiz) => h('a', { class: 'quiz', href: quiz.href },
+    h('img', { src: `assets/lore/${quiz.image}`, alt: '', loading: 'lazy', width: 480, height: 270 }),
+    h('span', { class: 'quiz-text' },
+      h('strong', {}, quiz.title), ' ',
+      h('span', {}, quiz.lead), ' ',
+      h('small', {}, `${quiz.questions} questions, about ${quiz.minutes} minutes`), ' ',
+      h('span', { class: 'quiz-go' }, `Take the ${quiz.name.replace(/^./, (letter) => letter.toLowerCase())}`)));
+  const quizCards = () => h('ul', { class: 'quizzes' }, atlas.meta.quizzes.map((quiz) => h('li', {}, quizCard(quiz))));
+
   /** Where a link leads depends on the page it is on: histories and lore unfold beside an entry instead of replacing it. */
   function hrefFor(route, type, id) {
     const beside = { view: route.view, id: route.id };
@@ -256,6 +266,7 @@ export function createViews(atlas) {
     });
     if (route.id) {
       const category = atlas.category(route.id);
+      const quiz = atlas.meta.quizzes.find(({ cat }) => cat === category.id);
       const entries = [...listOf(category)].map(([name, list]) => {
         const items = list.map((item) => row(item));
         return { group: h('div', { class: 'group is-lore' }, h('h3', {}, name), h('ul', {}, items.map((each) => each.row))), items, text: name.toLowerCase() };
@@ -263,7 +274,8 @@ export function createViews(atlas) {
       const { input, empty } = filter(entries, `Filter ${category.name} by name`);
       return { title: category.name, nodes: [
         crumbs(['Encyclopedia', '#/encyclopedia'], [category.name]),
-        h('h2', {}, category.name), h('p', { class: 'kindline' }, `${category.note}.`), rule(), input, entries.map(({ group }) => group), empty,
+        h('h2', {}, category.name), h('p', { class: 'kindline' }, `${category.note}.`), rule(),
+        quiz && h('div', { class: 'quiz-slot' }, quizCard(quiz)), input, entries.map(({ group }) => group), empty,
       ] };
     }
     const shelf = (href, title, note, count) => h('li', {}, h('a', { class: 'shelf', href }, h('strong', {}, title), h('span', {}, note), h('small', {}, count)));
@@ -279,12 +291,17 @@ export function createViews(atlas) {
       h('h2', {}, 'The Encyclopedia'),
       h('p', { class: 'kindline' }, `${atlas.entries.length} entries on the people, faiths, powers and past of Aeterno`),
       rule(),
+      h('nav', { class: 'chips', 'aria-label': 'On this page' }, h('ul', {}, [['subjects', 'By subject'], ['quizzes', 'Quizzes'], ['a-to-z', 'A to Z']].map(([id, title]) => h('li', {}, h('button', { type: 'button', class: 'chip', onclick: () => { const to = document.getElementById(id); to.scrollIntoView(); to.focus({ preventScroll: true }); } }, title))))),
+      h('h3', { id: 'subjects', tabindex: '-1' }, 'By Subject'),
       h('ul', { class: 'shelves' },
         atlas.meta.categories.map((category) => shelf(routeTo({ view: 'encyclopedia', id: category.id }), category.name, category.note, `${atlas.entries.filter(({ cat }) => cat === category.id).length} entries`)),
         shelf('#/kingdom', atlas.meta.kingdom.title, 'What each land gives the High Kingdom, what it takes, and who wants the throne', 'One page'),
         shelf('#/houses', 'The Roll of Houses', 'Great, minor, traitor and Imperial Houses, with their sigils', `${atlas.houses.length} houses`),
         shelf('#/chronicle', 'The Chronicle', 'Short histories and legends, age by age', `${atlas.tales.length} histories`)),
-      heading('Every Entry, A to Z'), input, entries.map(({ group }) => group), empty,
+      h('h3', { id: 'quizzes', tabindex: '-1' }, 'Find Your Place in Aeterno'),
+      h('p', {}, 'Three short quizzes for making a character, or for fun. Each opens on its own site.'),
+      quizCards(),
+      h('h3', { id: 'a-to-z', tabindex: '-1' }, 'Every Entry, A to Z'), input, entries.map(({ group }) => group), empty,
     ] };
   }
 
@@ -306,7 +323,7 @@ export function createViews(atlas) {
       h('div', { class: 'body' }, item.draft && star(), w.paragraphs(item.body)),
       item.table && w.table(item.table),
       item.sections?.map(section),
-      item.link && h('p', { class: 'actions' }, h('a', { class: 'button', href: item.link[0], rel: 'noopener noreferrer' }, item.link[1], h('span', { class: 'sr' }, ' (on a companion site)'))),
+      item.quiz && h('div', { class: 'quiz-slot' }, quizCard(atlas.quiz(item.quiz))),
       onMap.length > 0 && [heading('On the Map'), h('div', { class: 'pairs' }, h('ul', { class: 'links' }, onMap.map((id) => w.card(atlas.place.has(id) && pick('place').includes(id) ? 'place' : 'region', id))))],
       see.length > 0 && [heading('See Also'), h('div', { class: 'pairs' }, w.cards('lore', see, (entry) => entry.kind))],
       stories.length > 0 && [heading('In the Stories'), h('ul', { class: 'inline' }, stories.map((id) => h('li', {}, w.name('story', atlas.story.get(id)))))],
@@ -383,7 +400,7 @@ export function createViews(atlas) {
         ['✦', 'The detail was drafted for this atlas, such as a population or a trade, and may change.'],
       ]),
       heading('Find Your Place in the World'),
-      h('ul', { class: 'plain' }, [['https://pauldepew.github.io/Aether-Affinity/', 'Which element of Aether answers you?'], ['https://pauldepew.github.io/Suggested-Culture-Aeterno/', 'Which people are yours?'], ['https://pauldepew.github.io/Faiths-of-Aeterno/', 'Which faith do you keep?']].map(([href, title]) => h('li', {}, h('a', { href, rel: 'noopener noreferrer' }, title)))),
+      h('p', {}, 'Three short quizzes for making a character. Each opens on its own site.'), quizCards(),
       heading('Credits'),
       h('p', {}, 'World, lore, stories and map by Paul Depew. Settlement sizes follow the fifth edition rules.'),
       h('p', {}, 'Heraldic charges are adapted from ', h('a', { href: 'https://game-icons.net', rel: 'noopener noreferrer' }, 'game-icons.net'), ' under the ', h('a', { href: 'https://creativecommons.org/licenses/by/3.0/', rel: 'noopener noreferrer' }, 'CC BY 3.0 license'), '. The map runs on ', h('a', { href: 'https://leafletjs.com', rel: 'noopener noreferrer' }, 'Leaflet'), '.'),

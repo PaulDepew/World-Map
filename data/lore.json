@@ -443,10 +443,6 @@
     ]
    }
   ],
-  "link": [
-   "https://pauldepew.github.io/Aether-Affinity/",
-   "Find your own affinity"
-  ],
   "match": [
    "Aether",
    "aether"
@@ -456,7 +452,8 @@
    "dragon-song",
    "collegium-arcanum",
    "star-pacts"
-  ]
+  ],
+  "quiz": "aether"
  },
  {
   "id": "malicor",
@@ -549,15 +546,12 @@
   "match": [
    "Adamas"
   ],
-  "link": [
-   "https://pauldepew.github.io/Aether-Affinity/",
-   "Find your own affinity"
-  ],
   "see": [
    "aether",
    "adamantis",
    "collegium-arcanum"
-  ]
+  ],
+  "quiz": "aether"
  },
  {
   "id": "kryos",
@@ -621,15 +615,12 @@
   "match": [
    "Kryos"
   ],
-  "link": [
-   "https://pauldepew.github.io/Aether-Affinity/",
-   "Find your own affinity"
-  ],
   "see": [
    "aether",
    "kyronax",
    "collegium-arcanum"
-  ]
+  ],
+  "quiz": "aether"
  },
  {
   "id": "lumen",
@@ -693,15 +684,12 @@
   "match": [
    "Lumen"
   ],
-  "link": [
-   "https://pauldepew.github.io/Aether-Affinity/",
-   "Find your own affinity"
-  ],
   "see": [
    "aether",
    "dymmale",
    "collegium-arcanum"
-  ]
+  ],
+  "quiz": "aether"
  },
  {
   "id": "tempus",
@@ -765,15 +753,12 @@
   "match": [
    "Tempus"
   ],
-  "link": [
-   "https://pauldepew.github.io/Aether-Affinity/",
-   "Find your own affinity"
-  ],
   "see": [
    "aether",
    "tempesthor",
    "collegium-arcanum"
-  ]
+  ],
+  "quiz": "aether"
  },
  {
   "id": "gaea",
@@ -837,15 +822,12 @@
   "match": [
    "Gaea"
   ],
-  "link": [
-   "https://pauldepew.github.io/Aether-Affinity/",
-   "Find your own affinity"
-  ],
   "see": [
    "aether",
    "gaearis",
    "collegium-arcanum"
-  ]
+  ],
+  "quiz": "aether"
  },
  {
   "id": "est",
@@ -909,15 +891,12 @@
   "match": [
    "Est"
   ],
-  "link": [
-   "https://pauldepew.github.io/Aether-Affinity/",
-   "Find your own affinity"
-  ],
   "see": [
    "aether",
    "essalron",
    "collegium-arcanum"
-  ]
+  ],
+  "quiz": "aether"
  },
  {
   "id": "non",
@@ -981,15 +960,12 @@
   "match": [
    "Non"
   ],
-  "link": [
-   "https://pauldepew.github.io/Aether-Affinity/",
-   "Find your own affinity"
-  ],
   "see": [
    "aether",
    "nonkar",
    "collegium-arcanum"
-  ]
+  ],
+  "quiz": "aether"
  },
  {
   "id": "hydor",
@@ -1053,15 +1029,12 @@
   "match": [
    "Hydor"
   ],
-  "link": [
-   "https://pauldepew.github.io/Aether-Affinity/",
-   "Find your own affinity"
-  ],
   "see": [
    "aether",
    "hydranor",
    "collegium-arcanum"
-  ]
+  ],
+  "quiz": "aether"
  },
  {
   "id": "pir",
@@ -1125,15 +1098,12 @@
   "match": [
    "Pir"
   ],
-  "link": [
-   "https://pauldepew.github.io/Aether-Affinity/",
-   "Find your own affinity"
-  ],
   "see": [
    "aether",
    "vesuvian",
    "collegium-arcanum"
-  ]
+  ],
+  "quiz": "aether"
  },
  {
   "id": "nox",
@@ -1197,15 +1167,12 @@
   "match": [
    "Nox"
   ],
-  "link": [
-   "https://pauldepew.github.io/Aether-Affinity/",
-   "Find your own affinity"
-  ],
   "see": [
    "aether",
    "noxaris",
    "collegium-arcanum"
-  ]
+  ],
+  "quiz": "aether"
  },
  {
   "id": "aer",
@@ -1269,15 +1236,12 @@
   "match": [
    "Aer"
   ],
-  "link": [
-   "https://pauldepew.github.io/Aether-Affinity/",
-   "Find your own affinity"
-  ],
   "see": [
    "aether",
    "aeriodon",
    "collegium-arcanum"
-  ]
+  ],
+  "quiz": "aether"
  },
  {
   "id": "interitus",
@@ -1341,15 +1305,12 @@
   "match": [
    "Interitus"
   ],
-  "link": [
-   "https://pauldepew.github.io/Aether-Affinity/",
-   "Find your own affinity"
-  ],
   "see": [
    "aether",
    "interithor",
    "collegium-arcanum"
-  ]
+  ],
+  "quiz": "aether"
  },
  {
   "id": "dragon-song",
@@ -1548,10 +1509,7 @@
    "thorned-path",
    "folk-offerings"
   ],
-  "link": [
-   "https://pauldepew.github.io/Faiths-of-Aeterno/",
-   "Find your own faith"
-  ]
+  "quiz": "faith"
  },
  {
   "id": "reverent-mother",
@@ -2102,7 +2060,8 @@
    "Kato’Ra’El",
    "the Black Flame",
    "the Dark King"
-  ]
+  ],
+  "quiz": "faith"
  },
  {
   "id": "prime-order",
@@ -2150,7 +2109,8 @@
   ],
   "see": [
    "dread-father"
-  ]
+  ],
+  "quiz": "faith"
  },
  {
   "id": "moonless",
@@ -2203,7 +2163,8 @@
   ],
   "match": [
    "the Moonless"
-  ]
+  ],
+  "quiz": "faith"
  },
  {
   "id": "hirdtree",
@@ -2253,7 +2214,8 @@
    "the Hirdtree",
    "Hirdtrees",
    "Hirdtree"
-  ]
+  ],
+  "quiz": "faith"
  },
  {
   "id": "unity-accord-faith",
@@ -2304,7 +2266,8 @@
    "the Unity Accord",
    "the Unity Pact",
    "Unity Pact"
-  ]
+  ],
+  "quiz": "faith"
  },
  {
   "id": "mirage-of-truth",
@@ -2349,7 +2312,8 @@
   "see": [
    "sunwalkers",
    "glasswalkers"
-  ]
+  ],
+  "quiz": "faith"
  },
  {
   "id": "folk-offerings",
@@ -2394,7 +2358,8 @@
   "see": [
    "kokkemi",
    "koke-gashira"
-  ]
+  ],
+  "quiz": "faith"
  },
  {
   "id": "koke-gashira",
@@ -2941,7 +2906,8 @@
   ],
   "see": [
    "gill"
-  ]
+  ],
+  "quiz": "faith"
  },
  {
   "id": "divine-order",
@@ -2987,7 +2953,8 @@
    "cyrene",
    "dragon-throne",
    "empire-faith"
-  ]
+  ],
+  "quiz": "faith"
  },
  {
   "id": "horizons-end-creed",
@@ -3037,7 +3004,8 @@
   ],
   "match": [
    "the creed of Horizon’s End"
-  ]
+  ],
+  "quiz": "faith"
  },
  {
   "id": "the-architect",
@@ -3085,7 +3053,8 @@
   "match": [
    "the Architect",
    "the Grand Design of the Architect"
-  ]
+  ],
+  "quiz": "faith"
  },
  {
   "id": "solaris-celestia",
@@ -3135,7 +3104,8 @@
    "Solaris and Celestia",
    "the Solaris",
    "the Celestia"
-  ]
+  ],
+  "quiz": "faith"
  },
  {
   "id": "thorned-path",
@@ -3181,7 +3151,8 @@
    "rhemius",
    "aeryn",
    "red-rose"
-  ]
+  ],
+  "quiz": "faith"
  },
  {
   "id": "dragon-sages",
@@ -3233,7 +3204,8 @@
    "Dragon Sages",
    "Dragon Sage",
    "the Dragon Lords"
-  ]
+  ],
+  "quiz": "faith"
  },
  {
   "id": "dymmale",
@@ -3723,7 +3695,8 @@
    "ingonyame-wyrd",
    "divine-order"
   ],
-  "thumb": "peoples/pridelands-abantu-face.webp"
+  "thumb": "peoples/pridelands-abantu-face.webp",
+  "quiz": "people"
  },
  {
   "id": "pridelands-abantu",
@@ -3767,10 +3740,7 @@
    "the-challenge",
    "ingonyame-wyrd"
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ]
+  "quiz": "people"
  },
  {
   "id": "empire-abantu",
@@ -3816,10 +3786,7 @@
    "rank-and-silk",
    "imperial-sorcery"
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ]
+  "quiz": "people"
  },
  {
   "id": "aelves",
@@ -3899,7 +3866,8 @@
    "empire-of-stars",
    "solaris-celestia"
   ],
-  "thumb": "peoples/elenel-face.webp"
+  "thumb": "peoples/elenel-face.webp",
+  "quiz": "people"
  },
  {
   "id": "elenel",
@@ -3935,14 +3903,11 @@
     ]
    }
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ],
   "see": [
    "aelves",
    "vanwa"
-  ]
+  ],
+  "quiz": "people"
  },
  {
   "id": "vanwa",
@@ -3978,15 +3943,12 @@
     ]
    }
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ],
   "see": [
    "aelves",
    "elenel",
    "wyrds"
-  ]
+  ],
+  "quiz": "people"
  },
  {
   "id": "broadfeet",
@@ -4076,7 +4038,8 @@
    "kelleron",
    "unity-accord-faith"
   ],
-  "thumb": "peoples/bannermen-face.webp"
+  "thumb": "peoples/bannermen-face.webp",
+  "quiz": "people"
  },
  {
   "id": "bannermen",
@@ -4112,10 +4075,6 @@
     ]
    }
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ],
   "see": [
    "broadfeet",
    "central-committee",
@@ -4124,7 +4083,8 @@
   "match": [
    "Bannermen",
    "Bannerman"
-  ]
+  ],
+  "quiz": "people"
  },
  {
   "id": "riverkin",
@@ -4160,16 +4120,13 @@
     ]
    }
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ],
   "see": [
    "broadfeet"
   ],
   "match": [
    "Riverkin"
-  ]
+  ],
+  "quiz": "people"
  },
  {
   "id": "rockeaters",
@@ -4205,17 +4162,14 @@
     ]
    }
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ],
   "see": [
    "broadfeet"
   ],
   "match": [
    "Rockeaters",
    "Rockeater"
-  ]
+  ],
+  "quiz": "people"
  },
  {
   "id": "dova",
@@ -4312,10 +4266,7 @@
    "the Dova",
    "Dova"
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ]
+  "quiz": "people"
  },
  {
   "id": "exions",
@@ -4406,10 +4357,7 @@
    "Exions",
    "Exion"
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ]
+  "quiz": "people"
  },
  {
   "id": "gill",
@@ -4499,10 +4447,7 @@
    "the Gill",
    "Gill"
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ]
+  "quiz": "people"
  },
  {
   "id": "shadowtouched",
@@ -4595,10 +4540,7 @@
    "the Shadowtouched",
    "Shadowtouched"
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ]
+  "quiz": "people"
  },
  {
   "id": "velkin",
@@ -4693,10 +4635,7 @@
    "the Velkin",
    "Velkin"
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ]
+  "quiz": "people"
  },
  {
   "id": "humans",
@@ -4731,7 +4670,8 @@
    "Humankind",
    "humanity",
    "Humanity"
-  ]
+  ],
+  "quiz": "people"
  },
  {
   "id": "caledoni",
@@ -4819,10 +4759,7 @@
    "Caledonians",
    "Caledonian"
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ]
+  "quiz": "people"
  },
  {
   "id": "aeriemen",
@@ -4912,10 +4849,7 @@
    "Aeriemen",
    "Aerieman"
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ]
+  "quiz": "people"
  },
  {
   "id": "merenese",
@@ -5004,10 +4938,7 @@
    "the Merenese",
    "Merenese"
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ]
+  "quiz": "people"
  },
  {
   "id": "frontiersmen",
@@ -5091,10 +5022,7 @@
    "Frontiersmen",
    "Frontiersman"
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ]
+  "quiz": "people"
  },
  {
   "id": "eprosi",
@@ -5179,10 +5107,7 @@
    "the Eprosi",
    "Eprosi"
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ]
+  "quiz": "people"
  },
  {
   "id": "sunwalkers",
@@ -5268,10 +5193,7 @@
    "Sunwalkers",
    "Sunwalker"
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ]
+  "quiz": "people"
  },
  {
   "id": "hirdmen",
@@ -5358,10 +5280,7 @@
    "Hirdmen",
    "Hirdman"
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ]
+  "quiz": "people"
  },
  {
   "id": "saltlicks",
@@ -5447,10 +5366,7 @@
    "Saltlicks",
    "Saltlick"
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ]
+  "quiz": "people"
  },
  {
   "id": "whistlers",
@@ -5539,10 +5455,7 @@
    "Whistlers",
    "Whistler"
   ],
-  "link": [
-   "https://pauldepew.github.io/Suggested-Culture-Aeterno/",
-   "Find your own people"
-  ]
+  "quiz": "people"
  },
  {
   "id": "caledon-blood",

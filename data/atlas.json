@@ -150,5 +150,10 @@
       "name": "Ages and Mysteries",
       "note": "How the world was made, and what is missing from the story"
     }
+  ],
+  "quizzes": [
+    {"id": "aether", "cat": "aether", "name": "Affinity quiz", "title": "Which Aether answers you?", "lead": "Find the element your character leans toward, and the ones that stand close behind it.", "questions": 15, "minutes": 6, "href": "https://pauldepew.github.io/Aether-Affinity/", "image": "quizzes/aether.webp"},
+    {"id": "people", "cat": "peoples", "name": "Culture quiz", "title": "Which people would claim you?", "lead": "Find the one your character belongs to, out of twenty-one cultures.", "questions": 13, "minutes": 5, "href": "https://pauldepew.github.io/Suggested-Culture-Aeterno/", "image": "quizzes/people.webp"},
+    {"id": "faith", "cat": "faiths", "name": "Faith quiz", "title": "What do you believe in, when nobody is watching?", "lead": "Find the faith your character would keep, and the power they would answer to.", "questions": 15, "minutes": 5, "href": "https://pauldepew.github.io/Faiths-of-Aeterno/", "image": "quizzes/faith.webp"}
   ]
 }
