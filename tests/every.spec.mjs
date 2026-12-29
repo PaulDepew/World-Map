@@ -19,10 +19,10 @@ test('every entry and tale opens, with no missing text, and nothing overflows si
   for (const [hash, title] of routes) {
     await page.evaluate((to) => { location.hash = to; }, hash);
     if (title) await expect(page, hash).toHaveTitle(`${title} | Aeterno`);
-    if (hash.startsWith('#/story/')) await expect(page.locator('.reading section').first()).toBeAttached();
-    const state = await page.locator('#panel').evaluate((panel) => ({
+    if (hash.startsWith('#/story/')) await expect(page.locator('#reader .part').first()).toBeAttached();
+    const state = await page.locator(hash.startsWith('#/story/') ? '#reader' : '#panel').evaluate((panel) => ({
       text: panel.innerText,
-      wide: [...panel.querySelectorAll('.leaf:not([hidden])')].some((leaf) => leaf.clientWidth && leaf.scrollWidth > leaf.clientWidth + 1),
+      wide: [...(panel.id === 'reader' ? [document.documentElement] : panel.querySelectorAll('.leaf:not([hidden])'))].some((leaf) => leaf.clientWidth && leaf.scrollWidth > leaf.clientWidth + 1),
     }));
     expect(state.text, hash).not.toMatch(/undefined|null|NaN|\[object/);
     expect(state.wide, `${hash} overflows`).toBe(false);
@@ -36,11 +36,14 @@ test('every link inside the atlas leads somewhere real, and related pages link b
   const known = Object.fromEntries(Object.entries(names).map(([type, file]) => [type, new Set(read(file).map(({ id }) => id))]));
   known.encyclopedia = new Set(read('atlas').categories.map(({ id }) => id));
   const pages = ['place', 'region', 'lore', 'story'].flatMap((type) => [...known[type]].map((id) => `${type}/${id}`));
+  const stories = new Map(read('stories').map(({ id, title }) => [id, title]));
   const links = new Map();
   for (const hash of pages) {
     await page.evaluate((to) => { location.hash = to; }, `#/${hash}`);
-    await expect(page.locator('#entry h2')).toBeVisible();
-    const hrefs = await page.locator('#entry a[href^="#/"]').evaluateAll((all) => all.map((link) => decodeURIComponent(link.getAttribute('href').slice(2))));
+    const frame = hash.startsWith('story/') ? '#reader' : '#entry';
+    await expect(page.locator(hash.startsWith('story/') ? '#reader .afterword' : '#entry h2').first()).toBeAttached();
+    if (hash.startsWith('story/')) await expect(page.locator('#story-title')).toHaveText(stories.get(hash.slice(6)));
+    const hrefs = await page.locator(`${frame} a[href^="#/"]`).evaluateAll((all) => all.map((link) => decodeURIComponent(link.getAttribute('href').slice(2))));
     const leads = new Set();
     for (const href of hrefs) {
       const parts = href.split('/');
@@ -49,6 +52,6 @@ test('every link inside the atlas leads somewhere real, and related pages link b
     links.set(hash, leads);
   }
   const oneWay = [];
-  for (const [from, leads] of links) for (const to of leads) if (links.has(to) && !links.get(to).has(from)) oneWay.push(`${from} > ${to}`);
+  for (const [from, leads] of links) for (const to of leads) if (!(from.startsWith('story/') && to.startsWith('story/')) && links.has(to) && !links.get(to).has(from)) oneWay.push(`${from} > ${to}`);
   expect(oneWay).toEqual([]);
 });

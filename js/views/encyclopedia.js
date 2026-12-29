@@ -1,0 +1,120 @@
+import { h } from '../core/dom.js';
+import { routeTo } from '../core/router.js';
+
+/** The encyclopedia, its entries and the Grand Design. */
+export function encyclopediaViews(atlas, { rule, star, heading, iconOf, quizCard, quizCards, writer, marks, draftNote, share, crumbs, otherNames, filter, itemLink }) {
+  function encyclopedia(route) {
+    const listOf = (category) => {
+      const groups = new Map();
+      for (const item of atlas.entries.filter(({ cat }) => cat === category.id)) groups.set(item.group, [...(groups.get(item.group) ?? []), item]);
+      return groups;
+    };
+    const row = (item, note = item.kind) => ({
+      row: h('li', {}, itemLink(routeTo({ view: 'lore', id: item.id }), iconOf('lore', item), item.name, note)),
+      text: [item.name, ...(item.alias ?? [])].join(' ').toLowerCase(),
+    });
+    if (route.id) {
+      const category = atlas.category(route.id);
+      const quiz = atlas.meta.quizzes.find(({ cat }) => cat === category.id);
+      const entries = [...listOf(category)].map(([name, list]) => {
+        const items = list.map((item) => row(item));
+        return { group: h('div', { class: 'group is-lore' }, h('h3', {}, name), h('ul', {}, items.map((each) => each.row))), items, text: name.toLowerCase() };
+      });
+      const { input, empty } = filter(entries, `Filter ${category.name} by name`);
+      return { title: category.name, nodes: [
+        crumbs(['Encyclopedia', '#/encyclopedia'], [category.name]),
+        h('h2', {}, category.name), h('p', { class: 'kindline' }, `${category.note}.`), rule(),
+        quiz && h('div', { class: 'quiz-slot' }, quizCard(quiz)), input, entries.map(({ group }) => group), empty,
+      ] };
+    }
+    const shelf = (href, title, note, count) => h('li', {}, h('a', { class: 'shelf', href }, h('strong', {}, title), h('span', {}, note), h('small', {}, count)));
+    const all = [...atlas.entries].sort((a, b) => a.name.replace(/^The /, '').localeCompare(b.name.replace(/^The /, '')));
+    const letters = new Map();
+    for (const item of all) { const letter = item.name.replace(/^(The|High King|Saint) /, '').normalize('NFD')[0].toUpperCase(); letters.set(letter, [...(letters.get(letter) ?? []), item]); }
+    const entries = [...letters].sort(([a], [b]) => a.localeCompare(b)).map(([letter, list]) => {
+      const items = list.map((item) => row(item));
+      return { group: h('div', { class: 'group is-lore' }, h('h4', {}, letter), h('ul', {}, items.map((each) => each.row))), items, text: '\u0000' };
+    });
+    const { input, empty } = filter(entries, 'Filter the whole encyclopedia by name');
+    return { title: 'Encyclopedia', nodes: [
+      h('h2', {}, 'The Encyclopedia'),
+      h('p', { class: 'kindline' }, `${atlas.entries.length} entries on the people, faiths, powers and past of Aeterno`),
+      rule(),
+      h('nav', { class: 'chips', 'aria-label': 'On this page' }, h('ul', {}, [['subjects', 'By subject'], ['quizzes', 'Quizzes'], ['a-to-z', 'A to Z']].map(([id, title]) => h('li', {}, h('button', { type: 'button', class: 'chip', onclick: () => { const to = document.getElementById(id); to.scrollIntoView(); to.focus({ preventScroll: true }); } }, title))))),
+      h('h3', { id: 'subjects', tabindex: '-1' }, 'By Subject'),
+      h('ul', { class: 'shelves' },
+        atlas.meta.categories.map((category) => shelf(routeTo({ view: 'encyclopedia', id: category.id }), category.name, category.note, `${atlas.entries.filter(({ cat }) => cat === category.id).length} entries`)),
+        shelf('#/kingdom', atlas.meta.kingdom.title, 'What each land gives the High Kingdom, what it takes, and who wants the throne', 'One page'),
+        shelf('#/houses', 'The Roll of Houses', 'Great, minor, traitor and Imperial Houses, with their sigils', `${atlas.houses.length} houses`),
+        shelf('#/chronicle', 'The Chronicle', 'Short histories and legends, age by age', `${atlas.tales.length} histories`)),
+      h('h3', { id: 'quizzes', tabindex: '-1' }, 'Find Your Place in Aeterno'),
+      h('p', {}, 'Three short quizzes for making a character, or for fun. Each opens on its own site.'),
+      quizCards(),
+      h('h3', { id: 'a-to-z', tabindex: '-1' }, 'Every Entry, A to Z'), input, entries.map(({ group }) => group), empty,
+    ] };
+  }
+
+  function loreBody(item, route, w) {
+    const section = ({ title, body, items, list, verse, numbered }) => [heading(title), w.paragraphs(body),
+      list && w.list(list), items && w.runIn(items),
+      numbered && h('ol', { class: 'plain' }, numbered.map((text) => h('li', {}, w.prose(text)))),
+      verse && h('div', { class: 'verse' }, verse.map(({ lines, response }) => h('div', {}, h('p', {}, lines.map((line, at) => [at > 0 && h('br'), w.prose(line)])), response && h('p', { class: 'response' }, response))))];
+    const see = item.see ?? [];
+    const from = atlas.mentionsOf('lore', item.id);
+    const pick = (type) => from.filter((each) => each.type === type).map(({ id }) => id);
+    const onMap = [...pick('place').filter((id) => atlas.place.get(id).lore?.includes(item.id)), ...pick('region').filter((id) => atlas.region.get(id).lore?.includes(item.id))];
+    const stories = pick('story');
+    return [
+      item.lead && h('p', { class: 'lead' }, item.lead),
+      item.image && h('figure', { class: item.cat === 'aether' ? 'figure is-diagram' : 'figure' }, h('img', { src: `assets/lore/${item.image}`, alt: item.alt, loading: 'lazy' })),
+      item.quote && h('blockquote', {}, h('p', {}, '“', w.prose(item.quote[0]), '”'), h('footer', {}, w.prose(item.quote[1]))),
+      (item.stats || item.alias) && w.stats([['Also called', otherNames(item)], ...(item.stats ?? [])]),
+      h('div', { class: 'body' }, item.draft && star(), w.paragraphs(item.body)),
+      item.table && w.table(item.table),
+      item.sections?.map(section),
+      item.quiz && h('div', { class: 'quiz-slot' }, quizCard(atlas.quiz(item.quiz))),
+      onMap.length > 0 && [heading('On the Map'), h('div', { class: 'pairs' }, h('ul', { class: 'links' }, onMap.map((id) => w.card(atlas.place.has(id) && pick('place').includes(id) ? 'place' : 'region', id))))],
+      see.length > 0 && [heading('See Also'), h('div', { class: 'pairs' }, w.cards('lore', see, (entry) => entry.kind))],
+      stories.length > 0 && [heading('In the Stories'), h('ul', { class: 'inline' }, stories.map((id) => h('li', {}, w.name('story', atlas.story.get(id)))))],
+      w.mentioned('lore', item.id, [...marks('lore', see), ...marks('story', stories), ...marks('place', onMap), ...marks('region', onMap)]),
+      draftNote(item),
+    ];
+  }
+
+  function lore(route, besideId) {
+    const item = atlas.lore.get(besideId ?? route.id);
+    const w = writer(route, `lore/${item.id}`);
+    const category = atlas.category(item.cat);
+    const head = h('h2', {}, item.name);
+    if (item.color) head.style.setProperty('--swatch', item.color);
+    if (item.color) head.className = 'has-swatch';
+    return { title: item.name, nodes: [
+      crumbs(['Encyclopedia', '#/encyclopedia'], [category.name, routeTo({ view: 'encyclopedia', id: category.id })]),
+      head, h('p', { class: 'kindline' }, item.kind), rule(),
+      loreBody(item, route, w),
+      besideId ? h('p', { class: 'actions' }, h('a', { class: 'button', href: routeTo({ view: 'lore', id: item.id }) }, 'Open in the encyclopedia')) : share(),
+    ] };
+  }
+
+  function kingdom(route) {
+    const { kingdom: data } = atlas.meta;
+    const w = writer(route);
+    return { title: data.title, nodes: [
+      crumbs(['Encyclopedia', '#/encyclopedia'], [data.title]),
+      h('h2', {}, data.title),
+      h('p', { class: 'kindline' }, 'The High Kingdom of Caledon'),
+      rule(),
+      h('p', { class: 'lead' }, data.lead),
+      w.paragraphs(data.body),
+      [heading('What Each Land Gives and Takes', star()), h('div', { class: 'scroll', tabindex: '0', role: 'region', 'aria-label': 'What each land gives and takes' }, h('table', { class: 'table' },
+        h('thead', {}, h('tr', {}, ['Land', 'Gives', 'Takes'].map((title) => h('th', { scope: 'col' }, title)))),
+        h('tbody', {}, data.order.map((id) => atlas.region.get(id)).map((item) => h('tr', {}, h('th', { scope: 'row' }, w.name('region', item)), h('td', {}, item.gives), h('td', {}, item.takes))))))],
+      heading('Who Wants the Throne'),
+      w.table({ head: ['Faction', 'Who they are', 'What they want'], rows: data.factions.map(({ name, who, want }) => [name, who, want]) }),
+      heading('Histories and Legends'), w.cards('tale', data.tales),
+      h('p', { class: 'foot' }, star(), ' This table was drafted for the atlas from the lore of each region.'),
+    ] };
+  }
+
+  return { encyclopedia, lore, kingdom };
+}

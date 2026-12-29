@@ -20,8 +20,13 @@
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/map.css">
   <link rel="stylesheet" href="css/panel.css">
+  <link rel="stylesheet" href="css/reader.css">
   <script src="assets/vendor/leaflet/leaflet.js" defer></script>
   <script src="js/main.js" type="module"></script>
+  <link rel="modulepreload" href="js/core/atlas.js">
+  <link rel="modulepreload" href="js/views/index.js">
+  <link rel="modulepreload" href="js/map/map.js">
+  <link rel="modulepreload" href="js/ui/panel.js">
 </head>
 <body>
   <header class="bar">
@@ -71,6 +76,8 @@
     <section id="tale" class="leaf leaf-tale" aria-label="History" tabindex="-1" hidden></section>
     <section id="entry" class="leaf leaf-entry" aria-label="Entry" tabindex="-1"></section>
   </aside>
+
+  <main id="reader" class="reader" aria-label="Story" tabindex="-1" hidden></main>
 
   <div id="live" class="sr" role="status"></div>
 </body>

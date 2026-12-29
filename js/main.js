@@ -1,11 +1,12 @@
-import { $ } from './dom.js';
-import { loadAtlas } from './atlas.js';
-import { createCard } from './card.js';
-import { createMap } from './map.js';
-import { createPanel } from './panel.js';
-import { createSearch } from './search.js';
-import { createViews } from './views.js';
-import { parseRoute, routeTo, sameAside } from './router.js';
+import { $ } from './core/dom.js';
+import { loadAtlas } from './core/atlas.js';
+import { createCard } from './map/card.js';
+import { createMap } from './map/map.js';
+import { createPanel } from './ui/panel.js';
+import { createSearch } from './ui/search.js';
+import { createKit } from './views/kit.js';
+import { createViews } from './views/index.js';
+import { parseRoute, routeTo, sameAside } from './core/router.js';
 
 const HOME_TITLE = document.title;
 const NAMED = ['place', 'region', 'house', 'lore', 'story'];
@@ -24,9 +25,19 @@ function fail(error) {
 function start(atlas) {
   const card = createCard(atlas);
   const world = createMap(atlas, card);
-  const panel = createPanel(createViews(atlas));
+  const kit = createKit(atlas);
+  const panel = createPanel(createViews(atlas, kit));
+  let reader = null; // fetched with the first story, once
+  let loading = null;
+  const live = $('#live');
   createSearch(atlas);
   let last = parseRoute('');
+
+  async function read(route) {
+    loading ??= import('./reader/reader.js').then(({ createReader }) => { reader = createReader(atlas, kit); }).catch((error) => { loading = null; throw error; });
+    await loading;
+    return last === route && reader.show(route, () => last === route);
+  }
 
   function navigate() {
     const route = parseRoute();
@@ -37,6 +48,15 @@ function start(atlas) {
     if (route.part && !(route.part <= atlas.get('story', route.id)?.parts.length && route.part > 0)) route.part = null;
     if (route.aside && (ALONE.includes(route.view) || !atlas.get(route.aside.kind, route.aside.id))) route.aside = null;
 
+    if (route.view === 'story') {
+      const story = atlas.story.get(route.id);
+      panel.render(parseRoute(''));
+      document.title = `${story.title} | Aeterno`;
+      last = route;
+      read(route).then((shown) => { if (shown) live.textContent = `${story.title} opened`; }, fail);
+      return;
+    }
+    reader?.hide();
     const title = panel.render(route);
     document.title = title ? `${title} | Aeterno` : HOME_TITLE;
     for (const link of document.querySelectorAll('.nav a')) {
@@ -56,8 +76,8 @@ function start(atlas) {
 
   addEventListener('hashchange', navigate);
   document.addEventListener('keydown', (event) => {
-    if (event.key !== 'Escape' || event.defaultPrevented || !last.view) return;
-    location.hash = last.aside ? routeTo({ view: last.view, id: last.id }) : routeTo();
+    if (event.key !== 'Escape' || event.defaultPrevented || !last.view || document.querySelector('dialog[open], [popover]:popover-open')) return;
+    location.hash = last.view === 'story' ? '#/stories' : last.aside ? routeTo({ view: last.view, id: last.id }) : routeTo();
   });
   navigate();
   document.documentElement.dataset.ready = 'true';

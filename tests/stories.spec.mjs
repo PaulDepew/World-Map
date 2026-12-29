@@ -1,0 +1,136 @@
+import { readFileSync } from 'node:fs';
+import AxeBuilder from '@axe-core/playwright';
+import { test, expect, open } from './helpers.mjs';
+
+const read = (name) => JSON.parse(readFileSync(new URL(`../data/${name}.json`, import.meta.url)));
+const reader = (page) => page.locator('#reader');
+
+test('a story opens from its city, over everything else, and gives the map back', async ({ page }) => {
+  await open(page, '#/place/meren');
+  await page.locator('#entry').getByRole('link', { name: /^From Shadows/ }).click();
+  await expect(page).toHaveTitle('From Shadows | Aeterno');
+  await expect(page.getByRole('heading', { level: 1, name: 'From Shadows' })).toBeFocused();
+  await expect(reader(page)).toContainText('Contains. Graphic violence.');
+  await expect(page.locator('.bar')).not.toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(page).toHaveURL(/#\/stories$/);
+  await expect(reader(page)).toBeHidden();
+  await expect(page.getByRole('navigation', { name: 'Atlas' })).toBeVisible();
+  await page.goBack();
+  await page.getByRole('link', { name: 'Close the story and return to the map' }).click();
+  await expect(page.locator('#map')).toBeVisible();
+  await expect(page).toHaveTitle('Aeterno: The World Map');
+});
+
+test('parts are reached from the cover, the contents and a direct link', async ({ page }) => {
+  await open(page, '#/story/the-great-hunt');
+  await expect(page.getByRole('button', { name: 'Contents' })).toBeInViewport();
+  expect(await reader(page).evaluate((node) => node.scrollTop)).toBe(0);
+  await page.getByRole('link', { name: 'Begin' }).click();
+  await expect(page.locator('#part-1')).toBeFocused();
+  await page.getByRole('button', { name: 'Contents' }).click();
+  await page.getByRole('link', { name: 'Part Three' }).click();
+  await expect(page.locator('#part-3')).toBeFocused();
+  await expect(page.locator('#part-3')).toBeInViewport();
+  await page.goto('about:blank');
+  await open(page, '#/story/the-great-hunt/4');
+  await expect(page.locator('#part-4')).toBeInViewport();
+});
+
+test('the place in a story is kept and offered again', async ({ page }) => {
+  await open(page, '#/story/the-wall/3');
+  await page.mouse.move(400, 400);
+  await page.mouse.wheel(0, 900);
+  await expect.poll(() => page.evaluate(() => localStorage.getItem('aeterno.bookmarks'))).toContain('the-wall');
+  await page.waitForTimeout(400);
+  const { at } = await page.evaluate(() => JSON.parse(localStorage.getItem('aeterno.bookmarks'))['the-wall']);
+  await page.evaluate(() => { location.hash = '#/stories'; });
+  await expect(page.locator('#entry').getByRole('link', { name: /^The Wall.*% read/ })).toBeVisible();
+  await page.locator('#entry').getByRole('link', { name: /^The Wall/ }).click();
+  await page.getByRole('button', { name: /^Continue from \d+%/ }).click();
+  await expect(page.locator('.book [data-line]').nth(at)).toBeInViewport();
+});
+
+test('damaged or blocked storage does no harm', async ({ page }) => {
+  await page.addInitScript(() => { localStorage.setItem('aeterno.bookmarks', '{"the-wall":{"at":"<img>","share":9}}'); localStorage.setItem('aeterno.reading', '{"page":"x\\" onload","size":99,"face":7}'); });
+  await open(page, '#/story/the-wall');
+  await expect(page.getByRole('link', { name: 'Begin' })).toBeVisible();
+  await expect(reader(page)).toHaveAttribute('data-page', 'parchment');
+  await page.addInitScript(() => { Object.defineProperty(window, 'localStorage', { get() { throw new Error('blocked'); } }); });
+  await page.reload();
+  await expect(page.getByRole('link', { name: 'Begin' })).toBeVisible();
+});
+
+test('reading settings change the page and are kept', async ({ page }) => {
+  await open(page, '#/story/lucky-and-blues/2');
+  await page.getByRole('button', { name: 'Reading settings' }).click();
+  await page.getByRole('radio', { name: 'Night' }).check();
+  await page.getByRole('radio', { name: 'Plain' }).check();
+  await page.getByRole('checkbox', { name: /^Movement/ }).uncheck();
+  await page.getByRole('button', { name: 'Larger text' }).click();
+  await page.keyboard.press('Escape');
+  await expect(page).toHaveURL(/lucky-and-blues/); // Escape closed only the menu
+  await page.reload();
+  await expect(reader(page)).toHaveAttribute('data-page', 'night');
+  await expect(reader(page)).toHaveAttribute('data-face', 'plain');
+  await expect(reader(page)).toHaveAttribute('data-motion', 'off');
+  await expect(page.locator('.art').first()).toHaveCSS('mask-image', 'none');
+  const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
+  expect(violations.map(({ id, nodes }) => `${id}: ${nodes[0].html.slice(0, 160)}`)).toEqual([]);
+});
+
+test('drawings open larger, sketches hide behind words, and the coin flips', async ({ page }) => {
+  await open(page, '#/story/a-heart-that-loved-her/1');
+  const word = page.getByRole('button', { name: 'one claw', exact: true });
+  await expect(word).toHaveAttribute('aria-expanded', 'false');
+  await word.click();
+  await expect(page.getByRole('button', { name: /^Look closer: A white-furred hand/ })).toBeVisible();
+  await page.getByRole('button', { name: /^Look closer: A white-furred hand/ }).click();
+  await expect(page.getByRole('dialog', { name: 'Drawing' })).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(page.getByRole('dialog')).toBeHidden();
+  await expect(page).toHaveURL(/a-heart-that-loved-her/);
+  await word.click();
+  await expect(page.getByRole('button', { name: /^Look closer: A white-furred hand/ })).toBeHidden();
+  await page.evaluate(() => { location.hash = '#/story/lucky-and-blues/2'; });
+  await page.getByRole('button', { name: 'Flip the coin' }).click();
+  await expect(page.locator('.coin-table [role=status]')).toHaveText(/^It lands on (a woman in profile|an hourglass)\.$/);
+});
+
+test('every picture loads, once, and has words for those who cannot see it', async ({ page }) => {
+  test.setTimeout(240_000);
+  await open(page);
+  for (const { id, drawings = 0 } of read('stories')) {
+    await page.evaluate((to) => { location.hash = to; }, `#/story/${id}`);
+    await expect(page.locator('#reader .afterword')).toBeAttached();
+    await expect(page).toHaveURL(new RegExp(`${id}$`));
+    const pictures = await page.locator('#reader img[src*="assets/stories"]').evaluateAll((all) => Promise.all(all.map(async (image) => {
+      const copy = new Image();
+      copy.src = image.src;
+      await copy.decode();
+      return { src: image.getAttribute('src'), alt: image.alt, hidden: Boolean(image.closest('.coin')), right: copy.naturalWidth === image.width || copy.naturalWidth === Number(image.getAttribute('width')) };
+    })));
+    expect(new Set(pictures.map(({ src }) => src)).size, id).toBe(pictures.length);
+    expect(pictures.filter(({ alt, hidden, right }) => (!alt && !hidden) || !right), id).toEqual([]);
+    expect(pictures.filter(({ hidden }) => !hidden).length, id).toBe(drawings);
+  }
+});
+
+test('a story that cannot be fetched says so', async ({ page }) => {
+  await open(page, '#/stories');
+  await page.route('**/data/stories/open-eyes.json', (route) => route.fulfill({ status: 200, contentType: 'application/json', body: 'not json' }));
+  await page.evaluate(() => { console.error = () => {}; location.hash = '#/story/open-eyes'; });
+  await expect(page.getByRole('alert').filter({ hasText: 'could not be opened' })).toBeVisible();
+  await page.getByRole('link', { name: 'Back to the stories' }).click();
+  await expect(page.locator('#entry')).toContainText('The Stories');
+});
+
+test('going quickly from story to story ends on the last one', async ({ page }) => {
+  await open(page, '#/stories');
+  await page.evaluate(() => { for (const id of ['the-wall', 'open-eyes', 'ballad']) location.hash = `#/story/${id}`; });
+  await expect(page.getByRole('heading', { level: 1, name: 'The Ballad of the Solaris and Celestia' })).toBeVisible();
+  await expect(reader(page).locator('.cover')).toHaveCount(1);
+  await page.evaluate(() => { location.hash = '#/story/the-wall'; location.hash = '#/'; });
+  await page.waitForTimeout(500);
+  await expect(reader(page)).toBeHidden();
+});

@@ -1,0 +1,115 @@
+/**
+ * Weather for a story's cover, drawn on one small canvas. It runs only while the cover is on screen
+ * and the tab is in front, and holds still for anyone who has asked for less movement.
+ */
+const rand = (low, high) => low + Math.random() * (high - low);
+
+// Each kind: how many motes per million pixels, how one is made, how it moves in a second, and how it is drawn.
+const KINDS = {
+  rain: {
+    density: 190, tint: '200,214,226',
+    make: () => ({ speed: rand(620, 980), long: rand(12, 26), alpha: rand(0.1, 0.35) }),
+    move: (mote, t) => { mote.y += mote.speed * t; mote.x -= mote.speed * 0.12 * t; },
+    draw: (pen, mote) => { pen.beginPath(); pen.moveTo(mote.x, mote.y); pen.lineTo(mote.x + mote.long * 0.12, mote.y - mote.long); pen.stroke(); },
+  },
+  snow: {
+    density: 130, tint: '240,244,246',
+    make: () => ({ speed: rand(18, 60), size: rand(0.8, 2.8), alpha: rand(0.3, 0.85), sway: rand(0, 7) }),
+    move: (mote, t, now) => { mote.y += mote.speed * t; mote.x += Math.sin(now / 1400 + mote.sway) * 14 * t; },
+  },
+  embers: {
+    density: 60, tint: '255,150,70',
+    make: () => ({ speed: rand(-70, -22), size: rand(0.8, 2.4), alpha: rand(0.3, 0.95), sway: rand(0, 7), glow: true }),
+    move: (mote, t, now) => { mote.y += mote.speed * t; mote.x += Math.sin(now / 900 + mote.sway) * 22 * t; },
+  },
+  wytchlight: {
+    density: 38, tint: '168,235,150',
+    make: () => ({ speed: rand(-16, -4), size: rand(1.2, 3.2), alpha: rand(0.25, 0.8), sway: rand(0, 7), glow: true, pulse: true }),
+    move: (mote, t, now) => { mote.y += mote.speed * t; mote.x += Math.cos(now / 2300 + mote.sway) * 12 * t; },
+  },
+  smoke: {
+    density: 26, tint: '120,176,236',
+    make: () => ({ speed: rand(-30, -10), size: rand(16, 60), alpha: rand(0.02, 0.07), sway: rand(0, 7) }),
+    move: (mote, t, now) => { mote.y += mote.speed * t; mote.x += Math.sin(now / 2600 + mote.sway) * 18 * t; },
+  },
+  shadows: {
+    density: 26, tint: '4,8,12',
+    make: () => ({ speed: rand(-24, 24), size: rand(30, 110), alpha: rand(0.05, 0.16), sway: rand(0, 7) }),
+    move: (mote, t, now) => { mote.x += mote.speed * t; mote.y += Math.sin(now / 3000 + mote.sway) * 10 * t; },
+  },
+  stars: {
+    density: 170, tint: '232,236,255',
+    make: () => ({ speed: rand(1, 5), size: rand(0.5, 1.7), alpha: rand(0.25, 0.95), sway: rand(0, 7), pulse: true }),
+    move: (mote, t) => { mote.x -= mote.speed * t; },
+  },
+  leaves: {
+    density: 34, tint: '232,196,104',
+    make: () => ({ speed: rand(16, 46), size: rand(1.4, 3.4), alpha: rand(0.25, 0.7), sway: rand(0, 7), glow: true }),
+    move: (mote, t, now) => { mote.x += mote.speed * t; mote.y += (Math.sin(now / 1100 + mote.sway) * 20 + 9) * t; },
+  },
+};
+const dot = (pen, mote) => { pen.beginPath(); pen.arc(mote.x, mote.y, mote.size, 0, Math.PI * 2); pen.fill(); if (mote.glow) { pen.globalAlpha *= 0.22; pen.beginPath(); pen.arc(mote.x, mote.y, mote.size * 3.4, 0, Math.PI * 2); pen.fill(); } };
+
+export function createAmbience(canvas, name, moving) {
+  const kind = KINDS[name];
+  const pen = canvas.getContext('2d');
+  let motes = [];
+  let frame = 0;
+  let last = 0;
+  let seen = true;
+  let width = 0;
+  let height = 0;
+
+  function fit() {
+    const ratio = Math.min(devicePixelRatio || 1, 1.5);
+    width = canvas.clientWidth;
+    height = canvas.clientHeight;
+    canvas.width = Math.round(width * ratio);
+    canvas.height = Math.round(height * ratio);
+    pen.setTransform(ratio, 0, 0, ratio, 0, 0);
+    const count = Math.min(260, Math.round((width * height * kind.density) / 1e6));
+    motes = Array.from({ length: count }, () => ({ x: rand(0, width), y: rand(0, height), size: 1, ...kind.make() }));
+    paint(0);
+  }
+  function paint(now) {
+    pen.clearRect(0, 0, width, height);
+    pen.fillStyle = pen.strokeStyle = `rgb(${kind.tint})`;
+    for (const mote of motes) {
+      pen.globalAlpha = mote.alpha * (mote.pulse ? 0.65 + 0.35 * Math.sin(now / 700 + mote.sway * 3) : 1);
+      (kind.draw ?? dot)(pen, mote);
+    }
+  }
+  function tick(now) {
+    const t = Math.min((now - last) / 1000, 0.05);
+    last = now;
+    for (const mote of motes) {
+      kind.move(mote, t, now);
+      const edge = mote.size + 30;
+      if (mote.y > height + edge) mote.y = -edge; else if (mote.y < -edge) mote.y = height + edge;
+      if (mote.x > width + edge) mote.x = -edge; else if (mote.x < -edge) mote.x = width + edge;
+    }
+    paint(now);
+    frame = requestAnimationFrame(tick);
+  }
+  function update() {
+    cancelAnimationFrame(frame);
+    if (moving && seen && !document.hidden) { last = performance.now(); frame = requestAnimationFrame(tick); }
+  }
+
+  const sized = new ResizeObserver(fit);
+  const watched = new IntersectionObserver(([entry]) => { seen = entry.isIntersecting; update(); });
+  sized.observe(canvas);
+  watched.observe(canvas);
+  document.addEventListener('visibilitychange', update);
+
+  return {
+    setMoving(value) { moving = value; update(); },
+    stop() {
+      moving = false;
+      update();
+      sized.disconnect();
+      watched.disconnect();
+      document.removeEventListener('visibilitychange', update);
+    },
+  };
+}

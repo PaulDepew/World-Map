@@ -212,17 +212,13 @@
   "kind": "Lost relic",
   "lead": "A gem that gives life, or a gem with life inside it. The tales do not agree.",
   "body": [
-   "No two of the old stories describe the Hajra the same way. Some call it a gem that gives life, and others a gem that has life inside it. None can say where it came from, or whose life it was. The shrine-lessons of the Empire tell of the Life Seed that Thalara gave to a kind child, and most scholars believe it is the same stone.",
+   "No two of the old stories describe the Hajra the same way. Some call it a gem that gives life, and others a gem that has life inside it. None can say where it came from, or whose life it was. The shrine-lessons of the Empire say that Thalara gave it to a kind child, who became the Empress of Dawn. The Aelves say that it chose the crown princes of the Empire of Stars. Both may be true.",
    "The Aelves held that it chose the heir of the Empire of Stars. It has been lost for ages. Kings, thieves and scholars have hunted it through every one of them, and nobody can say where the search should begin.",
    "The Troubadour’s followers wear a sign that they also call the Hajra, the Twilight Eye."
-  ],
-  "alias": [
-   "The Life Seed"
   ],
   "match": [
    "the Hajra",
    "Hajra",
-   "the Life Seed",
    "the Seed"
   ],
   "see": [
@@ -5979,7 +5975,7 @@
    {
     "title": "The first morning",
     "body": [
-     "A goddess named Thalara fell from the stars and lived among mortals as an old hermit, until a kind child offered her mercy. In gratitude she gave the girl the Life Seed. The child was Cyrene, and she became the Empress of Dawn. She called forth twelve Dragon Sages, who showed the first peoples how to work stone, read the winds and heal the sick."
+     "A goddess named Thalara fell from the stars and lived among mortals as an old hermit, until a kind child offered her mercy. In gratitude she gave the girl the Hajra. The child was Cyrene, and she became the Empress of Dawn. She called forth twelve Dragon Sages, who showed the first peoples how to work stone, read the winds and heal the sick."
     ],
     "items": [
      {
@@ -6002,7 +5998,7 @@
    {
     "title": "The day the dragons left",
     "body": [
-     "Soon afterward the Empress vanished, and every dragon vanished with her. No living dragon has been seen since. The Life Seed was lost in the same hour."
+     "Soon afterward the Empress vanished, and every dragon vanished with her. No living dragon has been seen since. The Hajra was lost in the same hour."
     ],
     "items": [
      {
@@ -6388,7 +6384,7 @@
      "A dragon’s egg was sold in a tavern beyond the Veil, and the Empire was the second-highest bidder.",
      "Sorcerers of rival houses all smell faintly of the same thing after the Rite.",
      "The Knight has never once told the story of the dragon himself.",
-     "The Life Seed is buried under the Dragon Throne.",
+     "The Hajra is buried under the Dragon Throne.",
      "On clear nights a Hoshizora watchman writes down every star, and reports any that move.",
      "A servant in the Palace has the same face as the Emperor.",
      "Smugglers cross the Wall without ever seeing the Dawn Gate. They leave a painted frog where they have been.",
@@ -7057,7 +7053,7 @@
   "kind": "The last High King",
   "lead": "He loved the hunt, the quiet stars and the Highwood. He did not love the crown.",
   "body": [
-   "Rhys Avalondus Osmotis Caledon, High King of Caledon, Lord of the Western Isle of Dalstead, Regent of the Eastern Frontiers and Steward of the Shattered Islands, was trained for the crown from birth. The sword of his ancestors never chose him. The spear Hubris did.",
+   "Rhys Avalondus Osmotis Caledon, High King of Caerveryn, Lord of the Westlands, Regent of the Northern Frontiers and Steward of the Shattered Islands, was trained for the crown from birth. The sword of his ancestors never chose him. The spear Hubris did.",
    "He was lost on the night after a public trial for black sorcery. The kingdom held a funeral. There was no body. He left no legitimate heir, and his brother Rhodryn had long since renounced his claim."
   ],
   "alias": [
@@ -7168,7 +7164,7 @@
   "lead": "The Mother does not speak. He says that she did.",
   "body": [
    "Jaspers Ash was a squire, training late in the practice yard, on the night the king was lost. The guards found him burned and blinded in the royal chambers, holding the golden hilt of the king’s sword.",
-   "The Twilight Council questioned him at length. It was judged that the Mother had chosen him as her own. He was raised to sainthood among the Oathbound, permitted to keep the sword, and granted leave to marry, which is forbidden to all others of that order."
+   "The Collegium questioned him at length. It was judged that the Mother had chosen him as her own. He was raised to sainthood among the Oathbound, permitted to keep the sword, and granted leave to marry, which is forbidden to all others of that order."
   ],
   "match": [
    "Saint Jaspers the Pathseeker",

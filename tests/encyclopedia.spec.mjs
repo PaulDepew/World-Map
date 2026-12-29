@@ -41,28 +41,6 @@ test('entries link back to the map', async ({ page }) => {
   await expect(page.locator('.pin.is-open')).toHaveCount(1);
 });
 
-test('a story opens from its city, jumps between parts and warns the reader', async ({ page }) => {
-  await open(page, '#/place/meren');
-  await entry(page).getByRole('link', { name: /^From Shadows/ }).click();
-  await expect(page).toHaveTitle('From Shadows | Aeterno');
-  await expect(entry(page)).toContainText('Contains. Graphic violence.');
-  await expect(entry(page)).toContainText('Lord Byrch reveled');
-  await page.getByRole('link', { name: 'Part Three' }).click();
-  await expect(page.locator('#part-3')).toBeFocused();
-  await expect(page.locator('#part-3')).toBeInViewport();
-  await page.goto('about:blank');
-  await open(page, '#/story/the-great-hunt/4');
-  await expect(page.locator('#part-4')).toBeInViewport();
-  await expect(page.getByRole('button', { name: 'Close entry' })).toBeInViewport({ ratio: 1 });
-});
-
-test('a story that cannot be fetched says so', async ({ page }) => {
-  await open(page, '#/stories');
-  await page.route('**/data/stories/open-eyes.json', (route) => route.fulfill({ status: 200, contentType: 'application/json', body: 'not json' }));
-  await page.evaluate(() => { console.error = () => {}; location.hash = '#/story/open-eyes'; });
-  await expect(page.getByRole('alert').filter({ hasText: 'could not be opened' })).toBeVisible();
-});
-
 test('the quizzes are offered on the encyclopedia, their categories, their entries and in search', async ({ page }) => {
   const sites = ['Aether-Affinity', 'Suggested-Culture-Aeterno', 'Faiths-of-Aeterno'].map((name) => `https://pauldepew.github.io/${name}/`);
   const quizzes = page.locator('#entry .quiz');

@@ -3,270 +3,868 @@
  "parts": [
   {
    "title": "Part One",
-   "blocks": [
-    "The shadows whipped around the small figure as he made his way through the seemingly endless dark.",
-    "He wore a heavy cloak, and on his back he carried an ornate chest of dark wood, inlaid with spirals of silver, that was nearly as large as he was. Long, slender fingers reached up to adjust his dark-lensed goggles and the cloth wrapped about his face. Then he lifted a large lantern from his side. It shed a pale green light, and the roiling shadows seemed to draw back from it, revealing a signpost with an arrow on it, painted in faded letters:",
-    "LUC & UE",
-    "He hitched the chest higher on his shoulders and stalked off across the rocky ground.",
-    "His name was Bodgkin Copperblack, and as he walked, he hummed a familiar tune, muffled by the oppressive dark. It had been a long journey, but a fruitful one. He had traveled all the way to the City of Glass, in the heart of Tartarus. Beneath the cloth, he smiled as he thought of the items he had collected over the years, objects of a peculiar or unique nature. His trade had taken him to strange and dangerous places, and he had dealt with more than his fair share of less than reputable sources. But he had survived this long.",
-    "The roads of the Shadows were far from safe. A traveler could easily lose himself in that endless blackness, which swallowed every light but wytchlight. Strange monsters wandered its bare landscape in search of food. The real monsters, though, were the other travelers. Bandits and slavers were as common here as honest merchants. But Bodgkin knew the secret paths that others feared to walk, or had forgotten. A stranger had shown them to him when he was young. He had not seen that friend in many years. Often, when he whistled the old opus, he hoped that he would hear Isaac whistling back.",
-    "The dark began to thin, and a tall building came into view. Over its door hung a great sign that read *Lucky & Blue’s* in gold paint and a flowing script. The windows glowed with the same pale green as his lantern. He put it out with a wave of his hand, hung it on his belt, and pushed open the door.",
-    "The tavern was warm. Bodgkin brushed the dust of the road from his cloak and made his way to the bar. In the corner, a slender woman with dark skin and long, tufted ears was singing something slow and sad. A harpist accompanied her with his eyes closed, lost in the song. He might have been her twin, but for the black patterns that ran in lines across his skin. Bodgkin stopped to watch them, and for an instant the woman’s jet-black eyes met his. He looked away and hurried on. He put his chest down beside the bar, stepped up on it, and climbed onto the worn cloth of a stool.",
-    "“BODGKIN!” a voice boomed joyfully. “You’re back! Someone told me that you had died, and I only half believed them!”",
-    "Blue Maclear came down the length of the bar as fast as his great frame would carry him. He had wild white hair, a grizzled beard, and skin with a tinge of the sea in it. He set down a bottle of black liquor, uncorked it, and poured out two glasses.",
-    "“I can’t die yet,” said Bodgkin. “You still owe me ten sovereigns for that bottle of Sidhe Royal Mead.”",
-    "“I still say that that was a bad deal.”",
-    "“A deal is a deal, Blue.”",
-    "“That’s how I knew you weren’t dead. You’re too stingy to give even your soul to the Watcher.” Blue shook his head and shot back his drink. His face soured. He poured himself another anyway and straightened his dirty leather eyepatch. “I don’t see how you can stand this dreck. It tastes nastier than week-old fish guts in whale spit.”",
-    "Bodgkin took off his goggles and unwound the cloth from his face. He was a Velkin. His skin was a dark, leathery grey, and his long ears were tufted with fine white hair. His eyes were large and round and black, and he blinked them rapidly as they adjusted to the light. He took up the glass in his slender fingers, sipped the oily liquor, and smiled, showing a row of wicked little teeth. The weariness of the road began to melt away from him. Beneath his cloak, his tail uncurled.",
-    "His ears twitched as the musicians struck up a livelier tune. He knew this one. He had heard it in a small bazaar somewhere near Tikradi, where a young boy had played it on a thin-necked instrument that the locals called an oud, and sung along with it in strange and beautiful intervals. The boy had been captivating. He was nothing beside Lysarra and her brother Lycel.",
-    "“With all that Finian Firejack that you guzzle down, I’m surprised that you can still taste anything,” said Bodgkin. “It’s good to see you too, old friend. Thank you for the warm welcome. It has been too long. But I have found something… interesting.”",
-    "“What kind of interesting?”",
-    "Bodgkin lowered his voice, and Blue leaned in to hear.",
-    "“The expensive kind.”",
-    "Blue’s one eye lit with a hungry gleam. He stepped back from the bar, and a gold tooth glinted in the dingy light.",
-    "“That’s the kind of interesting that I like.” He jerked his head toward the back room, then shouted at a man who was passed out on a nearby stool. “Lucky! Watch the bar for a while. I’ll be back in a moment!”",
-    "The man answered him with a snore. Blue tossed his apron on the counter, and Bodgkin followed him through the kitchen, where a pair of small homunculi were scampering between the bubbling pots, and into a dimly lit storeroom. He set his chest down among the dry goods and the bottles.",
-    "“Before I show you this,” he said, “you must swear before the gods that you will not tell a soul about what you are going to see.”",
-    "The old sailor chuckled. “There ain’t no need for that, friend. You know you can trust me.”",
-    "The gold tooth glinted again. Bodgkin knew that he could not trust the man. But he did not need to trust him very far. This was business, and Blue had proven useful before, especially when there were sovereigns involved. He folded his arms and looked at him sidelong. There were new scars on those big hands and forearms since the last time he had been here.",
-    "“Then it shouldn’t be a problem,” he said.",
-    "Blue let out an exasperated breath, but his eye was burning with curiosity. He laid the back of his hand against his forehead, with the palm turned outward, and spoke plainly.",
-    "“I swear by my father, Captain Connel Sykes, who was lord of the waves and gave them up to go sailing on them, wherever in the depths he’s got to, that I will not tell a soul about what I am about to see.”",
-    "The words echoed in the air. Blue lowered his hand and shrugged expectantly at the chest.",
-    "Satisfied, Bodgkin turned and ran a bony finger along one of the silver spirals. The lid came loose. He stood on the tips of his toes and reached down inside, farther than it seemed that he should have been able to, and came up with a roll of ancient hide. It was bound with a black strip of something that seemed to drink the light out of the room. He undid the knot and unrolled it.",
-    "It was a map of some strange land. Blue’s mouth fell open. For the first time in a very long time, words failed him. He reached out, and Bodgkin quickly rolled it up again and tied it.",
-    "“Wh… wh… Where in the depths did you find that?”",
-    "“I learned of a way into the City of Glass, and I found the cartographer. Blue, it is *real*. This is proof.”",
-    "“But no living dragon has been seen for millennia! How could you have found…”",
-    "The two of them stood in silence and wonder.",
-    "Everyone knew the tale. The dragons had once ruled the whole of the world, under the Dragon Tyrant, Cyrene. She and her host had been so powerful that even the gods feared them. To restore the balance, the gods had joined their strength together and struck them down. Dymmale, the Golden Dawn, had fallen to the sword of the Knight himself, though no one had ever found the place where the body came to rest. Then Cyrene, too, had been defeated, and the dragons had vanished in a single night, leaving nothing behind them but their strange relics. They were only a faint memory now. In the Empire of Dawn there was a prophecy that the Dragon Empress would return with the last sunrise, but Bodgkin was not one for prophecies.",
-    "“I *asked* you,” Blue barked, “what you’re planning to do with it.”",
-    "“I’m not sure yet. The Empire of Dawn would probably give me all the gold in the Dragon Palace for a map to a dragon’s egg. But those lords of the Sidhe have offered me some quite… interesting items before.”",
-    "“I’ll give you ten thousand sovereigns for it.”",
-    "Blue held out his hand to seal the bargain. Bodgkin stared at it. He had never seen a thousand sovereigns, let alone ten. That was worth more than everything in the tavern, and the tavern along with it, and there would still be enough left over to retire on. The only trouble was that sovereigns were worth little anywhere else. The other worlds had their own currencies, from the gold and gems of the humans to the memories with which one paid in Elysium. But here in the Shadows, sovereigns were everything. They were made from bits that had broken off the roots of the world tree, which wound its way through all of this darkness, and which no blade or spell could cut. They fed the wytchlights, and it was only the wytchlights that held back the dark. Without one…",
-    "He remembered the screams. He shuddered and thought of something else.",
-    "“Do we have a deal?” said Blue.",
-    "There was a terrible longing in his eye. Bodgkin was sure that he could squeeze every last sovereign out of him, and perhaps even the deed to the place, although Blue would never part with that, least of all without Lucky’s consent. The tavern was the only thing of its kind that had survived for so long out here. Bodgkin did not know how old it was. When he had first come upon it with Isaac, more than a century ago, the sign had already been faded.",
-    "“Let me sleep on it,” he said, and he put the map back into the chest.",
-    "He heard the knife leave Blue’s hand.",
-    "He darted to the left. The blade missed him by inches and thudded into the wood. Bodgkin spun, heaved the lid back into place, and let it fall shut. When he turned around, there was a second knife in Blue’s fist. The man’s whole face was distorted with greed. There was nothing of his friend in it.",
-    "Bodgkin drew his own long knife and kept the chest between them.",
-    "“It’s back in the box, Blue,” he said, as calmly as he could manage. “You know what that means. Even if you kill me, you can’t get to it. Now *snap out of it!*”",
-    "He whistled, a few bars of the old tune, and the notes rang in the dim room.",
-    "The blood drained from Blue’s face. He blinked. He looked at the knife in his hand as if someone else had put it there. Then he slid it back into his sleeve and rubbed his neck, embarrassed.",
-    "“Sorry about that, Bodgkin. It’s not every day that you see something like that. I let my father’s curse get the better of me.”",
-    "Bodgkin waited until his heart had slowed. “So, did you sell my room to someone else?”",
-    "“No. You did pay for the year in advance. And I do like your conversation. At least a little bit.” Blue grinned, held his thumb and finger up to his eye, and measured Bodgkin between them.",
-    "Bodgkin waved him off and hoisted the chest onto his back. He was halfway up the stairs when Blue called after him.",
-    "“Supper will be served around six! It’s on the house, so long as we can agree on nine sovereigns!”",
-    "“It’s *ten* sovereigns,” Bodgkin said over his shoulder. “But dinner is on you tonight.”",
-    "He walked down the hallway to the room at the far end, fished a small wooden key out of his pocket, and turned it in the lock. As the door swung shut behind him, he could hear the voices from the bar below.",
-    "“Nine sovereigns is fair.”",
-    "“Just pay him the ten,” someone slurred.",
-    "“*You* pay him the ten.”",
-    "“I’m broke.”",
-    "“Well, maybe if you did a little work around here…”",
-    "There was a snore, and then a chuckle. Bodgkin was asleep before he heard the end of it."
+   "scenes": [
+    {
+     "mood": "shadow",
+     "blocks": [
+      "The shadows whipped around the small figure as he made his way through the seemingly endless dark.",
+      "He wore a heavy cloak, and on his back he carried an ornate chest of dark wood, inlaid with spirals of silver, that was nearly as large as he was. Long, slender fingers reached up to adjust his dark-lensed goggles and the cloth wrapped about his face. Then he lifted a large lantern from his side. It shed a pale green light, and the roiling shadows seemed to draw back from it, revealing a signpost with an arrow on it, painted in faded letters:",
+      {
+       "sign": "LUC & UE",
+       "label": "A signpost. Most of its letters have worn away: L, U, C, a gap, an ampersand, a gap, U, E."
+      },
+      "He hitched the chest higher on his shoulders and stalked off across the rocky ground.",
+      "His name was Bodgkin Copperblack, and as he walked, he hummed a familiar tune, muffled by the oppressive dark. It had been a long journey, but a fruitful one. He had traveled all the way to the City of Glass, in the heart of Tartarus. Beneath the cloth, he smiled as he thought of the items he had collected over the years, objects of a peculiar or unique nature. His trade had taken him to strange and dangerous places, and he had dealt with more than his fair share of less than reputable sources. But he had survived this long.",
+      {
+       "art": {
+        "src": "lucky-and-blues/bodgkin-goggles.webp",
+        "width": 348,
+        "height": 345,
+        "alt": "Bodgkin’s face, wrapped to the nose in cloth, with round dark goggles.",
+        "layout": "right"
+       }
+      },
+      "The roads of the Shadows were far from safe. A traveler could easily lose himself in that endless blackness, which swallowed every light but wytchlight. Strange monsters wandered its bare landscape in search of food. The real monsters, though, were the other travelers. Bandits and slavers were as common here as honest merchants. But Bodgkin knew the secret paths that others feared to walk, or had forgotten. A stranger had shown them to him when he was young. He had not seen that friend in many years. Often, when he whistled the old opus, he hoped that he would hear Isaac whistling back.",
+      "The dark began to thin, and a tall building came into view. Over its door hung a great sign that read *Lucky & Blue’s* in gold paint and a flowing script. The windows glowed with the same pale green as his lantern. He put it out with a wave of his hand, hung it on his belt, and pushed open the door."
+     ]
+    },
+    {
+     "quiet": true,
+     "blocks": [
+      "The tavern was warm. Bodgkin brushed the dust of the road from his cloak and made his way to the bar. In the corner, a slender woman with dark skin and long, tufted ears was singing something slow and sad. A harpist accompanied her with his eyes closed, lost in the song. He might have been her twin, but for the black patterns that ran in lines across his skin. Bodgkin stopped to watch them, and for an instant the woman’s jet-black eyes met his. He looked away and hurried on. He put his chest down beside the bar, stepped up on it, and climbed onto the worn cloth of a stool.",
+      {
+       "art": {
+        "src": "lucky-and-blues/lysarra-sad.webp",
+        "width": 466,
+        "height": 425,
+        "alt": "Lysarra, a dark-skinned woman with long tufted ears, sings with her eyes closed.",
+        "layout": "left"
+       }
+      },
+      "“BODGKIN!” a voice boomed joyfully. “You’re back! Someone told me that you had died, and I only half believed them!”",
+      "Blue Maclear came down the length of the bar as fast as his great frame would carry him. He had wild white hair, a grizzled beard, and skin with a tinge of the sea in it. He set down a bottle of black liquor, uncorked it, and poured out two glasses.",
+      {
+       "art": {
+        "src": "lucky-and-blues/blue-pour.webp",
+        "width": 776,
+        "height": 641,
+        "alt": "Blue, broad and white-bearded with a patch over one eye, pours black liquor into a wooden mug.",
+        "layout": "plate"
+       }
+      },
+      "“I can’t die yet,” said Bodgkin. “You still owe me ten sovereigns for that bottle of Aelven Royal Mead.”",
+      "“I still say that that was a bad deal.”",
+      "“A deal is a deal, Blue.”",
+      "“That’s how I knew you weren’t dead. You’re too stingy to give even your soul to the Watcher.” Blue shook his head and shot back his drink. His face soured. He poured himself another anyway and straightened his dirty leather eyepatch. “I don’t see how you can stand this dreck. It tastes nastier than week-old fish guts in whale spit.”",
+      "Bodgkin took off his goggles and unwound the cloth from his face. He was a Velkin. His skin was a dark, leathery grey, and his long ears were tufted with fine white hair. His eyes were large and round and black, and he blinked them rapidly as they adjusted to the light. He took up the glass in his slender fingers, sipped the oily liquor, and smiled, showing a row of wicked little teeth. The weariness of the road began to melt away from him. Beneath his cloak, his tail uncurled.",
+      {
+       "art": {
+        "src": "lucky-and-blues/bodgkin-grin.webp",
+        "width": 387,
+        "height": 357,
+        "alt": "Bodgkin without his goggles: large black eyes, long tufted ears and a crooked, thoughtful grin.",
+        "layout": "right"
+       }
+      },
+      "His ears twitched as the musicians struck up a livelier tune. He knew this one. He had heard it in a small bazaar somewhere near Tikradi, where a young boy had played it on a thin-necked instrument that the locals called an oud, and sung along with it in strange and beautiful intervals. The boy had been captivating. He was nothing beside Lysarra and her brother Lycel.",
+      "“With all that Finian Firejack that you guzzle down, I’m surprised that you can still taste anything,” said Bodgkin. “It’s good to see you too, old friend. Thank you for the warm welcome. It has been too long. But I have found something… interesting.”",
+      "“What kind of interesting?”",
+      "Bodgkin lowered his voice, and Blue leaned in to hear.",
+      "“The expensive kind.”",
+      "Blue’s one eye lit with a hungry gleam. He stepped back from the bar, and a gold tooth glinted in the dingy light.",
+      {
+       "art": {
+        "src": "lucky-and-blues/blue-gold.webp",
+        "width": 372,
+        "height": 428,
+        "alt": "Blue grins, and a gold tooth shows.",
+        "layout": "bust"
+       }
+      },
+      "“That’s the kind of interesting that I like.” He jerked his head toward the back room, then shouted at a man who was passed out on a nearby stool. “Lucky! Watch the bar for a while. I’ll be back in a moment!”",
+      {
+       "art": {
+        "src": "lucky-and-blues/lucky-asleep.webp",
+        "width": 869,
+        "height": 471,
+        "alt": "Lucky, asleep face down on the bar with a hand around a bottle.",
+        "layout": "plate"
+       }
+      },
+      "The man answered him with a snore. Blue tossed his apron on the counter, and Bodgkin followed him through the kitchen, where a pair of small homunculi were scampering between the bubbling pots, and into a dimly lit storeroom. He set his chest down among the dry goods and the bottles.",
+      {
+       "art": {
+        "src": "lucky-and-blues/cook.webp",
+        "width": 676,
+        "height": 711,
+        "alt": "A round-headed homunculus on a stool stirs a bubbling pot.",
+        "layout": "plate"
+       }
+      },
+      "“Before I show you this,” he said, “you must swear before the gods that you will not tell a soul about what you are going to see.”",
+      "The old sailor chuckled. “There ain’t no need for that, friend. You know you can trust me.”",
+      "The gold tooth glinted again. Bodgkin knew that he could not trust the man. But he did not need to trust him very far. This was business, and Blue had proven useful before, especially when there were sovereigns involved. He folded his arms and looked at him sidelong. There were new scars on those big hands and forearms since the last time he had been here.",
+      "“Then it shouldn’t be a problem,” he said.",
+      "Blue let out an exasperated breath, but his eye was burning with curiosity. He laid the back of his hand against his forehead, with the palm turned outward, and spoke plainly.",
+      "“I swear by my father, Captain Connel Sykes, who was lord of the waves and gave them up to go sailing on them, wherever in the depths he’s got to, that I will not tell a soul about what I am about to see.”",
+      "The words echoed in the air. Blue lowered his hand and shrugged expectantly at the chest.",
+      "Satisfied, Bodgkin turned and ran a bony finger along one of the silver spirals. The lid came loose. He stood on the tips of his toes and reached down inside, farther than it seemed that he should have been able to, and came up with a roll of ancient hide. It was bound with a black strip of something that seemed to drink the light out of the room. He undid the knot and unrolled it.",
+      "It was a map of some strange land. Blue’s mouth fell open. For the first time in a very long time, words failed him. He reached out, and Bodgkin quickly rolled it up again and tied it.",
+      "“Wh… wh… Where in the depths did you find that?”",
+      "“I learned of a way into the City of Glass, and I found the cartographer. Blue, it is *real*. This is proof.”",
+      "“But no living dragon has been seen for millennia! How could you have found…”",
+      "The two of them stood in silence and wonder.",
+      "Everyone knew the tale. The dragons had once ruled the whole of the world, under the Dragon Tyrant, Cyrene. She and her host had been so powerful that even the gods feared them. To restore the balance, the gods had joined their strength together and struck them down. Dymmale, the Golden Dawn, had fallen to the sword of the Knight himself, though no one had ever found the place where the body came to rest. Then Cyrene, too, had been defeated, and the dragons had vanished in a single night, leaving nothing behind them but their strange relics. They were only a faint memory now. In the Empire of Dawn there was a prophecy that the Dragon Empress would return with the last sunrise, but Bodgkin was not one for prophecies.",
+      "“I *asked* you,” Blue barked, “what you’re planning to do with it.”",
+      "“I’m not sure yet. The Empire of Dawn would probably give me all the gold in the Dragon Palace for a map to a dragon’s egg. But those lords of the Elenel have offered me some quite… interesting items before.”",
+      "“I’ll give you ten thousand sovereigns for it.”",
+      "Blue held out his hand to seal the bargain. Bodgkin stared at it. He had never seen a thousand sovereigns, let alone ten. That was worth more than everything in the tavern, and the tavern along with it, and there would still be enough left over to retire on. The only trouble was that sovereigns were worth little anywhere else. The other worlds had their own currencies, from the gold and gems of the humans to the memories with which one paid in Elysium. But here in the Shadows, sovereigns were everything. They were made from bits that had broken off the roots of the world tree, which wound its way through all of this darkness, and which no blade or spell could cut. They fed the wytchlights, and it was only the wytchlights that held back the dark. Without one…",
+      "He remembered the screams. He shuddered and thought of something else.",
+      "“Do we have a deal?” said Blue.",
+      "There was a terrible longing in his eye. Bodgkin was sure that he could squeeze every last sovereign out of him, and perhaps even the deed to the place, although Blue would never part with that, least of all without Lucky’s consent. The tavern was the only thing of its kind that had survived for so long out here. Bodgkin did not know how old it was. When he had first come upon it with Isaac, more than a century ago, the sign had already been faded.",
+      "“Let me sleep on it,” he said, and he put the map back into the chest.",
+      "He heard the knife leave Blue’s hand.",
+      "He darted to the left. The blade missed him by inches and thudded into the wood. Bodgkin spun, heaved the lid back into place, and let it fall shut. When he turned around, there was a second knife in Blue’s fist. The man’s whole face was distorted with greed. There was nothing of his friend in it.",
+      "Bodgkin drew his own long knife and kept the chest between them.",
+      "“It’s back in the box, Blue,” he said, as calmly as he could manage. “You know what that means. Even if you kill me, you can’t get to it. Now *snap out of it!*”",
+      "He whistled, a few bars of the old tune, and the notes rang in the dim room.",
+      "The blood drained from Blue’s face. He blinked. He looked at the knife in his hand as if someone else had put it there. Then he slid it back into his sleeve and rubbed his neck, embarrassed.",
+      {
+       "art": {
+        "src": "lucky-and-blues/blue-scowl.webp",
+        "width": 358,
+        "height": 419,
+        "alt": "Blue looks down, ashamed and scowling.",
+        "layout": "right"
+       }
+      },
+      "“Sorry about that, Bodgkin. It’s not every day that you see something like that. I let my father’s curse get the better of me.”",
+      "Bodgkin waited until his heart had slowed. “So, did you sell my room to someone else?”",
+      "“No. You did pay for the year in advance. And I do like your conversation. At least a little bit.” Blue grinned, held his thumb and finger up to his eye, and measured Bodgkin between them.",
+      "Bodgkin waved him off and hoisted the chest onto his back. He was halfway up the stairs when Blue called after him.",
+      "“Supper will be served around six! It’s on the house, so long as we can agree on nine sovereigns!”",
+      "“It’s *ten* sovereigns,” Bodgkin said over his shoulder. “But dinner is on you tonight.”",
+      "He walked down the hallway to the room at the far end, fished a small wooden key out of his pocket, and turned it in the lock. As the door swung shut behind him, he could hear the voices from the bar below.",
+      "“Nine sovereigns is fair.”",
+      "“Just pay him the ten,” someone slurred.",
+      "“*You* pay him the ten.”",
+      "“I’m broke.”",
+      "“Well, maybe if you did a little work around here…”",
+      "There was a snore, and then a chuckle. Bodgkin was asleep before he heard the end of it."
+     ]
+    }
    ]
   },
   {
    "title": "Part Two",
-   "blocks": [
-    "He sat in the dining room that evening and ate some sort of roasted meat that the homunculi had cooked.",
-    "A wandering mage had left them behind when she could not pay her bill, and they had proven useful, since neither Lucky nor Blue could cook. Most of the tavern had come about that way. The locks upon the rooms were the work of a grateful arcanesmith, who had broken a bottle of rare pegasus blood liquor. Each was bound to its own wooden key by a magical seal. Blue had raised the price of the rooms after that, but Bodgkin had not minded. He had tried to study the lock on his own door, and it seemed to work much as his box did: nothing would open it but the proper key or the proper hand. He did not understand it any better than that. His people had once been the finest makers in the world, before the Aelves put them in chains for it. That knowledge had burned with all the rest. He was only a merchant. What he understood about magic was the coin that it could bring.",
-    "He speared a roast potato and chewed absently as he surveyed the room. It was busier than usual. People of every kind could be found upon the roads of the Shadows, some by choice, and some because they were lost, and all of them doing their best to survive. There were men with the hides and the faces of animals, and folk of every shade and hue. Once he had even seen a creature that was made entirely of some thick liquid, but they had found no common tongue, and he had never seen another like it.",
-    "On the stage, Lysarra was singing about the death of a lover. It was a very old song, and a popular one. In most places they sang it for the Sun and the Moon. But out here they sang it for the Shadow. They sang of how he had fallen, and of the Moon’s despair for him, and how she had turned her face from all the world and gone on searching for him in the dark. She let the last notes hang in the air. For a moment no one moved. Then the crowd roared, and she smiled and dropped a quick curtsy, and at once she was surrounded.",
-    "Lycel had slipped away to the back of the stage. Bodgkin chuckled. He had watched the two of them grow up, and Lycel had always been glad to let his sister have the spotlight, so long as he could keep playing his harp. Her laughter rang out like silver. She shone like a diamond in the moonlight. Bodgkin had always been struck by her beauty. He did not think that she had ever done more than glance at him. He ran his bony fingers over his face and felt the pocks and the scars beneath the calluses. Then he got up and went back to the bar, a little unsteadily.",
-    "Blue was beckoning to him. A man with crimson skin and a goatee was sitting there, in a black hat that was pinned up on one side with silver. As soon as Bodgkin had climbed onto his stool, Blue filled a glass for him with a generous measure of Firejack.",
-    "“Bodge! Meet my new friend, uh… What was it again? Artie?”",
-    "“Sir Arthur Noveux,” said the man, “Vicomte du Seign, and Chevalier to Our Lady of a Thousand Faces. I am pleased to make your acquaintance… sir?”",
-    "“Bodgkin. You can call me Bodgkin.”",
-    "“Well met, Sir Bodgkin. And what has brought you to this far-off establishment?”",
-    "“Business, mainly.”",
-    "“Oh? What kind of…”",
-    "“Bodge! Bodge!” Blue was very drunk. He threw an arm around the crimson man and shook him. “Artie says that he’s some kind of champion swordsman at some temple or whatever! Have you heard of it? Tell him the name of it, Artie. Tell him!”",
-    "“Why, yes,” said Sir Arthur smugly. “I am a champion of the Temple of Blades in Epros. And, as a chevalier to the Lady, I am one of the greatest swordsmen in all of Aeterno.”",
-    "“He says he can kill a man with that little old thing!” Blue pointed at the silver rapier on Arthur’s hip. “With *that!* It’s a baby’s sword!”",
-    "He burst out laughing at his own joke. Bodgkin sat quietly. It had been a long time since he was a warrior, and he did not like to be reminded of it. Those memories weighed heavily upon him. They were better left where they were, at the bottom of the box in his room.",
-    "“I can assure you, sir, that Flash Crimson is no blade for *babies*. It is an instrument of precision, whose speed could kill a man before he realized that the breath had left his body…”",
-    "They fell to arguing about it. Bodgkin sipped at his Firejack, and it burned all the way down. He truly hated the stuff. As he set the glass back on the bar, every breath of air seemed to go out of the room.",
-    "The door banged open.",
-    "The music stopped. Two figures in hooded white cloaks strode in. They walked to the center of the hall and halted there, and their hoods turned slowly from one side to the other. Then they threw them back.",
-    "Bodgkin forgot to breathe. They had the shape of men, more or less, but they had been drawn too long, and all of their angles were too sharp. Their skin was the color of snow. In place of hair, a pale and holy fire clung about their heads. Their robes were white, and their loose trousers were tucked into boots of wrapped white cloth. Their eyes were black, and a white static moved in them. They were two of the most beautiful creatures that he had ever seen, and every hair upon his ears was standing on end.",
-    "“*We come seeking that which is ours*,” they said. They spoke in unison, a woman’s voice and a man’s, and it echoed in the small hall. “*It calls to us. We feel its presence here. Hand it over now, and we shall spare you. Refuse, and we shall tear this place apart in search of that which was taken from us.*”",
-    "All around the room, hands went to weapons, or people pressed themselves back against the walls. *Seraphim*, someone whispered. Blue reached beneath the bar and brought up a great flat cleaver, as long as his arm. But Sir Arthur laid a hand upon it. He shook his head, rose from his stool, and sauntered out onto the floor with his palm resting lazily on the hilt of his rapier. He clicked his tongue. Ten feet from the pair he stopped, adjusted his hat, and narrowed his eyes at them.",
-    "“And what makes you think that you can just walk in here and…”",
-    "Blood burst from his mouth.",
-    "He looked puzzled. His hands rose toward his neck. His head had begun to slide, very slowly, to one side, and he tried to catch it, and then he collapsed, and purple blood came pumping out across the floorboards.",
-    "The two strangers had not moved. At least, Bodgkin had not seen them move. They looked bored. Purple was dripping from the tips of their fingers.",
-    "Blue vaulted the bar with the cleaver in his fist. His face was a mask of rage and disgust.",
-    "“This is my tavern,” he bellowed, “and anyone who spills blood in it is subject to my judgment! What you want is not here! So drag your arses back to whatever Tartarus-damned scum pool you crawled out of, before I let you feel this cold steel bite through your flesh! I wonder what color *you* bleed?”",
-    "They eyed him, and they eyed his cleaver. Bodgkin blinked. When he opened his eyes, they were gone.",
-    "There was a ring of steel. One of them was standing before Blue, its rigid fingers stopped against the flat of his blade, a hair from his throat. The other stood at his far side, its hand poised to strike in perfect mirror. That blow had been stopped, too. A bare forearm was in the way, as solid as an iron bar.",
-    "It belonged to Lucky. He was swaying slightly.",
-    "The pair sprang back to the center of the room in a single leap. Blue staggered. Blood trickled from two cuts in his torso. Each of them had been aimed at something vital, and somehow, neither had done more than break the skin.",
-    "“This tavern is under the protection of the Unity Pact,” said Lucky. Bodgkin had known him for a hundred years, and he had never heard him sound like this. It was a low, clear lilt, with no drink in it at all. “Kelleron’s Pact, that binds all of the kin. Blood is not to be spilled here. Do your masters know that you are violating the ancient laws?”",
-    "“*Do not speak to us of ancient laws, bastard of fate. We were Watchers over the world when that pact was made, and you were no more than a seed in your whore mother’s womb. We seek what is rightfully ours, and we have tracked it to this place. Return it, and we shall leave. Else we shall hold you to be in violation.*”",
-    "Lucky stared at them blankly. He took a deep breath, took hold of his jaw, and cracked his neck. He hopped from foot to foot to get his blood moving. Then the last of the slackness left him. He raised his hands, open-palmed, and was still.",
-    "They knew the Iron Palm Stance when they saw it. They did not attack. His sunken eyes had taken on a steely calm, and he slowly let out his breath. No one in the room dared to be the first to make a sound.",
-    "Bodgkin could feel his heart beating in his throat. He tried not to look at the thing on the floor that had been Sir Arthur Noveux. He thought of what was lying in the chest upstairs. He had shown it to Blue, and he had whistled, and he had gone to *sleep*. He shut his eyes. When he opened them, he realized that everyone was looking at him.",
-    "The two in white were looking at him as well. Their mouths had split into hideous, beautiful smiles.",
-    "He blinked.",
-    "Something bit deep into his left shoulder and knocked him backward. They were *there*, right in front of him, their faces twisted with rage and contempt. And between them and him was Lucky’s back. His bare arms were flung out to either side, and there were blades against them both. One had gotten through. He had only just managed to knock it wide of Bodgkin’s heart.",
-    "“*RUN!*” yelled Lucky, and there was fear in his voice.",
-    "All hell broke loose. Patrons scrambled over one another to hide or to flee, though where they meant to flee to, they had no idea. The strangers struck, and struck again, almost too fast to see, trying to get past Lucky to the small Velkin behind him, and their blows slid from his forearms like water. Then there was a roar, and Blue came flying through the air with the cleaver raised above his head. One of the pair spun aside. The blade passed through the space where its neck had been and buried itself in the floor. The creature swung down at Blue’s throat with the back of its hand. With a crack of splintering wood, he tore the cleaver free and brought it up, faster than any man of his size had a right to. The spine of it met the thing’s elbow and bent it the wrong way.",
-    "What came out of it could only be called a scream. Glasses burst along the shelves.",
-    "The other one turned at the sound. It kicked out at Lucky, and as he moved to block, it stepped off his arm and leapt back to its partner’s side. The wounded one clutched at the ruined limb, its claws digging into its own flesh. Lucky and Blue moved up shoulder to shoulder. They had known each other for a long time, and they were two of the most dangerous men in the Shadows. It was how this place had lasted for so many years.",
-    "The creature took hold of its own shattered arm and tore it out by the root.",
-    "Pale orange blood spattered the floor. The torn flesh ran together like wax and sealed. It was breathing hard. When the two of them spoke, they were shrieking.",
-    "“*So you choose to deny us our right! Then the pact is broken, and its covenants no longer bind us! Prepare to meet your death, bastard of fate!*”",
-    "“I’ve seen it already,” said Lucky. “And you two ain’t there.”",
-    "They came together with a crash. Bodgkin dragged himself beneath a table with his hand clamped to his shoulder. He could scarcely follow what he was seeing. Blades sprang from the strangers’ hands out of nowhere, and they twisted their bodies into impossible shapes to escape every counterblow. Even with one arm, the wounded one was too much for Blue. Small cuts were opening all over him. The cleaver was getting slower. Lucky still moved as casually as if he were dancing, but there was sweat running down his face, and Bodgkin saw his eyes flick toward his friend.",
-    "Lucky put a hand in his pocket and took out a coin.",
-    "It was gold and plain. There was a woman upon one side of it and an hourglass upon the other. He set it on his thumb and flipped it.",
-    "It rang.",
-    "Bodgkin had never been able to describe what happened next. He heard the note begin. Then he heard it end, and between the one and the other there was nothing. But Lucky was no longer where he had been. He was standing a yard to the left, breathing hard, and his knuckles were split and bloody. The coin was lying in his open palm. His eyes were closed, and his lips moved. *Thank you, Mother*, he seemed to say.",
-    "And the strangers came apart.",
-    "Blow after blow fell upon them, all in the same instant, and there was no one there to strike them. Their beautiful faces split and buckled and turned black. Blue had been in the middle of a wild swing that could not have touched anything. Now, somehow, his feet were planted differently, and the arc of his blade led directly to a long white neck. He felt it. He did not question it. He threw all of his weight behind the stroke.",
-    "Orange blood sprayed across his face. The creature was fast, even then. It got its one hand in the way of the blade, or its head would have left its shoulders. Both of them crashed to the floor. Lucky and Blue stood over them and raised their arms to finish it, and there was nothing beneath them but mist. It poured across the boards, under the door, and out into the dark.",
-    "It was very quiet.",
-    "Blue ran to the threshold and looked out into the shadows. He looked back at his friend, and his eye was cold and intent.",
-    "“Lucky?”",
-    "Lucky scanned the darkness for a long moment. Then his body loosened. He waved a hand, stumbled back to the bar, reached across it for a bottle of starshine, and drank deeply. He let out a loud breath. The bottle came down hard on the counter, and his head came down next to it, and he did not spill a drop.",
-    "Blue let the cleaver fall, and the thud of it echoed.",
-    "“Lycel!” he shouted. “Play a happy one! There’s a round of Firejack on the bar! Come and get a pour, you mangy gawkers!”",
-    "The harp struck up a lively tune. Lysarra’s voice shook a little on the first line, and then it steadied. Slowly the patrons crept back to their tables. Blue put two fingers in his mouth and whistled, and the homunculi came out of the kitchen. He pointed to what was left of the chevalier. They dragged it away between them, and a moment later one of them came back with a mop and a bucket.",
-    "Bodgkin climbed onto his stool. He had seen a great many strange things in his life. He was not certain that he could accept this one. The seraphim were out of the legends. They were the unseen servants of time. What were they doing in this hole in the ground, at the edge of the Shadows?",
-    "A glass of Firejack appeared beneath his nose. Blue was smiling at him. He folded Bodgkin’s fingers around the glass, knotted a clean rag about his shoulder, and patted him on the back. Then he leaned in close to one of those long ears, and something heavy dropped into Bodgkin’s lap. It was a leather bag.",
-    "“Best that you be off before too long,” he said softly. “There’s the ten sovereigns, to make us even, and the balance on your room. Leave the key on the bar when you go.”",
-    "The smile had faded, and in its place there was a dour resolve. Bodgkin thought of arguing. Instead he raised the glass to his thin lips and downed it in one swallow. His whole body shuddered in protest.",
-    "“It was fun while it lasted, hey?” he said.",
-    "“I’m sorry that it had to come to this,” said Blue. He did not sound like a man who had won anything.",
-    "Bodgkin hopped down and crossed the tavern. No one would look at him. He climbed the stairs and went along the hallway to his room, and as he fitted his key into the lock, he heard something on the other side of the door. He stopped with his hand on the latch.",
-    "Someone was whistling.",
-    "He pushed the door open. A man in a wide-brimmed hat was lounging against his chest. He lifted a hand in greeting.",
-    "“Evening, friend,” he said. “It seems a fine predicament that you’ve got yourself into.”",
-    "“*ISAAC!*” cried Bodgkin."
+   "scenes": [
+    {
+     "blocks": [
+      "He sat in the dining room that evening and ate some sort of roasted meat that the homunculi had cooked.",
+      "A wandering mage had left them behind when she could not pay her bill, and they had proven useful, since neither Lucky nor Blue could cook. Most of the tavern had come about that way. The locks upon the rooms were the work of a grateful arcanesmith, who had broken a bottle of rare pegasus blood liquor. Each was bound to its own wooden key by a magical seal. Blue had raised the price of the rooms after that, but Bodgkin had not minded. He had tried to study the lock on his own door, and it seemed to work much as his box did: nothing would open it but the proper key or the proper hand. He did not understand it any better than that. His people had once been the finest makers in the world, before the Aelves put them in chains for it. That knowledge had burned with all the rest. He was only a merchant. What he understood about magic was the coin that it could bring.",
+      {
+       "art": {
+        "src": "lucky-and-blues/plates.webp",
+        "width": 550,
+        "height": 734,
+        "alt": "A homunculus staggers under a tower of dirty plates.",
+        "layout": "left"
+       }
+      },
+      "He speared a roast potato and chewed absently as he surveyed the room. It was busier than usual. People of every kind could be found upon the roads of the Shadows, some by choice, and some because they were lost, and all of them doing their best to survive. There were men with the hides and the faces of animals, and folk of every shade and hue. Once he had even seen a creature that was made entirely of some thick liquid, but they had found no common tongue, and he had never seen another like it.",
+      {
+       "art": {
+        "src": "lucky-and-blues/patrons.webp",
+        "width": 1913,
+        "height": 822,
+        "alt": "Seven strangers along the bar: a boar in a waistcoat, a lynx, a hooded figure with a green lantern, a blue-skinned woman, and others stranger still.",
+        "layout": "wide"
+       }
+      },
+      "On the stage, Lysarra was singing about the death of a lover. It was a very old song, and a popular one. In most places they sang it for the Sun and the Moon. But out here they sang it for the Shadow. They sang of how he had fallen, and of the Moon’s despair for him, and how she had turned her face from all the world and gone on searching for him in the dark. She let the last notes hang in the air. For a moment no one moved. Then the crowd roared, and she smiled and dropped a quick curtsy, and at once she was surrounded.",
+      {
+       "art": {
+        "src": "lucky-and-blues/lysarra.webp",
+        "width": 609,
+        "height": 1430,
+        "alt": "Lysarra on her small stage, one arm held out to the room as she sings.",
+        "layout": "right"
+       }
+      },
+      "Lycel had slipped away to the back of the stage. Bodgkin chuckled. He had watched the two of them grow up, and Lycel had always been glad to let his sister have the spotlight, so long as he could keep playing his harp. Her laughter rang out like silver. She shone like a diamond in the moonlight. Bodgkin had always been struck by her beauty. He did not think that she had ever done more than glance at him. He ran his bony fingers over his face and felt the pocks and the scars beneath the calluses. Then he got up and went back to the bar, a little unsteadily.",
+      {
+       "art": {
+        "src": "lucky-and-blues/lycel.webp",
+        "width": 713,
+        "height": 1364,
+        "alt": "Lycel bends over a tall carved harp.",
+        "layout": "left"
+       }
+      },
+      "Blue was beckoning to him. A man with crimson skin and a goatee was sitting there, in a black hat that was pinned up on one side with silver. As soon as Bodgkin had climbed onto his stool, Blue filled a glass for him with a generous measure of Firejack.",
+      "“Bodge! Meet my new friend, uh… What was it again? Artie?”",
+      "“Sir Arthur Noveux,” said the man, “Vicomte du Seign, and Chevalier to Our Lady of a Thousand Faces. I am pleased to make your … sir?”",
+      {
+       "art": {
+        "src": "lucky-and-blues/arthur.webp",
+        "width": 473,
+        "height": 1536,
+        "alt": "Sir Arthur Noveux: crimson skin, a plumed hat and a silver rapier.",
+        "layout": "right"
+       }
+      },
+      "“Bodgkin. You can call me Bodgkin.”",
+      "“Well met, Sir Bodgkin. And what has brought you to this far-off establishment?”",
+      "“Business, mainly.”",
+      "“Oh? What kind of…”",
+      "“Bodge! Bodge!” Blue was very drunk. He threw an arm around the crimson man and shook him. “Artie says that he’s some kind of champion swordsman at some temple or whatever! Have you heard of it? Tell him the name of it, Artie. Tell him!”",
+      "“Why, yes,” said Sir Arthur smugly. “I am a champion of the Temple of Blades in Epros. And, as a chevalier to the Lady, I am one of the greatest swordsmen in all of Aeterno.”",
+      {
+       "art": {
+        "src": "lucky-and-blues/arthur-boast.webp",
+        "width": 641,
+        "height": 596,
+        "alt": "Sir Arthur laughs with one hand raised, delighted with himself.",
+        "layout": "left"
+       }
+      },
+      "“He says he can kill a man with that little old thing!” Blue pointed at the silver rapier on Arthur’s hip. “With *that!* It’s a baby’s sword!”",
+      "He burst out laughing at his own joke. Bodgkin sat quietly. It had been a long time since he was a warrior, and he did not like to be reminded of it. Those memories weighed heavily upon him. They were better left where they were, at the bottom of the box in his room.",
+      {
+       "art": {
+        "src": "lucky-and-blues/bodgkin-stool.webp",
+        "width": 409,
+        "height": 663,
+        "alt": "Bodgkin sits hunched on a tall stool with his chin in his hand.",
+        "layout": "bust"
+       }
+      },
+      "“I can assure you, sir, that Flash Crimson is no blade for *babies*. It is an instrument of precision, whose speed could kill a man before he realized that the breath had left his body…”",
+      {
+       "art": {
+        "src": "lucky-and-blues/arthur-lunge.webp",
+        "width": 676,
+        "height": 410,
+        "alt": "Sir Arthur in a perfect lunge.",
+        "layout": "plate",
+        "enter": "right"
+       }
+      },
+      "They fell to arguing about it. Bodgkin sipped at his Firejack, and it burned all the way down. He truly hated the stuff. As he set the glass back on the bar, every breath of air seemed to go out of the room.",
+      "The door banged open.",
+      "The music stopped. Two figures in hooded white cloaks strode in. They walked to the center of the hall and halted there, and their hoods turned slowly from one side to the other. Then they threw them back.",
+      "Bodgkin forgot to breathe. They had the shape of men, more or less, but they had been drawn too long, and all of their angles were too sharp. Their skin was the color of snow. In place of hair, a pale and holy fire clung about their heads. Their robes were white, and their loose trousers were tucked into boots of wrapped white cloth. Their eyes were black, and a white static moved in them. They were two of the most beautiful creatures that he had ever seen, and every hair upon his ears was standing on end.",
+      {
+       "art": {
+        "src": "lucky-and-blues/seraphim.webp",
+        "width": 625,
+        "height": 1518,
+        "alt": "Two figures in white, drawn too long and too sharp, pale fire burning where their hair should be.",
+        "layout": "plate"
+       }
+      },
+      "“*We come seeking that which is ours*,” they said. They spoke in unison, a woman’s voice and a man’s, and it echoed in the small hall. “*It calls to us. We feel its presence here. Hand it over now, and we shall spare you. Refuse, and we shall tear this place apart in search of that which was taken from us.*”",
+      "All around the room, hands went to weapons, or people pressed themselves back against the walls. *Seraphim*, someone whispered. Blue reached beneath the bar and brought up a great flat cleaver, as long as his arm. But Sir Arthur laid a hand upon it. He shook his head, rose from his stool, and sauntered out onto the floor with his palm resting lazily on the hilt of his rapier. He clicked his tongue. Ten feet from the pair he stopped, adjusted his hat, and narrowed his eyes at them.",
+      "“And what makes you think that you can just walk in here and…”",
+      "Blood burst from his mouth.",
+      "He looked puzzled. His hands rose toward his neck. His head had begun to slide, very slowly, to one side, and he tried to catch it, and then he collapsed, and purple blood came pumping out across the floorboards.",
+      "The two strangers had not moved. At least, Bodgkin had not seen them move. They looked bored. Purple was dripping from the tips of their fingers.",
+      {
+       "art": {
+        "src": "lucky-and-blues/seraph-bored.webp",
+        "width": 389,
+        "height": 398,
+        "alt": "One of the strangers, looking bored.",
+        "layout": "left"
+       }
+      },
+      "Blue vaulted the bar with the cleaver in his fist. His face was a mask of rage and disgust.",
+      "“This is my tavern,” he bellowed, “and anyone who spills blood in it is subject to my judgment! What you want is not here! So drag your arses back to whatever Tartarus-damned scum pool you crawled out of, before I let you feel this cold steel bite through your flesh! I wonder what color *you* bleed?”",
+      {
+       "art": {
+        "src": "lucky-and-blues/blue-cleaver.webp",
+        "width": 744,
+        "height": 1016,
+        "alt": "Blue roars and swings a cleaver as long as his arm.",
+        "layout": "plate"
+       }
+      },
+      "They eyed him, and they eyed his cleaver. Bodgkin blinked. When he opened his eyes, they were gone.",
+      "There was a ring of steel. One of them was standing before Blue, its rigid fingers stopped against the flat of his blade, a hair from his throat. The other stood at his far side, its hand poised to strike in perfect mirror. That blow had been stopped, too. A bare forearm was in the way, as solid as an iron bar.",
+      "It belonged to Lucky. He was swaying slightly.",
+      "The pair sprang back to the center of the room in a single leap. Blue staggered. Blood trickled from two cuts in his torso. Each of them had been aimed at something vital, and somehow, neither had done more than break the skin.",
+      "“This tavern is under the protection of the Unity Pact,” said Lucky. Bodgkin had known him for a hundred years, and he had never heard him sound like this. It was a low, clear lilt, with no drink in it at all. “Kelleron’s Pact, that binds all of the kin. Blood is not to be spilled here. Do your masters know that you are violating the ancient laws?”",
+      {
+       "art": {
+        "src": "lucky-and-blues/lucky-warn.webp",
+        "width": 387,
+        "height": 452,
+        "alt": "Lucky lifts his head. His eyes are clear.",
+        "layout": "right"
+       }
+      },
+      "“*Do not speak to us of ancient laws, bastard of fate. We were Watchers over the world when that pact was made, and you were no more than a seed in your whore mother’s womb. We seek what is rightfully ours, and we have tracked it to this place. Return it, and we shall leave. Else we shall hold you to be in violation.*”",
+      "Lucky stared at them blankly. He took a deep breath, took hold of his jaw, and cracked his neck. He hopped from foot to foot to get his blood moving. Then the last of the slackness left him. He raised his hands, open-palmed, and was still.",
+      {
+       "art": {
+        "src": "lucky-and-blues/lucky-stance.webp",
+        "width": 511,
+        "height": 1022,
+        "alt": "Lucky stands loose and balanced, one palm raised.",
+        "layout": "left"
+       }
+      },
+      "They knew the Iron Palm Stance when they saw it. They did not attack. His sunken eyes had taken on a steely calm, and he slowly let out his breath. No one in the room dared to be the first to make a sound.",
+      "Bodgkin could feel his heart beating in his throat. He tried not to look at the thing on the floor that had been Sir Arthur Noveux. He thought of what was lying in the chest upstairs. He had shown it to Blue, and he had whistled, and he had gone to *sleep*. He shut his eyes. When he opened them, he realized that everyone was looking at him.",
+      "The two in white were looking at him as well. Their mouths had split into hideous, beautiful smiles.",
+      {
+       "art": {
+        "src": "lucky-and-blues/seraph-smile.webp",
+        "width": 399,
+        "height": 462,
+        "alt": "One of the strangers smiles, very wide.",
+        "layout": "right"
+       }
+      },
+      "He blinked.",
+      "Something bit deep into his left shoulder and knocked him backward. They were *there*, right in front of him, their faces twisted with rage and contempt. And between them and him was Lucky’s back. His bare arms were flung out to either side, and there were blades against them both. One had gotten through. He had only just managed to knock it wide of Bodgkin’s heart.",
+      {
+       "art": {
+        "src": "lucky-and-blues/bodgkin-fear.webp",
+        "width": 352,
+        "height": 334,
+        "alt": "Bodgkin stares, his mouth open in terror.",
+        "layout": "left"
+       }
+      },
+      "“*RUN!*” yelled Lucky, and there was fear in his voice.",
+      "All hell broke loose. Patrons scrambled over one another to hide or to flee, though where they meant to flee to, they had no idea. The strangers struck, and struck again, almost too fast to see, trying to get past Lucky to the small Velkin behind him, and their blows slid from his forearms like water. Then there was a roar, and Blue came flying through the air with the cleaver raised above his head. One of the pair spun aside. The blade passed through the space where its neck had been and buried itself in the floor. The creature swung down at Blue’s throat with the back of its hand. With a crack of splintering wood, he tore the cleaver free and brought it up, faster than any man of his size had a right to. The spine of it met the thing’s elbow and bent it the wrong way.",
+      {
+       "art": {
+        "src": "lucky-and-blues/seraph-strike.webp",
+        "width": 421,
+        "height": 688,
+        "alt": "A stranger twists through the air to strike, white robes whipping.",
+        "layout": "plate",
+        "enter": "left"
+       }
+      },
+      "What came out of it could only be called a scream. Glasses burst along the shelves.",
+      "The other one turned at the sound. It kicked out at Lucky, and as he moved to block, it stepped off his arm and leapt back to its partner’s side. The wounded one clutched at the ruined limb, its claws digging into its own flesh. Lucky and Blue moved up shoulder to shoulder. They had known each other for a long time, and they were two of the most dangerous men in the Shadows. It was how this place had lasted for so many years.",
+      "The creature took hold of its own shattered arm and tore it out by the root.",
+      "Pale orange blood spattered the floor. The torn flesh ran together like wax and sealed. It was breathing hard. When the two of them spoke, they were shrieking.",
+      {
+       "art": {
+        "src": "lucky-and-blues/seraph-hurt.webp",
+        "width": 804,
+        "height": 1240,
+        "alt": "The wounded stranger shrieks, its robes torn and cracks of orange light running through its skin.",
+        "layout": "plate"
+       }
+      },
+      "“*So you choose to deny us our right! Then the pact is broken, and its covenants no longer bind us! Prepare to meet your death, bastard of fate!*”",
+      "“I’ve seen it already,” said Lucky. “And you two ain’t there.”",
+      {
+       "art": {
+        "src": "lucky-and-blues/lucky-steel.webp",
+        "width": 386,
+        "height": 477,
+        "alt": "Lucky’s face, cold and certain.",
+        "layout": "right"
+       }
+      },
+      "They came together with a crash. Bodgkin dragged himself beneath a table with his hand clamped to his shoulder. He could scarcely follow what he was seeing. Blades sprang from the strangers’ hands out of nowhere, and they twisted their bodies into impossible shapes to escape every counterblow. Even with one arm, the wounded one was too much for Blue. Small cuts were opening all over him. The cleaver was getting slower. Lucky still moved as casually as if he were dancing, but there was sweat running down his face, and Bodgkin saw his eyes flick toward his friend.",
+      "Lucky put a hand in his pocket and took out a coin.",
+      {
+       "art": {
+        "src": "lucky-and-blues/coin-flip.webp",
+        "width": 239,
+        "height": 517,
+        "alt": "A thumb flicks a gold coin into the air.",
+        "layout": "plate"
+       }
+      },
+      "It was gold and plain. There was a woman upon one side of it and an hourglass upon the other. He set it on his thumb and flipped it.",
+      {
+       "coin": [
+        {
+         "src": "lucky-and-blues/coin-lady.webp",
+         "width": 141,
+         "height": 143,
+         "alt": "a woman in profile"
+        },
+        {
+         "src": "lucky-and-blues/coin-glass.webp",
+         "width": 142,
+         "height": 143,
+         "alt": "an hourglass"
+        }
+       ]
+      },
+      "It rang.",
+      "Bodgkin had never been able to describe what happened next. He heard the note begin. Then he heard it end, and between the one and the other there was nothing. But Lucky was no longer where he had been. He was standing a yard to the left, breathing hard, and his knuckles were split and bloody. The coin was lying in his open palm. His eyes were closed, and his lips moved. *Thank you, Mother*, he seemed to say.",
+      "And the strangers came apart.",
+      "Blow after blow fell upon them, all in the same instant, and there was no one there to strike them. Their beautiful faces split and buckled and turned black. Blue had been in the middle of a wild swing that could not have touched anything. Now, somehow, his feet were planted differently, and the arc of his blade led directly to a long white neck. He felt it. He did not question it. He threw all of his weight behind the stroke.",
+      "Orange blood sprayed across his face. The creature was fast, even then. It got its one hand in the way of the blade, or its head would have left its shoulders. Both of them crashed to the floor. Lucky and Blue stood over them and raised their arms to finish it, but there was nothing beneath them but mist. It poured across the boards, under the door, and out into the dark.",
+      "It was very quiet.",
+      "Blue ran to the threshold and looked out into the shadows. He looked back at his friend, and his eye was cold and intent.",
+      "“Lucky?”",
+      "Lucky scanned the darkness for a long moment. Then his body loosened. He waved a hand, stumbled back to the bar, reached across it for a bottle of starshine, and drank deeply. He let out a loud breath. The bottle came down hard on the counter, and his head came down next to it, and he did not spill a drop.",
+      "Blue let the cleaver fall, and the thud of it echoed.",
+      "“Lycel!” he shouted. “Play a happy one! There’s a round of Firejack on the bar! Come and get a pour, you mangy gawkers!”",
+      {
+       "text": "The harp struck up a lively tune. Lysarra’s voice shook a little on the first line, and then it steadied. Slowly the patrons crept back to their tables. Blue put two fingers in his mouth and whistled, and the homunculi came out of the kitchen. He pointed to what was left of the chevalier. They dragged it away between them, and a moment later one of them came back with a mop and a bucket.",
+       "glimpses": [
+        {
+         "on": "The harp struck up",
+         "src": "lucky-and-blues/lycel-hands.webp",
+         "width": 426,
+         "height": 346,
+         "alt": "Two marked hands upon the strings of a harp."
+        }
+       ]
+      },
+      {
+       "art": {
+        "src": "lucky-and-blues/mop.webp",
+        "width": 739,
+        "height": 551,
+        "alt": "A homunculus with a mop and bucket surveys the floor with dismay.",
+        "layout": "left"
+       }
+      },
+      "Bodgkin climbed onto his stool. He had seen a great many strange things in his life. He was not certain that he could accept this one. The seraphim were out of the legends. They were the unseen servants of time. What were they doing in this hole in the ground, at the edge of the Shadows?",
+      "A glass of Firejack appeared beneath his nose. Blue was smiling at him. He folded Bodgkin’s fingers around the glass, knotted a clean rag about his shoulder, and patted him on the back. Then he leaned in close to one of those long ears, and something heavy dropped into Bodgkin’s lap. It was a leather bag.",
+      "“Best that you be off before too long,” he said softly. “There’s the ten sovereigns, to make us even, and the balance on your room. Leave the key on the bar when you go.”",
+      "The smile had faded, and in its place there was a dour resolve. Bodgkin thought of arguing. Instead he raised the glass to his thin lips and downed it in one swallow. His whole body shuddered in protest.",
+      "“It was fun while it lasted, hey?” he said.",
+      "“I’m sorry that it had to come to this,” said Blue. He did not sound like a man who had won anything.",
+      "Bodgkin hopped down and crossed the tavern. No one would look at him. He climbed the stairs and went along the hallway to his room, and as he fitted his key into the lock, he heard something on the other side of the door. He stopped with his hand on the latch.",
+      "Someone was whistling.",
+      "He pushed the door open. A man in a wide-brimmed hat was lounging against his chest. He lifted a hand in greeting.",
+      "“Evening, friend,” he said. “It seems a fine predicament that you’ve got yourself into.”",
+      {
+       "art": {
+        "src": "lucky-and-blues/isaac.webp",
+        "width": 482,
+        "height": 1022,
+        "alt": "Isaac, in a coat of a hundred patches and a wide hat, leans on the chest and waves.",
+        "layout": "bust"
+       }
+      },
+      "“*ISAAC!*” cried Bodgkin."
+     ]
+    }
    ]
   },
   {
    "title": "Part Three",
-   "blocks": [
-    "A few minutes earlier, and a very great distance away, Isaac Randall had been riding through the stars.",
-    "He whistled as he went, with one hand buried in Cirrus’s soft red fur and the other holding on to his hat. The great dog bounded through the cosmos at the speed of light, and space bent around them as they passed. Isaac stretched out his arm and let his palm float in the current. There were threads here, millions upon millions of them, humming with the energies of life. Every so often he plucked one, and it showed him where it led.",
-    "He plucked one, and saw a small girl with lavender skin and large green eyes, who stood stunned as the mountain that her people worshipped flung fire and death into the sky.",
-    "He plucked another, and his heart began to race. He was running through the underbrush, listening for the predator that was on his tail. He could see the burrow that was his home. He was nearly there! He was nearly…",
-    "The thread snapped, and Isaac was himself again. He sighed. There was never anything to be done about it. He had learned that long ago.",
-    "Something was burning his finger.",
-    "He had tied a thread there once, so that he would not forget. It was glowing hot. He tore at the knot until it came loose, and it flared and crumbled into ash. It had left behind a ring of scarred flesh. He stared at it in wonder. Whose had that been? Then the image came to him: a very small Velkin in black iron armor much too large for him, standing alone before a burning gate, holding up his little sword in defiance as he introduced himself.",
-    "“Bodgkin,” said Isaac. “Cirrus, meet me at Lucky and Blue’s!”",
-    "The dog whined in concern, but Isaac was already on his feet upon that broad back. He whistled, and the strange notes echoed through the void. He reached out for the last fading trace of the thread and willed himself to follow. He had adapted the trick from one of his father’s, and had taken care that it left no trail behind. Isaac preferred that his father not know where he was. The man could be tricky to deal with. It was easier to be alone.",
-    "The notes faded, and he was standing in a small, drab room. He took his bearings: a bed, a desk, an armoire, and there, against the wall, a familiar chest of dark wood inlaid with silver spirals.",
-    "He could feel it from across the room.",
-    "Bodgkin had always loved to collect interesting things. But whatever was in there, Isaac knew it. He could not have said how he knew, only that a deep dread had begun to grow in him. He ran a finger along the silver, and the lid came loose at his touch, for he had been the one who made it. He reached down into the darkness within. There were all manner of things in there that he would dearly have liked to stop and look at. He pushed past them. His hand brushed against a roll of smooth old hide, and heat ran up his arm.",
-    "He drew it out, untied it, and spread it upon the bed. The black cord bit him.",
-    "He looked down. There was a neat cut across his thumb. A few drops of blood fell onto the map, and they did not soak in. They moved. They ran out in fine red lines across the faded land, and formed themselves into markings, and then into writing. It was a script that had been old before there were men to read it. Everyone would have told him that this was a map to a dragon’s egg. That was not what it said.",
-    "There was only one word. Isaac’s mouth fell open.",
-    "*Hajra*, he read.",
-    "A key turned in the lock. He made himself lean back against the chest, as casually as he could, and he began to whistle.",
-    "***",
-    "“Yes, yes,” said Isaac, “it’s me. We will have more time to catch up, but first you must tell me how you acquired this.”",
-    "He pointed to the map on the bed. The red markings were already fading. Bodgkin hurriedly shut the door and stared, first at the map, and then at his friend. There was a bloody rag around his shoulder. He had gotten old, Isaac realized. There was white in the fur of his ears that was not supposed to be there.",
-    "“How did you get into the chest?”",
-    "“Bodge. I need you to focus. How did you come across this thing?”",
-    "“I… I… I met a man on the road,” Bodgkin stammered. “Shaza, I think his name was. He told me of an old mapmaker in the City of Glass. But who makes it to the City of Glass, let alone returns from it? I wrote him off as insane. Then, about a year ago, I heard about another man wandering the Shadows, who was actually *from* there. A few well-placed bribes led me to his camp, and after some hard bargaining, I convinced him to show me the way. It took us months. And we came upon it, Isaac, we truly did! I sought out the demon Jazrial, an ancient one, who was born in the beginning. I saw the maps in his collection, and I wanted them so badly that it nearly left me without the shirt on my back. But he wouldn’t entertain a single one of my offers. And then my guide abandoned me. I thought that I would be stuck in that accursed city forever. In the end I bartered with the demon for the way to Camp Hope, where I might find some help, and…”",
-    "He was tripping over his words. Isaac listened with growing astonishment. Tartarus was not a place that the living could reach. He did not believe that even his father could enter it without the blessing of one of the Dread Court. And this one small Velkin, with a lantern, had simply *walked in*.",
-    "Someone had held the door for him.",
-    "“But what about the map, Bodge?” he asked. “Who gave it to you?”",
-    "“I…” Bodgkin frowned. “I can’t really remember. It’s all such a blur…”",
-    "He trailed off. His round black eyes had begun to glaze. He swayed, and Isaac crossed the room in time to catch him, and lowered him into the chair by the desk. There was nothing wrong with him that Isaac could see, but he did not respond to his name. Isaac hesitated. Then he laid his palm on the Velkin’s brow.",
-    "“I’m sorry, friend,” he said. “This might be painful.”",
-    "The threads of Bodgkin’s mind unfurled before him. They were badly frayed. He examined them one after another until he came upon one that had been knotted up with all the rest, and he began gently to unravel it. Bodgkin’s breath grew shallow and fast. Isaac stopped at once. He held his fingers just above the delicate strands instead, and felt for their vibration, and listened.",
-    "He saw a camp full of joyful people, singing and dancing in a desolate canyon. A girl with grey skin and rectangular pupils caught him by the hands and pulled him into the ring around the fire.",
-    "He went farther back. He saw a great city, all of black glass, and strange and horrifying creatures walking purposefully along its wide boulevards. He entered a small, dim building near its edge. In the corner, upon a cushion, sat something incredibly old. Its bloated body was far too large for its slender arms. It rose, and smoke curled from its wide, black-lipped mouth, and it beckoned, and went ahead of him through a curtain upon hundreds of tiny legs.",
-    "The back room was strewn with maps. The demon turned around.",
-    "This was a memory. It had already happened. It should not have been able to see him.",
-    "“I believe that you have something for me,” said Isaac, with Bodgkin’s mouth. “Shall we cut to it, and skip the bargaining?”",
-    "“Oh, but that is the most fun part,” said Jazrial. It was looking directly at him. “Isaac Randall. Son of Perdition. How long shall you wander, until you return to your father’s house?”",
-    "“To think that one of those born at the beginning would speak so boldly to me. What would my father say?”",
-    "“It is by his desire that this one shall carry it. Beyond that, his glorious ways are unknown to us. But we shall do as he commands, for he is the one true father of the worlds, and he will save us from…”",
-    "“From himself? You are madmen, all of you, and you have been fooled by the maddest of you all. How do you not see it?”",
-    "“We hear, and we obey. His might is absolute, and his grace is eternal. When he has awoken the dreamer, he shall usher in a new age of peace and harmony.”",
-    "“Death is peaceful, vile demon.”",
-    "“Yes,” said Jazrial, and it smiled. “You *do* understand.”",
-    "It waddled to a low table, over which had been spread what looked like an ancient animal skin. It rolled this up, tied it with a black cord, and laid it across his palms. It did not let go. It gazed into his eyes and spoke in a language that no one but Isaac would have known.",
-    "“He comes! The one who is the other! We must prepare the way for the god-killer, so that he may transcend, and save us all from this eternal suffering!”",
-    "Then it began to chant. The words were so foul that they hurt him. He tried to pull away, and the demon’s grip was like iron, and its voice grew louder and louder, until he felt that his mind would shatter. He could not bear any more. He opened his mouth to scream.",
-    "There was silence. The full weight of the skin settled into his hands. Jazrial lay at his feet, dead.",
-    "Isaac tenderly unrolled the map. He bent over it and tried to follow the lines…",
-    "Something struck him. He was hurled out of the memory, and he was back in the drab little room, with his hand still raised and the threads outstretched before him. The one that he had been following had been cut off clean.",
-    "He drew back his palm. The threads slid away, and Bodgkin’s eyes came slowly into focus.",
-    "“Isaac?” he said. “When did you get here? I’m sorry. I must have dozed off.”",
-    "“All is well, my friend,” said Isaac, when he could trust his voice. “Please, relax.”",
-    "“Where have you *been?* It’s been over a century! And you look almost the same as when I last saw you.”",
-    "“Oh, you know. A little of this and a little of that. Traveling here and there. I thought that I would surprise you.”",
-    "“*Surprise* me? After what just happened downstairs? How can you even think of doing that to an old Velkin like me? Are you trying to stop my heart?”",
-    "“Downstairs? What happened downstairs?”",
-    "“You missed the fight? There were two of them. I’ve only heard stories, but I swear to you that they looked just like the seraphim in the legends.”",
-    "“What could Watchers ever want with a place like this?” said Isaac. Then he saw Bodgkin glance guiltily toward the bed. “They were after the map?”",
-    "“It turns people strange, Isaac. I showed it to Blue this afternoon, and the gold fever took him almost at once. He usually keeps it in check. He was ready to *kill* me. He *tried* to kill me. And then he has the audacity to throw me out!” He was trying to sound angry, and his ears had drooped. “I don’t know what to do. Those things might still be out there. I can make my way unseen. But those eyes can see things.”",
-    "Isaac looked at him. It had been a very long time ago. The last refuge of the Velkin was burning, and there was no one left alive in it but a squire, a child in dead men’s armor. Isaac had taken him by the hand and led him through a silver door. He had taught him the hidden roads, and a tune to keep him company on them. And then, one day, he had left, because he always did.",
-    "And somebody had found the one friend that he had in all the worlds, and had put a thing like this into his hands, and had sent him walking out into the dark with it.",
-    "*By his desire*, the demon had said.",
-    "“Gather your things,” said Isaac, “and meet me outside in five minutes. Cirrus will be waiting. We’re leaving.”",
-    "“To where?”",
-    "“Isn’t that the fun of an adventure, Bodge?”",
-    "In spite of everything, Bodgkin smiled. It took a hundred years off him.",
-    "“All right,” he said. “I just need to give Blue back his key.”",
-    "“I can do that. You pack.”",
-    "***",
-    "On his way down the hall, Isaac pulled a splinter of wood off the wall. He held it up beside the key and whistled a note, and it twisted itself into a perfect twin. He pocketed them both. A room in this place was a useful thing to have, and Lucky would understand. He could call it one of the favors that he was owed.",
-    "He came down the stairs and surveyed the dining room. The musicians were playing. Everyone was looking at them, or into their drinks, and doing their best not to look at the purple stain in the middle of the floor. Blue was busy at the bar. Lucky lay beside him, with a bottle of starshine clutched in one hand. Isaac felt sorry for him. He wished that he did not understand so well why a man would need to dull the pain.",
-    "There was someone in the corner who was trying very hard to look as though he were listening to the music. He had an ale in front of him, and he had not drunk any of it. His eyes had not left Isaac since he set foot on the stairs.",
-    "Isaac studied him without turning his head. He was young, lean and sharp-featured. His long coat was stitched together out of a hundred scraps, in the fashion of the Whistlers, and every patch upon it would have had a story. But the clasps were wrought silver set with blue stones, and that was Eprosi work. Over his shoulders lay a mantle of blue feathers, barred with black and white. It took Isaac a moment to see that it was not a garment. The feathers were growing from the nape of his neck.",
-    "At his belt hung a pair of long, hooked blades, black as a raven’s claws. Isaac knew those talons. He had learned to throw with them.",
-    "*How could he have found me so quickly?*",
-    "He went to the bar and laid the copied key upon the counter. Then he picked up two full mugs that belonged to somebody else and kept walking.",
-    "“Isaac?” said Blue. “You young pup, where have you been? You still owe me five sovereigns from…”",
-    "A hand came to rest on Isaac’s chest. Lucky had sat up. He was looking at the man in the corner, and then at Isaac, and there was a warning in his eyes.",
-    "“Call it one of the favors that you owe me,” said Isaac quietly.",
-    "Lucky waited a moment longer. He took away his hand and laid his head back down.",
-    "Isaac slammed the mugs onto the table, slopping ale across it, and sat down.",
-    "“If I recognize Crowfeather’s talons,” he said, “then that must make you his son. Hello, Bluejay.”",
-    "Bluejay regarded him over the rim of his cup. He took a small sip. He took another. After a long while he set it down and sighed.",
-    "“Your father orders your return to the Citadel,” he said. “I have been sent to… *help* you… find your way.”",
-    "He smiled. There was no joy in it but that of a hunter who has cornered something. All of the windows were shut, and yet the candles had begun to gutter, and a wind stirred among the tables.",
-    "Isaac was not keen on being threatened just now. He looked at that cold face and tried to find someone he knew in it. Crowfeather, King of the Birds, had always had laughter in his eyes. He had taught Isaac all the songs of his subjects, and how to ride upon the winds. And there had been a boy who tagged along after the two of them everywhere, whom Isaac had carried on his shoulders and called his brother. He had cried when Isaac left. He had asked if he could come, too.",
-    "*Not yet*, Isaac had said. *When you’re older.* And he had left him there, in his father’s house.",
-    "“You used to be afraid of the dark,” said Isaac. “Do you remember? You made me sing until you were asleep.”",
-    "For an instant, something moved behind those eyes. It was like a face passing a window. Then it was gone.",
-    "“I am not afraid of anything,” said Bluejay. “He took that away. He was very kind.”",
-    "Isaac could think of nothing to say to that.",
-    "He hated to do this. It was one of his father’s nastier tricks. But there was no time, and Bodgkin would be on the stairs. He pursed his lips and whistled a single soft note, and he sent it across the table into the young man’s ears.",
-    "Bluejay’s hand stopped an inch from the hilt of his blade. He tried to rise, and his legs would not answer. His breath caught in his chest and stayed there. The wind died. His eyes went wide.",
-    "“I’m sorry,” said Isaac, getting to his feet, “but I can’t do that just yet. You’ll be fine once I’ve left. Tell him that I won’t stop until he ends his mad attempt to destroy the world.”",
-    "He took a step, and then he turned back. He put his hand on his brother’s hair, very lightly, as he used to.",
-    "“I should have taken you with me,” he said.",
-    "He walked out of the tavern and into the shadows. A few moments later, a small hooded figure with a very large chest upon its back hurried across the room after him and out the door.",
-    "Bluejay could only watch them go. When at last the breath came back to him, he sat for a long time with his fists clenched on the tabletop, and anger boiled within him. He had been so close. He had been too cocky, and he had let himself be talked to. He would never make that mistake again.",
-    "He touched his hair. Then he realized what he was doing, and he snatched his hand away.",
-    "***",
-    "Bodgkin clung to the silky red fur with his fingers, his toes and his tail as the great dog bounded through the dark. Isaac laughed at him.",
-    "“I’m sorry! I forgot how long it had been, Bodge!”",
-    "“I don’t think… that I’ve ever… had… the *acquaintance*… WHOA!”",
-    "Cirrus leapt into the sky. With each stride, a small ripple of light spread out beneath her paws, and she climbed higher, and faster, until the bounding smoothed itself into a glide. The Shadows fell away below them. There were stars. Bodgkin’s grip loosened, very slightly, and he looked up at them with his mouth open.",
-    "The ring of scarred flesh around Isaac’s finger was throbbing. In the chest behind him he could feel that other thing, humming to itself.",
-    "The Hajra. Everyone believed that it was lost. He had searched for it for longer than most kingdoms had existed, and he had almost come to believe so himself. No two of the old tales agreed about it. Some called it a gem that gave life, and others a gem that had life inside it, and none of them could say where it had come from, or whose life it was. But with that in his hands, his father could unmake everything that had ever lived, and begin again. And his father had *wanted* it to be found. He had put it into the hands of the only person whom Isaac would ever come running to save.",
-    "Panic and excitement fought within him. He knew that it was a trap. He knew, too, that he was going to follow it anyway. That was the worst of it. His father had always known him so well.",
-    "“Isaac?” said Bodgkin. “Where does it lead? The map, I mean. Really.”",
-    "Isaac did not answer for a while. They soared higher and higher, and the stars grew clearer and clearer.",
-    "“I’m not sure yet,” he said. “Shall we go and see?”"
+   "scenes": [
+    {
+     "mood": "stars",
+     "blocks": [
+      "A few minutes earlier, and a very great distance away, Isaac Randall had been riding through the stars.",
+      "He whistled as he went, with one hand buried in Cirrus’s soft red fur and the other holding on to his hat. The great dog bounded through the cosmos at the speed of light, and space bent around them as they passed. Isaac stretched out his arm and let his palm float in the current. There were threads here, millions upon millions of them, humming with the energies of life. Every so often he plucked one, and it showed him where it led.",
+      {
+       "art": {
+        "src": "lucky-and-blues/cirrus-run.webp",
+        "width": 1523,
+        "height": 341,
+        "alt": "Cirrus, an enormous red dog with a striped tail, runs at full stretch through ribbons of starlight.",
+        "layout": "wide",
+        "enter": "right"
+       }
+      },
+      "He plucked one, and saw a small girl with lavender skin and large green eyes, who stood stunned as the mountain that her people worshipped flung fire and death into the sky.",
+      {
+       "art": {
+        "src": "lucky-and-blues/girl-mountain.webp",
+        "width": 840,
+        "height": 908,
+        "alt": "Inside a loop of golden thread, a small lavender-skinned girl watches a mountain smoke.",
+        "layout": "plate"
+       }
+      },
+      "He plucked another, and his heart began to race. He was running through the underbrush, listening for the predator that was on his tail. He could see the burrow that was his home. He was nearly there! He was nearly…",
+      "The thread snapped, and Isaac was himself again. He sighed. There was never anything to be done about it. He had learned that long ago.",
+      "Something was burning his finger.",
+      "He had tied a thread there once, so that he would not forget. It was glowing hot. He tore at the knot until it came loose, and it flared and crumbled into ash. It had left behind a ring of scarred flesh. He stared at it in wonder. Whose had that been? Then the image came to him: a very small Velkin in black iron armor much too large for him, standing alone before a burning gate, holding up his little sword in defiance as he introduced himself.",
+      {
+       "art": {
+        "src": "lucky-and-blues/isaac-ring.webp",
+        "width": 387,
+        "height": 484,
+        "alt": "A hand with a ring of scarred flesh around one finger.",
+        "layout": "right"
+       }
+      },
+      "“Bodgkin,” said Isaac. “Cirrus, meet me at Lucky and Blue’s!”",
+      "The dog whined in concern, but Isaac was already on his feet upon that broad back. He whistled, and the strange notes echoed through the void. He reached out for the last fading trace of the thread and willed himself to follow. He had adapted the trick from one of his father’s, and had taken care that it left no trail behind. Isaac preferred that his father not know where he was. The man could be tricky to deal with. It was easier to be alone.",
+      {
+       "art": {
+        "src": "lucky-and-blues/cirrus-worry.webp",
+        "width": 513,
+        "height": 365,
+        "alt": "Cirrus lifts her head and whines.",
+        "layout": "bust"
+       }
+      }
+     ]
+    },
+    {
+     "quiet": true,
+     "blocks": [
+      "The notes faded, and he was standing in a small, drab room. He took his bearings: a bed, a desk, an armoire, and there, against the wall, a familiar chest of dark wood inlaid with silver spirals.",
+      "He could feel it from across the room.",
+      "Bodgkin had always loved to collect interesting things. But whatever was in there, Isaac knew it. He could not have said how he knew, only that a deep dread had begun to grow in him. He ran a finger along the silver, and the lid came loose at his touch, for he had been the one who made it. He reached down into the darkness within. There were all manner of things in there that he would dearly have liked to stop and look at. He pushed past them. His hand brushed against a roll of smooth old hide, and heat ran up his arm.",
+      "He drew it out, untied it, and spread it upon the bed. The black cord bit him.",
+      "He looked down. There was a neat cut across his thumb. A few drops of blood fell onto the map, and they did not soak in. They moved. They ran out in fine red lines across the faded land, and formed themselves into markings, and then into writing. It was a script that had been old before there were men to read it. Everyone would have told him that this was a map to a dragon’s egg. That was not what it said.",
+      "There was only one word. Isaac’s mouth fell open.",
+      "*Hajra*, he read.",
+      "A key turned in the lock. He made himself lean back against the chest, as casually as he could, and he began to whistle."
+     ]
+    },
+    {
+     "blocks": [
+      "“Yes, yes,” said Isaac, “it’s me. We will have more time to catch up, but first you must tell me how you acquired this.”",
+      "He pointed to the map on the bed. The red markings were already fading. Bodgkin hurriedly shut the door and stared, first at the map, and then at his friend. There was a bloody rag around his shoulder. He had gotten old, Isaac realized. There was white in the fur of his ears that was not supposed to be there.",
+      "“How did you get into the chest?”",
+      "“Bodge. I need you to focus. How did you come across this thing?”",
+      "“I… I… I met a man on the road,” Bodgkin stammered. “Shaza, I think his name was. He told me of an old mapmaker in the City of Glass. But who makes it to the City of Glass, let alone returns from it? I wrote him off as insane. Then, about a year ago, I heard about another man wandering the Shadows, who was actually *from* there. A few well-placed bribes led me to his camp, and after some hard bargaining, I convinced him to show me the way. It took us months. And we came upon it, Isaac, we truly did! I sought out the demon Jazrial, an ancient one, who was born in the beginning. I saw the maps in his collection, and I wanted them so badly that it nearly left me without the shirt on my back. But he wouldn’t entertain a single one of my offers. And then my guide abandoned me. I thought that I would be stuck in that accursed city forever. In the end I bartered with the demon for the way to Camp Hope, where I might find some help, and…”",
+      "He was tripping over his words. Isaac listened with growing astonishment. Tartarus was not a place that the living could reach. He did not believe that even his father could enter it and return freely. And this one small Velkin, with a lantern, had simply *walked in*.",
+      "Someone had held the door for him.",
+      "“But what about the map, Bodge?” he asked. “Who gave it to you?”",
+      "“I…” Bodgkin frowned. “I can’t really remember. It’s all such a blur…”",
+      "He trailed off. His round black eyes had begun to glaze. He swayed, and Isaac crossed the room in time to catch him, and lowered him into the chair by the desk. There was nothing wrong with him that Isaac could see, but he did not respond to his name. Isaac hesitated. Then he laid his palm on the Velkin’s brow.",
+      "“I’m sorry, friend,” he said. “This might be painful.”",
+      "The threads of Bodgkin’s mind unfurled before him. They were badly frayed. He examined them one after another until he came upon one that had been knotted up with all the rest, and he began gently to unravel it. Bodgkin’s breath grew shallow and fast. Isaac stopped at once. He held his fingers just above the delicate strands instead, and felt for their vibration, and listened.",
+      {
+       "art": {
+        "src": "lucky-and-blues/isaac-threads.webp",
+        "width": 1071,
+        "height": 601,
+        "alt": "Isaac reaches out, and golden threads unfurl from his fingers.",
+        "layout": "wide"
+       }
+      }
+     ]
+    },
+    {
+     "quiet": true,
+     "mood": "shadow",
+     "blocks": [
+      "He saw a camp full of joyful people, singing and dancing in a desolate canyon. A girl with grey skin and rectangular pupils caught him by the hands and pulled him into the ring around the fire.",
+      {
+       "art": {
+        "src": "lucky-and-blues/girl-fire.webp",
+        "width": 830,
+        "height": 1024,
+        "alt": "Inside a loop of golden thread, a horned girl dances beside a fire with her arms flung wide.",
+        "layout": "plate"
+       }
+      },
+      "He went farther back. He saw a great city, all of black glass, and strange and horrifying creatures walking purposefully along its wide boulevards. He entered a small, dim building near its edge. In the corner, upon a cushion, sat something incredibly old. Its bloated body was far too large for its slender arms. It rose, and smoke curled from its wide, black-lipped mouth, and it beckoned, and went ahead of him through a curtain upon hundreds of tiny legs.",
+      "The back room was strewn with maps. The demon turned around and Isaac knew it looked directly at him.",
+      {
+       "art": {
+        "src": "lucky-and-blues/jazrial.webp",
+        "width": 1023,
+        "height": 734,
+        "alt": "Jazrial, a vast, slug-like demon in an embroidered shawl, sits upon cushions with a map beneath its hand.",
+        "layout": "plate"
+       }
+      },
+      "This was a memory. It had already happened. It should not have been able to see him.",
+      "“I believe that you have something for me,” said Isaac, with Bodgkin’s mouth. “Shall we cut to it, and skip the bargaining?”",
+      "“Oh, but that is the most fun part,” said Jazrial. It was looking directly at him. “Isaac Randall. Son of Perdition. How long shall you wander, until you return to your father’s house?”",
+      {
+       "art": {
+        "src": "lucky-and-blues/jazrial-think.webp",
+        "width": 478,
+        "height": 461,
+        "alt": "The demon strokes its chin and smokes.",
+        "layout": "left"
+       }
+      },
+      "“To think that one of those born at the beginning would speak so boldly to me. What would my father say?”",
+      "“It is by his desire that this one shall carry it. Beyond that, his glorious ways are unknown to us. But we shall do as he commands, for he is the one true father of the worlds, and he will save us from…”",
+      "“From himself? You are madmen, all of you, and you have been fooled by the maddest of you all. How do you not see it?”",
+      "“We hear, and we obey. His might is absolute, and his grace is eternal. When he has awoken the dreamer, he shall usher in a new age of peace and harmony.”",
+      "“Death is peaceful, vile demon.”",
+      "“Yes,” said Jazrial, and it smiled. “You *do* understand.”",
+      {
+       "art": {
+        "src": "lucky-and-blues/jazrial-smile.webp",
+        "width": 589,
+        "height": 460,
+        "alt": "The demon’s wide, wet smile.",
+        "layout": "right"
+       }
+      },
+      "It waddled to a low table, over which had been spread what looked like an ancient animal skin. It rolled this up, tied it with a black cord, and laid it across his palms. It did not let go. It gazed into his eyes and spoke in a language that no one but Isaac would have known.",
+      {
+       "art": {
+        "src": "lucky-and-blues/jazrial-crawl.webp",
+        "width": 1008,
+        "height": 392,
+        "alt": "The demon drags its long body out from behind a curtain.",
+        "layout": "plate"
+       }
+      },
+      "“He comes! The one who is the other! We must prepare the way for the god-killer, so that he may transcend, and save us all from this eternal suffering!”",
+      "Then it began to chant. The words were so foul that they hurt him. He tried to pull away, and the demon’s grip was like iron, and its voice grew louder and louder, until he felt that his mind would shatter. He could not bear any more. He opened his mouth to scream.",
+      "There was silence. The full weight of the skin settled into his hands. Jazrial lay at his feet, dead.",
+      "Isaac tenderly unrolled the map. He bent over it and tried to follow the lines…"
+     ]
+    },
+    {
+     "quiet": true,
+     "blocks": [
+      "Something struck him. He was hurled out of the memory, and he was back in the drab little room, with his hand still raised and the threads outstretched before him. The one that he had been following had been cut off clean.",
+      "He drew back his palm. The threads slid away, and Bodgkin’s eyes came slowly into focus.",
+      "“Isaac?” he said. “When did you get here? I’m sorry. I must have dozed off.”",
+      "“All is well, my friend,” said Isaac, when he could trust his voice. “Please, relax.”",
+      "“Where have you *been?* It’s been over a century! And you look almost the same as when I last saw you.”",
+      "“Oh, you know. A little of this and a little of that. Traveling here and there. I thought that I would surprise you.”",
+      "“*Surprise* me? After what just happened downstairs? How can you even think of doing that to an old Velkin like me? Are you trying to stop my heart?”",
+      "“Downstairs? What happened downstairs?”",
+      "“You missed the fight? There were two of them. I’ve only heard stories, but I swear to you that they looked just like the seraphim in the legends.”",
+      "“What could Watchers ever want with a place like this?” said Isaac. Then he saw Bodgkin glance guiltily toward the bed. “They were after the map?”",
+      "“It turns people strange, Isaac. I showed it to Blue this afternoon, and the gold fever took him almost at once. He usually keeps it in check. He was ready to *kill* me. He *tried* to kill me. And then he has the audacity to throw me out!” He was trying to sound angry, and his ears had drooped. “I don’t know what to do. Those things might still be out there. I can make my way unseen. But those eyes can see unseen things.”",
+      "Isaac looked at him. It had been a very long time ago. The last refuge of the Velkin was burning, and there was no one left alive in it but a squire, a child in dead men’s armor. Isaac had taken him by the hand and led him through a silver door. He had taught him the hidden roads, and a tune to keep him company on them. And then, one day, he had left, because he always did.",
+      {
+       "art": {
+        "src": "lucky-and-blues/bodgkin-armor.webp",
+        "width": 1024,
+        "height": 1536,
+        "alt": "A small Velkin in armor far too big for him raises a sword before a burning gate.",
+        "layout": "plate"
+       }
+      },
+      "And somebody had found the one friend that he had in all the worlds, and had put a thing like this into his hands, and had sent him walking out into the dark with it.",
+      "*By his desire*, the demon had said.",
+      "“Gather your things,” said Isaac, “and meet me outside in five minutes. Cirrus will be waiting. We’re leaving.”",
+      "“To where?”",
+      "“Isn’t that the fun of an adventure, Bodge?”",
+      {
+       "art": {
+        "src": "lucky-and-blues/isaac-grin.webp",
+        "width": 372,
+        "height": 425,
+        "alt": "Isaac grins beneath the brim of his hat.",
+        "layout": "bust"
+       }
+      },
+      "In spite of everything, Bodgkin smiled. It took a hundred years off him.",
+      "“All right,” he said. “I just need to give Blue back his key.”",
+      "“I can do that. You pack.”"
+     ]
+    },
+    {
+     "blocks": [
+      "On his way down the hall, Isaac pulled a splinter of wood off the wall. He held it up beside the key and whistled a note, and it twisted itself into a perfect twin. He pocketed them both. A room in this place was a useful thing to have, and Lucky would understand. He could call it one of the favors that he was owed.",
+      "He came down the stairs and surveyed the dining room. The musicians were playing. Everyone was looking at them, or into their drinks, and doing their best not to look at the purple stain in the middle of the floor. Blue was busy at the bar. Lucky lay beside him, with a bottle of starshine clutched in one hand. Isaac felt sorry for him. He wished that he did not understand so well why a man would need to dull the pain.",
+      "There was someone in the corner who was trying very hard to look as though he were listening to the music. He had an ale in front of him, and he had not drunk any of it. His eyes had not left Isaac since he set foot on the stairs.",
+      "Isaac studied him without turning his head. He was young, lean and sharp-featured. His long coat was stitched together out of a hundred scraps, in the fashion of the Whistlers, and every patch upon it would have had a story. But the clasps were wrought silver set with blue stones, and that was Eprosi work. Over his shoulders lay a mantle of blue feathers, barred with black and white. It took Isaac a moment to see that it was not a garment. The feathers were growing from the nape of his neck.",
+      {
+       "art": {
+        "src": "lucky-and-blues/bluejay.webp",
+        "width": 636,
+        "height": 1023,
+        "alt": "Bluejay, lean and sharp-featured in a coat of scraps and blue feathers, stands with a hand on a chair.",
+        "layout": "left"
+       }
+      },
+      "At his belt hung a pair of long, hooked blades, black as a raven’s claws. Isaac knew those talons. He had learned to throw with them.",
+      "*How could he have found me so quickly?*",
+      "He went to the bar and laid the copied key upon the counter. Then he picked up two full mugs that belonged to somebody else and kept walking.",
+      "“Isaac?” said Blue. “You young pup, where have you been? You still owe me five sovereigns from…”",
+      "A hand came to rest on Isaac’s chest. Lucky had sat up. He was looking at the man in the corner, and then at Isaac, and there was a warning in his eyes.",
+      "“Call it one of the favors that you owe me,” said Isaac quietly.",
+      "Lucky waited a moment longer. He took away his hand and laid his head back down.",
+      "Isaac slammed the mugs onto the table, slopping ale across it, and sat down.",
+      "“If I recognize Crowfeather’s talons,” he said, “then that must make you his son. Hello, Bluejay.”",
+      "Bluejay regarded him over the rim of his cup. He took a small sip. He took another. After a long while he set it down and sighed.",
+      {
+       "art": {
+        "src": "lucky-and-blues/bluejay-still.webp",
+        "width": 322,
+        "height": 451,
+        "alt": "Bluejay’s face, giving nothing away.",
+        "layout": "right"
+       }
+      },
+      "“Your father orders your return to the Citadel,” he said. “I have been sent to… *help* you… find your way.”",
+      "He smiled. There was no joy in it but that of a hunter who has cornered something. All of the windows were shut, and yet the candles had begun to gutter, and a wind stirred among the tables.",
+      "Isaac was not keen on being threatened just now. He looked at that cold face and tried to find someone he knew in it. Crowfeather, King of the Birds, had always had laughter in his eyes. He had taught Isaac all the songs of his subjects, and how to ride upon the winds. And there had been a boy who tagged along after the two of them everywhere, whom Isaac had carried on his shoulders and called his brother. He had cried when Isaac left. He had asked if he could come, too.",
+      {
+       "art": {
+        "src": "lucky-and-blues/king.webp",
+        "width": 1024,
+        "height": 1536,
+        "alt": "Crowfeather, King of the Birds, laughs with his arms spread wide and birds perched all along them. Beside him, a smaller portrait of him with a bird upon his finger.",
+        "layout": "plate"
+       }
+      },
+      "*Not yet*, Isaac had said. *When you’re older.* And he had left him there, in his father’s house.",
+      "“You used to be afraid of the dark,” said Isaac. “Do you remember? You made me sing until you were asleep.”",
+      "For an instant, something moved behind those eyes. It was like a face passing a window. Then it was gone.",
+      "“I am not afraid of anything,” said Bluejay. “He took that away. He was very kind.”",
+      "Isaac could think of nothing to say to that.",
+      "He hated to do this. It was one of his father’s nastier tricks. But there was no time, and Bodgkin would be on the stairs. He pursed his lips and whistled a single soft note, and he sent it across the table into the young man’s ears.",
+      "Bluejay’s hand stopped an inch from the hilt of his blade. He tried to rise, and his legs would not answer. His breath caught in his chest and stayed there. The wind died. His eyes went wide.",
+      "“I’m sorry,” said Isaac, getting to his feet, “but I can’t do that just yet. You’ll be fine once I’ve left. Tell him that I won’t stop until he ends his mad attempt to destroy the world.”",
+      {
+       "art": {
+        "src": "lucky-and-blues/isaac-down.webp",
+        "width": 404,
+        "height": 414,
+        "alt": "Isaac looks down, his face half hidden by his hat.",
+        "layout": "left"
+       }
+      },
+      "He took a step, and then he turned back. He put his hand on his brother’s hair, very lightly, as he used to.",
+      "“I should have taken you with me,” he said.",
+      "He walked out of the tavern and into the shadows. A few moments later, a small hooded figure with a very large chest upon its back hurried across the room after him and out the door.",
+      {
+       "art": {
+        "src": "lucky-and-blues/bodgkin-back.webp",
+        "width": 385,
+        "height": 592,
+        "alt": "Bodgkin from behind, almost hidden by the great carved chest.",
+        "layout": "bust"
+       }
+      },
+      "Bluejay could only watch them go. When at last the breath came back to him, he sat for a long time with his fists clenched on the tabletop, and anger boiled within him. He had been so close. He had been too cocky, and he had let himself be talked to. He would never make that mistake again.",
+      "He touched his hair. Then he realized what he was doing, and he snatched his hand away.",
+      {
+       "art": {
+        "src": "lucky-and-blues/bluejay-hair.webp",
+        "width": 369,
+        "height": 438,
+        "alt": "Bluejay with a hand in his hair and his eyes cast down.",
+        "layout": "plate"
+       }
+      }
+     ]
+    },
+    {
+     "mood": "stars",
+     "blocks": [
+      "Bodgkin clung to the silky red fur with his fingers, his toes and his tail as the great dog bounded through the dark. Isaac laughed at him.",
+      {
+       "art": {
+        "src": "lucky-and-blues/cirrus-isaac.webp",
+        "width": 949,
+        "height": 488,
+        "alt": "Isaac looks up at Cirrus, who is twice as tall as he is.",
+        "layout": "plate"
+       }
+      },
+      "“I’m sorry! I forgot how long it had been, Bodge!”",
+      "“I don’t think… that I’ve ever… had… the *acquaintance*… WHOA!”",
+      "Cirrus leapt into the sky. With each stride, a small ripple of light spread out beneath her paws, and she climbed higher, and faster, until the bounding smoothed itself into a glide. The Shadows fell away below them. There were stars. Bodgkin’s grip loosened, very slightly, and he looked up at them with his mouth open.",
+      "The ring of scarred flesh around Isaac’s finger was throbbing. In the chest behind him he could feel that other thing, humming to itself.",
+      "The Hajra. Everyone believed that it was lost. He had searched for it for longer than most kingdoms had existed, and he had almost come to believe so himself. No two of the old tales agreed about it. Some called it a gem that gave life, and others a gem that had life inside it, and none of them could say where it had come from, or whose life it was. But with that in his hands, his father could unmake everything that had ever lived, and begin again. And his father had *wanted* it to be found. He had put it into the hands of the only person whom Isaac would ever come running to save.",
+      "Panic and excitement fought within him. He knew that it was a trap. He knew, too, that he was going to follow it anyway. That was the worst of it. His father had always known him so well.",
+      "“Isaac?” said Bodgkin. “Where does it lead? The map, I mean. Really.”",
+      "Isaac did not answer for a while. They soared higher and higher, and the stars grew clearer and clearer.",
+      {
+       "art": {
+        "src": "lucky-and-blues/isaac-stars.webp",
+        "width": 388,
+        "height": 425,
+        "alt": "Isaac lifts his face toward the stars.",
+        "layout": "plate"
+       }
+      },
+      "“I’m not sure yet,” he said. “Shall we go and see?”"
+     ]
+    }
    ]
   }
  ],
  "coda": [
-  "*Isaac’s notebook, Entry #6327*",
-  "*It is not an egg.*"
+  "Isaac’s notebook, Entry #6327",
+  "It is not an egg."
+ ],
+ "sketchbook": [
+  {
+   "name": "Blue, before the trouble",
+   "src": "lucky-and-blues/blue-laugh.webp",
+   "width": 366,
+   "height": 414,
+   "alt": "Blue roaring with laughter."
+  },
+  {
+   "name": "Lucky, after it",
+   "src": "lucky-and-blues/lucky-smirk.webp",
+   "width": 372,
+   "height": 456,
+   "alt": "Lucky with a small, tired smile."
+  },
+  {
+   "name": "Sir Arthur, unamused",
+   "src": "lucky-and-blues/arthur-scowl.webp",
+   "width": 520,
+   "height": 497,
+   "alt": "Sir Arthur frowning."
+  },
+  {
+   "name": "Lysarra",
+   "src": "lucky-and-blues/lysarra-look.webp",
+   "width": 438,
+   "height": 445,
+   "alt": "Lysarra looking straight ahead."
+  },
+  {
+   "name": "Lysarra, taking her bow",
+   "src": "lucky-and-blues/lysarra-bow.webp",
+   "width": 458,
+   "height": 768,
+   "alt": "Lysarra curtsies with her skirts spread."
+  },
+  {
+   "name": "Lycel",
+   "src": "lucky-and-blues/lycel-face.webp",
+   "width": 485,
+   "height": 452,
+   "alt": "Lycel in profile, dark markings across his cheek."
+  },
+  {
+   "name": "Lycel, out of the light",
+   "src": "lucky-and-blues/lycel-stand.webp",
+   "width": 384,
+   "height": 891,
+   "alt": "Lycel standing in shadow with folded arms."
+  },
+  {
+   "name": "Bluejay’s feathers",
+   "src": "lucky-and-blues/bluejay-back.webp",
+   "width": 490,
+   "height": 560,
+   "alt": "Bluejay’s shoulders from behind, covered in blue feathers."
+  },
+  {
+   "name": "Bluejay, looking up",
+   "src": "lucky-and-blues/bluejay-look.webp",
+   "width": 411,
+   "height": 452,
+   "alt": "Bluejay looking up and away."
+  },
+  {
+   "name": "A pair of throwing axes",
+   "src": "lucky-and-blues/axes.webp",
+   "width": 364,
+   "height": 491,
+   "alt": "Two throwing axes with carved hafts."
+  },
+  {
+   "name": "Cirrus, at rest",
+   "src": "lucky-and-blues/cirrus-rest.webp",
+   "width": 974,
+   "height": 280,
+   "alt": "Cirrus curled up with her chin on her paws."
+  }
  ]
 }

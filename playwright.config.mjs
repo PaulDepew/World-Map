@@ -10,6 +10,6 @@ export default defineConfig({
   webServer: { command: 'node tools/serve.mjs', url: 'http://localhost:4173', reuseExistingServer: !process.env.CI },
   projects: [
     { name: 'desktop', use: { ...devices['Desktop Chrome'], viewport: { width: 1440, height: 860 }, channel: process.env.PW_CHANNEL || undefined }, testIgnore: /phone/ },
-    { name: 'phone', use: { ...devices['Pixel 7'], channel: process.env.PW_CHANNEL || undefined }, testMatch: /phone|access|every|visible/ },
+    { name: 'phone', use: { ...devices['Pixel 7'], channel: process.env.PW_CHANNEL || undefined }, testMatch: /phone|access|every|visible|stories/ },
   ],
 });

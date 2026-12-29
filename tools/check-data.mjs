@@ -41,12 +41,28 @@ for (const quiz of atlas.quizzes) {
   expect(existsSync(`${root}assets/lore/${quiz.image}`), `${where}: missing picture ${quiz.image}`);
   expect(quiz.name && quiz.title && quiz.lead && quiz.questions && quiz.minutes, `${where}: name, title, lead, questions and minutes are all needed`);
 }
+const moods = ['mist', 'shadow', 'stars', 'void', 'light', 'dread'];
 const indexed = indexStories();
 stories.forEach((story, at) => {
   const where = `stories/${story.id}`;
   expect(existsSync(`${root}data/stories/${story.id}.json`), `${where}: no text file`);
   expect(known.era.has(story.era), `${where}: no era "${story.era}"`);
   expect(!story.tale || known.tale.has(story.tale), `${where}: no tale "${story.tale}"`);
+  const text = read(`stories/${story.id}`);
+  const blocks = [...text.parts.flatMap(({ scenes }) => scenes.flatMap((scene) => scene.blocks)), ...text.coda];
+  const art = [story.cover.art, ...blocks.flatMap((block) => [block.art, ...(block.glimpses ?? []), ...(block.coin ?? [])]), ...text.sketchbook].filter(Boolean);
+  const used = new Set();
+  for (const { src, width, height, alt } of art) {
+    expect(existsSync(`${root}assets/stories/${src}`), `${where}: missing picture ${src}`);
+    expect(!used.has(src), `${where}: picture ${src} is used twice`);
+    expect(width > 0 && height > 0 && alt, `${where}: picture ${src} needs a width, a height and alt text`);
+    used.add(src);
+  }
+  if (existsSync(`${root}assets/stories/${story.id}`)) for (const file of readdirSync(`${root}assets/stories/${story.id}`)) expect(used.has(`${story.id}/${file}`), `${where}: picture ${file} is never used`);
+  for (const block of blocks) for (const { on } of block.glimpses ?? []) expect(block.text.includes(on), `${where}: no "${on}" in the paragraph that hides a sketch there`);
+  for (const { mood } of text.parts.flatMap(({ scenes }) => scenes)) expect(!mood || moods.includes(mood), `${where}: unknown mood "${mood}"`);
+  expect(story.cover.art || existsSync(`${root}assets/sigils/${story.cover.sigil}.svg`), `${where}: a cover needs a picture or a sigil`);
+  expect(JSON.stringify(story.parts) === JSON.stringify(text.parts.map(({ title }) => title)), `${where}: its list of parts does not match its text`);
   story.places.forEach((id) => expect(known.place.has(id), `${where}: no place "${id}"`));
   expect(JSON.stringify(story.mentions) === JSON.stringify(indexed[at].mentions), `${where}: its list of mentions is out of date. Run "npm run index"`);
 });

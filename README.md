@@ -1,6 +1,6 @@
 # Aeterno: The World Map
 
-An interactive atlas of Aeterno. Point at a city or region for a summary, select it for the full entry, and open its histories and lore in a page that unfolds beside it. An encyclopedia and ten stories are linked to the map and to each other.
+An interactive atlas of Aeterno. Point at a city or region for a summary, select it for the full entry, and open its histories and lore in a page that unfolds beside it. An encyclopedia and ten illustrated stories are linked to the map and to each other.
 
 **Live site:** https://pauldepew.github.io/World-Map/
 
@@ -28,8 +28,8 @@ All the writing is in `data/`. Edit the files on GitHub or in any text editor.
 | `regions.json` | Lands and waters, with their borders |
 | `houses.json` | Noble, traitor and Imperial Houses |
 | `lore.json` | The encyclopedia: faiths, peoples, Aether, orders, figures and the rest |
-| `stories.json` | Title, cast, notes and places for each story |
-| `stories/*.json` | The full text of each story, in parts |
+| `stories.json` | Title, cover, notes and places for each story |
+| `stories/*.json` | The full text of each story, with its drawings |
 | `tales.json` | Short histories and legends |
 | `atlas.json` | Realms, ages, encyclopedia categories, quizzes and the Grand Design page |
 
@@ -46,6 +46,35 @@ After changing a story or adding an entry, run `npm run index` to find what each
 
 This repository is public. Anything written here, including in files the site does not show, can be read by your players.
 
+## Change a story
+
+Each file in `data/stories` has `parts`, and each part has `scenes`. A scene has `blocks` and may have a `mood`, which colors its page: `mist`, `shadow`, `stars`, `void`, `light` or `dread`. Add `"quiet": true` when a color changes in the middle of a scene and no break should show. After the parts come `coda`, for anything found with the story, and `sketchbook`, for drawings with no place in the text.
+
+A block is one of these:
+
+| Block | Shows |
+| --- | --- |
+| `"Text with *emphasis*."` | A paragraph |
+| `{ "art": { "src", "width", "height", "alt", "layout" } }` | A drawing. `layout` is `plate`, `wide`, `bust` (small and centered), `left`, `right`, `half` (two side by side), `bleed` or `ghost`. `"enter": "left"` or `"right"` makes it arrive from the way it is moving |
+| `{ "text", "glimpses": [{ "on", "src", … }] }` | A paragraph where the words in `on` open a small sketch |
+| `{ "text", "voice": true }` | Words spoken by something vast |
+| `{ "verse": [] }` | A stanza, one string for each line |
+| `{ "sign", "label" }` | A painted sign, with a label for screen readers |
+
+Drawings go in `assets/stories/<story id>`, cut out on pure white, as WebP. The white takes the color of the page. Every drawing needs alt text and can be used only once, and `npm run check` makes sure of both. A story's `cover` in `stories.json` has a `tone` color, an `ambience` (see `js/reader/ambience.js`), and either `art` or a `sigil`.
+
+## How it is organized
+
+| Folder | Holds |
+| --- | --- |
+| `js/core` | Data, links between pages, addresses, saved settings, building elements |
+| `js/map` | The map and its hover card |
+| `js/ui` | The sidebar and search |
+| `js/views` | The sidebar's pages, one file for each kind |
+| `js/reader` | The story reader, fetched only when a story is opened |
+| `css` | `base`, `map`, `panel` and `reader`, matching the folders above |
+| `tools` | Local server, data checks, story index and sigil builder |
+
 ## Sigils
 
 The shields in `assets/sigils` are generated from `tools/sigil-recipes.json` by `npm run build:sigils`. To use your own art, replace the SVG file and keep its name.
@@ -58,11 +87,13 @@ npx playwright install chromium
 npm test
 ```
 
-The tests cover hovering, zooming, panning, search, keyboard use, phones, WCAG 2.2 AA checks, hostile addresses, every entry and story, and every link between them.
+`npm test` runs `npm run lint`, `npm run check` and `npm run test:browser` in turn.
+
+The tests cover hovering, zooming, panning, search, keyboard use, phones, WCAG 2.2 AA checks, hostile addresses, every entry and story, every drawing, and every link between them.
 
 ## Security
 
-The page loads nothing from other sites. A Content Security Policy blocks inline and outside scripts, and lore is always inserted as text, never as HTML. There are no cookies, no tracking and no stored data.
+The page loads nothing from other sites. A Content Security Policy blocks inline and outside scripts, and lore is always inserted as text, never as HTML. There are no cookies and no tracking. The reader's settings and the place where each story was left are kept in the browser's own storage, and are never sent anywhere.
 
 ## Credits
 

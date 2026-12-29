@@ -28,7 +28,7 @@
    "tarhriel"
   ],
   "tale": "solaris",
-  "words": 2068,
+  "words": 2057,
   "parts": [
    "The Ballad",
    "The Lie",
@@ -40,7 +40,12 @@
    "lore/solaris-celestia",
    "lore/the-librarian",
    "place/tarhriel"
-  ]
+  ],
+  "cover": {
+   "ambience": "stars",
+   "tone": "#f0d68a",
+   "sigil": "tarhriel"
+  }
  },
  {
   "id": "the-great-hunt",
@@ -82,7 +87,7 @@
    "tarhriel"
   ],
   "tale": "great-hunt",
-  "words": 15962,
+  "words": 15966,
   "parts": [
    "Part One",
    "Part Two",
@@ -107,7 +112,18 @@
    "lore/the-hajra",
    "lore/wytches",
    "place/tarhriel"
-  ]
+  ],
+  "cover": {
+   "ambience": "leaves",
+   "tone": "#e0705a",
+   "art": {
+    "src": "the-great-hunt/kudaa.webp",
+    "width": 638,
+    "height": 568,
+    "alt": "Kudaa, a great red stag streaked with white, stands with his head high."
+   }
+  },
+  "drawings": 87
  },
  {
   "id": "the-weight-of-duty",
@@ -146,7 +162,7 @@
    "kingsreach"
   ],
   "tale": "king-is-dead",
-  "words": 7932,
+  "words": 7959,
   "parts": [
    "Part One",
    "Part Two"
@@ -154,6 +170,7 @@
   "mentions": [
    "lore/artorious",
    "lore/caledon-blood",
+   "lore/collegium-arcanum",
    "lore/dread-father",
    "lore/duchess-of-dimans",
    "lore/elysium",
@@ -181,7 +198,18 @@
    "region/highwood",
    "region/shattered-isles",
    "region/wildmoors"
-  ]
+  ],
+  "cover": {
+   "ambience": "embers",
+   "tone": "#e8c65a",
+   "art": {
+    "src": "the-weight-of-duty/crowns.webp",
+    "width": 371,
+    "height": 260,
+    "alt": "Three crowns, the seal of the High Kingdom."
+   }
+  },
+  "drawings": 44
  },
  {
   "id": "the-dark-lord-of-destruction",
@@ -218,6 +246,7 @@
    "Part Three"
   ],
   "mentions": [
+   "lore/collegium-arcanum",
    "lore/malicor",
    "lore/tartarus",
    "lore/the-dread",
@@ -226,7 +255,12 @@
    "place/dewrun",
    "place/ebongarde",
    "region/rivermire"
-  ]
+  ],
+  "cover": {
+   "ambience": "embers",
+   "tone": "#f08a4b",
+   "sigil": "dewrun"
+  }
  },
  {
   "id": "from-shadows",
@@ -260,7 +294,7 @@
    "dewrun"
   ],
   "tale": "byrch",
-  "words": 5978,
+  "words": 5972,
   "parts": [
    "Part One",
    "Part Two",
@@ -268,6 +302,7 @@
   ],
   "mentions": [
    "lore/artorious",
+   "lore/collegium-arcanum",
    "lore/crystal-navy",
    "lore/duchess-of-dimans",
    "lore/high-throne",
@@ -282,7 +317,6 @@
    "lore/sparkpowder",
    "lore/tartarus",
    "lore/thunderstrikers",
-   "lore/twilight-council",
    "lore/wyldwalkers",
    "place/adad",
    "place/dewrun",
@@ -296,7 +330,12 @@
    "region/rivermire",
    "region/stormheath",
    "region/wildmoors"
-  ]
+  ],
+  "cover": {
+   "ambience": "shadows",
+   "tone": "#8fb7c4",
+   "sigil": "meren"
+  }
  },
  {
   "id": "the-wall",
@@ -333,7 +372,7 @@
    "adad"
   ],
   "tale": "black-mage",
-  "words": 9325,
+  "words": 9341,
   "parts": [
    "Part One",
    "Part Two",
@@ -355,8 +394,14 @@
    "place/fardock",
    "place/valego",
    "region/epros",
-   "region/lost-coast"
-  ]
+   "region/lost-coast",
+   "region/sea-of-glass"
+  ],
+  "cover": {
+   "ambience": "snow",
+   "tone": "#e98a5c",
+   "sigil": "ebongarde"
+  }
  },
  {
   "id": "open-eyes",
@@ -392,7 +437,7 @@
    "valego"
   ],
   "tale": "black-mage",
-  "words": 6127,
+  "words": 6124,
   "parts": [
    "Part One",
    "Part Two",
@@ -407,7 +452,12 @@
    "place/grimfort",
    "place/san-sorellia",
    "place/valego"
-  ]
+  ],
+  "cover": {
+   "ambience": "smoke",
+   "tone": "#7fb6e8",
+   "sigil": "grimfort"
+  }
  },
  {
   "id": "lucky-and-blues",
@@ -450,12 +500,12 @@
    "lore/captain-sykes",
    "lore/cyrene",
    "lore/dymmale",
+   "lore/elenel",
    "lore/elysium",
    "lore/eprosi",
    "lore/kelleron",
    "lore/tartarus",
    "lore/temple-of-blades",
-   "lore/the-dread",
    "lore/the-hajra",
    "lore/the-knight",
    "lore/the-shadows",
@@ -466,7 +516,18 @@
    "place/tikradi",
    "region/empire-of-dawn",
    "region/epros"
-  ]
+  ],
+  "cover": {
+   "ambience": "wytchlight",
+   "tone": "#9fd88f",
+   "art": {
+    "src": "lucky-and-blues/bodgkin.webp",
+    "width": 734,
+    "height": 1019,
+    "alt": "Bodgkin Copperblack, a small Velkin in a ragged cloak, carries a chest as big as himself and holds up a green lantern."
+   }
+  },
+  "drawings": 62
  },
  {
   "id": "a-heart-that-loved-her",
@@ -505,7 +566,7 @@
    "blackstone",
    "chemsk"
   ],
-  "words": 8129,
+  "words": 8534,
   "parts": [
    "Part One",
    "Part Two"
@@ -525,13 +586,27 @@
    "place/blackstone",
    "place/chemsk",
    "place/dimans",
+   "place/haesan",
    "place/meren",
    "place/port-artorious",
-   "region/empire-of-dawn"
+   "region/empire-of-dawn",
+   "region/epros"
   ],
   "unlisted": [
    "lore/shades"
-  ]
+  ],
+  "cover": {
+   "ambience": "rain",
+   "tone": "#e0a33a",
+   "art": {
+    "src": "a-heart-that-loved-her/street.webp",
+    "width": 1536,
+    "height": 1024,
+    "alt": "A lone hooded figure walks away down a wet harbor street at night, beneath a street lamp and one amber window."
+   },
+   "full": true
+  },
+  "drawings": 51
  },
  {
   "id": "silverroots-and-starlight",
@@ -573,6 +648,11 @@
    "place/caervaryn",
    "place/thorngate",
    "region/sea-of-glass"
-  ]
+  ],
+  "cover": {
+   "ambience": "stars",
+   "tone": "#cfd6e6",
+   "sigil": "caervaryn"
+  }
  }
 ]

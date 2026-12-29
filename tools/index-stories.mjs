@@ -2,7 +2,7 @@
 // Run it after changing a story or adding an entry. `npm run check` says when it is out of date.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { createLinker, linkTargets } from '../js/linker.js';
+import { createLinker, linkTargets } from '../js/core/linker.js';
 
 const root = fileURLToPath(new URL('../data/', import.meta.url));
 const read = (name) => JSON.parse(readFileSync(`${root}${name}.json`, 'utf8'));
@@ -12,7 +12,8 @@ export function indexStories() {
   return read('stories').map((story) => {
     const { parts, coda } = read(`stories/${story.id}`);
     const seen = new Set();
-    for (const block of [...parts.flatMap(({ blocks }) => blocks), ...coda]) for (const text of block.verse ?? [block]) link(text, seen);
+    const words = (block) => (typeof block === 'string' ? [block] : block.verse ?? [block.text ?? '']);
+    for (const block of [...parts.flatMap(({ scenes }) => scenes.flatMap(({ blocks }) => blocks)), ...coda]) for (const text of words(block)) link(text, seen);
     for (const id of story.places) seen.add(`place/${id}`);
     const skip = new Set(story.unlisted ?? []);
     return { ...story, mentions: [...seen].filter((mark) => !skip.has(mark) && !mark.startsWith('tale/')).sort() };
