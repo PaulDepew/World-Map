@@ -690,10 +690,16 @@
    "region/sea-of-glass"
   ],
   "cover": {
-   "ambience": "stars",
-   "tone": "#cfd6e6",
-   "sigil": "caervaryn",
-   "mark": "leaf"
-  }
+   "ambience": "rain",
+   "tone": "#f0b95a",
+   "mark": "mug",
+   "art": {
+    "src": "silverroots-and-starlight/friends.webp",
+    "width": 1667,
+    "height": 720,
+    "alt": "Five friends from the Soggy Feather stand in a row: a broad man in a stained apron, a thin one with a sword too long for them, a curly-haired giant with folded arms, a grey-haired woman with a golden mug, and a small man standing on a crate."
+   }
+  },
+  "drawings": 23
  }
 ]

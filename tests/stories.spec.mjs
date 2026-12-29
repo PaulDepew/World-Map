@@ -249,3 +249,20 @@ test('a drawing beside the text never squeezes it into a ribbon', async ({ page,
     expect(wide.every((share) => share < 0.55), id).toBe(true);
   }
 });
+
+test('the tavern lamp burns lower as the night goes on, and is out when the hood comes down', async ({ page }) => {
+  await open(page, '#/story/silverroots-and-starlight');
+  await expect(page.locator('.play-switch')).toHaveCount(2);
+  await expect(page.locator('.glint[aria-hidden="true"]')).toHaveCount(5);
+  const burn = async (locator) => { // how bright the lamp is meant to be with this on the screen
+    await locator.evaluate((node) => node.scrollIntoView({ block: 'center' }));
+    await page.waitForTimeout(250);
+    return page.evaluate(() => { const root = document.querySelector('#reader'); return root.classList.contains('is-lamplit') ? Number(root.style.getPropertyValue('--burn')) : 0; });
+  };
+  const lines = page.locator('.column > p');
+  const early = await burn(lines.filter({ hasText: 'They wheezed into their mugs' }));
+  const late = await burn(lines.filter({ hasText: 'They toasted sloppily' }));
+  expect(early).toBeGreaterThan(late);
+  expect(late).toBeGreaterThan(0);
+  expect(await burn(lines.filter({ hasText: 'But only just.' }))).toBe(0);
+});

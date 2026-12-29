@@ -5,46 +5,439 @@
    "title": "The Soggy Feather",
    "scenes": [
     {
+     "mood": "tavern",
+     "weather": "motes",
      "blocks": [
-      "Bren leaned back on a stool that groaned like it wanted out of the conversation.",
-      "“I’m tellin’ you lot — Caledons ain’t born like normal folk. They don’t come out cryin’. They come out holdin’ a dagger and whisperin’ prophecy.”",
-      "“That’s nothin’. My uncle swore he saw one as a boy. Said the lad had hair darker than pitch, but it turned silver at the tips before he finished sayin' his own name. Full silver crown by ten. Know what mine looked like at ten? Rat’s nest and lice battalion.”",
-      "“Hair’s flashy, sure — but it’s the eyes. Sparkle like star-washed wine, they say. Look into ‘em too long and you forget what you were talkin’ about. Or who you are. Or where your trousers went.”",
-      "“That’s just ‘cause you drink turpentine when the cider’s gone.”",
-      "“No, no — he’s right. They say if a Caledon stares you down long enough, your sins get up and leave before you do.”",
-      "They wheezed into their mugs, half from laughter, half from age. Ale splashed like a storm tide across the table.",
-      "“But listen, listen — they say King Artorius hisself could part storms just by speakin’. Walked into the heart of the Dread with nothin’ but a cracked sword and sheer disappointment in evil. Swung once and stars fell. Sneezed, and three plagues ended outta courtesy.”",
-      "“He also bedded a river goddess and taught owls how to pray — if you believe the monks.”",
-      "“Course he did. And I once wrestled a griffon. Drunk. Thought it was a mule with wings.”",
-      "“Still. His blood runs in the Rose line, don’t it? Rhondys — the Iron Rose. Won a war just by starin’ hard enough. Didn’t smile once in forty years. Banished his own brother with a sword in one hand and a sigh in the other.”",
-      "“And Rhemius? Went to Thorngate and came back madder than a painter in a thunderstorm. Spoke to wind, slept on cliffs, wrote sermons in his blood. But he left a line — House Thorne. Still out there. Waitin’.”",
-      "“His son, Aeryn — the Red Thorn — I saw him once. Or maybe it was just a very confident bard. Walked like he owned the moon. Eyes like fire caught behind glass. Spoke ten words and three men knelt. One pissed himself.”",
-      "“My cousin’s cousin swears Aeryn once made a priest forget his own name mid-sermon just by passin’ through the nave.”",
-      "“And Lady Veyra Caledon — rode through the Glass Wastes alone. Came back with five peace treaties, three proposals, and a horse that glowed. Horse runs a town now, I hear.”",
-      "That drew another round of laughter — louder this time, but with just enough silence after to let the awe creep back in.",
+      {
+       "stage": {
+        "src": "silverroots-and-starlight/bar.webp",
+        "width": 941,
+        "height": 1672,
+        "alt": "Rain on a harbor street at night. The Soggy Feather leans over the quay with every window lit gold, and one hooded figure is walking toward its door. High above the roofs stands a pale castle."
+       },
+       "lines": [],
+       "ambience": "rain",
+       "camera": "up",
+       "at": [
+        50,
+        0
+       ],
+       "hold": 4,
+       "rest": 3
+      },
+      {
+       "stage": {
+        "src": "silverroots-and-starlight/drinking.webp",
+        "width": 1024,
+        "height": 1536,
+        "alt": "Five friends laugh around a tavern table under a swinging lamp, red in the nose, their mugs glowing like gold. Behind them a scaled barkeep dries a cup, and an old photograph hangs crooked on the wall. At the back somebody in a hood sits alone."
+       },
+       "lines": [
+        "Bren leaned back on a stool that groaned like it wanted out of the conversation."
+       ],
+       "ambience": "motes",
+       "camera": "down",
+       "at": [
+        50,
+        0
+       ],
+       "hold": 3,
+       "rest": 3
+      },
+      {
+       "stage": {
+        "src": "silverroots-and-starlight/baby.webp",
+        "width": 1024,
+        "height": 1536,
+        "alt": "A newborn sits up in a carved royal cradle with a very stern face and a golden dagger in its fist. Three nursemaids gasp, a man has fainted, and a scribe is writing everything down."
+       },
+       "lines": [
+        "“I’m tellin’ you lot — Caledons ain’t born like normal folk. They don’t come out cryin’. They come out holdin’ a dagger and whisperin’ prophecy.”"
+       ],
+       "ambience": "motes",
+       "camera": "in",
+       "at": [
+        33,
+        47
+       ],
+       "hold": 2.5,
+       "rest": 2.5
+      },
+      {
+       "stage": {
+        "src": "silverroots-and-starlight/kid.webp",
+        "width": 1024,
+        "height": 1536,
+        "alt": "A small lord stands in a farmyard with one hand on his heart while his black hair streams upward and turns to silver. A farmer drops his bucket, two chickens faint, and a ragged boy clutches his own hair."
+       },
+       "lines": [
+        "“That’s nothin’. My uncle swore he saw one as a boy. Said the lad had hair darker than pitch, but it turned silver at the tips before he finished sayin' his own name. Full silver crown by ten. Know what mine looked like at ten? Rat’s nest and lice battalion.”"
+       ],
+       "camera": "out",
+       "at": [
+        50,
+        20
+       ],
+       "hold": 2.5,
+       "rest": 2.5
+      },
+      {
+       "stage": {
+        "src": "silverroots-and-starlight/stare.webp",
+        "width": 941,
+        "height": 1672,
+        "alt": "Enormous pale eyes look down through the rain at a man who sits on a stool without his trousers. His sins are leaving down the wet street in a line, small and masked, with their suitcases packed. One of them waves."
+       },
+       "lines": [
+        "“Hair’s flashy, sure — but it’s the eyes. Sparkle like star-washed wine, they say. Look into ‘em too long and you forget what you were talkin’ about. Or who you are. Or where your trousers went.”",
+        "“That’s just ‘cause you drink turpentine when the cider’s gone.”",
+        "“No, no — he’s right. They say if a Caledon stares you down long enough, your sins get up and leave before you do.”"
+       ],
+       "ambience": "rain",
+       "camera": "down",
+       "at": [
+        50,
+        0
+       ],
+       "hold": 2.5,
+       "rest": 2.5
+      },
+      {
+       "text": "They wheezed into their mugs, half from laughter, half from age. Ale splashed like a storm tide across the table.",
+       "effect": "clink",
+       "glint": 1
+      },
+      {
+       "art": {
+        "src": "silverroots-and-starlight/faces.webp",
+        "width": 1590,
+        "height": 270,
+        "alt": "Five flushed faces, all of them laughing or about to: a man with a great mustache, a thin one with a feather in the hair, a curly-haired giant, a grey-haired woman with a sly smile, and a small man in a wide hat with one finger raised.",
+        "layout": "wide"
+       }
+      },
+      {
+       "stage": {
+        "src": "silverroots-and-starlight/artorius.webp",
+        "width": 941,
+        "height": 1672,
+        "alt": "A king in white and gold armor walks out of a storm with a cracked sword. The clouds on either side of him have the faces of monsters, and they are drawing back. Between them the stars are falling."
+       },
+       "lines": [
+        "“But listen, listen — they say King Artorius hisself could part storms just by speakin’. Walked into the heart of the Dread with nothin’ but a cracked sword and sheer disappointment in evil. Swung once and stars fell. Sneezed, and three plagues ended outta courtesy.”"
+       ],
+       "ambience": "starfall",
+       "camera": "up",
+       "at": [
+        50,
+        0
+       ],
+       "effect": "tremor",
+       "hold": 3,
+       "rest": 3
+      },
+      {
+       "stage": {
+        "src": "silverroots-and-starlight/owls.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "The same king kneels in a barn with his palms together. Before him sit five rows of owls, every one with its eyes closed. Two monks look on from the doorway and take notes."
+       },
+       "lines": [
+        "“He also bedded a river goddess and taught owls how to pray — if you believe the monks.”"
+       ],
+       "at": [
+        50,
+        40
+       ],
+       "hold": 2.5,
+       "rest": 2.5
+      },
+      {
+       "stage": {
+        "src": "silverroots-and-starlight/griffon.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "The curly-haired giant from the tavern, very drunk, has a griffon in a headlock and is trying to put a bridle on it. The griffon looks appalled. So does the mule on the other side of the fence."
+       },
+       "lines": [
+        "“Course he did. And I once wrestled a griffon. Drunk. Thought it was a mule with wings.”"
+       ],
+       "camera": "back",
+       "at": [
+        50,
+        30
+       ],
+       "effect": "tremor",
+       "hold": 2,
+       "rest": 2.5
+      },
+      {
+       "stage": {
+        "src": "silverroots-and-starlight/rhondys.webp",
+        "width": 1024,
+        "height": 1536,
+        "alt": "A stern man in black armor sits a black horse before a field of kneeling soldiers, a white rose at his breast. Above him, as if in memory, he stands on a sea wall with a sword and watches one small ship sail away."
+       },
+       "lines": [
+        "“Still. His blood runs in the Rose line, don’t it? Rhondys — the Iron Rose. Won a war just by starin’ hard enough. Didn’t smile once in forty years. Banished his own brother with a sword in one hand and a sigh in the other.”"
+       ],
+       "ambience": "ash",
+       "camera": "up",
+       "at": [
+        50,
+        0
+       ],
+       "hold": 3,
+       "rest": 3
+      },
+      {
+       "stage": {
+        "src": "silverroots-and-starlight/rhemius.webp",
+        "width": 1024,
+        "height": 1536,
+        "alt": "A barefoot man in a crown of thorns and a torn red coat opens his arms to a storm on a sea cliff. The clouds have a face, and it is listening. At his feet, out of the bare rock, grows one red rose."
+       },
+       "lines": [
+        "“And Rhemius? Went to Thorngate and came back madder than a painter in a thunderstorm. Spoke to wind, slept on cliffs, wrote sermons in his blood. But he left a line — House Thorne. Still out there. Waitin’.”"
+       ],
+       "ambience": "rain",
+       "camera": "out",
+       "at": [
+        54,
+        73
+       ],
+       "hold": 3,
+       "rest": 3
+      },
+      {
+       "stage": {
+        "src": "silverroots-and-starlight/aeryn.webp",
+        "width": 1024,
+        "height": 1536,
+        "alt": "A young man with a lute on his back and a red rose on his coat strolls down the middle of a cathedral with his hands in his pockets. Three great lords have fallen to their knees, and in the pulpit a priest has lost his place."
+       },
+       "lines": [
+        "“His son, Aeryn — the Red Thorn — I saw him once. Or maybe it was just a very confident bard. Walked like he owned the moon. Eyes like fire caught behind glass. Spoke ten words and three men knelt. One pissed himself.”",
+        "“My cousin’s cousin swears Aeryn once made a priest forget his own name mid-sermon just by passin’ through the nave.”"
+       ],
+       "ambience": "motes",
+       "camera": "up",
+       "at": [
+        50,
+        0
+       ],
+       "hold": 3,
+       "rest": 3
+      },
+      {
+       "stage": {
+        "src": "silverroots-and-starlight/veyra.webp",
+        "width": 1024,
+        "height": 1536,
+        "alt": "Lady Veyra rides a horse that shines like gold across a desert of black glass, under a sky full of stars, with treaties at her saddle and three rings on a chain. On a far dune a scorpion of crystal salutes her."
+       },
+       "lines": [
+        "“And Lady Veyra Caledon — rode through the Glass Wastes alone. Came back with five peace treaties, three proposals, and a horse that glowed. Horse runs a town now, I hear.”"
+       ],
+       "ambience": "stars",
+       "camera": "down",
+       "at": [
+        50,
+        0
+       ],
+       "hold": 3,
+       "rest": 2.5
+      },
+      {
+       "stage": {
+        "src": "silverroots-and-starlight/horse.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "The golden horse, in spectacles and a chain of office, stands at the head of a council table with one hoof upon a document. The town council listens gravely. A clerk holds the inkpad."
+       },
+       "lines": [],
+       "ambience": "motes",
+       "camera": "out",
+       "at": [
+        57,
+        24
+       ],
+       "hold": 3.5,
+       "rest": 2.5
+      },
+      {
+       "text": "That drew another round of laughter — louder this time, but with just enough silence after to let the awe creep back in.",
+       "hold": 1.5,
+       "glint": 2
+      },
       "“Every Caledon’s got a story. And most end with a crown, a song, or a grave.”",
-      "“Sometimes all three.”",
-      "They clinked again, softer now.",
-      "Old Henn, who hadn’t spoken in half an hour, finally rasped from her corner.",
-      "“My mother used to say they’re born with one foot in glory and the other in the grave. And the gods flip a coin the moment they first wail.”",
-      "“But gods... they’re beautiful to watch. Like thunder in silk.”",
-      "“Like fire wearin’ a smile.”",
-      "“Like a star fallin’ — brilliant, terrible, and too fast to stop.”",
-      "Another drink. Slower this time.",
-      "“If I had a drop of their blood, I’d stare down a bandit and collect taxes with a raised brow.”",
-      "“If I had Caledon blood, I’d have three wives, a flaming sword, and a brewery by now. Called it Starbrew. Trademark pending.”",
-      "“I’d use mine for the realm. Smite a few lords. Maybe kiss a duchess. Or twelve.”",
-      "They toasted sloppily, boots soaked in foam and pride.",
-      "“To the Caledons! May their roots stay silver — and their bastards stay better lookin’ than us!”",
-      "And from the corner of the room, unnoticed until now, a cloaked figure slowly lowered their hood.",
-      "Hair, dark as night at the roots, shone silver at the ends. Their eyes gleamed, faint and distant — like starlight trapped in ice.",
-      "They smiled.",
-      "But only just."
+      {
+       "text": "“Sometimes all three.”",
+       "hold": 2.5
+      },
+      {
+       "text": "They clinked again, softer now.",
+       "beat": true,
+       "effect": "clink",
+       "hold": 2
+      },
+      {
+       "text": "Old Henn, who hadn’t spoken in half an hour, finally rasped from her corner.",
+       "hold": 1.5,
+       "glint": 3
+      },
+      {
+       "art": {
+        "src": "silverroots-and-starlight/henn.webp",
+        "width": 465,
+        "height": 687,
+        "alt": "An old woman in a black hood and shawl sits in the corner of a wooden bench with a tiny cup in both hands, her head bowed. There is a white rose on her shawl.",
+        "layout": "plate"
+       }
+      },
+      {
+       "stage": {
+        "src": "silverroots-and-starlight/henn-speaks.webp",
+        "width": 511,
+        "height": 900,
+        "alt": "Old Henn leans forward into the lamplight and raises one crooked finger."
+       },
+       "lines": [
+        "“My mother used to say they’re born with one foot in glory and the other in the grave. And the gods flip a coin the moment they first wail.”"
+       ],
+       "ambience": "motes",
+       "camera": "in",
+       "at": [
+        70,
+        28
+       ],
+       "lit": "fire",
+       "hold": 2.5,
+       "rest": 2.5
+      },
+      {
+       "stage": {
+        "src": "silverroots-and-starlight/falling.webp",
+        "width": 941,
+        "height": 1672,
+        "alt": "A crowned woman of pale light falls headlong out of the night with a star between her brows, her gown streaming behind her full of crowns and swords and music, its edge caught in thorns. Far below, in one lit window, a child has climbed on a chair to watch."
+       },
+       "lines": [
+        "“But gods... they’re beautiful to watch. Like thunder in silk.”",
+        "“Like fire wearin’ a smile.”",
+        "“Like a star fallin’ — brilliant, terrible, and too fast to stop.”"
+       ],
+       "ambience": "starfall",
+       "camera": "down",
+       "at": [
+        50,
+        0
+       ],
+       "lastEffect": "flood",
+       "hold": 4,
+       "rest": 4
+      },
+      {
+       "text": "Another drink. Slower this time.",
+       "hold": 2,
+       "glint": 4
+      },
+      {
+       "art": {
+        "src": "silverroots-and-starlight/henn-down.webp",
+        "width": 561,
+        "height": 625,
+        "alt": "Old Henn lowers her eyes.",
+        "layout": "bust"
+       }
+      },
+      {
+       "stage": {
+        "src": "silverroots-and-starlight/wishes.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Three daydreams, side by side. The thin friend, in a lord’s coat, holds up a purse of taxes. The small one, crowned, waves a flaming sword on top of a barrel while three wives keep the books. The one with the mustache, in armor too tight for him, kisses the hand of a duchess, and eleven more are waiting."
+       },
+       "lines": [
+        "“If I had a drop of their blood, I’d stare down a bandit and collect taxes with a raised brow.”",
+        "“If I had Caledon blood, I’d have three wives, a flaming sword, and a brewery by now. Called it Starbrew. Trademark pending.”",
+        "“I’d use mine for the realm. Smite a few lords. Maybe kiss a duchess. Or twelve.”"
+       ],
+       "ambience": "motes",
+       "at": [
+        50,
+        50
+       ],
+       "lit": "fire",
+       "hold": 2.5,
+       "rest": 2.5
+      },
+      {
+       "text": "They toasted sloppily, boots soaked in foam and pride.",
+       "effect": "clink",
+       "glint": 5
+      },
+      {
+       "text": "“To the Caledons! May their roots stay silver — and their bastards stay better lookin’ than us!”",
+       "voice": true,
+       "hold": 2
+      }
+     ]
+    },
+    {
+     "quiet": true,
+     "mood": "shadow",
+     "weather": "stars",
+     "blocks": [
+      {
+       "stage": {
+        "src": "silverroots-and-starlight/traveller.webp",
+        "width": 1024,
+        "height": 1536,
+        "alt": "A stranger lowers a rain-wet hood. The hair is black as night at the crown and silver where it falls, and the pale eyes catch a light that is not in the room. Behind, out of focus, the friends are still laughing."
+       },
+       "lines": [
+        "And from the corner of the room, unnoticed until now, a cloaked figure slowly lowered their hood.",
+        "Hair, dark as night at the roots, shone silver at the ends. Their eyes gleamed, faint and distant — like starlight trapped in ice.",
+        "They smiled."
+       ],
+       "ambience": "stars",
+       "camera": "in",
+       "at": [
+        50,
+        30
+       ],
+       "effect": "dark",
+       "hold": 4,
+       "rest": 4
+      },
+      {
+       "text": "But only just.",
+       "beat": true,
+       "hold": 4,
+       "arrive": "slow"
+      }
      ]
     }
    ]
   }
  ],
  "coda": [],
- "sketchbook": []
+ "sketchbook": [
+  {
+   "name": "Lady Veyra, as another table tells it",
+   "src": "silverroots-and-starlight/veyra-study.webp",
+   "width": 1024,
+   "height": 1536,
+   "alt": "Lady Veyra on the golden horse, her hair loose and silver only at the crown."
+  },
+  {
+   "name": "Old Henn, remembering",
+   "src": "silverroots-and-starlight/henn-up.webp",
+   "width": 488,
+   "height": 643,
+   "alt": "Old Henn looks up and almost smiles."
+  }
+ ]
 }

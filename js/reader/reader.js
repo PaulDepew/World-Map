@@ -131,6 +131,7 @@ export function createReader(atlas, kit) {
   /** Follow the scroll: how far along, which part, and where to pick up next time. */
   function follow(story, { where, node }) {
     const { lines, starts } = open;
+    const tavern = root.querySelector('.scene[data-mood="tavern"]');
     const blind = [...root.querySelectorAll('.scene[data-mood="blind"]')];
     let waiting = false;
     let last = root.scrollTop;
@@ -139,6 +140,13 @@ export function createReader(atlas, kit) {
       waiting = false;
       if (open?.id !== story.id) return;
       const top = root.scrollTop;
+      // The lamp over the table burns lower as the night goes on.
+      if (tavern) {
+        const box = tavern.getBoundingClientRect();
+        const gone = (root.clientHeight * 0.5 - box.top) / box.height;
+        root.classList.toggle('is-lamplit', gone > 0 && gone < 1);
+        root.style.setProperty('--burn', Math.min(1, Math.max(0.2, 1.05 - gone * 0.85)).toFixed(3));
+      }
       // Blindness closes in only where the whole window is dark, so that its edge never falls across a light page.
       root.classList.toggle('is-blind', blind.some((scene) => { const box = scene.getBoundingClientRect(); return box.top < root.clientHeight * 0.06 && box.bottom > root.clientHeight * 0.94; }));
       const line = root.clientHeight * 0.3;
@@ -222,8 +230,8 @@ export function createReader(atlas, kit) {
     const face = cover(story, bookmark.of(story.id));
     const top = bar(story);
     root.style.setProperty('--tone', story.cover.tone);
-    root.classList.remove('is-reading', 'is-blind');
-    root.replaceChildren(top.node, face.node, h('article', { class: 'book', 'aria-labelledby': 'story-title' }, ...pages(text).flat(Infinity).filter(Boolean)), afterword(story, text), h('canvas', { class: 'air', 'aria-hidden': 'true' }), h('div', { class: 'lantern', 'aria-hidden': 'true' }), effects.node, player.node);
+    root.classList.remove('is-reading', 'is-blind', 'is-lamplit');
+    root.replaceChildren(top.node, face.node, h('article', { class: 'book', 'aria-labelledby': 'story-title' }, ...pages(text).flat(Infinity).filter(Boolean)), afterword(story, text), h('canvas', { class: 'air', 'aria-hidden': 'true' }), h('div', { class: 'lantern', 'aria-hidden': 'true' }), h('div', { class: 'lamp', 'aria-hidden': 'true' }), effects.node, player.node);
     document.body.dataset.reading = '';
     root.hidden = false;
     root.scrollTop = 0;

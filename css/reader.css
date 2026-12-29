@@ -3,7 +3,7 @@
  * Each scene has its own paper. Where two meet, a .fade runs from one color to the other.
  */
 .reader {
-  --plain: #ebe4cc; --mist: #ccd4d2; --shadow: #0d1012; --stars: #0b1028; --void: #fcfcf9; --light: #f8e9b8; --dread: #17171a; --gilded: #f4e4ae; --frozen: #d5e1ea; --blind: #08090b;
+  --plain: #ebe4cc; --mist: #ccd4d2; --shadow: #0d1012; --stars: #0b1028; --void: #fcfcf9; --light: #f8e9b8; --dread: #17171a; --gilded: #f4e4ae; --frozen: #d5e1ea; --blind: #08090b; --tavern: #17110a;
   position: fixed; z-index: 1300; inset: 0; overflow: hidden scroll; overscroll-behavior: contain; scroll-padding-top: 76px;
   background: var(--shadow); color: var(--text); scrollbar-color: #56605e #14181a;
   font-size: calc(1.1875rem * var(--size, 1));
@@ -20,9 +20,10 @@
 .scene[data-mood="frozen"] { --page: var(--frozen); --type: #131d26; --soft: #3c4b59; --mark: #15496b; --edge: #8fa5b6; }
 .reader[data-scenes="on"] .scene[data-mood="gilded"] { background-image: linear-gradient(var(--page), transparent 46vh, transparent calc(100% - 46vh), var(--page)), linear-gradient(90deg, rgb(206 146 24 / .42), transparent 20%, transparent 80%, rgb(206 146 24 / .42)); }
 .reader[data-scenes="on"] .scene[data-mood="frozen"] { background-image: linear-gradient(var(--page), transparent 46vh, transparent calc(100% - 46vh), var(--page)), linear-gradient(90deg, rgb(120 160 190 / .5), transparent 20%, transparent 80%, rgb(120 160 190 / .5)); }
-.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"]), .reader[data-page="night"] .scene { --type: #dfdfd2; --soft: #a9b0a6; --mark: #e6c66e; --edge: #4c5655; color-scheme: dark; }
+.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"], [data-mood="tavern"]), .reader[data-page="night"] .scene { --type: #dfdfd2; --soft: #a9b0a6; --mark: #e6c66e; --edge: #4c5655; color-scheme: dark; }
 .scene[data-mood="shadow"] { --page: var(--shadow); } .scene[data-mood="shadow"][data-mood] { --mark: #a9dc9c; }
 .scene[data-mood="blind"] { --page: var(--blind); } .scene[data-mood="blind"][data-mood] { --mark: #f0d27a; }
+.scene[data-mood="tavern"] { --page: var(--tavern); } .scene[data-mood="tavern"][data-mood] { --type: #eadfc8; --soft: #bba98a; --mark: #f0b95a; --edge: #5c4a30; }
 .scene[data-mood="dread"] { --page: var(--dread); } .scene[data-mood="dread"][data-mood] { --mark: #dcdcdc; }
 .scene[data-mood="stars"] {
   --page: var(--stars);
@@ -31,12 +32,24 @@
 }
 .fade { position: relative; height: 34vh; margin: -1px 0; background: linear-gradient(var(--from), var(--to)); }
 .fade[data-from="cover"] { height: 24vh; } .fade[data-from="cover"] + .scene > .part-title { padding-top: 5vh; }
-.fade[data-from="cover"] { --from: #0a0d0f; } .fade[data-from="plain"] { --from: var(--plain); } .fade[data-from="mist"] { --from: var(--mist); } .fade[data-from="shadow"] { --from: var(--shadow); } .fade[data-from="stars"] { --from: var(--stars); } .fade[data-from="void"] { --from: var(--void); } .fade[data-from="light"] { --from: var(--light); } .fade[data-from="dread"] { --from: var(--dread); } .fade[data-from="gilded"] { --from: var(--gilded); } .fade[data-from="frozen"] { --from: var(--frozen); } .fade[data-from="blind"] { --from: var(--blind); }
-.fade[data-to="plain"] { --to: var(--plain); } .fade[data-to="mist"] { --to: var(--mist); } .fade[data-to="shadow"] { --to: var(--shadow); } .fade[data-to="stars"] { --to: var(--stars); } .fade[data-to="void"] { --to: var(--void); } .fade[data-to="light"] { --to: var(--light); } .fade[data-to="dread"] { --to: var(--dread); } .fade[data-to="gilded"] { --to: var(--gilded); } .fade[data-to="frozen"] { --to: var(--frozen); } .fade[data-to="blind"] { --to: var(--blind); }
+.fade[data-from="cover"] { --from: #0a0d0f; } .fade[data-from="plain"] { --from: var(--plain); } .fade[data-from="mist"] { --from: var(--mist); } .fade[data-from="shadow"] { --from: var(--shadow); } .fade[data-from="stars"] { --from: var(--stars); } .fade[data-from="void"] { --from: var(--void); } .fade[data-from="light"] { --from: var(--light); } .fade[data-from="dread"] { --from: var(--dread); } .fade[data-from="gilded"] { --from: var(--gilded); } .fade[data-from="frozen"] { --from: var(--frozen); } .fade[data-from="blind"] { --from: var(--blind); } .fade[data-from="tavern"] { --from: var(--tavern); }
+.fade[data-to="plain"] { --to: var(--plain); } .fade[data-to="mist"] { --to: var(--mist); } .fade[data-to="shadow"] { --to: var(--shadow); } .fade[data-to="stars"] { --to: var(--stars); } .fade[data-to="void"] { --to: var(--void); } .fade[data-to="light"] { --to: var(--light); } .fade[data-to="dread"] { --to: var(--dread); } .fade[data-to="gilded"] { --to: var(--gilded); } .fade[data-to="frozen"] { --to: var(--frozen); } .fade[data-to="blind"] { --to: var(--blind); } .fade[data-to="tavern"] { --to: var(--tavern); }
 
 /* Blind: only what is near the middle of the page can be made out. */
 .lantern { position: fixed; z-index: 1; inset: 0; background: radial-gradient(ellipse max(62vw, 420px) 58svh at 50% 48%, transparent 48%, rgb(4 5 6 / .9)); opacity: 0; transition: opacity .7s; pointer-events: none; }
 .reader[data-motion="on"][data-scenes="on"].is-blind .lantern { opacity: 1; }
+
+/* The tavern lamp: a warm cone from the rafters, swinging a little. It burns lower as the story goes on, and then it is out. */
+.lamp { position: fixed; z-index: 1; top: -12vh; left: 50%; width: 170vmax; height: 130vh; margin-left: -85vmax; background: conic-gradient(from 180deg at 50% 0, rgb(255 186 84 / .26), transparent 34deg 326deg, rgb(255 186 84 / .26)), radial-gradient(ellipse 34% 62% at 50% 0, rgb(255 190 92 / .3), transparent); -webkit-mask: linear-gradient(#000 20%, transparent); mask: linear-gradient(#000 20%, transparent); transform-origin: 50% 0; opacity: 0; transition: opacity .8s; pointer-events: none; }
+.reader[data-scenes="on"].is-lamplit .lamp { opacity: var(--burn, 1); }
+.reader[data-motion="on"].is-lamplit .lamp { animation: swing 7.5s ease-in-out infinite alternate; }
+@keyframes swing { from { rotate: -5deg; } to { rotate: 5deg; } }
+
+/* Somebody in the corner */
+.column p:has(> .glint) { position: relative; }
+.glint { position: absolute; top: .3em; right: -7.5em; width: 46px; height: 12px; opacity: var(--seen); background: radial-gradient(ellipse 9px 1.3px at 9px 6px, #eaf4ff, transparent), radial-gradient(ellipse 1.3px 6px at 9px 6px, #eaf4ff, transparent), radial-gradient(ellipse 9px 1.3px at 36px 6px, #eaf4ff, transparent), radial-gradient(ellipse 1.3px 6px at 36px 6px, #eaf4ff, transparent); filter: drop-shadow(0 0 5px #a9ccff); }
+.reader[data-scenes="off"][data-page="parchment"] .glint { display: none; }
+@media (max-width: 860px) { .glint { top: auto; right: 0; bottom: -1.15em; scale: .8; } }
 
 /* Weather in the air of a scene. It falls in the margins, and thinly over the words. */
 .air { position: fixed; z-index: 1; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity .5s; pointer-events: none; -webkit-mask: linear-gradient(90deg, #000, #000 calc(50% - 23em), rgb(0 0 0 / .22) calc(50% - 17em), rgb(0 0 0 / .22) calc(50% + 17em), #000 calc(50% + 23em)); mask: linear-gradient(90deg, #000, #000 calc(50% - 23em), rgb(0 0 0 / .22) calc(50% - 17em), rgb(0 0 0 / .22) calc(50% + 17em), #000 calc(50% + 23em)); }
@@ -51,6 +64,7 @@
 .veil[data-kind="violet"] { background: radial-gradient(circle at 50% 50%, rgb(150 70 230 / .3), rgb(74 14 130)); }
 .veil[data-kind="blue"] { background: radial-gradient(circle at 50% 50%, rgb(110 180 255 / .35), rgb(20 60 150)); }
 .veil[data-kind="pulse"] { background: radial-gradient(ellipse at 50% 50%, transparent 35%, rgb(104 6 14 / .9)); }
+.veil[data-kind="clink"] { background: repeating-conic-gradient(from 4deg at 50% 62%, rgb(255 214 128 / .5) 0 1.2deg, transparent 3deg 14deg, rgb(255 236 190 / .4) 15deg, transparent 16.5deg 27deg), radial-gradient(circle at 50% 62%, rgb(255 226 150 / .75), rgb(240 170 60 / .35) 26%, transparent 62%); }
 .veil[data-kind="invert"] { -webkit-backdrop-filter: invert(1); backdrop-filter: invert(1); }
 .veil[data-kind="ring"] { inset: calc(50% - 75vmax); background: radial-gradient(circle closest-side, transparent 54%, var(--tone) 54.4%, var(--tone) 54.8%, transparent 55.2%, transparent 76%, var(--tone) 76.4%, var(--tone) 77.2%, transparent 77.6%, transparent 97%, var(--tone) 97.6%, var(--tone) 99%, transparent 99.6%); }
 
@@ -192,7 +206,7 @@
 @media (min-aspect-ratio: 1/1) { .panorama.is-high .art.is-panorama img { width: auto; -webkit-mask: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); } }
 /* A drawing on paper can be crossed in the same way. The page itself is the wall it hangs on. */
 .panorama.is-paper { --wall: var(--page); }
-.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"]) .panorama.is-paper, .reader[data-page="night"] .panorama.is-paper { --page: #ebe4cc; --type: #1f1b14; --mark: #7a2416; }
+.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"], [data-mood="tavern"]) .panorama.is-paper, .reader[data-page="night"] .panorama.is-paper { --page: #ebe4cc; --type: #1f1b14; --mark: #7a2416; }
 .is-paper .panorama-view { align-items: center; background: var(--page); }
 .panorama.is-paper .art.is-panorama img { width: 100%; object-fit: contain; mix-blend-mode: multiply; }
 .panorama.is-paper .art.is-panorama .art-open { overflow: visible; }
@@ -241,13 +255,13 @@
 .art img { display: block; width: min(100%, var(--fit)); height: auto; margin: 0 auto; }
 .art:is(.is-left, .is-right, .is-bust) { --tall: min(70vh, 520px); }
 .art-open { display: block; width: 100%; padding: 0; background: none; border: 0; cursor: zoom-in; }
-.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"]) .art:not(.is-bleed, .is-panorama), .reader[data-page="night"] .scene .art:not(.is-bleed, .is-panorama) { width: min(100%, var(--fit) + 28px); padding: 14px; background: #ebe4cc; box-shadow: 0 12px 34px rgb(0 0 0 / .6); mix-blend-mode: normal; }
-.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"]) .art:not(.is-bleed, .is-panorama) img, .reader[data-page="night"] .scene .art:not(.is-bleed, .is-panorama) img { mix-blend-mode: multiply; }
-.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"]) .art.is-wide, .reader[data-page="night"] .scene .art.is-wide { width: min(940px, 94vw) !important; }
+.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"], [data-mood="tavern"]) .art:not(.is-bleed, .is-panorama), .reader[data-page="night"] .scene .art:not(.is-bleed, .is-panorama) { width: min(100%, var(--fit) + 28px); padding: 14px; background: #ebe4cc; box-shadow: 0 12px 34px rgb(0 0 0 / .6); mix-blend-mode: normal; }
+.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"], [data-mood="tavern"]) .art:not(.is-bleed, .is-panorama) img, .reader[data-page="night"] .scene .art:not(.is-bleed, .is-panorama) img { mix-blend-mode: multiply; }
+.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"], [data-mood="tavern"]) .art.is-wide, .reader[data-page="night"] .scene .art.is-wide { width: min(940px, 94vw) !important; }
 .reader[data-scenes="off"][data-page="parchment"] .scene .art:not(.is-bleed, .is-panorama) { padding: 0; background: none; box-shadow: none; mix-blend-mode: multiply; }
 /* The sheet has no hard edge: it is a patch of lamplight that gives way to the dark. */
-.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"]) .art:not(.is-bleed, .is-panorama, .is-painting, .is-photo), .reader[data-page="night"] .scene .art:not(.is-bleed, .is-panorama, .is-painting, .is-photo) { padding: 0; background: none; box-shadow: none; }
-.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"]) .art:not(.is-bleed, .is-panorama, .is-painting, .is-photo) .art-open, .reader[data-page="night"] .scene .art:not(.is-bleed, .is-panorama, .is-painting, .is-photo) .art-open { --soft: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent), linear-gradient(transparent, #000 7%, #000 93%, transparent); padding: 22px; background: #ebe4cc; -webkit-mask: var(--soft); -webkit-mask-composite: source-in; mask: var(--soft); mask-composite: intersect; }
+.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"], [data-mood="tavern"]) .art:not(.is-bleed, .is-panorama, .is-painting, .is-photo), .reader[data-page="night"] .scene .art:not(.is-bleed, .is-panorama, .is-painting, .is-photo) { padding: 0; background: none; box-shadow: none; }
+.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"], [data-mood="tavern"]) .art:not(.is-bleed, .is-panorama, .is-painting, .is-photo) .art-open, .reader[data-page="night"] .scene .art:not(.is-bleed, .is-panorama, .is-painting, .is-photo) .art-open { --soft: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent), linear-gradient(transparent, #000 7%, #000 93%, transparent); padding: 22px; background: #ebe4cc; -webkit-mask: var(--soft); -webkit-mask-composite: source-in; mask: var(--soft); mask-composite: intersect; }
 .reader[data-scenes="off"][data-page="parchment"] .scene .art.art:not(.is-bleed, .is-panorama, .is-painting, .is-photo) .art-open { padding: 0; background: none; -webkit-mask: none; mask: none; }
 /* Beside the text, a drawing keeps its place and leaves the words a full measure. */
 @media (min-width: 641px) { .reader .scene[data-mood] .art.art:is(.is-left, .is-right):not(.is-panorama) { width: min(46%, 310px); } }
@@ -265,7 +279,7 @@
 /* Two drawings that belong side by side */
 .art.is-half { float: left; width: 48%; margin: 1.6em 1%; }
 .art.is-half + :not(.is-half), :not(.is-half) + .art.is-half { clear: both; }
-.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"]) .art.is-half.is-half, .reader[data-page="night"] .scene .art.is-half.is-half { width: 48%; padding: 9px; }
+.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"], [data-mood="tavern"]) .art.is-half.is-half, .reader[data-page="night"] .scene .art.is-half.is-half { width: 48%; padding: 9px; }
 .art.is-bleed { width: 100vw; margin: 3em 0 3em 50%; translate: -50%; mix-blend-mode: normal; overflow: hidden; }
 .art.is-bleed img { width: min(100%, 1020px); -webkit-mask: linear-gradient(transparent, #000 9%, #000 91%, transparent); mask: linear-gradient(transparent, #000 9%, #000 91%, transparent); }
 @media (min-width: 1020px) { .art.is-left { margin-left: -7em; } .art.is-right { margin-right: -7em; } .art.is-left, .art.is-right { width: 310px; } }
@@ -296,6 +310,7 @@
   .reader[data-motion="on"] .panorama[data-camera="away"] .panorama-view::before { animation: light-dies linear both; animation-timeline: --panorama; animation-range: contain; }
   .reader[data-motion="on"] .panorama.is-lit.is-aside:is([data-camera="up"], [data-camera="down"]) .art.is-panorama img { transform-origin: 50% 0; }
   .reader[data-motion="on"] .eyes { animation: watch linear both; animation-timeline: view(); }
+  .reader[data-motion="on"] .glint { animation: glimmer linear both; animation-timeline: view(); }
   .reader[data-motion="on"] .column .pebble { animation: pebble-falls linear both; animation-timeline: view(); animation-range: entry 0% cover 30%; }
   .reader[data-motion="on"] .beat { animation: line-rises linear both; animation-timeline: view(); animation-range: entry 0% cover 34%; }
   .reader[data-motion="on"] .shout { animation: burst linear both; animation-timeline: view(); animation-range: entry 0% cover 24%; }
@@ -316,6 +331,7 @@
 @keyframes camera-down { from { transform: scale(1.75); } 62% { transform: translateY(-75%) scale(1.75); } 94%, to { transform: none; } }
 @keyframes camera-up { from { transform: translateY(-75%) scale(1.75); } 62% { transform: scale(1.75); } 94%, to { transform: none; } }
 @keyframes watch { 0%, 12% { transform: scaleY(0); } 18%, 40% { transform: none; } 47%, to { transform: scaleY(0); } }
+@keyframes glimmer { 0%, 26% { opacity: 0; } 40%, 62% { opacity: var(--seen); } 66% { opacity: 0; } 70%, 78% { opacity: var(--seen); } 90%, to { opacity: 0; } }
 @keyframes pebble-falls { from { opacity: 0; transform: translateY(-16px) rotate(-60deg); } }
 @keyframes line-rises { from { opacity: 0; transform: translateY(30px); } }
 @keyframes burst { from { opacity: 0; transform: scale(1.7) rotate(-3deg); } }
@@ -378,9 +394,9 @@
   .art.is-left, .art.is-right { float: none; width: auto; margin: 1.8em auto; }
   .art.is-bust { width: auto; }
   .art:is(.is-left, .is-right, .is-bust) img { width: min(74%, 330px, var(--fit)); } .art.is-tall { --tall: 72vh; }
-  .scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"]) .art:is(.is-left, .is-right) img, .reader[data-page="night"] .art:is(.is-left, .is-right) img { width: min(100%, 300px, var(--fit)); }
+  .scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"], [data-mood="tavern"]) .art:is(.is-left, .is-right) img, .reader[data-page="night"] .art:is(.is-left, .is-right) img { width: min(100%, 300px, var(--fit)); }
   .art.is-wide { width: 100vw; }
   .stanza { text-align: left; } .stanza .line { padding-left: 1.3em; text-indent: -1.3em; }
   .sketchbook ul { grid-template-columns: 1fr 1fr; gap: 22px 14px; } .sketchbook .is-long { grid-column: 1 / -1; }
 }
-@media print { .reader { position: static; overflow: visible; } .reader-bar, .weather, .air, .lantern, .veil, .eyes, .cover-start, .cover-hint, .player { display: none; } .reader .art { mask: none !important; } .panorama-view { position: static; height: auto; } .panorama-lines p { margin: 1em auto !important; } }
+@media print { .reader { position: static; overflow: visible; } .reader-bar, .weather, .air, .lantern, .lamp, .glint, .veil, .eyes, .cover-start, .cover-hint, .player { display: none; } .reader .art { mask: none !important; } .panorama-view { position: static; height: auto; } .panorama-lines p { margin: 1em auto !important; } }

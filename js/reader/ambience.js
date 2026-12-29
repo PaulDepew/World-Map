@@ -63,6 +63,22 @@ export const KINDS = {
     make: () => ({ speed: rand(9, 30), size: rand(0.7, 2.3), alpha: rand(0.25, 0.7), sway: rand(0, 7) }),
     move: (mote, t, now) => { mote.y += mote.speed * t; mote.x += Math.sin(now / 2000 + mote.sway) * 18 * t; },
   },
+  starfall: {
+    density: 26, tint: '236,240,255', ink: '110,104,84',
+    make: () => ({ speed: rand(150, 420), long: rand(26, 90), alpha: rand(0.2, 0.85) }),
+    move: (mote, t) => { mote.y += mote.speed * t; mote.x -= mote.speed * 0.26 * t; },
+    draw: (pen, mote) => {
+      const { x, y, long } = mote;
+      const tail = pen.createLinearGradient(x, y, x + long * 0.26, y - long);
+      tail.addColorStop(0, pen.fillStyle);
+      tail.addColorStop(1, 'rgba(255,255,255,0)');
+      const plain = pen.strokeStyle;
+      pen.strokeStyle = tail;
+      pen.beginPath(); pen.moveTo(x, y); pen.lineTo(x + long * 0.26, y - long); pen.stroke();
+      pen.strokeStyle = plain;
+      pen.beginPath(); pen.arc(x, y, 1.3, 0, Math.PI * 2); pen.fill();
+    },
+  },
   // Dust in a moment that has stopped: it hangs where it is.
   still: {
     density: 90, tint: '214,232,246', ink: '70,96,120',
@@ -126,7 +142,7 @@ export function createAmbience(canvas, name, moving) { // `name` may be left out
     last = now;
     for (const mote of motes) {
       kind.move(mote, t, now);
-      const edge = mote.size + 30;
+      const edge = mote.size + (mote.long ?? 30);
       if (mote.y > height + edge) mote.y = -edge; else if (mote.y < -edge) mote.y = height + edge;
       if (mote.x > width + edge) mote.x = -edge; else if (mote.x < -edge) mote.x = width + edge;
     }

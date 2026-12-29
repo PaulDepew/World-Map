@@ -1,6 +1,6 @@
 # Aeterno: The World Map
 
-An interactive atlas of Aeterno. Point at a city or region for a summary, select it for the full entry, and open its histories and lore in a page that unfolds beside it. An encyclopedia and ten stories, nine of them illustrated, are linked to the map and to each other.
+An interactive atlas of Aeterno. Point at a city or region for a summary, select it for the full entry, and open its histories and lore in a page that unfolds beside it. An encyclopedia and ten illustrated stories are linked to the map and to each other.
 
 **Live site:** https://pauldepew.github.io/World-Map/
 
@@ -48,7 +48,7 @@ This repository is public. Anything written here, including in files the site do
 
 ## Change a story
 
-Each file in `data/stories` has `parts`, and each part has `scenes`. A scene has `blocks` and may have a `mood`, which colors its page: `mist`, `shadow`, `stars`, `void`, `light`, `dread`, `gilded`, `frozen` or `blind` (dark, with a pool of light at the middle). It may also have `weather`, which falls in the margins: any of the kinds in `js/reader/ambience.js`, such as `snow`, `rain`, `embers`, `fireflies` or `still`. `"watched": true` puts eyes in the dark. Add `"quiet": true` when a color changes in the middle of a scene and no break should show. After the parts come `coda`, for anything found with the story, and `sketchbook`, for drawings with no place in the text.
+Each file in `data/stories` has `parts`, and each part has `scenes`. A scene has `blocks` and may have a `mood`, which colors its page: `mist`, `shadow`, `stars`, `void`, `light`, `dread`, `gilded`, `frozen`, `blind` (dark, with a pool of light at the middle) or `tavern` (dark, under a lamp that burns lower as the scene goes on). It may also have `weather`, which falls in the margins: any of the kinds in `js/reader/ambience.js`, such as `snow`, `rain`, `embers`, `fireflies` or `still`. `"watched": true` puts eyes in the dark. Add `"quiet": true` when a color changes in the middle of a scene and no break should show. After the parts come `coda`, for anything found with the story, and `sketchbook`, for drawings with no place in the text.
 
 A block is one of these:
 
@@ -65,7 +65,7 @@ A block is one of these:
 | `{ "pebbles": 11 }` | A row of white pebbles |
 | `{ "sign", "label" }` | A painted sign, with a label for screen readers |
 
-Any block may also have an `effect`, which happens once as its line reaches the middle of the window: `dark`, `flood`, `violet`, `blue`, `pulse`, `invert`, `ring` or `tremor` (see `js/reader/effects.js`). On a painting it happens as the picture arrives, and `lastEffect` happens at its last line. Use them rarely. `"pebble": true` sets a white pebble beside a paragraph.
+Any block may also have an `effect`, which happens once as its line reaches the middle of the window: `dark`, `flood`, `violet`, `blue`, `pulse`, `invert`, `ring`, `clink` or `tremor` (see `js/reader/effects.js`). On a painting it happens as the picture arrives, and `lastEffect` happens at its last line. Use them rarely. `"pebble": true` sets a white pebble beside a paragraph, and `"glint": 1` to `5` sets two points of light in the corner, brighter as the number rises.
 
 Any block may also carry timing for Play, which turns the pages by itself (see `js/reader/play.js`). `"hold": 3` rests there for three seconds longer than the words need, and `"arrive"` is `slow` or `cut`. On a painting, `hold` is the time it has to itself and `rest` is how long the whole of it is seen once its words have gone. Everything in Play is divided by `SPEED` in `js/reader/play.js`, so one number makes all of it faster or slower. Play works without any of this, and it is offered on every story that has drawings.
 

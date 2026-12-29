@@ -43,11 +43,11 @@ for (const quiz of atlas.quizzes) {
   expect(existsSync(`${root}assets/lore/${quiz.image}`), `${where}: missing picture ${quiz.image}`);
   expect(quiz.name && quiz.title && quiz.lead && quiz.questions && quiz.minutes, `${where}: name, title, lead, questions and minutes are all needed`);
 }
-const moods = ['mist', 'shadow', 'stars', 'void', 'light', 'dread', 'gilded', 'frozen', 'blind'];
-const effects = ['dark', 'flood', 'violet', 'blue', 'pulse', 'invert', 'ring', 'tremor'];
+const moods = ['mist', 'shadow', 'stars', 'void', 'light', 'dread', 'gilded', 'frozen', 'blind', 'tavern'];
+const effects = ['dark', 'flood', 'violet', 'blue', 'pulse', 'invert', 'ring', 'clink', 'tremor'];
 const cameras = ['across', 'back', 'in', 'out', 'down', 'up', 'away'];
 const lights = ['sun', 'moon', 'fire', 'wytch', 'violet', 'pale', 'heaven'];
-const marks = ['coin', 'crown', 'eye', 'leaf', 'moon', 'paw', 'pebble', 'rabbit', 'raven', 'star'];
+const marks = ['coin', 'crown', 'eye', 'leaf', 'moon', 'mug', 'paw', 'pebble', 'rabbit', 'raven', 'star'];
 const weathers = Object.keys(KINDS);
 const indexed = indexStories();
 stories.forEach((story, at) => {

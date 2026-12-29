@@ -14,6 +14,7 @@ const EFFECTS = {
   blue: veil('blue', fade([0, 0], [0.7, 0.18], [0, 1]), 1100),
   pulse: veil('pulse', fade([0, 0], [0.85, 0.12], [0.25, 0.3], [0.7, 0.42], [0, 1]), 1700),
   invert: veil('invert', fade([0, 0], [1, 0.06], [1, 0.7], [0, 1]), 900),
+  clink: veil('clink', [{ opacity: 0, transform: 'scale(.86)' }, { opacity: 0.95, transform: 'scale(1)', offset: 0.14 }, { opacity: 0, transform: 'scale(1.12)' }], 1000),
   ring: veil('ring', [{ opacity: 0.9, transform: 'scale(.05)' }, { opacity: 0, transform: 'scale(1)' }], 2200),
 };
 const SHAKE = [0, -7, 6, -5, 4, -2, 1, 0].map((x, at) => ({ transform: `translate(${x}px, ${at % 2 ? 2 : -2}px)` }));

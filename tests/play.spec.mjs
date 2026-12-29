@@ -14,6 +14,12 @@ test('Play is only ever started by the reader, and only where there are drawings
   await page.waitForTimeout(1500);
   expect(await top(page)).toBe(0);
   await expect(controls(page)).toBeHidden();
+  await page.route('**/data/stories.json', async (route) => { // a story that has no drawings yet
+    const stories = await (await route.fetch()).json();
+    delete stories.find(({ id }) => id === 'silverroots-and-starlight').drawings;
+    await route.fulfill({ json: stories });
+  });
+  await page.goto('about:blank');
   await open(page, '#/story/silverroots-and-starlight');
   await expect(page.getByRole('link', { name: 'Begin' })).toBeVisible();
   await expect(page.locator('.play-switch')).toHaveCount(0);

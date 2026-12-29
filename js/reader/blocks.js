@@ -89,6 +89,8 @@ export function block(each, look) {
   if (each.arrive) timed.dataset.arrive = each.arrive;
   if (each.effect) timed.dataset.effect = each.effect;
   if (each.lastEffect) node.querySelector('p:last-child').dataset.effect = each.lastEffect;
+  // Two points of light in the corner of the room. The higher the number, the harder they are to miss.
+  if (each.glint) { const glint = h('i', { class: 'glint', 'aria-hidden': 'true' }); glint.style.setProperty('--seen', each.glint / 6); timed.prepend(glint); }
   if (each.pebble) timed.prepend(h('i', { class: 'pebble', 'aria-hidden': 'true' }));
   return node;
 }
