@@ -619,9 +619,28 @@
        "hold": 1.5
       },
       "“Pitiful,” said a low voice. “Absolutely pitiful. Have you given up already?”",
-      "She looked between her fingers. There was a man within the light. He was of middle years, dark of skin and red of hair, and he shimmered like a flame. He was looking at her small, huddled form with deep disappointment.",
-      "“Wh-who are you?” she said. “Where am I?”",
-      "“Look upon my face and know me,” he said proudly, “for you have looked upon it every day for sixteen years. I am the Eternal Flame of Valor, the Morning’s Glory, the Dawnbringer and the Shadowslayer. Men call me Taelos. As for where you are, I believe that you are floating somewhere in the in-between.”",
+      {
+       "stage": {
+        "src": "the-wall/taelos.webp",
+        "width": 426,
+        "height": 357,
+        "alt": "Taelos, his hair like living flame, smiles proudly out of a blaze of light."
+       },
+       "lines": [
+        "She looked between her fingers. There was a man within the light. He was of middle years, dark of skin and red of hair, and he shimmered like a flame. He was looking at her small, huddled form with deep disappointment.",
+        "“Wh-who are you?” she said. “Where am I?”",
+        "“Look upon my face and know me,” he said proudly, “for you have looked upon it every day for sixteen years. I am the Eternal Flame of Valor, the Morning’s Glory, the Dawnbringer and the Shadowslayer. Men call me Taelos. As for where you are, I believe that you are floating somewhere in the in-between.”"
+       ],
+       "ambience": "embers",
+       "camera": "in",
+       "at": [
+        55,
+        35
+       ],
+       "lit": "sun",
+       "hold": 3.5,
+       "rest": 2.5
+      },
       "She squinted up at him. His eyes were filled with every color that she had ever seen, and they melded together into the purest light. There was something familiar in him, but she could not place it.",
       "“I’m sorry,” she said. “I don’t recognize your face. Are you here to help me escape?”",
       "“I cannot do that.”",
@@ -634,7 +653,22 @@
       "“So it was *you*,” she said. “You are the one who cursed me with this. You passed over a crying baby for two days because it was not your *affair*, and then you put a fire in her and left her there! Did you think that I would never be angry? Did you think that no one would ever be standing next to me? It killed my mother. It killed my brother. He was trying to *save* me, and I watched his face come off! You could see me every day, you said. Then you saw that. You saw me eating ashes. You were up there the whole time! What kind of father leaves his daughter to wander the world like that, alone?”",
       "As her voice rose, the fire within her blazed brighter, until there were two lights in the void instead of one, and the darkness was gone. They floated there and measured each other for a long time. It was he who looked away first.",
       "“I have no answer that would satisfy you,” said Taelos. His voice was quieter. “But I will tell you what I know. You have spent your life in search of someone to teach you to control it. Does the sun need instruction in how to shine? Does the flame need instruction in how to burn? What does anyone need to be taught about being what they are? Feel it within you. You are as much the flame as it is you.”",
-      "His form began to fade. She was drifting away from him. In spite of everything, she found that she had reached out for him, as any child would. He smiled, and there was sorrow in it.",
+      {
+       "stage": {
+        "src": "the-wall/taelos-shame.webp",
+        "width": 464,
+        "height": 402,
+        "alt": "Taelos lowers his eyes and smiles sadly, one hand behind his head, as the light goes out around him."
+       },
+       "lines": [
+        "His form began to fade. She was drifting away from him. In spite of everything, she found that she had reached out for him, as any child would. He smiled, and there was sorrow in it."
+       ],
+       "ambience": "embers",
+       "camera": "away",
+       "lit": "sun",
+       "hold": 2.5,
+       "rest": 4
+      },
       {
        "text": "“You are stronger than you know, Soli,” he said. “You are a daughter of the sun. Start acting like it.”",
        "hold": 2.5

@@ -52,7 +52,7 @@ export function createReader(atlas, kit) {
 
   /** The parts of a story, scene by scene. Where the color of the page changes, one color runs into the next. */
   function pages({ parts }) {
-    let mood = parts[0].scenes[0].mood ?? 'plain';
+    let mood = 'cover';
     const fade = (next) => {
       if (next === mood) return null;
       const node = h('div', { class: 'fade', 'aria-hidden': 'true', 'data-from': mood, 'data-to': next });
@@ -131,6 +131,7 @@ export function createReader(atlas, kit) {
   /** Follow the scroll: how far along, which part, and where to pick up next time. */
   function follow(story, { where, node }) {
     const { lines, starts } = open;
+    const blind = [...root.querySelectorAll('.scene[data-mood="blind"]')];
     let waiting = false;
     let last = root.scrollTop;
     let saved = -1;
@@ -138,6 +139,8 @@ export function createReader(atlas, kit) {
       waiting = false;
       if (open?.id !== story.id) return;
       const top = root.scrollTop;
+      // Blindness closes in only where the whole window is dark, so that its edge never falls across a light page.
+      root.classList.toggle('is-blind', blind.some((scene) => { const box = scene.getBoundingClientRect(); return box.top < root.clientHeight * 0.06 && box.bottom > root.clientHeight * 0.94; }));
       const line = root.clientHeight * 0.3;
       const first = lines[0].getBoundingClientRect().top;
       const end = lines.at(-1).getBoundingClientRect().bottom;
@@ -170,7 +173,7 @@ export function createReader(atlas, kit) {
   function air(canvas) {
     const sky = createAmbience(canvas, null, preferences.state.motion);
     let scene = null;
-    const look = () => { if (scene) sky.turn(scene.dataset.weather, getComputedStyle(scene).colorScheme !== 'dark'); };
+    const look = () => { if (!scene) return; sky.turn(scene.dataset.weather, getComputedStyle(scene).colorScheme !== 'dark'); };
     const watcher = new IntersectionObserver((entries) => {
       for (const { isIntersecting, target } of entries) if (isIntersecting) scene = target;
       look();
@@ -219,8 +222,8 @@ export function createReader(atlas, kit) {
     const face = cover(story, bookmark.of(story.id));
     const top = bar(story);
     root.style.setProperty('--tone', story.cover.tone);
-    root.classList.remove('is-reading');
-    root.replaceChildren(top.node, face.node, h('article', { class: 'book', 'aria-labelledby': 'story-title' }, ...pages(text).flat(Infinity).filter(Boolean)), afterword(story, text), h('canvas', { class: 'air', 'aria-hidden': 'true' }), effects.node, player.node);
+    root.classList.remove('is-reading', 'is-blind');
+    root.replaceChildren(top.node, face.node, h('article', { class: 'book', 'aria-labelledby': 'story-title' }, ...pages(text).flat(Infinity).filter(Boolean)), afterword(story, text), h('canvas', { class: 'air', 'aria-hidden': 'true' }), h('div', { class: 'lantern', 'aria-hidden': 'true' }), effects.node, player.node);
     document.body.dataset.reading = '';
     root.hidden = false;
     root.scrollTop = 0;

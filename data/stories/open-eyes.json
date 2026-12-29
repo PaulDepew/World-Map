@@ -110,15 +110,25 @@
        }
       },
       "There was a flash of silver beside his head. With inhuman speed he brought up the blade to block it, and a second dagger formed in his other hand as he turned to strike. He saw what it was. He let the dagger dissolve and slapped the thing lightly with his open palm instead.",
-      "It was an orb of liquid metal, and it hung spinning in the air before him. Its surface rippled like water, and two eyes and a mouth appeared in it. They looked at him with tears threatening to well up. The lip quivered. It opened its mouth to wail, and Indigo tossed a small piece of scrap metal into it.",
       {
-       "art": {
+       "stage": {
         "src": "open-eyes/orb.webp",
         "width": 526,
         "height": 573,
-        "alt": "A floating orb of liquid metal with two bright eyes, a small mouth and a curl of silver on top.",
-        "layout": "plate"
-       }
+        "alt": "A floating orb of liquid metal with two bright eyes, a small mouth and a curl of silver on top."
+       },
+       "lines": [
+        "It was an orb of liquid metal, and it hung spinning in the air before him. Its surface rippled like water, and two eyes and a mouth appeared in it. They looked at him with tears threatening to well up. The lip quivered. It opened its mouth to wail, and Indigo tossed a small piece of scrap metal into it."
+       ],
+       "ambience": "rain",
+       "camera": "in",
+       "at": [
+        50,
+        45
+       ],
+       "lit": "moon",
+       "hold": 2.5,
+       "rest": 2.5
       },
       "The creature caught it, smiled, and chewed eagerly. When it had finished, it looked at him with great dissatisfaction. A small appendage grew out of its side and pointed to its mouth.",
       "Indigo chuckled and shook his head. “No, Hestin, you will spoil your dinner. Now make yourself useful, and help me find a way past this barrier.”",
@@ -224,15 +234,24 @@
         }
        ]
       },
-      "On the corner of the desk was a glass jar, covered with a black cloth. Etan had not noticed it before. He noticed it now, because it had moved. The two men did not seem to have seen. Very slowly, beneath the cloth, whatever was in the jar turned itself around.",
       {
-       "art": {
+       "stage": {
         "src": "open-eyes/jar-covered.webp",
         "width": 623,
         "height": 524,
-        "alt": "A glass jar beneath a black cloth.",
-        "layout": "plate"
-       }
+        "alt": "A glass jar beneath a black cloth."
+       },
+       "lines": [
+        "On the corner of the desk was a glass jar, covered with a black cloth. Etan had not noticed it before. He noticed it now, because it had moved. The two men did not seem to have seen. Very slowly, beneath the cloth, whatever was in the jar turned itself around."
+       ],
+       "camera": "in",
+       "at": [
+        50,
+        60
+       ],
+       "lit": "violet",
+       "hold": 2.5,
+       "rest": 2.5
       },
       {
        "text": "It was facing the stairs.",
@@ -387,15 +406,24 @@
        "hold": 2
       },
       "The bed was made, and nothing seemed to have been touched. There was a book on the pillow with a ribbon to mark the page. “Hestin?” he said. He flung open the armoire. He tore the covers from the bed. There was no trace of him, and panic was rising in Etan’s chest, when he heard a strange bubbling sound behind him.",
-      "He turned. On his brother’s desk stood a small vase, filled with some metallic liquid. It was swirling. As he drew nearer, it climbed toward the rim, as if it had heard him.",
       {
-       "art": {
+       "stage": {
         "src": "open-eyes/vase.webp",
         "width": 258,
         "height": 463,
-        "alt": "A small vase, brimming with living silver that climbs out of its neck.",
-        "layout": "plate"
-       }
+        "alt": "A small vase, brimming with living silver that climbs out of its neck."
+       },
+       "lines": [
+        "He turned. On his brother’s desk stood a small vase, filled with some metallic liquid. It was swirling. As he drew nearer, it climbed toward the rim, as if it had heard him."
+       ],
+       "camera": "in",
+       "at": [
+        50,
+        60
+       ],
+       "lit": "moon",
+       "hold": 2.5,
+       "rest": 2.5
       },
       "Curious and desperate, he leaned over it and looked in.",
       {
@@ -462,15 +490,25 @@
      "blocks": [
       "Etan opened his eyes, and shut them again at once. The light made him want to vomit.",
       "He lifted his hand to shade himself. When he looked again, he could see through it.",
-      "His skin had turned a pale, colorless grey. Wispy tendrils of smoke were trailing from the tips of his fingers. He looked down, and the rest of him was the same. It took him some time to understand where he was. He was sitting in a box made of glass, its edges sealed with lead. In the top there was a single hole, six inches across, and a thin stream of smoke was escaping through it.",
       {
-       "art": {
+       "stage": {
         "src": "open-eyes/etan-box.webp",
         "width": 673,
         "height": 1536,
-        "alt": "Etan, grey and half made of smoke, sits in a tall glass box with one small hole in its lid. A candle burns outside it.",
-        "layout": "plate"
-       }
+        "alt": "Etan, grey and half made of smoke, sits in a tall glass box with one small hole in its lid. A candle burns outside it."
+       },
+       "lines": [
+        "His skin had turned a pale, colorless grey. Wispy tendrils of smoke were trailing from the tips of his fingers. He looked down, and the rest of him was the same. It took him some time to understand where he was. He was sitting in a box made of glass, its edges sealed with lead. In the top there was a single hole, six inches across, and a thin stream of smoke was escaping through it."
+       ],
+       "ambience": "smoke",
+       "camera": "out",
+       "at": [
+        45,
+        40
+       ],
+       "lit": "moon",
+       "hold": 2.5,
+       "rest": 2.5
       },
       {
        "text": "It was him. It was he who was escaping.",
@@ -597,15 +635,24 @@
      "weather": "shadows",
      "watched": true,
      "blocks": [
-      "His father was sitting at the head of the long table, writing in the dark. There were seven places laid, and the food upon the plates had been there for days.",
       {
-       "art": {
+       "stage": {
         "src": "open-eyes/basten-table.webp",
         "width": 1183,
         "height": 614,
-        "alt": "Basten writes at the head of a long table. Its places are all laid, and no one sits at them.",
-        "layout": "wide"
-       }
+        "alt": "Basten writes at the head of a long table. Its places are all laid, and no one sits at them."
+       },
+       "lines": [
+        "His father was sitting at the head of the long table, writing in the dark. There were seven places laid, and the food upon the plates had been there for days."
+       ],
+       "camera": "in",
+       "at": [
+        50,
+        25
+       ],
+       "lit": "fire",
+       "hold": 3.5,
+       "rest": 3
       },
       "“Approximately one hundred and seventy-two hours and twenty-four minutes,” said Basten. “That is nearly fifty hours quicker than your brother. But I see that the creature has been hiding some tricks from me.”",
       "He looked up and regarded his sons with a cold, calculating stare.",

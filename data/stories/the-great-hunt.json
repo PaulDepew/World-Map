@@ -23,16 +23,24 @@
         "enter": "left"
        }
       },
-      "He drew a breath and willed his mount faster. The burgundy rider matched him. Smiling beneath his veil, he took hold of the thick fur at the stag’s neck, and without needing to be told, the animal began to weave from tree to tree at a breakneck pace. The royal stablemaster had trained him since childhood, and this was nothing beside those trials. Besides, he trusted Kudaa completely. Kudaa would never let harm come to him.",
       {
-       "art": {
+       "stage": {
         "src": "the-great-hunt/kudaa-leap.webp",
         "width": 812,
         "height": 466,
-        "alt": "A great red stag streaked with white clears a fallen log.",
-        "layout": "wide",
-        "enter": "right"
-       }
+        "alt": "A great red stag streaked with white clears a fallen log."
+       },
+       "lines": [
+        "He drew a breath and willed his mount faster. The burgundy rider matched him. Smiling beneath his veil, he took hold of the thick fur at the stag’s neck, and without needing to be told, the animal began to weave from tree to tree at a breakneck pace. The royal stablemaster had trained him since childhood, and this was nothing beside those trials. Besides, he trusted Kudaa completely. Kudaa would never let harm come to him."
+       ],
+       "ambience": "leaves",
+       "at": [
+        50,
+        40
+       ],
+       "lit": "sun",
+       "hold": 2.5,
+       "rest": 2.5
       },
       {
        "text": "When he looked again, there was no one behind him.",
@@ -402,15 +410,25 @@
        "text": "He turned.",
        "hold": 1
       },
-      "The thing that loomed over him had no form. It was made of shadow and roiling smoke, a creature of nightmare out of the forgotten age. Its hopeless eyes held him fast, filling him with fear and regret. It watched him in silence, bobbing slowly as its body came apart and drew itself together again, over and over, without end.",
       {
-       "art": {
+       "stage": {
         "src": "the-great-hunt/shade.webp",
         "width": 666,
         "height": 924,
-        "alt": "The shade: a towering mass of smoke with two white eyes, standing on bare human feet.",
-        "layout": "plate"
-       }
+        "alt": "The shade: a towering mass of smoke with two white eyes, standing on bare human feet."
+       },
+       "lines": [
+        "The thing that loomed over him had no form. It was made of shadow and roiling smoke, a creature of nightmare out of the forgotten age. Its hopeless eyes held him fast, filling him with fear and regret. It watched him in silence, bobbing slowly as its body came apart and drew itself together again, over and over, without end."
+       ],
+       "ambience": "shadows",
+       "camera": "in",
+       "at": [
+        40,
+        42
+       ],
+       "lit": "pale",
+       "hold": 3,
+       "rest": 3
       },
       "It was a shade, a monster of sorrow, born from the grief of those who had passed away with malice or regret in their hearts.",
       "Silvaris forced himself to look away and search for some means of escape. It was then that he understood where he was. The twisted trees that surrounded him had the shapes of Aelves, long and distorted, bent in prayer around a still blue pond. He had followed the beast into an eldergrove. Here the dying came to undergo arbormentis, so that their souls might be freed to join their ancestors among the stars. The priests of Lycius kept the well-traveled groves clear of such monsters. The remote ones were not so well tended.",
@@ -489,9 +507,15 @@
         "Joriel might be old now, but he had been one of the greatest generals the empire had ever known. Tales of his battles had filled Silvaris’s dreams as a boy. It was another thing entirely to see him fight.",
         "The old warrior leapt with uncanny speed and struck the shade with his heel. Its body collapsed inward, leaving a crater of congealed smoke. He landed in a crouch, and a spear of gold spun out from his right palm. The shade shrank from him, drawing itself into a dense and boiling mass."
        ],
-       "paper": true,
-       "hold": 3,
-       "rest": 1.5
+       "ambience": "motes",
+       "camera": "out",
+       "at": [
+        40,
+        35
+       ],
+       "lit": "sun",
+       "hold": 2.5,
+       "rest": 2.5
       },
       "Strong arms closed around Silvaris’s chest from behind.",
       "“Elara, get him away!” Joriel’s voice rang like metal inside his helm. “Thalion, on my mark!”",
@@ -1042,15 +1066,21 @@
      "blocks": [
       "It took everything Silvaris had to stay where he was. He bit back a cry. He remembered Elara’s breathing exercise and tried to count to ten as he drew in his breath, but it burst out of him at once, and his heart raced on.",
       "“Disgusting animal,” said Valus. “Now look what you have become, Joriel.”",
-      "He took back his helm and placed it on his head. Malicor flowed from the filigree of his armor and gathered in his outstretched hand, growing into an oily black sword of impossible size. He pointed it at each of the assembled monsters in turn.",
       {
-       "art": {
+       "stage": {
         "src": "the-great-hunt/valus-sword.webp",
         "width": 495,
         "height": 958,
-        "alt": "Valus in his helm, one hand upon a sword that melts into the ground.",
-        "layout": "plate"
-       }
+        "alt": "Valus in his helm, one hand upon a sword that melts into the ground."
+       },
+       "lines": [
+        "He took back his helm and placed it on his head. Malicor flowed from the filigree of his armor and gathered in his outstretched hand, growing into an oily black sword of impossible size. He pointed it at each of the assembled monsters in turn."
+       ],
+       "ambience": "embers",
+       "camera": "up",
+       "lit": "fire",
+       "hold": 2.5,
+       "rest": 2.5
       },
       "“You know your orders,” he growled.",
       "None of them moved. Their faceless helms stared without thought or feeling. The blade dissolved into smoke.",
@@ -1103,15 +1133,25 @@
     {
      "weather": "leaves",
      "blocks": [
-      "The trees flew by in a blur. Silvaris had never pushed so much of his power into Kudaa. Glowing lines wound their way through the stag’s fur, and he shot forward like a bolt of light.",
       {
-       "art": {
+       "stage": {
         "src": "the-great-hunt/kudaa-glow.webp",
         "width": 475,
         "height": 593,
-        "alt": "Kudaa’s head thrown back, lines of light burning through his fur.",
-        "layout": "plate"
-       }
+        "alt": "Kudaa’s head thrown back, lines of light burning through his fur."
+       },
+       "lines": [
+        "The trees flew by in a blur. Silvaris had never pushed so much of his power into Kudaa. Glowing lines wound their way through the stag’s fur, and he shot forward like a bolt of light."
+       ],
+       "ambience": "embers",
+       "camera": "in",
+       "at": [
+        25,
+        40
+       ],
+       "lit": "sun",
+       "hold": 2.5,
+       "rest": 2.5
       },
       "Silvaris looked back. The birdlike creatures were falling farther and farther behind. He let out a breath of relief and allowed Kudaa to slow. The glow began to fade.",
       "Then came a great crashing, and his relief fled as quickly as it had come. One of the monsters in black armor was charging through the forest at an impossible pace, leaving a wake of broken trunks. Massive lupine claws tore at the earth. Its wolfish jaws hung open, flooded with malicor.",
@@ -1215,15 +1255,25 @@
       "The voice was one that he had never heard before. Silvaris raised a limp hand. He felt himself lifted from the dirt and set down softly upon a warm back. Weakly he took hold of the fur and willed Kudaa forward.",
       "“Where?”",
       "“The pine ridge,” Silvaris rasped. “Near T’Arhriel…”",
-      "Kudaa raised his head, and his antlers seemed to blur as they reached into the canopy. He stepped over the monster in its black armor and walked into the forest. Where his hooves fell, flowers bloomed, and their petals blackened and shriveled as they drank the malicor from the earth. He went slowly, so as not to wake the Aelf who clung to him.",
       {
-       "art": {
+       "stage": {
         "src": "the-great-hunt/green.webp",
         "width": 1007,
         "height": 1098,
-        "alt": "Kudaa remade: tall and pale green, branches for antlers, flowers at his feet and a rider asleep upon his back.",
-        "layout": "plate"
-       }
+        "alt": "Kudaa remade: tall and pale green, branches for antlers, flowers at his feet and a rider asleep upon his back."
+       },
+       "lines": [
+        "Kudaa raised his head, and his antlers seemed to blur as they reached into the canopy. He stepped over the monster in its black armor and walked into the forest. Where his hooves fell, flowers bloomed, and their petals blackened and shriveled as they drank the malicor from the earth. He went slowly, so as not to wake the Aelf who clung to him."
+       ],
+       "ambience": "fireflies",
+       "camera": "out",
+       "at": [
+        20,
+        25
+       ],
+       "lit": "wytch",
+       "hold": 3,
+       "rest": 3.5
       },
       "He no longer saw the trees. He saw the aether itself, gathered everywhere like shimmering static, and one bright trail of light that broke through it. He did not know why he was meant to follow it. He knew only that he was.",
       "So it was that Kudaa became the Greenwalker. Calmly and silently he went through the trees, south, toward the city of T’Arhriel."

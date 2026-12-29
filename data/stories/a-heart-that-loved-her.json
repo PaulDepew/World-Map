@@ -259,9 +259,14 @@
        "lines": [
         "There was no time. Her face narrowed, and white fur flowed over her skin. She followed the tunnel that the bolt had left in the fog, back across the street to a rooftop, and let her eyes turn red. A wicked spirit squatted there. Threads of aether smoked up from its brow like a pair of horns. It was pointing a long metal tube at her, and she heard the soft pop as it fired."
        ],
-       "paper": true,
+       "camera": "in",
+       "at": [
+        42,
+        45
+       ],
+       "lit": "fire",
        "hold": 2.5,
-       "rest": 1
+       "rest": 2.5
       },
       "She could not dodge. But she was not one to die so easily.",
       "She had challenged the Moon herself, and stolen from her library, and won her freedom. She was one of the Moonless. She followed Otsukimi, who had begun with nothing and had taken what she wanted from heaven itself. *Never be what they are reaching for*, that was her teaching. Shiruku plunged down into the depths of herself, to where a torrent raged in the dark, and she laid hold of it. Its fury rushed into her. Blue patterns kindled beneath the white fur. As the last of the window burst inward, she smiled slyly, and she whispered, and a thousand faint voices whispered with her.",
@@ -293,15 +298,24 @@
        "hold": 2.5
       },
       "*Not now*, he told himself.",
-      "There was a soft yellow glow behind the bed. Something blue came flying out toward the door, and he held steady. It was only a bit of wood. He would not fall for that. He pressed the stock into his shoulder and waited, and the seconds became hours. The drizzle had soaked through his cloak. The merchant had sworn that it was waterproof. Rain should have known better. The man had not had a single callus on his palms. He had lived his whole life in a safe little box. Rain was free. He was free from constraint, and free from cowardice, and free from attachment…",
       {
-       "art": {
+       "stage": {
         "src": "a-heart-that-loved-her/rain-kneel.webp",
         "width": 477,
         "height": 370,
-        "alt": "Rain kneels upon the wet tiles with the rifle to his shoulder.",
-        "layout": "plate"
-       }
+        "alt": "Rain kneels upon the wet tiles with the rifle to his shoulder."
+       },
+       "lines": [
+        "There was a soft yellow glow behind the bed. Something blue came flying out toward the door, and he held steady. It was only a bit of wood. He would not fall for that. He pressed the stock into his shoulder and waited, and the seconds became hours. The drizzle had soaked through his cloak. The merchant had sworn that it was waterproof. Rain should have known better. The man had not had a single callus on his palms. He had lived his whole life in a safe little box. Rain was free. He was free from constraint, and free from cowardice, and free from attachment…"
+       ],
+       "ambience": "rain",
+       "at": [
+        50,
+        30
+       ],
+       "lit": "moon",
+       "hold": 2.5,
+       "rest": 2.5
       },
       "A flash of yellow! He fired.",
       "His sight exploded into light. It was a lamp. Burning oil splashed across the walls, and he was blind. Through the glare he caught a second movement, low and quick, and he shot at that, too. Something yelped.",
@@ -381,12 +395,12 @@
        ],
        "camera": "in",
        "at": [
-        74,
-        30
+        70,
+        35
        ],
-       "paper": true,
-       "hold": 2,
-       "rest": 1.5
+       "lit": "fire",
+       "hold": 2.5,
+       "rest": 2.5
       },
       "He was hanging in midair with a rope in one hand and a rifle in the other. There were a hundred things in his coat that might have saved him, and he could not reach any of them. He could let go, but he would not fall quickly enough. He saw her jaws open. He looked into those narrow yellow eyes and saw the mindless, driving hunger there, and he knew it. It was the same face that he wore beneath his mask. They were the same, the two of them.",
       "He had one choice left, and he truly did not want to make it.",
@@ -471,15 +485,25 @@
         "layout": "bust"
        }
       },
-      "Scratches had been cut into the mask from one edge to the other, row upon row of them. There were hundreds. Rain had two. The oldest were set apart from the others, high up near the brow, and they were small and crooked, like a child’s. It was said in the Corps that those were not for monsters. It was said that they had been for men.",
       {
-       "art": {
+       "stage": {
         "src": "a-heart-that-loved-her/bedlam-mask.webp",
         "width": 431,
         "height": 525,
-        "alt": "The mask up close, scored from edge to edge with tally marks.",
-        "layout": "plate"
-       }
+        "alt": "The mask up close, scored from edge to edge with tally marks."
+       },
+       "lines": [
+        "Scratches had been cut into the mask from one edge to the other, row upon row of them. There were hundreds. Rain had two. The oldest were set apart from the others, high up near the brow, and they were small and crooked, like a child’s. It was said in the Corps that those were not for monsters. It was said that they had been for men."
+       ],
+       "ambience": "rain",
+       "camera": "in",
+       "at": [
+        50,
+        52
+       ],
+       "lit": "pale",
+       "hold": 3.5,
+       "rest": 3
       },
       "He lowered the knife in shame. Bedlam had no obligation to help him if he was beyond helping. That was the code. But he was fine. He only needed a moment.",
       "“Is…” he whispered. “Is Drift…”",
@@ -641,15 +665,21 @@
       "Her breath turned to mist.",
       "A damp cold was creeping through the warehouse. Frost spread in delicate patterns over the barrels and across the floorboards, and soft footsteps came crunching over it. Shiruku fell to her knees, laid her palms on the ice, and bowed her brow down between them.",
       "“Congratulations, sister,” said Silver, “on your hunt.”",
-      "Pride rushed through her. She dared to raise her eyes a little. She saw the hem of a kimono in palest blue and white, and there was snow falling across it, drifting endlessly down through the silk. She would have one like it someday, when she had earned her ninth. She would want some color in hers. She preferred to be seen. Above it was a closed fan, and above that was a pair of cool grey eyes, alight with some private amusement.",
       {
-       "art": {
+       "stage": {
         "src": "a-heart-that-loved-her/silver.webp",
         "width": 643,
         "height": 1179,
-        "alt": "Silver, tall and still in a snow-patterned kimono, nine white tails fanned behind her.",
-        "layout": "plate"
-       }
+        "alt": "Silver, tall and still in a snow-patterned kimono, nine white tails fanned behind her."
+       },
+       "lines": [
+        "Pride rushed through her. She dared to raise her eyes a little. She saw the hem of a kimono in palest blue and white, and there was snow falling across it, drifting endlessly down through the silk. She would have one like it someday, when she had earned her ninth. She would want some color in hers. She preferred to be seen. Above it was a closed fan, and above that was a pair of cool grey eyes, alight with some private amusement."
+       ],
+       "ambience": "snow",
+       "camera": "up",
+       "lit": "moon",
+       "hold": 3,
+       "rest": 4
       },
       "The fan lifted. Shiruku stood, her three tails floating behind her, and she smiled, and she very nearly looked the Sister in the face.",
       {
@@ -745,15 +775,24 @@
         }
        ]
       },
-      "A woman’s voice rang in her mind, harsh and clear.",
       {
-       "art": {
+       "stage": {
         "src": "a-heart-that-loved-her/cat-stare.webp",
         "width": 933,
         "height": 871,
-        "alt": "The cat sits upright among ropes and barrels and stares straight ahead with green eyes.",
-        "layout": "plate"
-       }
+        "alt": "The cat sits upright among ropes and barrels and stares straight ahead with green eyes."
+       },
+       "lines": [
+        "A woman’s voice rang in her mind, harsh and clear."
+       ],
+       "camera": "in",
+       "at": [
+        60,
+        22
+       ],
+       "lit": "wytch",
+       "hold": 2.5,
+       "rest": 2.5
       },
       "*Return, sister*, said Sayuri. *Find your way.*"
      ]

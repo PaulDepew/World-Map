@@ -62,10 +62,12 @@ const verse = (lines) => lines.map((line) => [h('span', { class: 'line' }, empha
 /**
  * A painting that fills the window and holds still while its lines of the story pass over it. The stylesheet
  * moves the camera with the scroll: `camera` is the way it goes, and `at` is the point it goes to or comes from.
+ * `lit` stands a cut-out drawing in a pool of light in the dark, and says what kind of light it is.
  * With movement turned off, it is a picture with its text underneath. It may have no lines, and only be looked at.
  */
-function panorama({ stage: art, lines, ambience, camera = 'across', at = [50, 50], paper, rest }, look) {
-  const node = h('div', { class: `panorama ${art.width > art.height ? 'is-broad' : 'is-high'}${paper ? ' is-paper' : ''}${lines.length ? '' : ' is-silent'}`, 'data-camera': camera },
+function panorama({ stage: art, lines, ambience, camera = 'across', at = [50, 50], paper, lit, rest }, look) {
+  const aside = lit && art.width < art.height * 1.5; // narrow enough to stand beside its words on a wide screen
+  const node = h('div', { class: `panorama ${art.width > art.height ? 'is-broad' : 'is-high'}${paper ? ' is-paper' : ''}${lit ? ' is-lit' : ''}${aside ? ' is-aside' : ''}${lines.length ? '' : ' is-silent'}`, 'data-camera': camera, 'data-light': lit ?? null },
     h('div', { class: 'panorama-view' }, drawing({ ...art, layout: 'panorama' }, look), ambience && h('canvas', { class: 'weather', 'aria-hidden': 'true', 'data-ambience': ambience })),
     h('div', { class: 'panorama-lines' }, lines.map((line) => (Array.isArray(line) ? h('p', { class: 'stanza', 'data-line': '' }, verse(line)) : h('p', { 'data-line': '' }, emphasis(line))))),
     // Where the words have gone and the whole painting is seen. Play rests here.

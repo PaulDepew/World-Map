@@ -442,17 +442,25 @@
        }
       },
       {
-       "text": "The mud had begun to mat his fur. Tyberius stopped and muttered a few words that seemed to hang in the air and reverberate among the trees. His eyes glowed black. Slowly he rose from the ground, and a slight breeze bore him forward, against the wind.",
-       "effect": "violet"
-      },
-      {
-       "art": {
+       "stage": {
         "src": "the-dark-lord-of-destruction/tyb-float.webp",
         "width": 534,
         "height": 336,
-        "alt": "Tyberius rises into the air, robes spread, purple smoke coiling about him.",
-        "layout": "plate"
-       }
+        "alt": "Tyberius rises into the air, robes spread, purple smoke coiling about him."
+       },
+       "lines": [
+        "The mud had begun to mat his fur. Tyberius stopped and muttered a few words that seemed to hang in the air and reverberate among the trees. His eyes glowed black. Slowly he rose from the ground, and a slight breeze bore him forward, against the wind."
+       ],
+       "ambience": "embers",
+       "camera": "out",
+       "at": [
+        50,
+        35
+       ],
+       "lit": "violet",
+       "hold": 2.5,
+       "rest": 2.5,
+       "effect": "violet"
       },
       "At the first house, he kicked in the door with his powerful hind legs, very nearly knocking it from its hinges. It had been a bakery. He floated past shelves of moldy bread, caked with ash, to the back room, and there he found the baker, half mummified and covered in ash and dried blood like the loaves.",
       "He was hovering over the body to inspect it when a sudden pain pierced his eyes. A trickle of blood ran down his furry cheeks. His flight failed him, and he landed hard on the floorboards. He had not realized that his reserves were so low. It was good that he had come upon this village when he did.",
@@ -645,22 +653,28 @@
         "width": 436,
         "height": 364,
         "alt": "Tyberius, flattered, holds his own cheeks.",
-        "layout": "right"
+        "layout": "bust"
        }
       },
       {
-       "text": "Bolts of dark energy leapt from his small paws. They struck the boy in the chest, and sank into him, and were gone. Tyberius tried again. Again the spell vanished, and the boy looked at him with a stupid grin that stretched from ear to ear.",
-       "effect": "violet"
-      },
-      {
-       "art": {
+       "stage": {
         "src": "the-dark-lord-of-destruction/tyb-cast.webp",
         "width": 597,
         "height": 344,
-        "alt": "Tyberius flings bolts of dark fire from both paws.",
-        "layout": "plate",
-        "enter": "right"
-       }
+        "alt": "Tyberius flings bolts of dark fire from both paws."
+       },
+       "lines": [
+        "Bolts of dark energy leapt from his small paws. They struck the boy in the chest, and sank into him, and were gone. Tyberius tried again. Again the spell vanished, and the boy looked at him with a stupid grin that stretched from ear to ear."
+       ],
+       "ambience": "embers",
+       "at": [
+        50,
+        40
+       ],
+       "lit": "violet",
+       "hold": 2.5,
+       "rest": 2.5,
+       "effect": "violet"
       },
       "“You’re a funny bunny.”",
       "Tyberius sat there in confusion while the child chortled. How could his spells not work on this… *child?* He turned the word over in his mind. He had never encountered such a thing, and it had piqued his curiosity.",

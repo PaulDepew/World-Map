@@ -210,3 +210,42 @@ test('eleven pebbles are left beside The Wall, and none of them is read aloud', 
   await expect(page.locator('.column p > .pebble[aria-hidden="true"]')).toHaveCount(11);
   await expect(page.locator('.found .pebbles[aria-hidden="true"] .pebble')).toHaveCount(11);
 });
+
+test('dark never falls across a light page with a hard edge', async ({ page }) => {
+  await open(page, '#/story/the-weight-of-duty');
+  const lantern = page.locator('.lantern');
+  const go = (block) => page.locator('.scene[data-mood="blind"]').evaluate((node, where) => { document.querySelector('#reader').scrollTop += node.getBoundingClientRect().top + (where === 'edge' ? -innerHeight / 2 : innerHeight); }, block);
+  await go('edge');
+  await page.waitForTimeout(900);
+  await expect(lantern).toHaveCSS('opacity', '0'); // half of the window is still light
+  await go('inside');
+  await expect(lantern).toHaveCSS('opacity', '1');
+  // Every painting reaches past its own edges, above and below, so that the page can run into it.
+  const reach = await page.locator('.panorama').evaluateAll((all) => all.map((node) => [getComputedStyle(node, '::before').top, getComputedStyle(node, '::after').bottom].map(parseFloat)));
+  expect(reach.flat().every((far) => far < -100)).toBe(true);
+});
+
+test('Taelos comes to Soli in the void, and fades out of it', async ({ page }) => {
+  await open(page, '#/story/the-wall');
+  const [comes, goes] = [page.locator('.panorama[data-light="sun"]').first(), page.locator('.panorama[data-camera="away"]')];
+  await expect(comes.locator('p')).toHaveCount(3);
+  await expect(comes).toContainText('Men call me Taelos');
+  const shown = (share) => goes.evaluate(async (node, part) => {
+    document.querySelector('#reader').scrollTop += node.getBoundingClientRect().top + part * (node.offsetHeight - innerHeight);
+    await new Promise((done) => { requestAnimationFrame(() => requestAnimationFrame(done)); });
+    return Number(getComputedStyle(node.querySelector('img')).opacity);
+  }, share);
+  expect(await shown(0.1)).toBeGreaterThan(0.95);
+  expect(await shown(0.98)).toBeLessThan(0.1);
+});
+
+test('a drawing beside the text never squeezes it into a ribbon', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'drawings stand above the text on a phone');
+  await open(page);
+  for (const { id, title } of read('stories')) {
+    await page.evaluate((to) => { location.hash = to; }, `#/story/${id}`);
+    await expect(page.locator('#story-title')).toHaveText(title);
+    const wide = await page.locator('.book .art:is(.is-left, .is-right)').evaluateAll((all) => all.map((node) => node.offsetWidth / node.closest('.column').offsetWidth));
+    expect(wide.every((share) => share < 0.55), id).toBe(true);
+  }
+});

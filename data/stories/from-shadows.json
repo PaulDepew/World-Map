@@ -221,15 +221,20 @@
        }
       },
       "He spun with inhuman speed and seized a young noblewoman by the throat. She gagged as his monstrous hand tightened, and he lifted her from her chair. Her pale eyes pleaded with him to let go as the life drained out of her.",
-      "Isen smiled. His jacket and his hair began to roil with shadow, and the shape of a wolf-beast rose about him, its red eyes radiant with joy. It was not the killing that he enjoyed so much as the knowledge that this one would never again be a pawn in the destruction of the universe. Willing or unwilling, that was all any of them were: insignificant pieces, moved about by the Prime Order and its leader, Carter Randall.",
       {
-       "art": {
+       "stage": {
         "src": "from-shadows/wolf-rises.webp",
         "width": 650,
         "height": 1022,
-        "alt": "Isen with his arms spread, and the shape of a huge wolf rising out of the smoke behind him.",
-        "layout": "plate"
-       }
+        "alt": "Isen with his arms spread, and the shape of a huge wolf rising out of the smoke behind him."
+       },
+       "lines": [
+        "Isen smiled. His jacket and his hair began to roil with shadow, and the shape of a wolf-beast rose about him, its red eyes radiant with joy. It was not the killing that he enjoyed so much as the knowledge that this one would never again be a pawn in the destruction of the universe. Willing or unwilling, that was all any of them were: insignificant pieces, moved about by the Prime Order and its leader, Carter Randall."
+       ],
+       "camera": "up",
+       "lit": "fire",
+       "hold": 2.5,
+       "rest": 2.5
       },
       "He had believed that once with his whole heart. He had killed a great many pawns. It had begun to trouble him that there were always more.",
       "The form in his grip shifted. In desperation the mage had let slip the magic that held the disguise, and there was a man there now, clawing uselessly at the arm that held him. The hardened shadow wore his fingers to bloody stumps. Isen waited until the struggle had gone out of the body. Then he snapped its neck, for good measure, and dropped it to the floor.",
@@ -307,18 +312,25 @@
       },
       "“He’s going for another!” she screamed.",
       {
-       "text": "There was a monstrous howl. She saw a shadowy beast rear up and vanish into the darkness of the floor. Before she could blink, its jaws erupted from the shadows beneath the mage and snapped off his arm at the elbow.",
-       "effect": "tremor"
-      },
-      {
-       "art": {
+       "stage": {
         "src": "from-shadows/wolf.webp",
         "width": 884,
         "height": 532,
-        "alt": "A black wolf the size of a horse, jaws wide, tears itself up out of the floor.",
-        "layout": "wide",
-        "enter": "right"
-       }
+        "alt": "A black wolf the size of a horse, jaws wide, tears itself up out of the floor."
+       },
+       "lines": [
+        "There was a monstrous howl. She saw a shadowy beast rear up and vanish into the darkness of the floor. Before she could blink, its jaws erupted from the shadows beneath the mage and snapped off his arm at the elbow."
+       ],
+       "ambience": "shadows",
+       "camera": "out",
+       "at": [
+        25,
+        40
+       ],
+       "lit": "pale",
+       "hold": 2.5,
+       "rest": 2.5,
+       "effect": "tremor"
       },
       "Blood sprayed from the wound, but the thing was beyond pain now. It raised its other hand to the king. Before the energies could gather, Isen’s jaws closed around its throat. He tore the head clean from the body, and then the blood rage took him, and he ripped the rest to shreds.",
       "Minerva tried to channel healing into her melting skin. She had never been adept at it. She had always preferred more practical arts, such as looking like other people, or winning the confidence of her enemies, or moving unseen wherever she pleased. What little energy she could gather was enough to stop the burning. She felt the skin tighten like leather. She took away her hand, and on that side there was only blackness.",

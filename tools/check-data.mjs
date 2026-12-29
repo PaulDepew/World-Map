@@ -45,7 +45,8 @@ for (const quiz of atlas.quizzes) {
 }
 const moods = ['mist', 'shadow', 'stars', 'void', 'light', 'dread', 'gilded', 'frozen', 'blind'];
 const effects = ['dark', 'flood', 'violet', 'blue', 'pulse', 'invert', 'ring', 'tremor'];
-const cameras = ['across', 'back', 'in', 'out', 'down', 'up'];
+const cameras = ['across', 'back', 'in', 'out', 'down', 'up', 'away'];
+const lights = ['sun', 'moon', 'fire', 'wytch', 'violet', 'pale', 'heaven'];
 const marks = ['coin', 'crown', 'eye', 'leaf', 'moon', 'paw', 'pebble', 'rabbit', 'raven', 'star'];
 const weathers = Object.keys(KINDS);
 const indexed = indexStories();
@@ -67,9 +68,10 @@ stories.forEach((story, at) => {
   if (existsSync(`${root}assets/stories/${story.id}`)) for (const file of readdirSync(`${root}assets/stories/${story.id}`)) expect(used.has(`${story.id}/${file}`), `${where}: picture ${file} is never used`);
   for (const block of blocks) for (const { on } of block.glimpses ?? []) expect(block.text.includes(on), `${where}: no "${on}" in the paragraph that hides a sketch there`), expect(!on.includes('*'), `${where}: "${on}" may not include emphasis`);
   for (const { stage, lines } of blocks) if (stage) expect(Array.isArray(lines) && lines.flat().every((line) => line && typeof line === 'string'), `${where}: the scene ${stage.src} needs a list of its lines, which may be empty`);
-  for (const { stage, camera, at, ambience, effect, lastEffect } of blocks) {
+  for (const { stage, camera, at, ambience, lit, effect, lastEffect } of blocks) {
     expect([effect, lastEffect].every((name) => !name || effects.includes(name)), `${where}: unknown effect "${effect ?? lastEffect}"`);
     if (!stage) continue;
+    expect(!lit || lights.includes(lit), `${where}: unknown light "${lit}"`);
     expect(!camera || cameras.includes(camera), `${where}: unknown camera "${camera}"`);
     expect(!at || (at.length === 2 && at.every((n) => n >= 0 && n <= 100)), `${where}: the camera of ${stage.src} needs a point given as two percentages`);
     expect(!ambience || weathers.includes(ambience), `${where}: unknown ambience "${ambience}"`);

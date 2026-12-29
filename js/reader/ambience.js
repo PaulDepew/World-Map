@@ -29,13 +29,13 @@ export const KINDS = {
     move: (mote, t, now) => { mote.y += mote.speed * t; mote.x += Math.cos(now / 2300 + mote.sway) * 12 * t; },
   },
   smoke: {
-    density: 26, tint: '120,176,236', ink: '52,92,150',
-    make: () => ({ speed: rand(-30, -10), size: rand(16, 60), alpha: rand(0.02, 0.07), sway: rand(0, 7) }),
+    density: 26, tint: '120,176,236', ink: '52,92,150', soft: true,
+    make: () => ({ speed: rand(-30, -10), size: rand(24, 80), alpha: rand(0.05, 0.14), sway: rand(0, 7) }),
     move: (mote, t, now) => { mote.y += mote.speed * t; mote.x += Math.sin(now / 2600 + mote.sway) * 18 * t; },
   },
   shadows: {
-    density: 26, tint: '4,8,12',
-    make: () => ({ speed: rand(-24, 24), size: rand(30, 110), alpha: rand(0.05, 0.16), sway: rand(0, 7) }),
+    density: 26, tint: '4,8,12', soft: true,
+    make: () => ({ speed: rand(-24, 24), size: rand(50, 150), alpha: rand(0.1, 0.26), sway: rand(0, 7) }),
     move: (mote, t, now) => { mote.x += mote.speed * t; mote.y += Math.sin(now / 3000 + mote.sway) * 10 * t; },
   },
   stars: {
@@ -70,6 +70,22 @@ export const KINDS = {
     move: () => {},
   },
 };
+/** Smoke and shadow have no edge, so each puff is one soft picture, drawn once and then only stretched. */
+const puffs = new Map();
+function puff(color) {
+  if (!puffs.has(color)) {
+    const canvas = document.createElement('canvas');
+    canvas.width = canvas.height = 128;
+    const pen = canvas.getContext('2d');
+    const soft = pen.createRadialGradient(64, 64, 0, 64, 64, 64);
+    for (const [at, alpha] of [[0, 1], [0.35, 0.62], [0.7, 0.16], [1, 0]]) soft.addColorStop(at, `rgba(${color},${alpha})`);
+    pen.fillStyle = soft;
+    pen.fillRect(0, 0, 128, 128);
+    puffs.set(color, canvas);
+  }
+  return puffs.get(color);
+}
+const cloud = (pen, mote, color) => { const wide = mote.size * 3.2; pen.drawImage(puff(color), mote.x - wide / 2, mote.y - wide / 2, wide, wide); };
 const dot = (pen, mote) => { pen.beginPath(); pen.arc(mote.x, mote.y, mote.size, 0, Math.PI * 2); pen.fill(); if (mote.glow) { pen.globalAlpha *= 0.22; pen.beginPath(); pen.arc(mote.x, mote.y, mote.size * 3.4, 0, Math.PI * 2); pen.fill(); } };
 
 export function createAmbience(canvas, name, moving) { // `name` may be left out, and nothing falls until `turn` names something
@@ -98,10 +114,11 @@ export function createAmbience(canvas, name, moving) { // `name` may be left out
   function paint(now) {
     pen.clearRect(0, 0, width, height);
     if (!kind) return;
-    pen.fillStyle = pen.strokeStyle = `rgb(${(light && kind.ink) || kind.tint})`;
+    const color = (light && kind.ink) || kind.tint;
+    pen.fillStyle = pen.strokeStyle = `rgb(${color})`;
     for (const mote of motes) {
       pen.globalAlpha = mote.alpha * (mote.pulse ? 0.65 + 0.35 * Math.sin(now / 700 + mote.sway * 3) : 1);
-      (kind.draw ?? dot)(pen, mote);
+      if (kind.soft) cloud(pen, mote, color); else (kind.draw ?? dot)(pen, mote);
     }
   }
   function tick(now) {

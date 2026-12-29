@@ -184,9 +184,13 @@
        "lines": [
         "He speared a roast potato and chewed absently as he surveyed the room. It was busier than usual. People of every kind could be found upon the roads of the Shadows, some by choice, and some because they were lost, and all of them doing their best to survive. There were men with the hides and the faces of animals, and folk of every shade and hue. Once he had even seen a creature that was made entirely of some thick liquid, but they had found no common tongue, and he had never seen another like it."
        ],
-       "paper": true,
-       "hold": 3,
-       "rest": 1.5
+       "at": [
+        50,
+        35
+       ],
+       "lit": "wytch",
+       "hold": 2.5,
+       "rest": 2.5
       },
       "On the stage, Lysarra was singing about the death of a lover. It was a very old song, and a popular one. In most places they sang it for the Sun and the Moon. But out here they sang it for the Shadow. They sang of how he had fallen, and of the Moon’s despair for him, and how she had turned her face from all the world and gone on searching for him in the dark. She let the last notes hang in the air. For a moment no one moved. Then the crowd roared, and she smiled and dropped a quick curtsy, and at once she was surrounded.",
       {
@@ -264,15 +268,20 @@
        "arrive": "cut"
       },
       "The music stopped. Two figures in hooded white cloaks strode in. They walked to the center of the hall and halted there, and their hoods turned slowly from one side to the other. Then they threw them back.",
-      "Bodgkin forgot to breathe. They had the shape of men, more or less, but they had been drawn too long, and all of their angles were too sharp. Their skin was the color of snow. In place of hair, a pale and holy fire clung about their heads. Their robes were white, and their loose trousers were tucked into boots of wrapped white cloth. Their eyes were black, and a white static moved in them. They were two of the most beautiful creatures that he had ever seen, and every hair upon his ears was standing on end.",
       {
-       "art": {
+       "stage": {
         "src": "lucky-and-blues/seraphim.webp",
         "width": 625,
         "height": 1518,
-        "alt": "Two figures in white, drawn too long and too sharp, pale fire burning where their hair should be.",
-        "layout": "plate"
-       }
+        "alt": "Two figures in white, drawn too long and too sharp, pale fire burning where their hair should be."
+       },
+       "lines": [
+        "Bodgkin forgot to breathe. They had the shape of men, more or less, but they had been drawn too long, and all of their angles were too sharp. Their skin was the color of snow. In place of hair, a pale and holy fire clung about their heads. Their robes were white, and their loose trousers were tucked into boots of wrapped white cloth. Their eyes were black, and a white static moved in them. They were two of the most beautiful creatures that he had ever seen, and every hair upon his ears was standing on end."
+       ],
+       "camera": "down",
+       "lit": "pale",
+       "hold": 2.5,
+       "rest": 2.5
       },
       "“*We come seeking that which is ours*,” they said. They spoke in unison, a woman’s voice and a man’s, and it echoed in the small hall. “*It calls to us. We feel its presence here. Hand it over now, and we shall spare you. Refuse, and we shall tear this place apart in search of that which was taken from us.*”",
       "All around the room, hands went to weapons, or people pressed themselves back against the walls. *Seraphim*, someone whispered. Blue reached beneath the bar and brought up a great flat cleaver, as long as his arm. But Sir Arthur laid a hand upon it. He shook his head, rose from his stool, and sauntered out onto the floor with his palm resting lazily on the hilt of his rapier. He clicked his tongue. Ten feet from the pair he stopped, adjusted his hat, and narrowed his eyes at them.",
@@ -390,17 +399,19 @@
       },
       "They came together with a crash. Bodgkin dragged himself beneath a table with his hand clamped to his shoulder. He could scarcely follow what he was seeing. Blades sprang from the strangers’ hands out of nowhere, and they twisted their bodies into impossible shapes to escape every counterblow. Even with one arm, the wounded one was too much for Blue. Small cuts were opening all over him. The cleaver was getting slower. Lucky still moved as casually as if he were dancing, but there was sweat running down his face, and Bodgkin saw his eyes flick toward his friend.",
       {
-       "text": "Lucky put a hand in his pocket and took out a coin.",
-       "hold": 1.5
-      },
-      {
-       "art": {
+       "stage": {
         "src": "lucky-and-blues/coin-flip.webp",
         "width": 239,
         "height": 517,
-        "alt": "A thumb flicks a gold coin into the air.",
-        "layout": "plate"
-       }
+        "alt": "A thumb flicks a gold coin into the air."
+       },
+       "lines": [
+        "Lucky put a hand in his pocket and took out a coin."
+       ],
+       "camera": "up",
+       "lit": "sun",
+       "hold": 2.5,
+       "rest": 2.5
       },
       "It was gold and plain. There was a woman upon one side of it and an hourglass upon the other. He set it on his thumb and flipped it.",
       {
@@ -592,9 +603,13 @@
        "lines": [
         "The threads of Bodgkin’s mind unfurled before him. They were badly frayed. He examined them one after another until he came upon one that had been knotted up with all the rest, and he began gently to unravel it. Bodgkin’s breath grew shallow and fast. Isaac stopped at once. He held his fingers just above the delicate strands instead, and felt for their vibration, and listened."
        ],
-       "paper": true,
-       "hold": 3,
-       "rest": 2
+       "at": [
+        50,
+        40
+       ],
+       "lit": "sun",
+       "hold": 2.5,
+       "rest": 2.5
       }
      ]
     },
@@ -684,15 +699,25 @@
       "“You missed the fight? There were two of them. I’ve only heard stories, but I swear to you that they looked just like the seraphim in the legends.”",
       "“What could Watchers ever want with a place like this?” said Isaac. Then he saw Bodgkin glance guiltily toward the bed. “They were after the map?”",
       "“It turns people strange, Isaac. I showed it to Blue this afternoon, and the gold fever took him almost at once. He usually keeps it in check. He was ready to *kill* me. He *tried* to kill me. And then he has the audacity to throw me out!” He was trying to sound angry, and his ears had drooped. “I don’t know what to do. Those things might still be out there. I can make my way unseen. But those eyes can see unseen things.”",
-      "Isaac looked at him. It had been a very long time ago. The last refuge of the Velkin was burning, and there was no one left alive in it but a squire, a child in dead men’s armor. Isaac had taken him by the hand and led him through a silver door. He had taught him the hidden roads, and a tune to keep him company on them. And then, one day, he had left, because he always did.",
       {
-       "art": {
+       "stage": {
         "src": "lucky-and-blues/bodgkin-armor.webp",
         "width": 1024,
         "height": 1536,
-        "alt": "A small Velkin in armor far too big for him raises a sword before a burning gate.",
-        "layout": "plate"
-       }
+        "alt": "A small Velkin in armor far too big for him raises a sword before a burning gate."
+       },
+       "lines": [
+        "Isaac looked at him. It had been a very long time ago. The last refuge of the Velkin was burning, and there was no one left alive in it but a squire, a child in dead men’s armor. Isaac had taken him by the hand and led him through a silver door. He had taught him the hidden roads, and a tune to keep him company on them. And then, one day, he had left, because he always did."
+       ],
+       "ambience": "embers",
+       "camera": "out",
+       "at": [
+        45,
+        40
+       ],
+       "lit": "fire",
+       "hold": 2.5,
+       "rest": 2.5
       },
       "And somebody had found the one friend that he had in all the worlds, and had put a thing like this into his hands, and had sent him walking out into the dark with it.",
       "*By his desire*, the demon had said.",
@@ -747,20 +772,25 @@
         "width": 322,
         "height": 451,
         "alt": "Bluejay’s face, giving nothing away.",
-        "layout": "right"
+        "layout": "bust"
        }
       },
       "“Your father orders your return to the Citadel,” he said. “I have been sent to… *help* you… find your way.”",
       "He smiled. There was no joy in it but that of a hunter who has cornered something. All of the windows were shut, and yet the candles had begun to gutter, and a wind stirred among the tables.",
-      "Isaac was not keen on being threatened just now. He looked at that cold face and tried to find someone he knew in it. Crowfeather, King of the Birds, had always had laughter in his eyes. He had taught Isaac all the songs of his subjects, and how to ride upon the winds. And there had been a boy who tagged along after the two of them everywhere, whom Isaac had carried on his shoulders and called his brother. He had cried when Isaac left. He had asked if he could come, too.",
       {
-       "art": {
+       "stage": {
         "src": "lucky-and-blues/king.webp",
         "width": 1024,
         "height": 1536,
-        "alt": "Crowfeather, King of the Birds, laughs with his arms spread wide and birds perched all along them. Beside him, a smaller portrait of him with a bird upon his finger.",
-        "layout": "plate"
-       }
+        "alt": "Crowfeather, King of the Birds, laughs with his arms spread wide and birds perched all along them. Beside him, a smaller portrait of him with a bird upon his finger."
+       },
+       "lines": [
+        "Isaac was not keen on being threatened just now. He looked at that cold face and tried to find someone he knew in it. Crowfeather, King of the Birds, had always had laughter in his eyes. He had taught Isaac all the songs of his subjects, and how to ride upon the winds. And there had been a boy who tagged along after the two of them everywhere, whom Isaac had carried on his shoulders and called his brother. He had cried when Isaac left. He had asked if he could come, too."
+       ],
+       "camera": "up",
+       "lit": "sun",
+       "hold": 2.5,
+       "rest": 2.5
       },
       "*Not yet*, Isaac had said. *When you’re older.* And he had left him there, in his father’s house.",
       "“You used to be afraid of the dark,” said Isaac. “Do you remember? You made me sing until you were asleep.”",
@@ -831,15 +861,25 @@
       "The Hajra. Everyone believed that it was lost. He had searched for it for longer than most kingdoms had existed, and he had almost come to believe so himself. No two of the old tales agreed about it. Some called it a gem that gave life, and others a gem that had life inside it, and none of them could say where it had come from, or whose life it was. But with that in his hands, his father could unmake everything that had ever lived, and begin again. And his father had *wanted* it to be found. He had put it into the hands of the only person whom Isaac would ever come running to save.",
       "Panic and excitement fought within him. He knew that it was a trap. He knew, too, that he was going to follow it anyway. That was the worst of it. His father had always known him so well.",
       "“Isaac?” said Bodgkin. “Where does it lead? The map, I mean. Really.”",
-      "Isaac did not answer for a while. They soared higher and higher, and the stars grew clearer and clearer.",
       {
-       "art": {
+       "stage": {
         "src": "lucky-and-blues/isaac-stars.webp",
         "width": 388,
         "height": 425,
-        "alt": "Isaac lifts his face toward the stars.",
-        "layout": "plate"
-       }
+        "alt": "Isaac lifts his face toward the stars."
+       },
+       "lines": [
+        "Isaac did not answer for a while. They soared higher and higher, and the stars grew clearer and clearer."
+       ],
+       "ambience": "stars",
+       "camera": "in",
+       "at": [
+        50,
+        40
+       ],
+       "lit": "moon",
+       "hold": 3,
+       "rest": 4
       },
       "“I’m not sure yet,” he said. “Shall we go and see?”"
      ]

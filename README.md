@@ -57,7 +57,7 @@ A block is one of these:
 | `"Text with *emphasis*."` | A paragraph |
 | `{ "art": { "src", "width", "height", "alt", "layout" } }` | A drawing. `layout` is `plate`, `wide`, `bust` (small and centered), `left`, `right`, `half` (two side by side), `bleed`, `ghost`, `painting` (a finished picture, not a cut-out) or `photo`. `"enter": "left"` or `"right"` makes it arrive from the way it is moving |
 | `{ "text", "glimpses": [{ "on", "src", … }] }` | A paragraph where the words in `on` open a small sketch |
-| `{ "stage": { "src", "width", "height", "alt" }, "lines": [], "ambience", "camera", "at" }` | A painting that fills the window while those lines of the story pass over it. With no lines, it is only looked at. `ambience` is optional weather inside the picture. `camera` is `across`, `back`, `in`, `out`, `down` or `up`, and `at` is the point it goes to or comes from, as two percentages. `"paper": true` is for a cut-out drawing |
+| `{ "stage": { "src", "width", "height", "alt" }, "lines": [], "ambience", "camera", "at" }` | A painting that fills the window while those lines of the story pass over it. With no lines, it is only looked at. `ambience` is optional weather inside the picture. `camera` is `across`, `back`, `in`, `out`, `down`, `up` or `away`, and `at` is the point it goes to or comes from, as two percentages. `"paper": true` lays a cut-out drawing on the page, and `"lit"` stands it in a pool of light in the dark: `sun`, `moon`, `fire`, `wytch`, `violet`, `pale` or `heaven` |
 | `{ "text", "beat": true }` | A line that stands alone |
 | `{ "text", "shout": true }` | A line that is shouted |
 | `{ "text", "voice": true }` | Words spoken by something vast |

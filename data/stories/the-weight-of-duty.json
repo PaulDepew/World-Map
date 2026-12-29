@@ -173,15 +173,20 @@
        }
       },
       "“Please, Your Grace, free me from this burden. Free me from the trap in which I have been ensnared, for we shall not survive these next thirty years. Monsters grow bold in the shadows, and their mother stirs in her restlessness. The locks of Tartarus have been broken, and demons walk among us. Even the Mother’s grace cannot save you from their darkness!” His voice climbed higher. “They feed, and they grow, and they search for the heart of darkness. They have felt it stirring! They look to see Kato’Ra’El awakened, for his power is absolute, and his torment is eternal. In the deepest pits of Tartarus he has heard their calls. He yearns for freedom, and the ancient shackles strain against his growing strength!”",
-      "Then the lord pushed himself upright. His arms and legs bent strangely, as though some unseen thing were forcing them to obey. His eyes turned black. His jaw unhinged itself, and he howled with a pain and a rage unlike anything that Rhys had ever heard. When he spoke again, it was in almost another voice, and the words cut into the king like a hail of daggers.",
       {
-       "art": {
+       "stage": {
         "src": "the-weight-of-duty/tycho-lost.webp",
         "width": 1024,
         "height": 1509,
-        "alt": "Tycho bends backward, howling, his fingers hooked. His shadow on the floor has claws.",
-        "layout": "plate"
-       }
+        "alt": "Tycho bends backward, howling, his fingers hooked. His shadow on the floor has claws."
+       },
+       "lines": [
+        "Then the lord pushed himself upright. His arms and legs bent strangely, as though some unseen thing were forcing them to obey. His eyes turned black. His jaw unhinged itself, and he howled with a pain and a rage unlike anything that Rhys had ever heard. When he spoke again, it was in almost another voice, and the words cut into the king like a hail of daggers."
+       ],
+       "camera": "down",
+       "lit": "sun",
+       "hold": 2.5,
+       "rest": 2.5
       },
       "“You hide behind the legacy of your ancestors and their whore mother. But soon you too shall feel the full force of the Dread Lord’s terrible power, you wretched pretender. He shall usher in an era of nightmares before he unites us all in bliss. Only the faithful shall share in his rewards and rule this new perfection!”",
       "He fell again to his knees, and his voice became a scream.",
@@ -210,15 +215,21 @@
        }
       },
       "King Rhys rose in anger and motioned the guards back.",
-      "He stood at his full height, and the high crown seemed to glow in the dappled light. Above him, the faces of Artorious and the Reverent Mother looked down in stoic contemplation, as if waiting to judge what he would do. His hand went by instinct to the brilliant sword hilt that hung at his belt, just as his great-grandfather’s once had. Its icy touch reminded him that the sword had not chosen him. Without its acknowledgment, he would never bring it to its full potential.",
       {
-       "art": {
+       "stage": {
         "src": "the-weight-of-duty/rhys.webp",
         "width": 608,
         "height": 1024,
-        "alt": "King Rhys at his full height, crowned and robed in white and gold, two fingers raised and light breaking behind him.",
-        "layout": "plate"
-       }
+        "alt": "King Rhys at his full height, crowned and robed in white and gold, two fingers raised and light breaking behind him."
+       },
+       "lines": [
+        "He stood at his full height, and the high crown seemed to glow in the dappled light. Above him, the faces of Artorious and the Reverent Mother looked down in stoic contemplation, as if waiting to judge what he would do. His hand went by instinct to the brilliant sword hilt that hung at his belt, just as his great-grandfather’s once had. Its icy touch reminded him that the sword had not chosen him. Without its acknowledgment, he would never bring it to its full potential."
+       ],
+       "ambience": "motes",
+       "camera": "up",
+       "lit": "sun",
+       "hold": 2.5,
+       "rest": 2.5
       },
       "But he was still of Caledon blood, and he was still the High King. His family’s sword had not chosen him. That did not mean that other relics had not.",
       "How dared this man speak so boldly, and in so public a place? How dared he insult the Reverent Mother and the legacy of the king’s own family? Rhys tried to speak evenly, but anger betrayed him, and his voice filled the hall.",
@@ -480,15 +491,24 @@
       "There came a sudden rush of air, and a pop, and every candle in the room flickered.",
       "Rhys flung the glass to the floor and snatched up a long knife.",
       "“Who’s there?” he growled. “If you have come to kill me, at least show me your face as you *try!*”",
-      "He surveyed the room with a hunter’s eyes. A man was seated in the armchair in the corner. He was dressed all in white robes, and he was impeccably groomed, his hair and beard close-cropped and peppered with grey. A scar across his nose lent him a rougher look. He was lazily reading a black book. Slowly he raised his eyes to the king though they were hidden behind red, circular glasses of a type Rhys had never seen before.",
       {
-       "art": {
+       "stage": {
         "src": "the-weight-of-duty/carter-read.webp",
         "width": 487,
         "height": 572,
-        "alt": "A man in a white suit and hat sits in an armchair, reading a black book.",
-        "layout": "plate"
-       }
+        "alt": "A man in a white suit and hat sits in an armchair, reading a black book."
+       },
+       "lines": [
+        "He surveyed the room with a hunter’s eyes. A man was seated in the armchair in the corner. He was dressed all in white robes, and he was impeccably groomed, his hair and beard close-cropped and peppered with grey. A scar across his nose lent him a rougher look. He was lazily reading a black book. Slowly he raised his eyes to the king though they were hidden behind red, circular glasses of a type Rhys had never seen before."
+       ],
+       "camera": "in",
+       "at": [
+        50,
+        20
+       ],
+       "lit": "fire",
+       "hold": 2.5,
+       "rest": 2.5
       },
       "“Who are you?” Rhys demanded. “Who sent you? Would you kill me in my smallclothes, coward? I will gut you just the bloody same…”",
       "The stranger lifted a white-gloved hand and snapped the book shut. The sound echoed through the ornate room, and the candles bent in a wind that Rhys could not feel. Unhurried, the man removed his round spectacles and tucked them into his robes.",
@@ -759,15 +779,21 @@
        ]
       },
       "So was the peace that he had brought with him. Jaspers’s mind was suddenly his own again, and it was full of terror. He was turning about frantically when the door across the room swung open.",
-      "Lady Rowena shambled in, black bile pouring down her face. She moved as if her muscles were driven by something that could only imitate the way a person walked. She raised her black eyes to him. They fixed on the hilt, and for a moment she recoiled in what seemed to be a natural fear. Then she growled, and ooze sprayed from her mouth.",
       {
-       "art": {
+       "stage": {
         "src": "the-weight-of-duty/rowena-lost.webp",
         "width": 731,
         "height": 1535,
-        "alt": "What was Lady Rowena reaches out. Black runs down her face and gown.",
-        "layout": "plate"
-       }
+        "alt": "What was Lady Rowena reaches out. Black runs down her face and gown."
+       },
+       "lines": [
+        "Lady Rowena shambled in, black bile pouring down her face. She moved as if her muscles were driven by something that could only imitate the way a person walked. She raised her black eyes to him. They fixed on the hilt, and for a moment she recoiled in what seemed to be a natural fear. Then she growled, and ooze sprayed from her mouth."
+       ],
+       "ambience": "shadows",
+       "camera": "up",
+       "lit": "wytch",
+       "hold": 2.5,
+       "rest": 2.5
       },
       "Jaspers remembered the elegant Lady Rowena from his patrols of the castle. She had always been kind to him. Pity threatened to overwhelm him, and he stood frozen until a drop of the black ooze struck his forearm.",
       {
@@ -838,15 +864,21 @@
      "mood": "light",
      "weather": "motes",
      "blocks": [
-      "All at once, the pain left him. His mind went still. He saw a beautiful woman with red hair, made of the purest light that he had ever seen, and she was reaching out to him. As her warm embrace enveloped him, he knew a calm that he had never felt in all his life. Her voice was like honey.",
       {
-       "art": {
+       "stage": {
         "src": "the-weight-of-duty/pyrha.webp",
         "width": 726,
         "height": 1476,
-        "alt": "A woman with long red hair, all in white, a rose in one hand. She holds out the other.",
-        "layout": "plate"
-       }
+        "alt": "A woman with long red hair, all in white, a rose in one hand. She holds out the other."
+       },
+       "lines": [
+        "All at once, the pain left him. His mind went still. He saw a beautiful woman with red hair, made of the purest light that he had ever seen, and she was reaching out to him. As her warm embrace enveloped him, he knew a calm that he had never felt in all his life. Her voice was like honey."
+       ],
+       "ambience": "motes",
+       "camera": "up",
+       "lit": "heaven",
+       "hold": 3,
+       "rest": 4
       },
       {
        "text": "*Don’t worry, my son. Your mother is here. I will make things better. You need only do as I tell you.*",
@@ -883,15 +915,21 @@
      "quiet": true,
      "mood": "blind",
      "blocks": [
-      "Jaspers stood burned and blinded, holding the golden hilt aloft, and from it there rose a blade of light. Where that light fell, the black ooze bubbled and vanished. The creature shrank from it. He turned his unseeing eyes toward her, and there was a resolute pity on what remained of his face. When he spoke, his voice was gentle, and it was not only his own.",
       {
-       "art": {
+       "stage": {
         "src": "the-weight-of-duty/saint.webp",
         "width": 463,
         "height": 1536,
-        "alt": "Jaspers, burned and blind, lifts a blade of light before his face.",
-        "layout": "plate"
-       }
+        "alt": "Jaspers, burned and blind, lifts a blade of light before his face."
+       },
+       "lines": [
+        "Jaspers stood burned and blinded, holding the golden hilt aloft, and from it there rose a blade of light. Where that light fell, the black ooze bubbled and vanished. The creature shrank from it. He turned his unseeing eyes toward her, and there was a resolute pity on what remained of his face. When he spoke, his voice was gentle, and it was not only his own."
+       ],
+       "ambience": "embers",
+       "camera": "up",
+       "lit": "sun",
+       "hold": 3,
+       "rest": 3
       },
       "“Be at peace, daughter. I am sorry for the torment that they have put you through.”",
       "He brought down the blade, and black ooze poured from the wound. Out of the creature’s mouth came a forced imitation of Lady Rowena’s voice.",
