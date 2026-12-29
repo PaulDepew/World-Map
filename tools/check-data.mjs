@@ -50,7 +50,7 @@ stories.forEach((story, at) => {
   expect(!story.tale || known.tale.has(story.tale), `${where}: no tale "${story.tale}"`);
   const text = read(`stories/${story.id}`);
   const blocks = [...text.parts.flatMap(({ scenes }) => scenes.flatMap((scene) => scene.blocks)), ...text.coda];
-  const art = [story.cover.art, ...blocks.flatMap((block) => [block.art, ...(block.glimpses ?? []), ...(block.coin ?? [])]), ...text.sketchbook].filter(Boolean);
+  const art = [story.cover.art, ...blocks.flatMap((block) => [block.art, block.stage, ...(block.glimpses ?? []), ...(block.coin ?? [])]), ...text.sketchbook].filter(Boolean);
   const used = new Set();
   for (const { src, width, height, alt } of art) {
     expect(existsSync(`${root}assets/stories/${src}`), `${where}: missing picture ${src}`);
@@ -59,7 +59,8 @@ stories.forEach((story, at) => {
     used.add(src);
   }
   if (existsSync(`${root}assets/stories/${story.id}`)) for (const file of readdirSync(`${root}assets/stories/${story.id}`)) expect(used.has(`${story.id}/${file}`), `${where}: picture ${file} is never used`);
-  for (const block of blocks) for (const { on } of block.glimpses ?? []) expect(block.text.includes(on), `${where}: no "${on}" in the paragraph that hides a sketch there`);
+  for (const block of blocks) for (const { on } of block.glimpses ?? []) expect(block.text.includes(on), `${where}: no "${on}" in the paragraph that hides a sketch there`), expect(!on.includes('*'), `${where}: "${on}" may not include emphasis`);
+  for (const { stage, lines } of blocks) if (stage) expect(lines?.length > 0 && lines.every((line) => typeof line === 'string'), `${where}: the scene ${stage.src} needs its lines of the story`);
   for (const { mood } of text.parts.flatMap(({ scenes }) => scenes)) expect(!mood || moods.includes(mood), `${where}: unknown mood "${mood}"`);
   expect(story.cover.art || existsSync(`${root}assets/sigils/${story.cover.sigil}.svg`), `${where}: a cover needs a picture or a sigil`);
   expect(JSON.stringify(story.parts) === JSON.stringify(text.parts.map(({ title }) => title)), `${where}: its list of parts does not match its text`);

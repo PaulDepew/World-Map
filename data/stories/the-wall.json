@@ -104,7 +104,10 @@
     {
      "blocks": [
       "The sun rose on dreams of home. Her mother was there, and her brother, and the whole of the tribe, and they were calling to her to come back. She was not cold anymore. She closed her eyes and sank deeper into the soft snow, and drew it up beneath her chin with blue fingertips, as if it were a blanket. It was so nice here.",
-      "“*WAKE UP!*”",
+      {
+       "text": "“*WAKE UP!*”",
+       "shout": true
+      },
       "The voice filled her skull. She was on her feet before she knew it, as if she had been stung by a bee. She rubbed her eyes and stared. The sun was shining in the trees, and yet, only ten feet away from her, it was night.",
       "She stared at it for a long while before she understood what she was seeing.",
       "It was a wall. It was black, and it went up, and up, and it did not stop.",
@@ -135,7 +138,10 @@
       "In one of the camps there had been three bedrolls and only two skeletons. There was a pot hanging over the cold fire, with a lid on it. She had lifted the lid. For a long time she had stood there and looked at what had frozen inside. It was meat. She had not eaten in four days. Her mouth had begun to water, and she had put out her hand.",
       "She had put the lid back. She had walked away, and it was the hardest thing that she had ever done. She still dreamed about the smell of it.",
       "And at every camp, a little way back beneath the trees, there was a row of small white pebbles, laid out neatly side by side. In some places there were nine of them, and in others there were twenty. She had thought at first that the dead had used them to count the days. But they were always facing the fire. They had been set there by someone who was sitting just outside its light.",
-      "Whoever it was had been watching them starve, and counting.",
+      {
+       "text": "Whoever it was had been watching them starve, and counting.",
+       "beat": true
+      },
       "She crawled to the foot of the wall and leaned against it. It was warm. She hated how grateful she was that it was warm.",
       "She had nothing to go back to. She had lost it all, and if she ever returned to the Desert of Glass, her own people would burn her for a witch, as they should have done the first time. She could hear the flames whenever it was quiet, and it was always quiet here. She could hear Izula.",
       "She could not even remember what they had been fighting about. He was leaving again, and she had wanted to go with him. It was something as small as that. She had been so angry. He had laughed at her, not unkindly, and turned his back, and she had felt it rise in her throat like a scream. Then everything in the tent had been on fire. The hangings were on fire, and the rugs. Izula was on fire. He had come toward her with his arms held out, and she had thought that he was trying to hurt her. It was only much later that she understood. He had been trying to smother her in his cloak. He had thought that she was burning, too.",
@@ -253,7 +259,10 @@
       "“Oh, you are finally awake,” said the old man. “I shall go and fetch the master.”",
       "She pleaded with him. It came out as a moan. She heard his footsteps, and a door closing, and then she was alone.",
       "She wrenched at the chains until the blood made her wrists slick. When that failed, she forced herself to be still, and to learn what she could. Symbols had been etched into the table. She traced them with her fingertips and could make nothing of them. There were grooves, too, cut deep along either side, and they sloped down toward her feet. She followed one of them as far as she could reach, and then she understood what it was for, and she stopped. The stone was stained. It smelled of vinegar, and beneath the vinegar it smelled of something else.",
-      "The door opened.",
+      {
+       "text": "The door opened.",
+       "beat": true
+      },
       "“Welcome, Soli,” said Tylus. “I am sorry for the trickery earlier, but it is often necessary. You might be asking yourself what this is. You can think of it as an entrance exam.”",
       "She heard him cross the room, in no particular hurry.",
       "“When I found you in the woods, I felt a strange power within you. But you could not enter Ebongarde, and that tells me that it is unrefined. We can help you with that here. However, we accept only the most… exceptional of pupils, those whose eyes are open, and who are focused upon greatness. Now we shall ascertain whether you are one of them. Please, show us that power that I felt.”",
@@ -276,7 +285,10 @@
       "*You’re the one with stars in your eyes*, Izula had said. He had always said it, ever since she was small. He had not been afraid of her, not even at the end. He had come to her through the fire with his arms held out.",
       "Above her, the silver flecks glimmered in the black stone.",
       "*Oh*, thought Soli.",
-      "She let go.",
+      {
+       "text": "She let go.",
+       "beat": true
+      },
       "Light poured from her eyes. It spread across her face and down through her body until there was no telling where she ended and it began. The table cracked from end to end. The chains did not melt. They were simply no longer there. Somewhere the old man was wailing and covering his face. Tylus was thrown back against the wall, his robe smoking, and slowly he lowered his arms and beheld her, and the motes in his dark eyes danced and danced.",
       "“Amazing,” he breathed.",
       "The wyrm shrieked in his fist. It thrashed, trying to get away from that searing light. He did not let it. He held it there, though his glove was burning and his hand was burning inside it, and he watched it wither until there was nothing in his palm but ash.",

@@ -1,5 +1,5 @@
 /**
- * Weather for a story's cover, drawn on one small canvas. It runs only while the cover is on screen
+ * Weather for a story's cover or for a scene, drawn on one small canvas. It runs only while its picture is on screen
  * and the tab is in front, and holds still for anyone who has asked for less movement.
  */
 const rand = (low, high) => low + Math.random() * (high - low);
@@ -41,6 +41,11 @@ const KINDS = {
     density: 170, tint: '232,236,255',
     make: () => ({ speed: rand(1, 5), size: rand(0.5, 1.7), alpha: rand(0.25, 0.95), sway: rand(0, 7), pulse: true }),
     move: (mote, t) => { mote.x -= mote.speed * t; },
+  },
+  motes: {
+    density: 70, tint: '255,226,150',
+    make: () => ({ speed: rand(3, 14), size: rand(0.6, 1.8), alpha: rand(0.2, 0.7), sway: rand(0, 7), pulse: true }),
+    move: (mote, t, now) => { mote.y += mote.speed * t; mote.x += Math.sin(now / 2400 + mote.sway) * 9 * t; },
   },
   leaves: {
     density: 34, tint: '232,196,104',

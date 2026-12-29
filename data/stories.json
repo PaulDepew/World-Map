@@ -44,8 +44,14 @@
   "cover": {
    "ambience": "stars",
    "tone": "#f0d68a",
-   "sigil": "tarhriel"
-  }
+   "art": {
+    "src": "ballad/selene-night.webp",
+    "width": 485,
+    "height": 572,
+    "alt": "Selene from behind, dark-haired and cloaked, looks out from a balcony at the moon over a ruined city."
+   }
+  },
+  "drawings": 53
  },
  {
   "id": "the-great-hunt",
@@ -203,13 +209,13 @@
    "ambience": "embers",
    "tone": "#e8c65a",
    "art": {
-    "src": "the-weight-of-duty/crowns.webp",
-    "width": 371,
-    "height": 260,
-    "alt": "Three crowns, the seal of the High Kingdom."
+    "src": "the-weight-of-duty/relic-crown.webp",
+    "width": 604,
+    "height": 370,
+    "alt": "The high crown of Caledon: three bands of gold, woven together and set with lilies."
    }
   },
-  "drawings": 44
+  "drawings": 85
  },
  {
   "id": "the-dark-lord-of-destruction",
@@ -258,9 +264,15 @@
   ],
   "cover": {
    "ambience": "embers",
-   "tone": "#f08a4b",
-   "sigil": "dewrun"
-  }
+   "tone": "#b59af0",
+   "art": {
+    "src": "the-dark-lord-of-destruction/tyberius.webp",
+    "width": 429,
+    "height": 563,
+    "alt": "Tyberius Cottonfluff: a small, furious white rabbit with a black horn, in a wizard’s robe and pointed hat."
+   }
+  },
+  "drawings": 60
  },
  {
   "id": "from-shadows",
@@ -454,10 +466,16 @@
    "place/valego"
   ],
   "cover": {
-   "ambience": "smoke",
-   "tone": "#7fb6e8",
-   "sigil": "grimfort"
-  }
+   "ambience": "rain",
+   "tone": "#8fb0f0",
+   "art": {
+    "src": "open-eyes/indigo.webp",
+    "width": 552,
+    "height": 1024,
+    "alt": "Indigo leans in an alley in the rain, wrapped in blue smoke, a lantern at his belt and a cigarette in his fingers."
+   }
+  },
+  "drawings": 65
  },
  {
   "id": "lucky-and-blues",
@@ -573,6 +591,7 @@
   ],
   "mentions": [
    "lore/aether",
+   "lore/collegium-arcanum",
    "lore/ingonyame-wyrd",
    "lore/malicor",
    "lore/merenese",
@@ -581,7 +600,6 @@
    "lore/reverent-mother",
    "lore/saber-corps",
    "lore/tartarus",
-   "lore/twilight-council",
    "lore/velkin",
    "place/blackstone",
    "place/chemsk",

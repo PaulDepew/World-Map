@@ -53,13 +53,24 @@ function coin([lady, glass]) {
   return h('div', { class: 'coin-table' }, button, said);
 }
 
+/**
+ * A painting that fills the window and holds still while its lines of the story pass over it. The stylesheet
+ * moves the picture with the scroll. With movement turned off, it is a picture with its text underneath.
+ */
+function panorama({ stage: art, lines, ambience }, look) {
+  return h('div', { class: `panorama ${art.width > art.height ? 'is-broad' : 'is-high'}` },
+    h('div', { class: 'panorama-view' }, drawing({ ...art, layout: 'panorama' }, look), ambience && h('canvas', { class: 'weather', 'aria-hidden': 'true', 'data-ambience': ambience })),
+    h('div', { class: 'panorama-lines' }, lines.map((line) => h('p', { 'data-line': '' }, emphasis(line)))));
+}
+
 /** One block of a story, as described in the README. */
 export function block(each, look) {
   if (typeof each === 'string') return h('p', { 'data-line': '' }, emphasis(each));
   if (each.art) return drawing(each.art, look);
+  if (each.stage) return panorama(each, look);
   if (each.verse) return h('p', { class: 'stanza', 'data-line': '' }, each.verse.map((line) => [h('span', { class: 'line' }, emphasis(line)), ' ']));
   if (each.glimpses) return withGlimpses(each, look);
   if (each.coin) return coin(each.coin);
   if (each.sign) return h('p', { class: 'sign', 'data-line': '' }, h('span', { 'aria-hidden': 'true' }, each.sign), h('span', { class: 'sr' }, each.label));
-  return h('p', { class: each.voice ? 'voice' : null, 'data-line': '' }, emphasis(each.text));
+  return h('p', { class: ['voice', 'beat', 'shout'].find((way) => each[way]) ?? null, 'data-line': '' }, emphasis(each.text));
 }

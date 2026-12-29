@@ -7,17 +7,37 @@
     {
      "blocks": [
       "It was a near perfect day in Caervaryn, and High King Rhys Caledon was attempting to conceal his boredom.",
-      "The Magus before him droned on. Dappled light fell through the high stained-glass windows and bathed the throne room in hues of red and gold. In the glass, a red knight with a sword of light and a beautiful woman with red hair and white robes stood to either side of the seal of the High Kingdom: three crowns, intricately arranged in a triangle. They cast their gaze over the crowded hall, whose soaring ceiling humbled all who gathered beneath it. Most of those present were lords and ladies of the court, for only those of standing had been allowed to witness these proceedings.",
+      {
+       "text": "The Magus before him droned on. Dappled light fell through the high stained-glass windows and bathed the throne room in hues of red and gold. In the glass, a red knight with a sword of light and a beautiful woman with red hair and white robes stood to either side of the seal of the High Kingdom: three crowns, intricately arranged in a triangle. They cast their gaze over the crowded hall, whose soaring ceiling humbled all who gathered beneath it. Most of those present were lords and ladies of the court, for only those of standing had been allowed to witness these proceedings.",
+       "glimpses": [
+        {
+         "on": "three crowns",
+         "src": "the-weight-of-duty/crowns.webp",
+         "width": 371,
+         "height": 260,
+         "alt": "Three crowns, the seal of the High Kingdom."
+        }
+       ]
+      },
       {
        "art": {
         "src": "the-weight-of-duty/magus.webp",
         "width": 508,
         "height": 1024,
         "alt": "The Magus, white-bearded in star-embroidered purple, an armful of scrolls and one finger raised.",
-        "layout": "right"
+        "layout": "bust"
        }
       },
       "The king raised his hand, and the old scholar fell silent. Rhys turned his head and badly covered a yawn.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/rhys-yawn.webp",
+        "width": 437,
+        "height": 325,
+        "alt": "King Rhys yawns behind his hand.",
+        "layout": "right"
+       }
+      },
       "“What do the defendants have to say for themselves,” he asked, “before I pass judgment upon them?”",
       "The trial had lasted the whole of the previous day and had dragged through midday today, and he was not about to let it ruin the hunting trip he had planned in the Highwood. The prosecution had provided ample evidence. This was merely a formality, owed to the high station of the accused. Had they not been of noble houses, they would have been gutted already, or thrown into a dungeon to rot and be forgotten. But these were precarious times. If his family wished to go on wearing the high crown, it had to show strength and preserve justice. It would be a fool of a lord who challenged the claim of a Caledon. But there had been fools in the past.",
       "There were documents bearing the signets of the accused, and the statements of witnesses who agreed with one another. There was a ship’s captain who had confessed when he was questioned by the Magi at the Collegium. There was the cargo itself: untaxed spices and textiles, black arcane artifacts, and citizens of the kingdom, bound for the slave blocks of Epros. The high crown had long turned a blind eye to nobles who engaged in less than reputable commerce, so long as they did not step too far out of line. But to do so in such a blatant manner was unbecoming.",
@@ -69,29 +89,112 @@
       },
       "Voices rose from the crowd, and chaos began to grip the room. Growing tired, Rhys lifted his hand for a third time. Again the hall fell silent.",
       "He looked over the accused, one after another, and found among them a gaze that froze his blood.",
-      "It belonged to an older lord with a sharp face and deep-set eyes, whose long jacket and felted hat marked him as a man of the frontier. There was a resignation in his posture that was out of place in any lord, even one in such a position as this.",
+      {
+       "text": "It belonged to an older lord with a sharp face and deep-set eyes, whose long jacket and felted hat marked him as a man of the frontier. There was a resignation in his posture that was out of place in any lord, even one in such a position as this.",
+       "glimpses": [
+        {
+         "on": "felted hat",
+         "src": "the-weight-of-duty/tycho-hat.webp",
+         "width": 435,
+         "height": 456,
+         "alt": "A felt hat, turned in two old hands."
+        }
+       ]
+      },
+      {
+       "art": {
+        "src": "the-weight-of-duty/tycho.webp",
+        "width": 479,
+        "height": 1021,
+        "alt": "Baron Tycho Farwell stands at the rail in a long coat, his hat held to his chest.",
+        "layout": "right"
+       }
+      },
       "“You there,” said the king. His voice echoed from the marble. “What is your name?”",
       "“Baron Tycho Farwell, Your Grace. Mayor of the port of Fyrst, on the Farbank. I served your grandfather, High King Rahan, faithfully, during the Mother’s crusade against the empire. How may I serve you, Your Grace?”",
       "“What do you have to say for yourself? What do you have to say to the people of this kingdom, whom you tried to sell to Mother knows whom? You took part in black sorcery.” Rhys spat. “It is a heresy of the highest magnitude against kingdom and Church. Now you stare down a sentence of death, or of thirty years’ hard labor in service to the crown. In thirty years’ time, will you have paid your debt to the people of this kingdom? Or should I save them the trouble and have you executed now?”",
       "The lord slowly dropped his gaze as he considered the words of the High King.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/tycho-face.webp",
+        "width": 397,
+        "height": 514,
+        "alt": "Tycho Farwell, gaunt and resigned.",
+        "layout": "left"
+       }
+      },
       "Rhys might not be the king that his ancestor had been, but he had been trained for the crown since birth, and he knew how to speak with its authority. When he chose to, his words held weight. He could move the armies of nations. He would defend his ancestor’s legacy until his last breath, and no weakness of his would shatter the tenuous alliances that made up High Caledon. The generations had forgotten what the men of this nation had done to defend them from horrors they could scarcely imagine. Such monsters were spoken of now only to frighten children into doing their chores, or to keep them from wandering off in the night. But they had been very real, and they had spilled more of the kingdom’s blood than he cared to recall.",
       "His mind had begun to wander to other matters. It took him a moment to realize how quiet the hall had become.",
       "From the man before him came a low, wheezing laugh.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/tycho-laugh.webp",
+        "width": 386,
+        "height": 511,
+        "alt": "Tycho laughs.",
+        "layout": "bust"
+       }
+      },
       "At first the audacity of it stunned him. Then an indignant anger began to rise. No one laughed at him, least of all when he spoke with the authority of the crown. He tried to answer calmly, but his voice was shorter than he would have liked.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/rhys-angry.webp",
+        "width": 419,
+        "height": 329,
+        "alt": "King Rhys, furious.",
+        "layout": "left"
+       }
+      },
       "“And what do you find so funny, Lord Farwell?”",
       "The laughter went on. It took more strength than Rhys cared to admit to keep his courtly composure and not shout until his face turned red. The assembled nobles looked on in shock.",
       "“I asked what you found so funny,” he said, and grit had entered his eloquence. “Or are you rather fond of death?”",
       "He forced a chuckle and gestured to the room, and the nobles joined him with timid laughter, unsure as to if they should ridicule the madman before them.",
       "Lord Farwell clapped his hands together. He fell to his knees before the king and bent low, as if he meant to bury his face in the solid marble. His words came calmly at first, but as he went on, the panic in them rose until the hall was silent again.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/tycho-kneels.webp",
+        "width": 751,
+        "height": 570,
+        "alt": "Tycho on his knees, his hands clasped.",
+        "layout": "plate"
+       }
+      },
       "“Your Grace, to send me to my death would be the greatest kindness that you could show me. I was devoted to the Mother. I was. But then I learned what lurks upon the far coasts, in the shadows of Taloa. It commands me to obey, and if I do not, a fate worse than death awaits me in the City of Glass.”",
       "He lifted his head. A painful smile was plastered across his face, and tears of joy and agony streamed down his taut cheeks.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/tycho-tears.webp",
+        "width": 384,
+        "height": 505,
+        "alt": "Tycho smiles, and tears run down his face.",
+        "layout": "right"
+       }
+      },
       "“Please, Your Grace, free me from this burden. Free me from the trap in which I have been ensnared, for we shall not survive these next thirty years. Monsters grow bold in the shadows, and their mother stirs in her restlessness. The locks of Tartarus have been broken, and demons walk among us. Even the Mother’s grace cannot save you from their darkness!” His voice climbed higher. “They feed, and they grow, and they search for the heart of darkness. They have felt it stirring! They look to see Kato’Ra’El awakened, for his power is absolute, and his torment is eternal. In the deepest pits of Tartarus he has heard their calls. He yearns for freedom, and the ancient shackles strain against his growing strength!”",
       "Then the lord pushed himself upright. His arms and legs bent strangely, as though some unseen thing were forcing them to obey. His eyes turned black. His jaw unhinged itself, and he howled with a pain and a rage unlike anything that Rhys had ever heard. When he spoke again, it was in almost another voice, and the words cut into the king like a hail of daggers.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/tycho-lost.webp",
+        "width": 1024,
+        "height": 1509,
+        "alt": "Tycho bends backward, howling, his fingers hooked. His shadow on the floor has claws.",
+        "layout": "plate"
+       }
+      },
       "“You hide behind the legacy of your ancestors and their whore mother. But soon you too shall feel the full force of the Dread Lord’s terrible power, you wretched pretender. He shall usher in an era of nightmares before he unites us all in bliss. Only the faithful shall share in his rewards and rule this new perfection!”",
       "He fell again to his knees, and his voice became a scream.",
       {
        "text": "“*Vael’na! Vael’na suul! Karoth im dremaa, karoth im dremaa’sa! Oom vossh anaheth, nethrul oom ish! Vael’na suul, ish karoth!*”",
        "voice": true
+      },
+      {
+       "art": {
+        "src": "the-weight-of-duty/tycho-howl.webp",
+        "width": 466,
+        "height": 674,
+        "alt": "Tycho’s face: the eyes black, the jaw far too wide.",
+        "layout": "left"
+       }
       },
       "None there understood the words, but they felt them. They spoke of one who would come to transcend the dream and awaken the dreamer, and of a corrupted world that must end so that it could be born anew.",
       "The nobles recoiled. Soldiers rushed forward and leveled their halberds at the raving man, who had by now been reduced to unintelligible sobbing. He lay curled upon the cold marble, writhing in agony. He tried to scream, and only a pained gurgling came from his throat.",
@@ -106,16 +209,46 @@
       },
       "King Rhys rose in anger and motioned the guards back.",
       "He stood at his full height, and the high crown seemed to glow in the dappled light. Above him, the faces of Artorious and the Reverent Mother looked down in stoic contemplation, as if waiting to judge what he would do. His hand went by instinct to the brilliant sword hilt that hung at his belt, just as his great-grandfather’s once had. Its icy touch reminded him that the sword had not chosen him. Without its acknowledgment, he would never bring it to its full potential.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/rhys.webp",
+        "width": 608,
+        "height": 1024,
+        "alt": "King Rhys at his full height, crowned and robed in white and gold, two fingers raised and light breaking behind him.",
+        "layout": "plate"
+       }
+      },
       "But he was still of Caledon blood, and he was still the High King. His family’s sword had not chosen him. That did not mean that other relics had not.",
       "How dared this man speak so boldly, and in so public a place? How dared he insult the Reverent Mother and the legacy of the king’s own family? Rhys tried to speak evenly, but anger betrayed him, and his voice filled the hall.",
       "“Look upon this madness, lords and ladies, and weep. This pathetic fool has been lost to the darkness and twisted by a wickedness most foul. Speak of his fate to others, for it is the fate of all who are corrupted by the dark forces that seek to tear High Caledon asunder!”",
       "He turned to the madman on the floor. With two fingers he drew sigils in the air before him, and they hung there in lines of bright light, distorting the space around them.",
       "“Wretch of the darkness! I am Rhys Avalondus Osmotis Caledon, High King of Caerveryn, Lord of the Westlands, Regent of the Northern Frontiers and Steward of the Shattered Islands, Defender of the Land, the People and the Mother’s Grace. I am the light that cuts through the dark and the rock that breaks the waves. I am oathbound to fight the evils that seek to destroy our world and corrupt our people. From the invasion of the Empire of Dawn, through the Wyldwalker Incursion, we have stood in constant vigilance against the agents of the shadows and their disgusting perversions.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/rhys-face.webp",
+        "width": 638,
+        "height": 569,
+        "alt": "King Rhys, crowned, looking down.",
+        "layout": "right"
+       }
+      },
       "“It is my duty to mete out the Mother’s justice. I do not relish that burden, but today I welcome it. Your crimes are inexcusable. They desecrate all that we hold dear as a nation. For your blasphemous words and your acts of black sorcery, I will show you the true might of High Caledon, so that as your soul wanders the pits of Tartarus, you may warn them of the power that awaits them here. Behold Hubris, the weight of duty!”",
       "He began to chant in an archaic tongue. The dappled light drifted together and lengthened into a spear made of a million points of radiance. One spear became two, and two became four, and four became eight, until thirty-two of them hung humming in the air behind him. The king raised his voice to complete the incantation.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/spears.webp",
+        "width": 406,
+        "height": 1001,
+        "alt": "Spears drawn out of light.",
+        "layout": "plate"
+       }
+      },
       "“And I, who bear the weight of duty, shall act with diligence to eradicate the shadows that would see the light snuffed out. I call down the flame of the Morning Glory! Show the darkness your mercy!”",
       "He held two fingers upright before his face, as if in prayer, and looked upon the wretched being at his feet. In that stark light, the man seemed so pitiful and so small. But Rhys knew the great evil that he represented. Straining as if beneath a heavy weight, he pointed.",
-      "The spears flew.",
+      {
+       "text": "The spears flew.",
+       "beat": true
+      },
       "Thirty-two shafts of radiant light pierced the cowering man. He screamed. Wherever the light touched him, his body simply ceased to be. The crowd cried out in horror as every trace of him was destroyed, and then the light faded, and there was nothing left but a crater in the marble, without so much as a pebble of rubble at its center.",
       "The king turned and walked with purpose back to his throne. He sat slowly and watched the stunned faces of his court, and he tried to hide how badly he needed to catch his breath.",
       "In the crowd he saw a pair of eyes. They were the deepest blue he had ever known.",
@@ -139,8 +272,19 @@
        }
       },
       "*Vivi*, he thought, before he could stop himself. *You were always the strongest of us.*",
-      "He pushed the thought aside and said a silent prayer to his ancestor.",
-      "*I am sorry, Artorious. I do not know how you did it. It takes all I have to keep this remnant of your legacy from tearing itself apart. How much strength did it take to build? How can I inspire the nations, when I cannot even inspire your sword?*",
+      {
+       "stage": {
+        "src": "the-weight-of-duty/glass.webp",
+        "width": 1024,
+        "height": 1536,
+        "alt": "The king kneels alone, very small, beneath a towering stained-glass window: a red-cloaked knight with a sword of light, and a red-haired woman in white with a rose."
+       },
+       "lines": [
+        "He pushed the thought aside and said a silent prayer to his ancestor.",
+        "*I am sorry, Artorious. I do not know how you did it. It takes all I have to keep this remnant of your legacy from tearing itself apart. How much strength did it take to build? How can I inspire the nations, when I cannot even inspire your sword?*"
+       ],
+       "ambience": "motes"
+      },
       "The Magus was still staring at the crater. Rhys kept himself from slumping and addressed him directly.",
       "“Magus, I sentence the rest of these men to be stripped of their titles and holdings and given thirty years’ labor in service to the crown. See that they are shorn and that their orders are filed with the steward. These are the words of the High King, and his mercy. Guards, see everyone out, and return the convicted to their cells. Court is adjourned.”",
       "After a moment, the captain of the guard collected himself and rallied his men to seize the condemned lords and press the crowd from the hall. Chaos erupted. Through it, Rhys saw Dwenyl Grant struggling to reach him.",
@@ -178,11 +322,20 @@
         "width": 603,
         "height": 1019,
         "alt": "Captain Rolstead bows his head, his helmet beneath his arm.",
-        "layout": "left"
+        "layout": "bust"
        }
       },
       "“Your Grace, the hall is cleared. The prisoners are secured, and their writs of service are being made. Is there anything else you require?”",
       "Captain Rolstead spoke with a military plainness that the king liked. Rhys dismissed him with a nod. The doors echoed closed, and at last he let himself collapse into his throne.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/rhys-throne.webp",
+        "width": 651,
+        "height": 531,
+        "alt": "King Rhys slumps in his throne with a hand over his eyes.",
+        "layout": "plate"
+       }
+      },
       "He sighed heavily and spoke to the empty room.",
       "“You can come out now. I know you are there. You are always there.”",
       "“And there you are,” a woman answered, “making rash and hasty decisions. We could have frozen him and forced the secrets out of him, even if he had been made to forget them. It would have been painful, but that is what the freezing is for. So they don’t scream.”",
@@ -258,6 +411,15 @@
       "But when he looked up, she was gone. Points of blue light were fading in the place where she had stood.",
       "He should have remembered. She had never been one for goodbyes.",
       "He lifted his exhausted frame from the throne. Deep blue eyes and an echo of pure laughter passed through his mind, and he pushed them aside. Vivi was long gone. He reached toward the heavens and stretched until the blood returned to his cramped muscles. Sitting for so long had not been comfortable, but it was his duty as king to judge the accused by the laws of the land.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/rhys-weary.webp",
+        "width": 449,
+        "height": 410,
+        "alt": "King Rhys looks up, tired.",
+        "layout": "right"
+       }
+      },
       "Beyond the window he could see the wild woods that his grandfather had set aside for the hunt when Rhys was a boy, and he longed for the quiet stars. But this was his duty. The weight of the crown was heavy, and he would never falter beneath it."
      ]
     }
@@ -351,11 +513,47 @@
      "mood": "light",
      "blocks": [
       "Where the next room should have been, the king saw a bright spring day. He saw fields of sweet grass and flowers, and fruit trees in abundance. A group of people in simple tunics came running toward the opening and beckoned to him. Carter laid a hand on his back and pushed him gently through.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/rhys-wonder.webp",
+        "width": 504,
+        "height": 537,
+        "alt": "Rhys without his crown, astonished.",
+        "layout": "right"
+       }
+      },
       "The doorway closed behind him.",
       "The strangers surrounded him with warm welcomes and drew him toward their village. They were of the Aetherkin, though he did not know it, and they were of every color and shape and size. A few bore extra or unfamiliar limbs where he would never have expected them. They laughed and teased his mustache as he tried to speak with them. Their words were foreign to his ears. He thought of his kingdom. He thought of the name that had been spoken in his hall, and of the enemies who would come for his empty throne. He had to go back. He turned to look for the door, and there was only the grass, waving in the sun.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/elysium.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "People of every color and shape laugh in a meadow under the fruit trees. A blue-skinned woman in front holds her arms wide open.",
+        "layout": "wide"
+       }
+      },
       "A short, plump woman with blue skin and freckled cheeks took him by the face and kissed him full on the lips.",
       "He felt wonderful. He had not felt this way since he was a boy, kissing his first love in the kitchens of the palace, with her blue eyes and her laughter. As the memory came to him, he found himself forgetting why he had been afraid. There had been something that he was meant to be holding up. It had been very heavy.",
-      "He could no longer remember what it was. His fears melted away, and he let them lead him down to the village, and the sound of music called him home to Elysium."
+      {
+       "art": {
+        "src": "the-weight-of-duty/rhys-bliss.webp",
+        "width": 586,
+        "height": 592,
+        "alt": "Rhys, his eyes closed, smiling.",
+        "layout": "bust"
+       }
+      },
+      "He could no longer remember what it was. His fears melted away, and he let them lead him down to the village, and the sound of music called him home to Elysium.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/rhys-free.webp",
+        "width": 1024,
+        "height": 1536,
+        "alt": "Rhys, barefoot in a plain tunic, stands on a hillside of flowers and reaches out to something ahead of him.",
+        "layout": "plate"
+       }
+      }
      ]
     },
     {
@@ -369,11 +567,29 @@
         "width": 586,
         "height": 1248,
         "alt": "The page boy carries in a heavy platter of cheese and fruit.",
-        "layout": "right"
+        "layout": "bust"
        }
       },
       "From the satchel at his side he had taken a glass jar, and from the jar a dark, wriggling, slimy thing, like a slug with wicked metallic teeth. He forced it into the boy’s mouth and made him swallow it.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/jar-hand.webp",
+        "width": 502,
+        "height": 729,
+        "alt": "A white-gloved hand holds up a jar with something black and toothed inside it.",
+        "layout": "bust"
+       }
+      },
       "The boy writhed and foamed at the mouth. His muffled screams were soon silenced. His body began to melt, until there was only a pool of black sludge upon the carpet, and then a nightmarish head reared up out of the muck. It bellowed in pain. It called for help in the boy’s own voice, but Carter knew that the boy was lost.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/wyrm.webp",
+        "width": 1024,
+        "height": 1246,
+        "alt": "A thing of black tar rears up out of the carpet, all teeth.",
+        "layout": "plate"
+       }
+      },
       "He made himself watch. He had promised never to harm a Caledon. He had made no such promise to the page, and he would not pretend to himself that he had not chosen this. There must be an empty throne. There must be four claimants to it, and four armies, and swords in the hands of every able man in the kingdom. It was a necessary sacrifice, in the grand plan to save the universe.",
       {
        "art": {
@@ -435,18 +651,75 @@
     {
      "blocks": [
       "Jaspers Ash had been training all day, and he was still not satisfied with his form.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/jaspers.webp",
+        "width": 457,
+        "height": 1024,
+        "alt": "Jaspers Ash by torchlight, a wooden practice sword at his side.",
+        "layout": "bust"
+       }
+      },
       "He was alone in the practice yard, working through the last of the cuts by torchlight, when a man in white robes appeared in front of him. He started, then quickly composed himself and leveled his sword at the stranger.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/jaspers-lunge.webp",
+        "width": 753,
+        "height": 533,
+        "alt": "Jaspers lunges with the practice sword.",
+        "layout": "plate",
+        "enter": "right"
+       }
+      },
       "“You there, boy,” said the man. “The king has been killed, and the court has been attacked. Come with me now. It is time.”",
       "“What?” said Jaspers. “I heard no alarm. Who are you? What is going on?”",
+      {
+       "art": {
+        "src": "the-weight-of-duty/jaspers-wary.webp",
+        "width": 364,
+        "height": 493,
+        "alt": "Jaspers, wary.",
+        "layout": "left"
+       }
+      },
       "“There is little time, child, and I have even less patience. Come *now!* I must make a hero out of you”",
       "Jaspers sank into a defensive stance. The practice sword was weighted, and his arms were tired, and he struggled to keep its point from sagging. But as the stranger spoke, a sense of peace came over his mind. He felt as though he recognized the man. He felt as though they were old friends. His fingers opened, and the blade fell. He walked forward. In the back of his mind a voice cried out that this went against all of his training, but he could not stop himself.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/jaspers-calm.webp",
+        "width": 416,
+        "height": 496,
+        "alt": "Jaspers, his eyes half closed, his face gone peaceful.",
+        "layout": "right"
+       }
+      },
       "The man laid a palm upon him and twisted his other hand in the air. Jaspers’s head spun. Sickness rose in his stomach, and his meager dinner spilled across a regal carpet.",
       "He was no longer in the practice yard. He was in the king’s own suites.",
       "He looked about him. A strange black liquid trailed across the floor, hissing as it ate through the carpet and into the stone beneath. The man in white had crossed the room, and he was holding a golden sword hilt. It had no cross guard, after the fashion of the ancient Aelvish blades, and the crest of Caledon was emblazoned on its pommel. There was no blade attached to it. Jaspers recognized it at once. It was the sword of the High King.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/relic-hilt.webp",
+        "width": 197,
+        "height": 581,
+        "alt": "A golden sword hilt with no cross guard and no blade.",
+        "layout": "left"
+       }
+      },
       "He tried to make sense of it. This man had appeared out of nothing, told him that the king was dead, and carried him halfway across the castle in the space of a breath. It was magic. Jaspers had been trained to trust in what he could see, and there was something about the unseen nature of magic that had always made him uneasy.",
       "Then the man was standing directly before him. He placed the gleaming hilt in Jaspers’s hand and looked him in the eye, and he spoke as softly as a father to a son.",
       "“I am sorry to place this heavy burden upon you, but you are the only one strong enough to do what needs to be done. You do not understand that yet. But I see it within you, a spark of valor just waiting to be fanned. Take this sword. It was mine before I gave it to Artorious, and now I give it to you. Use it to stave off the darkness for as long as you are able. Others will falter, and it will be on you to hold strong. Hold faith.”",
-      "The full weight of the hilt fell into Jaspers’s palm, and the man was gone.",
+      {
+       "text": "The full weight of the hilt fell into Jaspers’s palm, and the man was gone.",
+       "glimpses": [
+        {
+         "on": "The full weight of the hilt",
+         "src": "the-weight-of-duty/hilt-study.webp",
+         "width": 83,
+         "height": 307,
+         "alt": "The hilt, gold and black."
+        }
+       ]
+      },
       "So was the peace that he had brought with him. Jaspers’s mind was suddenly his own again, and it was full of terror. He was turning about frantically when the door across the room swung open.",
       "Lady Rowena shambled in, black bile pouring down her face. She moved as if her muscles were driven by something that could only imitate the way a person walked. She raised her black eyes to him. They fixed on the hilt, and for a moment she recoiled in what seemed to be a natural fear. Then she growled, and ooze sprayed from her mouth.",
       {
@@ -477,7 +750,25 @@
       "There was another door behind him, small and plain, the one that the servants used. It stood ajar. He could be through it in three strides. No one would blame him. He was only a squire, unarmed but for a hilt without a blade, and he had been brought here against his will. He could find the captain. He could fetch help.",
       "The voices beyond the door were still screaming. By the time that help arrived, they would have stopped.",
       "Jaspers turned his back on the open door and raised the hilt of the High King.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/jaspers-hold.webp",
+        "width": 485,
+        "height": 582,
+        "alt": "Jaspers grips the golden hilt in both hands.",
+        "layout": "plate"
+       }
+      },
       "It burned. At first it was only warm, and then it was hot, and then it was like gripping a coal. He felt the skin of his palm begin to blister. Every part of him cried out to let it go. He tightened his grip.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/jaspers-grit.webp",
+        "width": 406,
+        "height": 482,
+        "alt": "Jaspers grits his teeth.",
+        "layout": "right"
+       }
+      },
       "He remembered a lesson that Rashel had given the squires only a week before. *When you are overwhelmed by an enemy that you do not understand, trust in the Mother’s guidance. Breathe deeply and clear your mind, so that you may become a vessel for her holy power and her love. Only in her full embrace can a warrior be truly at peace, and only in peace can he be a conduit for her judgment.*",
       {
        "art": {
@@ -490,7 +781,10 @@
       },
       "He tried to clear his mind. The screaming filled it, and the gurgling of the thing that was coming toward him. He planned, and planned again, and each plan split into more, until every possibility imaginable was washing over him at once. The moment stretched. His body jerked as the torrent poured through him, an incomprehensible mass of sights and sounds that expanded without end. He tried to breathe as Rashel had taught them, but his breath came in short, shallow gasps.",
       "The creature reached him. Its hands closed over his face and clawed at his eyes and his mouth, and the ooze ran over his skin, burning and melting. He had never known that there could be such pain.",
-      "He did not let go of the hilt."
+      {
+       "text": "He did not let go of the hilt.",
+       "beat": true
+      }
      ]
     },
     {
@@ -498,8 +792,37 @@
      "mood": "light",
      "blocks": [
       "All at once, the pain left him. His mind went still. He saw a beautiful woman with red hair, made of the purest light that he had ever seen, and she was reaching out to him. As her warm embrace enveloped him, he knew a calm that he had never felt in all his life. Her voice was like honey.",
-      "*Don’t worry, my son. Your mother is here. I will make things better. You need only do as I tell you.*",
+      {
+       "art": {
+        "src": "the-weight-of-duty/pyrha.webp",
+        "width": 726,
+        "height": 1476,
+        "alt": "A woman with long red hair, all in white, a rose in one hand. She holds out the other.",
+        "layout": "plate"
+       }
+      },
+      {
+       "text": "*Don’t worry, my son. Your mother is here. I will make things better. You need only do as I tell you.*",
+       "glimpses": [
+        {
+         "on": "I will make things better",
+         "src": "the-weight-of-duty/pyrha-near.webp",
+         "width": 474,
+         "height": 537,
+         "alt": "The red-haired woman, close, smiling."
+        }
+       ]
+      },
       "Jaspers had been taught, as every child of the kingdom was taught, that the Reverent Mother did not speak. She had spoken to Artorious. She had spoken to the saints. He was a squire, and his dinner was on the king’s carpet.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/pyrha-hush.webp",
+        "width": 605,
+        "height": 725,
+        "alt": "She lays a finger to her lips and smiles.",
+        "layout": "bust"
+       }
+      },
       "He smiled, and everything else fell away. She pressed herself into him, and the two of them were one."
      ]
     },
@@ -508,6 +831,15 @@
      "blocks": [
       "The creature reeled back, screaming, its arms severed from its body.",
       "Jaspers stood burned and blinded, holding the golden hilt aloft, and from it there rose a blade of light. Where that light fell, the black ooze bubbled and vanished. The creature shrank from it. He turned his unseeing eyes toward her, and there was a resolute pity on what remained of his face. When he spoke, his voice was gentle, and it was not only his own.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/saint.webp",
+        "width": 463,
+        "height": 1536,
+        "alt": "Jaspers, burned and blind, lifts a blade of light before his face.",
+        "layout": "plate"
+       }
+      },
       "“Be at peace, daughter. I am sorry for the torment that they have put you through.”",
       "He brought down the blade, and black ooze poured from the wound. Out of the creature’s mouth came a forced imitation of Lady Rowena’s voice.",
       "“Please, don’t, Jaspers. It’s me, lad…”",
@@ -524,9 +856,28 @@
       "“Not anymore, my lady,” he said softly.",
       "He cut at the thing until it no longer moved. Then he rose to his full height, his tired muscles filled with a strength that he did not recognize, and turned toward the door. The cries for help went on. He tried to see what was before him, and there was only darkness. He touched his face. His fingers met melted and scarred flesh where his eyes should have been.",
       "*Let me guide you*, said the voice.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/saint-hears.webp",
+        "width": 325,
+        "height": 446,
+        "alt": "Jaspers turns his ruined face upward, listening.",
+        "layout": "bust"
+       }
+      },
       "The blackness gave way to a grey static. When he concentrated, he found that he could make out the shape of the room and the doorway, its edges traced in glowing light. He crossed to it and pushed the door open.",
-      "Two figures stood in the hallway. Their dark forms seemed to swallow the motes of light from the air around them. It was they who were crying out for help. They were more of the same horrid mimics, set there to lure in the unsuspecting.",
-      "He had stayed to save them, and there had been no one left to save.",
+      {
+       "stage": {
+        "src": "the-weight-of-duty/mimics.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "Two black, faceless figures stand side by side in a long dark hall. They draw threads of light toward themselves, and each has the crescent of a mouth."
+       },
+       "lines": [
+        "Two figures stood in the hallway. Their dark forms seemed to swallow the motes of light from the air around them. It was they who were crying out for help. They were more of the same horrid mimics, set there to lure in the unsuspecting.",
+        "He had stayed to save them, and there had been no one left to save."
+       ]
+      },
       "“What shall I do, Mother?” he asked aloud.",
       "*I have shown you the path*, she answered. *It is you who must now walk it.*",
       "From farther down the hallway came other voices. There were servants behind those doors, and these screams were real.",
@@ -538,7 +889,27 @@
     {
      "blocks": [
       "When the guards finally arrived, they found Jaspers out of breath and covered in burns. He held the golden hilt of the king’s sword weakly in one hand. In the other he held the high crown, half covered in black ooze.",
-      "He turned to them slowly, his face an emotionless mask of exhaustion. The soldiers stared in shock. Beneath the hideous mass of scars and melted skin, they nearly did not recognize him.",
+      {
+       "art": {
+        "src": "the-weight-of-duty/saint-crown.webp",
+        "width": 433,
+        "height": 1134,
+        "alt": "Jaspers with the sword of light lowered in one hand and the stained crown in the other.",
+        "layout": "plate"
+       }
+      },
+      {
+       "text": "He turned to them slowly, his face an emotionless mask of exhaustion. The soldiers stared in shock. Beneath the hideous mass of scars and melted skin, they nearly did not recognize him.",
+       "glimpses": [
+        {
+         "on": "an emotionless mask of exhaustion",
+         "src": "the-weight-of-duty/saint-blind.webp",
+         "width": 386,
+         "height": 450,
+         "alt": "Jaspers’s scarred, sightless face."
+        }
+       ]
+      },
       "“Who is the captain of this company?” he asked.",
       "The captain from the court came forward, stepping lightly around the black liquid that still hissed and bubbled through the floor.",
       "“I am Captain Rolstead of the King’s Guard,” he said. “Jaspers, is that you? What happened here?”",
@@ -565,7 +936,10 @@
         "layout": "bust"
        }
       },
-      "There was no sign of the body."
+      {
+       "text": "There was no sign of the body.",
+       "beat": true
+      }
      ]
     }
    ]
@@ -644,6 +1018,20 @@
    "width": 425,
    "height": 448,
    "alt": "Carter, expressionless."
+  },
+  {
+   "name": "The high crown, from above",
+   "src": "the-weight-of-duty/relic-ring.webp",
+   "width": 454,
+   "height": 475,
+   "alt": "The high crown seen from above, three bands woven together."
+  },
+  {
+   "name": "The king’s sword",
+   "src": "the-weight-of-duty/relic-sword.webp",
+   "width": 340,
+   "height": 1001,
+   "alt": "The golden hilt with its blade of light."
   }
  ]
 }

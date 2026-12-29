@@ -9,36 +9,138 @@
      "blocks": [
       "People hurried past in the rain, and Indigo ignored them. From the shadows of the alley, he surveyed the old manor house across the street.",
       "The ember of his azure cigarette glowed, illuminating a tired face, an unkempt beard, and hair as white as bone. Blue smoke hung heavy in the night air and tangled itself around him. Ash fell from the tip. He exhaled, and more of the smoke swirled out to join the rest.",
+      {
+       "art": {
+        "src": "open-eyes/indigo-smoke.webp",
+        "width": 387,
+        "height": 444,
+        "alt": "Indigo under a wide hat, smoke curling from the cigarette in his lips and blue hairpins in his white hair.",
+        "layout": "right"
+       }
+      },
       "There came a chime in his ear, a message from home. He chuckled softly and raised two fingers to his temple to answer it.",
-      "“You always love checking up on me, don’t you, beautiful?”",
+      {
+       "text": "“You always love checking up on me, don’t you, beautiful?”",
+       "glimpses": [
+        {
+         "on": "beautiful",
+         "src": "open-eyes/skylark-smile.webp",
+         "width": 401,
+         "height": 573,
+         "alt": "Skylark, smiling in spite of herself."
+        }
+       ]
+      },
       "“You know that it’s my job, Indigo,” said Skylark. “I make sure that you stick to the missions you are actually assigned. Foxe wants you to return home, immediately. That is a direct order.”",
+      {
+       "art": {
+        "src": "open-eyes/skylark.webp",
+        "width": 542,
+        "height": 1264,
+        "alt": "Skylark at her desk in the watch-house, two fingers at her temple, maps and letters pinned to the wall behind her.",
+        "layout": "left"
+       }
+      },
       "“I’ll be back soon. I just need to look into a few things.”",
       "“Indigo! We know that this is personal for you. That is why we need to send a full team. Your father was a dangerous man, and who knows what was left in his house after he died…”",
       "“He did not die in that explosion,” said Indigo. His tone was sharp, and the smoke around him began to churn. “He ran away. He was too cold-hearted a bastard to die like that, and he was too smart to have caused such an accident. My father was many things, but he was not clumsy. The careless mixing of basic volatile substances would have been beneath him. And he did not have time for those who were beneath him.”",
+      {
+       "art": {
+        "src": "open-eyes/indigo-glare.webp",
+        "width": 502,
+        "height": 424,
+        "alt": "Indigo, glaring from beneath the brim of his hat.",
+        "layout": "right"
+       }
+      },
       "When she spoke again, her voice was softer.",
       "“Indigo, it has been almost ten years. No one has seen him or heard from him. None of the Lamplighters have found any shred of his existence, on either continent.”",
       "“They didn’t find anything at the site of the explosion, either.”",
       "“You have been over this with Twig. The blast must have vaporized the body. He found traces of blood among the rubble, and that corroborates the story. All of the records agree. Your father, your mother, your brothers. I’m so sorry. But they are gone, and you need to let them go. This is unhealthy. It is why I couldn’t do it anymore…”",
+      {
+       "art": {
+        "src": "open-eyes/twig.webp",
+        "width": 782,
+        "height": 1252,
+        "alt": "Twig, bent double under straps, tags and rolled charts, holds a scrap up to his thick goggles.",
+        "layout": "bust"
+       }
+      },
       "“Do what anymore?”",
       "Skylark sighed. “Just come home, Indigo. Foxe says that he will have your lantern if you cross the line one more time, and this is crossing the line. You are ignoring a direct order! It’s insane. Please. Just come home.”",
+      {
+       "art": {
+        "src": "open-eyes/skylark-hand.webp",
+        "width": 320,
+        "height": 660,
+        "alt": "Skylark holds out one hand, pleading.",
+        "layout": "right"
+       }
+      },
       "Indigo looked across the street.",
       "“I am home,” he said.",
       "He took his fingers from his temple and let go of the spell. He could feel her trying to reach him again. He had been trained to resist such intrusions, and he was able to put it aside, though her relentless effort was certainly annoying. His cigarette had gone out. He summoned a small blue flame above his dark leather glove, relit it, drew in deeply, and let out a great swirling breath to thicken the fog that clung about him.",
       "The street had finally gone quiet. He looked both ways, just to be sure, and crossed it to the gate of the house. He stopped a single pace short. The smoke wafted after him, trying to catch up.",
+      {
+       "art": {
+        "src": "open-eyes/indigo-back.webp",
+        "width": 388,
+        "height": 652,
+        "alt": "Indigo from behind, his long coat dissolving into blue smoke as he walks.",
+        "layout": "left"
+       }
+      },
       "Gingerly he reached out his hand. It met something that he could not see.",
       "He pushed, and it was like pushing against a brick wall. If his father was dead, then why was his curse of banishment still keeping Indigo out of the house?",
       "He gazed up at the manor. Its ornate details and dark crenellations had long since fallen into disrepair. The deep blue paint had faded to a dull grey, and his mother’s garden was overrun with weeds and rot. The iron fence leaned askew, and the gate hung from a single hinge and a locked chain. It had been thirty years since he had set foot in there. The town of Grimfort had grown up all around it, but every detail of this horrid house was etched into his mind, and nothing had truly changed. His father was still a heartless bastard who experimented upon the helpless in order to satisfy his own sick and twisted desire for power. If anything, he would have refused to die just to spite him.",
       "But Indigo would find him one day, in some hovel at the end of the world.",
       "His anger rose, and in his fist the smoke coalesced into a dagger.",
+      {
+       "art": {
+        "src": "open-eyes/indigo-knife.webp",
+        "width": 781,
+        "height": 468,
+        "alt": "Indigo turns with a dagger of blue smoke in each hand.",
+        "layout": "wide",
+        "enter": "right"
+       }
+      },
       "There was a flash of silver beside his head. With inhuman speed he brought up the blade to block it, and a second dagger formed in his other hand as he turned to strike. He saw what it was. He let the dagger dissolve and slapped the thing lightly with his open palm instead.",
       "It was an orb of liquid metal, and it hung spinning in the air before him. Its surface rippled like water, and two eyes and a mouth appeared in it. They looked at him with tears threatening to well up. The lip quivered. It opened its mouth to wail, and Indigo tossed a small piece of scrap metal into it.",
+      {
+       "art": {
+        "src": "open-eyes/orb.webp",
+        "width": 526,
+        "height": 573,
+        "alt": "A floating orb of liquid metal with two bright eyes, a small mouth and a curl of silver on top.",
+        "layout": "plate"
+       }
+      },
       "The creature caught it, smiled, and chewed eagerly. When it had finished, it looked at him with great dissatisfaction. A small appendage grew out of its side and pointed to its mouth.",
       "Indigo chuckled and shook his head. “No, Hestin, you will spoil your dinner. Now make yourself useful, and help me find a way past this barrier.”",
       "Hestin studied the place where Indigo’s hand had been stopped. He waved his appendage through it. Nothing stood in his way. Gleefully he floated through the barrier, and back again, and through it once more.",
+      {
+       "art": {
+        "src": "open-eyes/orb-laugh.webp",
+        "width": 422,
+        "height": 403,
+        "alt": "The orb laughs with its eyes shut.",
+        "layout": "right"
+       }
+      },
       "“Of course,” said Indigo dryly. “The bastard would be so petty as to disown only me.”",
       "He thought of the day that he had left. A rush of emotion threatened to overwhelm him, and he held it at bay and forced it back down. Hestin noticed. He drifted over and nuzzled against Indigo’s cheek like a dog.",
       "Indigo patted his brother on the head and gently pushed him away. “It’s all right, Hestin. Cut it out.”",
       "They crossed back to the alley. From his place among the shadows, Indigo looked up at the tall central tower and the window at its top. He used to look down from there, while his mother and his brothers played in the garden.",
+      {
+       "art": {
+        "src": "open-eyes/sabine-garden.webp",
+        "width": 463,
+        "height": 567,
+        "alt": "A dark-haired woman kneels laughing among roses.",
+        "layout": "plate"
+       }
+      },
       "There were four of them who had not come out of that house with him. He knew what the records said. He had read them so often that the ink had begun to fade.",
       "He drew on his cigarette, and the smoke closed in around him, and he remembered."
      ]
@@ -52,31 +154,146 @@
      "blocks": [
       "Father had not been the same since he returned from his expedition to the far continent of Taloa.",
       "He had always come home with fantastical stories. This time he had hardly left his study. He was often absent from dinner, and he stayed awake at strange hours, and noises came from behind his door that echoed through the dark house.",
+      {
+       "art": {
+        "src": "open-eyes/basten-tales.webp",
+        "width": 627,
+        "height": 902,
+        "alt": "Basten Grimm as he used to be, arms flung wide in the middle of a story, his coat stained with travel.",
+        "layout": "half"
+       }
+      },
+      {
+       "art": {
+        "src": "open-eyes/etan-smile.webp",
+        "width": 414,
+        "height": 611,
+        "alt": "Etan as a small boy, looking up with delight.",
+        "layout": "half"
+       }
+      },
       "Etan, the second eldest of the Grimm boys, was ten years old. He sat in the shadows at the top of the stairs and watched the open doorway of the study below. It was late, but he had heard arguing, and he had come to see what the commotion was about.",
+      {
+       "art": {
+        "src": "open-eyes/etan-stairs.webp",
+        "width": 1017,
+        "height": 965,
+        "alt": "Etan at ten, barefoot and wrapped in a blanket, listening at the top of the dark stairs.",
+        "layout": "plate"
+       }
+      },
       "He could see the great ornate desk, and his father behind it, lighting a pipe. A man stood on the other side with his back to the stairs. Father had many strange friends, but there was something familiar in that pleading voice. Etan listened, not quite understanding.",
       "“You idiots just can’t see the significance of what we have found!” said Basten Grimm.",
+      {
+       "art": {
+        "src": "open-eyes/basten-lecture.webp",
+        "width": 420,
+        "height": 477,
+        "alt": "Basten leans forward, one hand spread, his eyes fierce behind round spectacles.",
+        "layout": "left"
+       }
+      },
       "“We *do* see the significance, Basten. That is why we are so frightened that it seems to have consumed so much of you. What have you been doing with it? Why do you look like you haven’t slept in weeks?”",
       "“I have been attempting to ascertain the nature of the phenomenon,” said his father, with great precision, as if each word had to be set down carefully, “and to see whether it possesses even a fraction of the power that we witnessed on that day. You remember, Krondys. We all saw what it could do. What do you think happened to Shaza? Or to Ambrosius? Or Merine? They were *chosen* by this thing. They were chosen for something more. And I intend to find out what that is.”",
       "“But what about the cost?” said Krondys Randall. “We do not know the forces that we are meddling with! In all my research into the ancient secrets of the gods, I have come across mention of this… *thing*… only once.”",
       "He drew out some papers and shoved them into Basten’s hand. The tired man peered at them through his small black spectacles. He took a long drag from his pipe, and scoffed, and threw them into the fire.",
+      {
+       "art": {
+        "src": "open-eyes/krondys.webp",
+        "width": 1024,
+        "height": 886,
+        "alt": "Krondys Randall leans over the desk and thrusts a sheaf of papers into the lamplight.",
+        "layout": "plate"
+       }
+      },
       "“Paranoid theories, with no basis in reality. The Dread Father is an ancient myth, used to scare stupid men into compliance.”",
-      "“We have *been* to his necropolis! We have seen his nightmares, Basten, and you brought one of them back with you! Are you *mad?*”",
+      {
+       "text": "“We have *been* to his necropolis! We have seen his nightmares, Basten, and you brought one of them back with you! Are you *mad?*”",
+       "glimpses": [
+        {
+         "on": "Are you",
+         "src": "open-eyes/krondys-face.webp",
+         "width": 515,
+         "height": 631,
+         "alt": "Krondys, sweating and frightened."
+        }
+       ]
+      },
       "On the corner of the desk was a glass jar, covered with a black cloth. Etan had not noticed it before. He noticed it now, because it had moved. The two men did not seem to have seen. Very slowly, beneath the cloth, whatever was in the jar turned itself around.",
-      "It was facing the stairs.",
+      {
+       "art": {
+        "src": "open-eyes/jar-covered.webp",
+        "width": 623,
+        "height": 524,
+        "alt": "A glass jar beneath a black cloth.",
+        "layout": "plate"
+       }
+      },
+      {
+       "text": "It was facing the stairs.",
+       "beat": true
+      },
       "A small hand touched his shoulder, and he nearly leapt out of his skin.",
       "“Etan?” said Isen. He had wandered out of bed, seen the light on the stairs, and come to investigate, and his sleepy voice carried all the way down. “Can you get me some water? I don’t want to walk through the dark alone.”",
+      {
+       "art": {
+        "src": "open-eyes/isen.webp",
+        "width": 387,
+        "height": 1009,
+        "alt": "Isen, eight years old and scowling, holds out an empty cup.",
+        "layout": "bust"
+       }
+      },
       "The men fell silent. Krondys left the study quickly and made for the front door.",
       "“If you do not get rid of that thing,” he said in a low voice, over his shoulder, “then Mother help you, Basten. The council will come and take it from you. It is wrong. And the fact that you can’t see that…”",
+      {
+       "art": {
+        "src": "open-eyes/krondys-leaves.webp",
+        "width": 517,
+        "height": 648,
+        "alt": "Krondys hurries away through a door into the rain, looking back over his shoulder.",
+        "layout": "left",
+        "enter": "left"
+       }
+      },
       "He let the words trail away. The door closed sharply behind him, and the click of the latch echoed through the dark hallways.",
       "Etan looked back to the study. His father was staring up at him, and his eyes were like hot irons.",
       "He grabbed Isen by the hand and ran. They heard the study door slam below them. In the nursery, baby Jessen began to wail, and there were hurried footsteps as their mother rushed to comfort him, before he could wake their father any further. As they tumbled into their own room, Isen yanked his hand free, and a small fist landed on Etan’s arm.",
+      {
+       "art": {
+        "src": "open-eyes/jessen.webp",
+        "width": 666,
+        "height": 492,
+        "alt": "Baby Jessen, wrapped in a shawl, looks up with round eyes.",
+        "layout": "plate"
+       }
+      },
       "“What was that for?” he said, no longer sleepy at all. “You nearly took my arm off!”",
       "“Shut up. Father will hear you.”",
       "At once Isen’s face changed. He turned and watched the door. They had all learned to watch doors, these past few months. In the corner, little Tylus lay in his bed with the blanket drawn up to his nose. He had not been asleep. He was watching it, too.",
+      {
+       "art": {
+        "src": "open-eyes/tylus.webp",
+        "width": 326,
+        "height": 863,
+        "alt": "Little Tylus stands with a blanket drawn up to his nose, watching.",
+        "layout": "right"
+       }
+      },
       "What had been on those papers that his father burned? Why was he so angry with his friend? None of it made sense to Etan, but he absorbed it like a sponge. He was good at that. He could remember nearly anything. Mother called it his knack. When he was certain that no one was coming down the hallway, he climbed back into bed and tried to sleep.",
       "Isen shook him. “But what about my water?”",
       "“Oh, get it yourself. You’re not a baby.”",
       "His brother huffed out of the room. A few moments later, Etan heard him come running back, quick and panicked, in the hope that the monsters in the shadows would not get him.",
+      {
+       "art": {
+        "src": "open-eyes/isen-run.webp",
+        "width": 682,
+        "height": 585,
+        "alt": "Isen runs barefoot down a black hallway, looking behind him.",
+        "layout": "plate",
+        "enter": "left"
+       }
+      },
       "He smiled in the dark. In those days, he had still thought that they lived in the shadows."
      ]
     }
@@ -89,32 +306,125 @@
      "blocks": [
       "It took all of the strength that Etan could muster not to punch his father right then and there.",
       "He was fifteen. Hestin had been taken away nearly a week ago, and no one in the family knew what had become of him, and their father refused to hand over the key to his room. On the frontier, Etan was old enough to be considered a man. He was old enough to look after his brothers, if his mother and father would not. But he would always be a child in Basten’s eyes, a fact of which he was all too aware. His own blue eyes raged with fire, and his father’s icy stare put it out.",
+      {
+       "art": {
+        "src": "open-eyes/etan-teen.webp",
+        "width": 600,
+        "height": 1513,
+        "alt": "Etan at fifteen, sleeves rolled, his fists closed at his sides.",
+        "layout": "right"
+       }
+      },
       "“What is wrong with you?” he demanded. “Why won’t you let us see him?”",
       "“He is recovering, and he is not to be disturbed. I will not repeat myself. If you are going to act in such a rash manner, then perhaps it was too early to restore your garden privileges.”",
       "The garden was one of the only places where he felt at ease, and he had only recently regained permission to walk there. He would not have it taken from him again. He bit his tongue.",
+      {
+       "art": {
+        "src": "open-eyes/etan-shut.webp",
+        "width": 457,
+        "height": 520,
+        "alt": "Etan with his eyes shut and his jaw tight.",
+        "layout": "left"
+       }
+      },
       "“What you and your underdeveloped brain fail to realize, Etan,” his father continued, “is that I am a man on the precipice of history. And a man on the precipice of history cares nothing for the petty desires of those beneath him. He is bound for greatness.”",
-      "Etan raised his eyes. He knew what sort of monster his father was becoming. On the precipice of history! The real question was upon which side of it. For all the good that his father claimed to do, Etan had seen only the slow madness that had claimed his mother, who wandered the halls at night and no longer finished her sentences. He had seen the paranoia that gripped his brothers, and the fear that had settled over what had once been a happy home. It was too much. The words were out of his mouth before he could stop them.",
+      {
+       "text": "Etan raised his eyes. He knew what sort of monster his father was becoming. On the precipice of history! The real question was upon which side of it. For all the good that his father claimed to do, Etan had seen only the slow madness that had claimed his mother, who wandered the halls at night and no longer finished her sentences. He had seen the paranoia that gripped his brothers, and the fear that had settled over what had once been a happy home. It was too much. The words were out of his mouth before he could stop them.",
+       "glimpses": [
+        {
+         "on": "wandered the halls at night",
+         "src": "open-eyes/sabine.webp",
+         "width": 299,
+         "height": 1018,
+         "alt": "Sabine, thin and pale in a long shawl."
+        }
+       ]
+      },
       "“All I see is a madman, on the verge of destroying his family!”",
+      {
+       "art": {
+        "src": "open-eyes/etan-glare.webp",
+        "width": 449,
+        "height": 490,
+        "alt": "Etan glares.",
+        "layout": "right"
+       }
+      },
       "They hung heavy in the air. Etan’s heart stopped as he waited for the fire to fall. But his father only strolled over to the globe that he kept in the corner and spun it lazily with one finger. In the silence, he seemed to grow taller.",
       "“A madman, you say,” he said at last, in a low and even tone. He did not turn around. “How is a boy to understand the machinations of a god?”",
       "He stopped the globe. He looked at his son, who stood there resolute and trembling, and walked slowly toward him. From his pocket he fished a small silver key. He held it out, and his voice was nearly a whisper.",
+      {
+       "art": {
+        "src": "open-eyes/basten-key.webp",
+        "width": 386,
+        "height": 1024,
+        "alt": "Basten in a stained apron, a pipe in his mouth, holds up a small silver key.",
+        "layout": "left"
+       }
+      },
       "“Maybe you should go and see your brother. That will put your mind at ease.”",
       "Etan stared at it. Five minutes ago they had nearly come to blows. His father motioned for him to take it, and gingerly he did. Basten returned to his desk, which had been overrun by papers and notes, picked up a stack, and began idly to read.",
       "“Well?” he said. “Didn’t you want to check on your brother?”",
       "Etan ran. He took the stairs two at a time and jammed the key into the lock, and he felt an overwhelming relief when it clicked. He threw open the door.",
+      {
+       "art": {
+        "src": "open-eyes/etan-run.webp",
+        "width": 482,
+        "height": 623,
+        "alt": "Etan takes the stairs two at a time, the key in his fist.",
+        "layout": "plate",
+        "enter": "right"
+       }
+      },
       "The room was empty.",
       "The bed was made, and nothing seemed to have been touched. There was a book on the pillow with a ribbon to mark the page. “Hestin?” he said. He flung open the armoire. He tore the covers from the bed. There was no trace of him, and panic was rising in Etan’s chest, when he heard a strange bubbling sound behind him.",
       "He turned. On his brother’s desk stood a small vase, filled with some metallic liquid. It was swirling. As he drew nearer, it climbed toward the rim, as if it had heard him.",
+      {
+       "art": {
+        "src": "open-eyes/vase.webp",
+        "width": 258,
+        "height": 463,
+        "alt": "A small vase, brimming with living silver that climbs out of its neck.",
+        "layout": "plate"
+       }
+      },
       "Curious and desperate, he leaned over it and looked in.",
-      "Two eyes looked back at him.",
+      {
+       "text": "Two eyes looked back at him.",
+       "beat": true
+      },
       "A small mouth formed beneath them, and out of it came that same bubbling coo. He knew those eyes. He had known them all his life. The mouth twisted and strained.",
       "“Et… an…”",
       "He recoiled in horror. This was his brother. This was all that was left of him. Hestin, who was so kind, who was forever hiding in the library with his nose in a book, was a puddle of silver in the bottom of a vase.",
+      {
+       "art": {
+        "src": "open-eyes/hestin.webp",
+        "width": 643,
+        "height": 944,
+        "alt": "Hestin as he was: a gentle, brown-haired youth in a cardigan, curled in a library window with a book.",
+        "layout": "plate"
+       }
+      }
+     ]
+    },
+    {
+     "quiet": true,
+     "mood": "shadow",
+     "blocks": [
       "The floor creaked. Before he could move, there was a hand over his mouth, and something pinched in the side of his neck. Then he was let go, and his legs folded under him.",
       "His father stood over him with a metal syringe in his hand. His blue eyes were as cold as ice.",
       "“As you can see, the experiment was not a complete success,” said Basten. “He has lost ninety-five percent of his body mass, along with most of his intelligence and his memories. But he has successfully become one with the quicksilver. In this form he is fully amorphous. He has no need to eat, or sleep, or drink, and he is functionally immortal, so long as the majority of him stays together. I have adjusted the calculations. This next experiment will not have the same flaws.”",
       "“Father?” said Etan weakly.",
       "Invisible ropes coiled around him. His father raised a hand, and he rose from the floor and went drifting down the hallway. The ceiling slid by above him. A door stood open a crack, and he saw his mother there. She had both of her hands pressed over her mouth. She looked at him. Then she looked at her husband, and she closed the door.",
+      {
+       "art": {
+        "src": "open-eyes/sabine-door.webp",
+        "width": 340,
+        "height": 435,
+        "alt": "Sabine Grimm behind a door, both hands pressed over her mouth.",
+        "layout": "plate"
+       }
+      },
       "Darkness crept in around the edges. The last thing he heard was his father’s voice, warm with anticipation.",
       "“Maybe now you will finally open your eyes.”"
      ]
@@ -129,13 +439,34 @@
       "Etan opened his eyes, and shut them again at once. The light made him want to vomit.",
       "He lifted his hand to shade himself. When he looked again, he could see through it.",
       "His skin had turned a pale, colorless grey. Wispy tendrils of smoke were trailing from the tips of his fingers. He looked down, and the rest of him was the same. It took him some time to understand where he was. He was sitting in a box made of glass, its edges sealed with lead. In the top there was a single hole, six inches across, and a thin stream of smoke was escaping through it.",
-      "It was him. It was he who was escaping.",
+      {
+       "art": {
+        "src": "open-eyes/etan-box.webp",
+        "width": 673,
+        "height": 1536,
+        "alt": "Etan, grey and half made of smoke, sits in a tall glass box with one small hole in its lid. A candle burns outside it.",
+        "layout": "plate"
+       }
+      },
+      {
+       "text": "It was him. It was he who was escaping.",
+       "beat": true
+      },
       "Beyond the glass, his father sat at a table, writing diligently. He looked up, and his eyebrows rose.",
       "“You’ve finally awoken. I was afraid that you would sleep the whole time your body was disintegrating. As you can tell, the experiment was a success, but I did overlook one small issue. In combining your form with the essence of smoke, I failed to consider that your new body would be unable to hold itself together. For the past…” He checked his watch. “…thirty-seven hours, you have been slowly dissipating. Out of fatherly kindness, I put you in that box to stave off the effects for as long as possible. But it will be up to you to find a way to keep yourself together. Once you have figured that out, the next step will be how to get out.”",
       "Etan flung himself at the glass. His fist burst against it into swirling smoke. He opened his mouth to scream, and there was no sound. He had no voice. He looked wildly about him, and panic began to overwhelm his mind, and as it did, the edges of him blurred and ran.",
       "“Ah, ah, ah,” said his father. “Careful, now. Panic is the ultimate killer. But I did not expect the loss of your voice. Fascinating.”",
       "He made a note of it in a separate notebook and went back to his writing.",
       "Etan stared at the smoke where his hand had been. He thought of what it used to look like. There had been a scar on the thumb, from the time that he and Hestin tried to build a boat. He concentrated on the scar. Slowly, the vague outline of a thumb gathered around it, and then a palm, and an arm. Relief flashed through him, and at once it began to waver.",
+      {
+       "art": {
+        "src": "open-eyes/etan-hands.webp",
+        "width": 392,
+        "height": 1067,
+        "alt": "A hand gathers itself out of smoke: first the bones, then the skin, then a hand.",
+        "layout": "plate"
+       }
+      },
       "He pushed everything else from his mind. He thought only of his own shape, and he pulled the smoke together and held it there.",
       "His father glanced up from his notes. “Faster than the other one. I knew that you would be a stronger candidate.”",
       "He finished his line, set down the pen, and went to the door. There he paused and looked back at the glass box.",
@@ -152,29 +483,141 @@
       "He looked up at the hole at the top of the box.",
       "He knew what he had to do. What he did not know was whether he would be able to put himself back together afterward. If he let go of himself, he might simply go on drifting. There would be a grey haze in his father’s laboratory, and someone would open a window.",
       "All that week he had tried not to think of his father. He had thought of the flowers in the garden, and of the books in the library, and he had recited their names. His mother and his brothers kept intruding, and he pushed them away as well. He would need every bit of strength he had if he was to free them from this house of madness.",
+      {
+       "art": {
+        "src": "open-eyes/etan-flower.webp",
+        "width": 649,
+        "height": 594,
+        "alt": "Etan as a small boy, crouched to touch a flower.",
+        "layout": "bust"
+       }
+      }
+     ]
+    },
+    {
+     "quiet": true,
+     "mood": "void",
+     "blocks": [
       "That night, he closed his eyes and let himself go.",
       "There was no pain. It was worse than that. It was peaceful. He streamed upward through the hole and spread out into the room, thinner and thinner, and something whispered to him that he need not come back.",
-      "*The scar on my thumb*, thought Etan.",
+      {
+       "art": {
+        "src": "open-eyes/etan-smoke.webp",
+        "width": 412,
+        "height": 522,
+        "alt": "Etan’s face with the eyes closed, his white hair streaming away into smoke.",
+        "layout": "plate"
+       }
+      },
+      "*The scar on my thumb*, thought Etan."
+     ]
+    },
+    {
+     "quiet": true,
+     "blocks": [
       "He pulled. Piece by piece he dragged himself together, until he was standing outside the glass upon his own two feet, and shaking.",
       "He held out his hand. The ball of smoke shot into it and hardened into the shape of a key. It did not fit the lock, but he could feel the pins, and he adjusted it until they gave. He muffled the hinges with a wrapping of smoke and crept into the hallway. He had walked this route a thousand times in his mind. He went up the stairs, making himself so light that they did not creak, and came to his brother’s door. He said a small prayer and turned the handle.",
       "It was unlocked.",
       "His father never left that door unlocked. Etan stood there with his hand upon it. On the carpet beneath the keyhole lay a tortoiseshell hairpin, bent at the end. It was his mother’s.",
       "Sabine Grimm had known all along. She had known, and she had closed her door. But some time in the past week she had come down this hallway in the dark, with her hands shaking, and done the only brave thing of which she was capable. He picked up the pin. He thanked Minerva for his luck, and then he thanked his mother, and he slipped inside.",
+      {
+       "art": {
+        "src": "open-eyes/sabine-lock.webp",
+        "width": 1021,
+        "height": 899,
+        "alt": "Sabine kneels in the dark hallway and works a hairpin into a lock, looking back over her shoulder.",
+        "layout": "plate"
+       }
+      },
       "He lit a candle and took the vase from the desk. The silver within it rose into the air, and a pair of eyes blinked open and found him. Hestin made an excited cooing noise and went whirling around his head.",
+      {
+       "art": {
+        "src": "open-eyes/orb-dart.webp",
+        "width": 867,
+        "height": 233,
+        "alt": "The silver orb whirls past, stretched into a ribbon and laughing.",
+        "layout": "wide",
+        "enter": "left"
+       }
+      },
       "“You tricky bastard,” said Etan. His voice was gravel. He put a hand to his throat in surprise. It was the first word that he had spoken in a week. “You can *fly?* What else have you been up to in here?”",
-      "His brother looked at him with concern. A small silver appendage reached out and pointed at his smoky chest. Etan sighed.",
+      {
+       "text": "His brother looked at him with concern. A small silver appendage reached out and pointed at his smoky chest. Etan sighed.",
+       "glimpses": [
+        {
+         "on": "A small silver appendage",
+         "src": "open-eyes/limb.webp",
+         "width": 329,
+         "height": 234,
+         "alt": "A thin silver arm with a pointing hand."
+        }
+       ]
+      },
       "“It’s another of Father’s sick experiments. I don’t have time to explain. We are escaping, and then we are coming back for the others.”",
       "Hestin cooed. Etan put a finger to his lips. The little silver face became very resolute, and it fell in behind him.",
       "The hall was dark and empty. They made their way down the stairs and toward the front door. They had nearly reached it when Etan heard, from the dining room, the scratching of a pen upon parchment.",
       "He stopped.",
-      "A strange calmness came over him. He turned toward the sound. Hestin darted in front of him and spread himself wide to block the way, and Etan thinned his body and walked straight through him.",
+      "A strange calmness came over him. He turned toward the sound. Hestin darted in front of him and spread himself wide to block the way, and Etan thinned his body and walked straight through him."
+     ]
+    },
+    {
+     "quiet": true,
+     "mood": "shadow",
+     "blocks": [
       "His father was sitting at the head of the long table, writing in the dark. There were seven places laid, and the food upon the plates had been there for days.",
+      {
+       "art": {
+        "src": "open-eyes/basten-table.webp",
+        "width": 1183,
+        "height": 614,
+        "alt": "Basten writes at the head of a long table. Its places are all laid, and no one sits at them.",
+        "layout": "wide"
+       }
+      },
       "“Approximately one hundred and seventy-two hours and twenty-four minutes,” said Basten. “That is nearly fifty hours quicker than your brother. But I see that the creature has been hiding some tricks from me.”",
       "He looked up and regarded his sons with a cold, calculating stare.",
       "“This infusion of the black bile has been much more successful than the last. As I told you, I always knew that you would be the better candidate. You were more spirited than your brother.”",
       "He bent to his notes again. Moonlight shone upon his spectacles. On the table beside him was the jar, and there was no cloth over it now. It was nearly empty. What remained at the bottom had pressed itself against the glass on the side nearest to Etan, and it was trembling, like a dog that has seen its master come home.",
+      {
+       "art": {
+        "src": "open-eyes/basten-lenses.webp",
+        "width": 364,
+        "height": 508,
+        "alt": "Basten’s face tilted up, the moonlight filling his spectacles so that his eyes cannot be seen.",
+        "layout": "bust"
+       }
+      },
+      {
+       "art": {
+        "src": "open-eyes/jar.webp",
+        "width": 1249,
+        "height": 1199,
+        "alt": "The jar without its cloth. Something black and glistening presses up against the inside of the glass.",
+        "layout": "plate"
+       }
+      },
       "Etan felt something in his own chest tremble in reply.",
-      "He stayed calm. But he thought of how easily his father had said that, *your brother*, as if he were speaking of a cracked beaker. Where had the man gone who had taught him the scientific names of the plants and the animals, and enthralled him with tales of far-off lands and ancient battles? Where was the man who had stayed up late with him to name the stars, so that wherever he found himself in the world, he would always know the way home?",
+      {
+       "text": "He stayed calm. But he thought of how easily his father had said that, *your brother*, as if he were speaking of a cracked beaker. Where had the man gone who had taught him the scientific names of the plants and the animals, and enthralled him with tales of far-off lands and ancient battles? Where was the man who had stayed up late with him to name the stars, so that wherever he found himself in the world, he would always know the way home?",
+       "glimpses": [
+        {
+         "on": "tales of far-off lands",
+         "src": "open-eyes/basten-laugh.webp",
+         "width": 589,
+         "height": 639,
+         "alt": "Basten laughing, his spectacles pushed up into his hair."
+        }
+       ]
+      },
+      {
+       "art": {
+        "src": "open-eyes/basten-stars.webp",
+        "width": 765,
+        "height": 1024,
+        "alt": "Basten with a small boy on his shoulders, both of them pointing at the same star.",
+        "layout": "plate"
+       }
+      },
       "The smoke in his hand lengthened and flattened until it was as sharp as a razor. It cut into his palm, and no blood came. He felt no pain at all. He began to laugh.",
       "The pen stopped. His father looked up at him. Etan’s hair had turned stark white, and it was standing on end, and smoke roiled about his head.",
       "“So it has learned to speak again,” said Basten. “And what, may I ask, is so humorous, Etan?”",
@@ -183,11 +626,39 @@
       "“Ah. Unfortunate. Well, hopefully Isen will prove more open-minded.”",
       "Etan hurled the knife.",
       "Basten smiled and lifted his palm, and the blade dissolved around it into nothing.",
+      {
+       "art": {
+        "src": "open-eyes/basten-grin.webp",
+        "width": 464,
+        "height": 464,
+        "alt": "Basten smiles.",
+        "layout": "left"
+       }
+      },
       "“Disappointing,” he said.",
       "Behind that raised hand, the smoke drew itself together again. Etan yanked it back toward him. It went through his father’s palm and drove it down and pinned it to the table. Basten bellowed like a bear. When he looked up, Etan was already upon him with his fist raised. He tried to twist away and was held fast by the knife. He snatched up his pen and stabbed with it, and it struck silver. Hestin had thrown himself in the way, flattened as thin as a plate.",
+      {
+       "art": {
+        "src": "open-eyes/disk.webp",
+        "width": 629,
+        "height": 128,
+        "alt": "The quicksilver, spun flat into a disk, one eye open in the middle of it.",
+        "layout": "wide",
+        "enter": "left"
+       }
+      },
       "In one movement, Etan seized his brother by the edge and swung.",
       "It made hardly any sound. The disk passed through his father’s neck from one side to the other. For a moment nothing seemed to have happened. Then, slowly, the head slid from its place and struck the floor with a thud. The body sank to its knees beside the table, its hand still pinned above it.",
       "Etan fell back, breathing hard. Hestin folded himself into a ball again and hovered around him with small, worried noises. There was red on him. Etan pushed him away.",
+      {
+       "art": {
+        "src": "open-eyes/orb-sad.webp",
+        "width": 516,
+        "height": 322,
+        "alt": "The orb has slumped into a puddle, its eyes wide and worried.",
+        "layout": "plate"
+       }
+      },
       "“There was no other way,” he said. He was not saying it to Hestin. “There was… no other way.”",
       "He let the knife go, and the body slumped to the floor.",
       "His knees would not hold him, and he clung to the table. He made himself look. The man on the floor had carried him upon his shoulders. Remorse twisted inside of him, and the weight of what he had done settled on him, and he was fifteen years old. He turned to go. He did not know where. He would have to wake the others. He would have to tell his mother.",
@@ -195,23 +666,58 @@
       "“What a bother,” said his father. “I hate it when this happens.”",
       "Etan turned around.",
       "The eyes in the severed head were open. They surveyed the room until they came upon the body. The dark ooze that had been pouring out of it shot across the floorboards and fastened upon the neck, and tendril by tendril, it drew the two halves together. The body pushed itself upright, one limb after another. It bent and picked up its own head and set it upon the stump. The black stuff bubbled and closed. Basten rolled his shoulders and cracked his neck with a sickening snap, and beneath those insane blue eyes, there spread a proud smile.",
-      "“That was pretty clever,” he said. “Maybe I misjudged you, son.”",
-      "He started to laugh.",
-      "Etan ran.",
+      {
+       "stage": {
+        "src": "open-eyes/basten-shadow.webp",
+        "width": 1024,
+        "height": 1536,
+        "alt": "Basten Grimm straightens his spectacles and grins in the moonlight. A black line runs around his throat, and the shadow he throws upon the wall has far too many arms."
+       },
+       "lines": [
+        "“That was pretty clever,” he said. “Maybe I misjudged you, son.”",
+        "He started to laugh."
+       ]
+      },
+      "Etan ran."
+     ]
+    },
+    {
+     "quiet": true,
+     "mood": "mist",
+     "blocks": [
       "He burst through the front door into the pouring rain, with Hestin hovering in the smoke at his shoulder. He ran through the garden and tore open the gate. Behind him the laughter went on and on. And above it, from the high window in the tower, he heard a small voice.",
-      "“*ETAN!*”",
+      {
+       "text": "“*ETAN!*”",
+       "shout": true
+      },
       "He stopped.",
       "The rain was very loud. He could have told himself that he had imagined it. He stood in the road with his back to the house, and he knew exactly who it was. It was the voice that had asked him for a glass of water. *I don’t want to walk through the dark alone.*",
-      "“*Etan! Wait! Please! Don’t leave us here!*”",
+      {
+       "text": "“*Etan! Wait! Please! Don’t leave us here!*”",
+       "shout": true
+      },
       "He knew that if he turned around, he would go back. And he knew that if he went back, he would never leave.",
-      "He did not turn around. He began to walk, and then he ran."
+      {
+       "text": "He did not turn around. He began to walk, and then he ran.",
+       "beat": true
+      }
      ]
     },
     {
      "blocks": [
       "He had gone nearly all the way to the port of San Sorellia before he felt that he could rest. There he stowed away on a ship, and it carried him to Valego. He sustained himself upon the fumes of an old oil lamp, until he found a pack of cigarettes that one of the Salarezian sailors had left behind. They were not wrapped in the white paper that the men of the kingdom preferred, but in the petals of a blue flower that grew in those parts, and they smelled of citrus. He took to them. He found that the smoke he drew from them left him with an indigo hue.",
       "He was penniless, and he had no name that he cared to give. He wandered the free cities in search of work, until he fell in with an overly happy man who was always whistling, and who asked him no questions about the color of his skin or the silver thing that rode upon his shoulder. Isaac only asked whether he would like some company. They traveled together for a long time. It was Isaac who told him that a person ought to have a name, and who first called him by the one that he had kept.",
-      "But he had never been able to learn that tune without thinking of a garden, and four small figures in it, a long way down."
+      {
+       "stage": {
+        "src": "open-eyes/garden.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "A garden seen from a high window, over a scarred hand upon the sill: a woman laughing among the roses, two small boys chasing one another, and a baby on a blanket."
+       },
+       "lines": [
+        "But he had never been able to learn that tune without thinking of a garden, and four small figures in it, a long way down."
+       ]
+      }
      ]
     },
     {
@@ -220,16 +726,70 @@
       "Indigo let out a breath of blue smoke and pushed the memories from his mind.",
       "Dawn had come. The rain had stopped, and the business of the town was getting under way. The baker’s boy went by with his cart. A woman carried milk. Indigo studied their faces as they passed before the gate. None of them looked at the house. He had noticed that people in Grimfort never did.",
       "No one had found a body. No one had found *any* of the bodies. Four people had been in there with his father, on the day of the explosion, and not a scrap of them had been recovered but a little blood. He knew what everybody thought of him. Skylark thought that he was sick with grief. Basil Foxe thought that he was a liability. Perhaps they were right. Perhaps he was only a man who had once heard his brother calling for him, and had kept on walking, and could not bear for there to be no one left to go back to.",
-      "He took the bent hairpin from his pocket and turned it over in his fingers.",
+      {
+       "text": "He took the bent hairpin from his pocket and turned it over in his fingers.",
+       "glimpses": [
+        {
+         "on": "bent hairpin",
+         "src": "open-eyes/hairpin.webp",
+         "width": 403,
+         "height": 337,
+         "alt": "A gloved hand holds a bent hairpin."
+        }
+       ]
+      },
       "“Come on, Hestin,” he said quietly. “Let’s go home.”",
       "His brother did not answer him. The little silver orb had gone rigid in the air. It was staring past him.",
+      {
+       "art": {
+        "src": "open-eyes/orb-spike.webp",
+        "width": 481,
+        "height": 420,
+        "alt": "The orb bristles with spikes, staring in fright.",
+        "layout": "plate"
+       }
+      },
       "Indigo looked up.",
-      "In the high window at the top of the tower, someone had lit a candle.",
-      "It burned there, small and steady behind the grimy glass. He did not breathe. He did not blink. A shadow crossed in front of it. Then the light went out, and there was only the window, and the grey sky reflected in it.",
+      {
+       "art": {
+        "src": "open-eyes/indigo-up.webp",
+        "width": 423,
+        "height": 558,
+        "alt": "Indigo looks up.",
+        "layout": "bust"
+       }
+      },
+      {
+       "stage": {
+        "src": "open-eyes/candle.webp",
+        "width": 1024,
+        "height": 1536,
+        "alt": "A tall, rotting manor in the rain. A small figure in a smoking coat looks up at it, and in the highest window of the tower a candle is burning behind the shape of a person."
+       },
+       "lines": [
+        "In the high window at the top of the tower, someone had lit a candle.",
+        "It burned there, small and steady behind the grimy glass. He did not breathe. He did not blink. A shadow crossed in front of it. Then the light went out, and there was only the window, and the grey sky reflected in it."
+       ],
+       "ambience": "rain"
+      },
       "He watched for a very long time. It did not come again.",
-      "In his ear there was a chime, and then another. He did not answer them. Slowly he stepped back into the shadows of the alley, and he lit a fresh cigarette, and the smoke wrapped itself around him.",
+      {
+       "text": "In his ear there was a chime, and then another. He did not answer them. Slowly he stepped back into the shadows of the alley, and he lit a fresh cigarette, and the smoke wrapped itself around him.",
+       "glimpses": [
+        {
+         "on": "He did not answer them",
+         "src": "open-eyes/skylark-quiet.webp",
+         "width": 428,
+         "height": 1049,
+         "alt": "Skylark, her head bowed and her eyes closed, still calling."
+        }
+       ]
+      },
       "His father was in there. He was still alive. And he was not alone.",
-      "Indigo would keep his eyes open for as long as they needed to be."
+      {
+       "text": "Indigo would keep his eyes open for as long as they needed to be.",
+       "beat": true
+      }
      ]
     }
    ]
@@ -238,7 +798,80 @@
  "coda": [
   "Indigo’s notebook. Classified. Held by the Lamplighters as evidence in an ongoing investigation.",
   "*Final entry:* Candle in the tower window, just after dawn. Lit from the inside. I have not slept in four days, and I know how that sounds. Hestin saw it, too.",
-  "*Note, appended in another hand:* Agent has failed to report. Surrender of lantern ordered. The house was searched this morning by a full team and was found to be empty. There was no candle. There was fresh wax upon the sill. — B. Foxe"
+  "*Note, appended in another hand:* Agent has failed to report. Surrender of lantern ordered. The house was searched this morning by a full team and was found to be empty. There was no candle. There was fresh wax upon the sill. — B. Foxe",
+  {
+   "art": {
+    "src": "open-eyes/foxe-wax.webp",
+    "width": 928,
+    "height": 668,
+    "alt": "Basil Foxe kneels at a stone windowsill with his lantern beside him and touches one finger to a run of fresh wax.",
+    "layout": "plate"
+   }
+  }
  ],
- "sketchbook": []
+ "sketchbook": [
+  {
+   "name": "Hestin, before",
+   "src": "open-eyes/hestin-books.webp",
+   "width": 397,
+   "height": 1373,
+   "alt": "Hestin carrying a tower of books."
+  },
+  {
+   "name": "Hestin, before",
+   "src": "open-eyes/hestin-read.webp",
+   "width": 706,
+   "height": 674,
+   "alt": "Hestin smiling over an open book."
+  },
+  {
+   "name": "Hestin, after",
+   "src": "open-eyes/quick-book.webp",
+   "width": 504,
+   "height": 316,
+   "alt": "The quicksilver, shaped into an open book, peeping over the top of itself."
+  },
+  {
+   "name": "Sabine Grimm",
+   "src": "open-eyes/sabine-face.webp",
+   "width": 382,
+   "height": 377,
+   "alt": "Sabine looking up, tired and grave."
+  },
+  {
+   "name": "Basil Foxe",
+   "src": "open-eyes/foxe-letter.webp",
+   "width": 530,
+   "height": 1414,
+   "alt": "Basil Foxe at a window with a letter and a lantern."
+  },
+  {
+   "name": "Basil Foxe",
+   "src": "open-eyes/foxe-stern.webp",
+   "width": 498,
+   "height": 444,
+   "alt": "Basil Foxe with lowered eyes."
+  },
+  {
+   "name": "Basil Foxe, thinking",
+   "src": "open-eyes/foxe-think.webp",
+   "width": 496,
+   "height": 491,
+   "alt": "Basil Foxe with a hand at his chin."
+  },
+  {
+   "name": "Twig, pleased with himself",
+   "src": "open-eyes/twig-smile.webp",
+   "width": 507,
+   "height": 623,
+   "alt": "Twig smiling, his goggles pushed up."
+  },
+  {
+   "name": "Twig, less so",
+   "src": "open-eyes/twig-worry.webp",
+   "width": 581,
+   "height": 652,
+   "alt": "Twig looking worried."
+  }
+ ]
 }

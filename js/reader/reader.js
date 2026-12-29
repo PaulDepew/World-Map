@@ -202,14 +202,14 @@ export function createReader(atlas, kit) {
     document.body.dataset.reading = '';
     root.hidden = false;
     root.scrollTop = 0;
-    const weather = createAmbience(face.canvas, story.cover.ambience, preferences.state.motion);
+    const weather = [createAmbience(face.canvas, story.cover.ambience, preferences.state.motion), ...[...root.querySelectorAll('.panorama .weather')].map((canvas) => createAmbience(canvas, canvas.dataset.ambience, preferences.state.motion))];
     const watcher = reveal();
-    open = { id: story.id, weather, lines: [...root.querySelectorAll('.book [data-line]')], starts: [...root.querySelectorAll('.part-title')], stop() { weather.stop(); watcher.disconnect(); } };
+    open = { id: story.id, weather, lines: [...root.querySelectorAll('.book [data-line]')], starts: [...root.querySelectorAll('.part-title')], stop() { for (const each of weather) each.stop(); watcher.disconnect(); } };
     follow(story, top);
     if (route.part) jump(open.starts[route.part - 1]); else $('#story-title').focus({ preventScroll: true });
     return true;
   }
-  preferences.onChange(({ motion }) => open?.weather?.setMoving(motion));
+  preferences.onChange(({ motion }) => { for (const each of open?.weather ?? []) each.setMoving(motion); });
 
   return { show, hide };
 }

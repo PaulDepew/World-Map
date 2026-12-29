@@ -401,9 +401,15 @@
         }
        ]
       },
-      "It rang.",
+      {
+       "text": "It rang.",
+       "beat": true
+      },
       "Bodgkin had never been able to describe what happened next. He heard the note begin. Then he heard it end, and between the one and the other there was nothing. But Lucky was no longer where he had been. He was standing a yard to the left, breathing hard, and his knuckles were split and bloody. The coin was lying in his open palm. His eyes were closed, and his lips moved. *Thank you, Mother*, he seemed to say.",
-      "And the strangers came apart.",
+      {
+       "text": "And the strangers came apart.",
+       "beat": true
+      },
       "Blow after blow fell upon them, all in the same instant, and there was no one there to strike them. Their beautiful faces split and buckled and turned black. Blue had been in the middle of a wild swing that could not have touched anything. Now, somehow, his feet were planted differently, and the arc of his blade led directly to a long white neck. He felt it. He did not question it. He threw all of his weight behind the stroke.",
       "Orange blood sprayed across his face. The creature was fast, even then. It got its one hand in the way of the blade, or its head would have left its shoulders. Both of them crashed to the floor. Lucky and Blue stood over them and raised their arms to finish it, but there was nothing beneath them but mist. It poured across the boards, under the door, and out into the dark.",
       "It was very quiet.",

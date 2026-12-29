@@ -24,6 +24,15 @@
        ]
       },
       {
+       "art": {
+        "src": "ballad/taelos.webp",
+        "width": 577,
+        "height": 1024,
+        "alt": "Taelos, bare-chested and blazing, strides through a cheering crowd with a shield of gold.",
+        "layout": "bust"
+       }
+      },
+      {
        "verse": [
         "He saw her, and his fiery heart was captive to her grace;",
         "he reached to her with warmth and love and longed for her embrace.",
@@ -46,6 +55,16 @@
         "But valiant rose the golden Sun to face the creeping shade;",
         "he burned for love, he fought for love, and would not be afraid."
        ]
+      },
+      {
+       "art": {
+        "src": "ballad/taelos-fight.webp",
+        "width": 653,
+        "height": 504,
+        "alt": "Taelos braces behind his shield as fire pours from it.",
+        "layout": "wide",
+        "enter": "right"
+       }
       },
       {
        "verse": [
@@ -90,15 +109,56 @@
      "blocks": [
       "In ancient times, when the realms still touched one another and the first legends were young, there was a Sun named Taelos. His golden light fell upon the whole of the world, and all that lay beneath his gaze was made warm by it.",
       "One moonlit eve, when the celestial bodies stood in perfect alignment, he beheld a wondrous sight. Selene, the Moon, emerged from behind the velvet curtain of the night. Her light lay silver upon the earth, and it enchanted all who dared to look upon her face.",
+      {
+       "art": {
+        "src": "ballad/taelos-grin.webp",
+        "width": 426,
+        "height": 357,
+        "alt": "Taelos, grinning.",
+        "layout": "left"
+       }
+      },
       "Their eyes met, and a profound longing awoke in his heart. The Sun, mighty and proud, fell hopelessly in love. The stars whispered of it among themselves, for such a love was forbidden. Day and night were never meant to share one sky.",
       "But another had long desired her. Lycius, lord of the Shadows, had loved Selene in silence for an age, and when he saw to whom her heart had gone, jealousy consumed him. With malice in his heart, he challenged Taelos to a contest of light and darkness. The victor would have the Moon.",
-      "The skies became their battlefield. Flame and shadow clashed across the heavens, each striving for dominion over the other, and the whole of the firmament trembled. But Taelos was driven by an unyielding love, and with each moment he burned brighter. His passion blazed until it scorched the heavens themselves. The Shadows, once so formidable, quailed before him, and flickered, and faded to whispers upon the wind.",
-      "With a triumphant roar, Taelos stood victorious over the darkness that had sought to steal his love.",
+      {
+       "stage": {
+        "src": "ballad/illumination.webp",
+        "width": 1024,
+        "height": 1536,
+        "alt": "An illuminated page in gold and silver. The Sun and the Moon reach for one another across the stars, and beneath them a horned, winged shadow claws upward out of thorns."
+       },
+       "lines": [
+        "The skies became their battlefield. Flame and shadow clashed across the heavens, each striving for dominion over the other, and the whole of the firmament trembled. But Taelos was driven by an unyielding love, and with each moment he burned brighter. His passion blazed until it scorched the heavens themselves. The Shadows, once so formidable, quailed before him, and flickered, and faded to whispers upon the wind.",
+        "With a triumphant roar, Taelos stood victorious over the darkness that had sought to steal his love."
+       ],
+       "ambience": "stars"
+      },
       "But he had burned too brightly. When he turned to Selene in his glory, she could not endure the sight of him. She fled from the flames to the farthest reaches of the sky, and there she was forced to dwell, on the far side of the world from her beloved Sun.",
       "So the lovers were parted forever. Taelos crosses the dome of heaven by day, calling to her. Selene follows the opposite path by night and bathes the world in soft silver light. Each longs for the touch of the other, and never shall they meet.",
+      {
+       "art": {
+        "src": "ballad/taelos-cliff.webp",
+        "width": 656,
+        "height": 570,
+        "alt": "Taelos stands upon a cliff and looks toward a distant moon.",
+        "layout": "wide"
+       }
+      },
       "Yet their love was not without issue. From it was born Serandith Aelior, the first of the Aelves, a child of both Sun and Moon. All the Aelves are descended from her, and so theirs is the inheritance of the stars. That is why they were given dominion over the lesser peoples of Aeterno, and that is why, each year, they crown a Solaris and a Celestia, so that the lovers may be united for a single night.",
+      {
+       "art": {
+        "src": "ballad/serandith.webp",
+        "width": 754,
+        "height": 1536,
+        "alt": "Serandith Aelior, crowned and robed in stars, holds out her hand.",
+        "layout": "bust"
+       }
+      },
       "This is the tale as it has always been told. The bards sing it mournfully, and all who hear it are reminded of the price that love sometimes demands.",
-      "No one who sings it knows that it is a lie."
+      {
+       "text": "No one who sings it knows that it is a lie.",
+       "beat": true
+      }
      ]
     }
    ]
@@ -110,34 +170,276 @@
      "mood": "shadow",
      "blocks": [
       "I am Selene, whom they call the Moon, and I never loved the Sun.",
+      {
+       "art": {
+        "src": "ballad/selene-hood.webp",
+        "width": 401,
+        "height": 559,
+        "alt": "Selene in a white hood, looking straight at you.",
+        "layout": "bust"
+       }
+      },
       "I write this in my own hand and of my own will. There are few left living who know what is written here, and we swore to one another that we would not speak of it. I have kept that oath longer than there have been kingdoms on Aeterno. I will not speak of it now. But I have given my life to the keeping of truth, and I can no longer bear to keep a lie.",
-      "We fought beside one another when the world was in chains, he and I and all the rest whom you now kneel to. He was brave and he was radiant, and he knew it. I trusted him with my life. I did not love him.",
-      "I loved Lycius. I have never loved another.",
+      {
+       "art": {
+        "src": "ballad/selene-write.webp",
+        "width": 682,
+        "height": 571,
+        "alt": "Selene writes at a desk beneath a tall window with the moon in it.",
+        "layout": "plate"
+       }
+      },
+      {
+       "stage": {
+        "src": "ballad/campfire.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "Five tired, ragged people laugh together around a fire in the ruins, broken chains at their feet. The dark-haired woman leans against the man in the black hat. The red-haired woman has her arms about a young man in a torn white coat."
+       },
+       "lines": [
+        "We fought beside one another when the world was in chains, he and I and all the rest whom you now kneel to. He was brave and he was radiant, and he knew it. I trusted him with my life. I did not love him.",
+        "I loved Lycius. I have never loved another."
+       ],
+       "ambience": "embers"
+      },
       "The songs call him a wicked shade, twisted by envy. He is the most just man I have ever known. When our war was won, and others among us chose to remain and be worshipped, he and I chose to keep our watch in the shadows, where someone must. We seldom walked among the gods in those days. We had our work, and we had each other, and it was enough.",
+      {
+       "art": {
+        "src": "ballad/lycius-stern.webp",
+        "width": 421,
+        "height": 474,
+        "alt": "Lycius in dark spectacles and a wide black hat.",
+        "layout": "half"
+       }
+      },
+      {
+       "art": {
+        "src": "ballad/selene-smile.webp",
+        "width": 382,
+        "height": 462,
+        "alt": "Selene, looking down and smiling.",
+        "layout": "half"
+       }
+      },
       "Then Pyrha came to us.",
+      {
+       "art": {
+        "src": "ballad/pyrha.webp",
+        "width": 662,
+        "height": 1533,
+        "alt": "Pyrha in white, a rose held against her heart and a single lock of red in her silver hair.",
+        "layout": "bust"
+       }
+      },
       "You call her the Reverent Mother. I knew her as my friend. She was the wife of Carter Randall, the most brilliant mind of our age, who had led us all to freedom. They had a son, Isaac, and when Isaac fled from his father’s house, grief drove a rift between them. Carter blamed Pyrha for it. Pyrha blamed Carter. She returned to Aeterno, wanting only a little time away from him. She waited for him to follow.",
+      {
+       "art": {
+        "src": "ballad/orrery.webp",
+        "width": 765,
+        "height": 529,
+        "alt": "A father bends over a brass model of the heavens to show it to his small son.",
+        "layout": "half"
+       }
+      },
+      {
+       "art": {
+        "src": "ballad/lyre.webp",
+        "width": 772,
+        "height": 541,
+        "alt": "The boy leans against his mother as she plays the lyre.",
+        "layout": "half"
+       }
+      },
+      {
+       "art": {
+        "src": "ballad/isaac-sad.webp",
+        "width": 415,
+        "height": 420,
+        "alt": "Isaac grown, in a patched hood, his eyes lowered.",
+        "layout": "bust"
+       }
+      },
       "He did not follow. He had found another world to occupy him, and he forgot to look back. The years passed, and then the centuries.",
+      {
+       "art": {
+        "src": "ballad/drawing.webp",
+        "width": 1450,
+        "height": 485,
+        "alt": "The boy stands in a doorway, holding up a drawing. His father sits with his back to him, writing.",
+        "layout": "wide"
+       }
+      },
       "Taelos was here. He was warm, and she had been cold for such a long time. I will not excuse what they did. But I will not call it wicked, either. She was lonely, and he saw her. That was all.",
+      {
+       "art": {
+        "src": "ballad/taelos-laugh.webp",
+        "width": 456,
+        "height": 363,
+        "alt": "Taelos laughs with his head thrown back.",
+        "layout": "right"
+       }
+      },
       "When she came to us, she was carrying his child.",
       "She did not weep. She sat before us with her hands folded over her belly, and she was more afraid than I had ever seen her on any field of battle. “He will come back,” she told us. “One day he will come back, and he will know.”",
       "She did not fear for herself. She feared for the child. Carter had never been able to look upon a flaw in his design without correcting it.",
+      {
+       "art": {
+        "src": "ballad/pyrha-face.webp",
+        "width": 515,
+        "height": 875,
+        "alt": "Pyrha in profile, looking up.",
+        "layout": "left"
+       }
+      },
       "The child would be radiant. No one who saw her could doubt that she was the daughter of the Sun. That much could not be hidden. But her mother could be.",
       "And so we made a song.",
       "If the child must have a mother, let it be the Moon. I offered my name. I offered it freely, for Pyrha was dear to me, and at the time I believed that it was only a name. We told of a forbidden love, so beautiful that no one would think to question it.",
       "But I had a husband, and all who knew us knew it. A love story that ignored him would have been doubted from the first. There had to be a jealous rival. There had to be a villain.",
       "It was Lycius who said it. “Then let it be me,” he told us. “I am already in the shadows.”",
+      {
+       "art": {
+        "src": "ballad/lycius.webp",
+        "width": 515,
+        "height": 1024,
+        "alt": "Lycius walks through the rain in a long black coat, a pistol in his hand, his shadow smoking behind him.",
+        "layout": "plate"
+       }
+      },
       "There was no contest in the heavens. Flame and shadow never clashed for my sake. Lycius did not covet, and he was not cast down. He gave up his good name to protect a child who was not his own, and a friend who had nowhere else to turn. Then he took my hand, and we went home.",
-      "I did not weep until I heard it sung.",
+      {
+       "art": {
+        "src": "ballad/lycius-child.webp",
+        "width": 541,
+        "height": 590,
+        "alt": "Lycius holds a sleeping child against his chest.",
+        "layout": "plate"
+       }
+      },
+      {
+       "text": "I did not weep until I heard it sung.",
+       "beat": true
+      },
+      {
+       "art": {
+        "src": "ballad/selene-weep.webp",
+        "width": 426,
+        "height": 454,
+        "alt": "Selene with her eyes shut and her face turned away.",
+        "layout": "plate"
+       }
+      },
       "The child was born, and she was called Serandith. She was the first of the Aelves, and she was as kind and as luminous as her mother. She never learned the truth from us. Her people learned the song, and they believed it, as we had meant them to. They were born of the Sun and the Moon. They had inherited the stars. And if they were divine, then by what right did any other people walk beside them?",
+      {
+       "art": {
+        "src": "ballad/serandith-bird.webp",
+        "width": 504,
+        "height": 665,
+        "alt": "Serandith from behind. In her hands, where no one can see, she hides a little bird made of clockwork.",
+        "layout": "plate"
+       }
+      },
       "We had wanted only to hide one child. In doing so we taught an empire that it was better than the world. They hunted the small folk from their hills. They put chains upon those who had none to defend them. They did it in my name, and they sang while they did it. I heard them from my tower, year upon year, and I said nothing. To speak would have been to betray her.",
+      {
+       "art": {
+        "src": "ballad/serandith-weary.webp",
+        "width": 595,
+        "height": 659,
+        "alt": "Serandith without her crown, a hand to her brow.",
+        "layout": "bust"
+       }
+      },
+      {
+       "art": {
+        "src": "ballad/selene.webp",
+        "width": 388,
+        "height": 1024,
+        "alt": "Selene, cloaked, with a book beneath her arm.",
+        "layout": "bust"
+       }
+      },
       "Then Carter came home.",
       "I do not know who told him. Perhaps no one did. Perhaps he heard the ballad sung somewhere along the road, and listened to it, and knew at once that it was false, for he had known me, and he had known Lycius. A man so brilliant would not have needed long to find whose name was missing from it.",
+      {
+       "art": {
+        "src": "ballad/carter-side.webp",
+        "width": 579,
+        "height": 540,
+        "alt": "Carter in profile, a scar across his cheek and burning branches at his back.",
+        "layout": "bust"
+       }
+      },
       "You know what he did then. You know the crater where T’Arhriel stood. You know the name that he took, and I will not write it here.",
+      {
+       "art": {
+        "src": "ballad/carter.webp",
+        "width": 1024,
+        "height": 1127,
+        "alt": "Carter Randall in blue and white, his eyes hidden behind red glass. Black branches veined with fire spread behind him like wings.",
+        "layout": "plate"
+       }
+      },
       "They say that he destroyed the Aelves for their arrogance. That is true. It is not the whole of the truth. He was a husband who had been betrayed, and he put out every light in the sky so that he would not have to look at it.",
-      "So this is the cost of our song. It cost Lycius his honor. It cost Pyrha her voice, for she has scarcely spoken since, and your priests have made a sacrament of her silence and have never once asked what she is silent about. It cost the Aelves their city and their empire. In the end, it did not even keep the secret.",
+      {
+       "art": {
+        "src": "ballad/city.webp",
+        "width": 451,
+        "height": 486,
+        "alt": "A gloved hand holds a tiny, perfect city.",
+        "layout": "plate"
+       }
+      },
+      {
+       "text": "So this is the cost of our song. It cost Lycius his honor. It cost Pyrha her voice, for she has scarcely spoken since, and your priests have made a sacrament of her silence and have never once asked what she is silent about. It cost the Aelves their city and their empire. In the end, it did not even keep the secret.",
+       "glimpses": [
+        {
+         "on": "a sacrament of her silence",
+         "src": "ballad/pyrha-rose.webp",
+         "width": 381,
+         "height": 555,
+         "alt": "Two hands closed around the stem of a rose."
+        },
+        {
+         "on": "their city and their empire",
+         "src": "ballad/crown.webp",
+         "width": 281,
+         "height": 427,
+         "alt": "A crown on a broken ledge, hung with cobwebs."
+        }
+       ]
+      },
+      {
+       "art": {
+        "src": "ballad/lycius-down.webp",
+        "width": 408,
+        "height": 468,
+        "alt": "Lycius with his eyes lowered.",
+        "layout": "bust"
+       }
+      },
       "Now the Sun crosses the sky, and I cross it opposite him, and the bards say that he is seeking his beloved. He is not. If he follows me, it is because he is ashamed, and because I am one of the few to whom he could say so. I have never slowed my step to hear it.",
+      {
+       "art": {
+        "src": "ballad/taelos-shame.webp",
+        "width": 464,
+        "height": 402,
+        "alt": "Taelos hides his face behind one arm.",
+        "layout": "bust"
+       }
+      },
       "You may look up tonight and see me there, pale and alone. Do not pity me. I am not longing for the Sun.",
-      "I look down, into the shadows, for my husband. And every night, he looks up."
+      {
+       "text": "I look down, into the shadows, for my husband. And every night, he looks up.",
+       "voice": true
+      },
+      {
+       "art": {
+        "src": "ballad/lycius-steps.webp",
+        "width": 640,
+        "height": 599,
+        "alt": "Lycius sits on a stone step with his hat beside him and looks up at the sky.",
+        "layout": "wide"
+       }
+      }
      ]
     }
    ]
@@ -146,7 +448,150 @@
  "coda": [
   "Placed under seal in the Pale Tower by the hand of the Librarian.",
   "One copy exists. It is not to be read, recited or transcribed while any of those named in it still live.",
-  "*A second hand has written beneath, in very small letters:* I would do it again. — L."
+  "*A second hand has written beneath, in very small letters:* I would do it again. — L.",
+  {
+   "art": {
+    "src": "ballad/lycius-smile.webp",
+    "width": 422,
+    "height": 481,
+    "alt": "Lycius looks up from beneath the brim of his hat, very nearly smiling.",
+    "layout": "plate"
+   }
+  }
  ],
- "sketchbook": []
+ "sketchbook": [
+  {
+   "name": "Serandith, long after",
+   "src": "ballad/serandith-forge.webp",
+   "width": 727,
+   "height": 1024,
+   "alt": "Serandith grown old and strong, masked at an anvil with her hammer raised."
+  },
+  {
+   "name": "Serandith, resting",
+   "src": "ballad/serandith-rest.webp",
+   "width": 681,
+   "height": 565,
+   "alt": "Serandith on a stool with a cup in her hand and an empty stool beside her."
+  },
+  {
+   "name": "Serandith",
+   "src": "ballad/serandith-old.webp",
+   "width": 309,
+   "height": 445,
+   "alt": "Serandith’s lined face, looking away."
+  },
+  {
+   "name": "Serandith, masked",
+   "src": "ballad/serandith-mask.webp",
+   "width": 370,
+   "height": 473,
+   "alt": "Serandith in a smith’s mask."
+  },
+  {
+   "name": "Serandith, unmasked",
+   "src": "ballad/serandith-proud.webp",
+   "width": 388,
+   "height": 469,
+   "alt": "Serandith looking up with a small smile."
+  },
+  {
+   "name": "Her gauntlet",
+   "src": "ballad/gauntlet.webp",
+   "width": 306,
+   "height": 515,
+   "alt": "An iron gauntlet with light running in its seams."
+  },
+  {
+   "name": "Alryc",
+   "src": "ballad/alryc.webp",
+   "width": 475,
+   "height": 1024,
+   "alt": "Alryc, a huge white-haired smith with broken chains on his wrists, leaning on his hammer."
+  },
+  {
+   "name": "Alryc and the bird",
+   "src": "ballad/alryc-bird.webp",
+   "width": 683,
+   "height": 437,
+   "alt": "Alryc bends over a clockwork bird with a tiny tool."
+  },
+  {
+   "name": "Alryc at work",
+   "src": "ballad/alryc-strike.webp",
+   "width": 569,
+   "height": 622,
+   "alt": "Alryc brings down his hammer."
+  },
+  {
+   "name": "Alryc’s hammer",
+   "src": "ballad/hammer.webp",
+   "width": 395,
+   "height": 432,
+   "alt": "A great hammer standing on its head."
+  },
+  {
+   "name": "Alryc",
+   "src": "ballad/alryc-smile.webp",
+   "width": 433,
+   "height": 312,
+   "alt": "Alryc smiling at something below him."
+  },
+  {
+   "name": "Alryc",
+   "src": "ballad/alryc-look.webp",
+   "width": 458,
+   "height": 384,
+   "alt": "Alryc looking into the distance."
+  },
+  {
+   "name": "Alryc",
+   "src": "ballad/alryc-up.webp",
+   "width": 420,
+   "height": 435,
+   "alt": "Alryc looking up."
+  },
+  {
+   "name": "Isaac, on the road",
+   "src": "ballad/isaac.webp",
+   "width": 580,
+   "height": 1017,
+   "alt": "Isaac in a patchwork cloak, walking with a staff topped by a lyre."
+  },
+  {
+   "name": "Isaac plays",
+   "src": "ballad/isaac-lyre.webp",
+   "width": 902,
+   "height": 611,
+   "alt": "Isaac sits cross-legged and plays, a small red animal asleep on his shoulder."
+  },
+  {
+   "name": "Isaac",
+   "src": "ballad/isaac-laugh.webp",
+   "width": 364,
+   "height": 434,
+   "alt": "Isaac laughing."
+  },
+  {
+   "name": "Isaac, whistling",
+   "src": "ballad/isaac-whistle.webp",
+   "width": 390,
+   "height": 416,
+   "alt": "Isaac whistling."
+  },
+  {
+   "name": "Cirrus",
+   "src": "ballad/cirrus.webp",
+   "width": 385,
+   "height": 311,
+   "alt": "A small, round, ring-tailed animal, floating."
+  },
+  {
+   "name": "Cirrus, aloft",
+   "src": "ballad/cirrus-blow.webp",
+   "width": 233,
+   "height": 162,
+   "alt": "The same animal carried on a curl of wind."
+  }
+ ]
 }

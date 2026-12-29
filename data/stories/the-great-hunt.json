@@ -433,7 +433,10 @@
       "He should have died. Instead he felt the magic of the Hajra move through him, as if the gem had lent him some of the life that it held. The bleeding slowed. He could not draw a breath, but still he did not lose consciousness, and every moment was agony. He cursed any god that was listening for leaving him alive.",
       "The shade drifted over him. Its maw opened again, the blades still wet with his blood, and it dripped upon his face.",
       "He had been foolish and arrogant, charging ahead into a dangerous wood without knowing where he was going. An emperor moved with purpose and certainty, and he had never had either. The empire had endured for tens of thousands of years, and he had carried it for barely a moment of that. Perhaps it was better this way. He had only ever been a burden. He prayed in earnest to Lycius, guide of the dead, for a quick passing into darkness, for he had not shown himself strong enough to join his ancestors among the stars.",
-      "The void descended.",
+      {
+       "text": "The void descended.",
+       "beat": true
+      },
       "There was a brilliant flash. A bolt of pure light struck the shade, and it howled and recoiled, black ooze running from the wound. Then someone was standing between Silvaris and the monster. It was Joriel. His gauntlets blazed with energy, and he was shouting orders that Silvaris could not make out. A second bolt flew past, and more of the shadow burned away.",
       {
        "text": "Joriel struck his gauntlets together. From them grew armor of alabaster white and gold filigree, covering him from head to foot. This was star plate, forged by the high alchemysts of Talearon, who had bound aether into star iron. It was among the highest honors the empire could bestow, and few living warriors had been granted it. A shield bearing the sigil of the Empire of Stars unfolded from his left hand, and he raised it against a spray of black malicor. The foul stuff hissed against the metal and could not pass.",
@@ -1254,7 +1257,10 @@
         "layout": "plate"
        }
       },
-      "The citadel was gone. T’Arhriel was gone."
+      {
+       "text": "The citadel was gone. T’Arhriel was gone.",
+       "beat": true
+      }
      ]
     }
    ]

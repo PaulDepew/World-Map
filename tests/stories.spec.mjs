@@ -116,6 +116,38 @@ test('every picture loads, once, and has words for those who cannot see it', asy
   }
 });
 
+test('a painting fills the window and holds still while its lines pass over it', async ({ page }) => {
+  await open(page, '#/story/the-dark-lord-of-destruction');
+  const scene = page.locator('.panorama').last();
+  const place = (share) => scene.evaluate((node, part) => {
+    const root = document.querySelector('#reader');
+    root.scrollTop += node.getBoundingClientRect().top + part * (node.offsetHeight - root.clientHeight);
+    const box = node.querySelector('.panorama-view').getBoundingClientRect();
+    const image = node.querySelector('img').getBoundingClientRect();
+    return { top: Math.round(box.top), full: Math.abs(box.height - root.clientHeight) < 2, covers: image.height >= box.height - 2 && image.width >= box.width - 2 };
+  }, share);
+  for (const share of [0.1, 0.5, 0.9]) expect(await place(share)).toEqual({ top: 0, full: true, covers: true });
+  await expect(scene.locator('p')).toHaveCount(3);
+  await scene.getByRole('button', { name: /^Look closer: Rupert runs/ }).click();
+  await expect(page.getByRole('dialog', { name: 'Drawing' })).toBeVisible();
+  await page.keyboard.press('Escape');
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.reload();
+  await expect(reader(page)).toHaveAttribute('data-motion', 'off');
+  const apart = await scene.evaluate((node) => node.querySelector('p').getBoundingClientRect().top - node.querySelector('img').getBoundingClientRect().bottom);
+  expect(apart).toBeGreaterThanOrEqual(0); // the words sit under the picture, and cover none of it
+});
+
+test('no story is wider than the window', async ({ page }) => {
+  await open(page);
+  for (const { id } of read('stories')) {
+    await page.evaluate((to) => { location.hash = to; }, `#/story/${id}`);
+    await expect(page).toHaveURL(new RegExp(`${id}$`));
+    await expect(page.locator('#reader .afterword')).toBeAttached();
+    expect(await reader(page).evaluate((node) => node.scrollWidth - node.clientWidth), id).toBe(0);
+  }
+});
+
 test('a story that cannot be fetched says so', async ({ page }) => {
   await open(page, '#/stories');
   await page.route('**/data/stories/open-eyes.json', (route) => route.fulfill({ status: 200, contentType: 'application/json', body: 'not json' }));

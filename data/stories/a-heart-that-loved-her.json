@@ -159,7 +159,7 @@
        ]
       },
       "He looked again. The young woman had climbed on top. He rolled his eyes and lowered the glass. This was the fifth time tonight. He had never blamed Drift for being so free with her affections. But couldn’t she just… get to the point?",
-      "He would have liked a cigarette, but he could not risk the ember. He occupied himself with the rifle instead, running a finger over the sigils that he had carved along its barrel. He had won it from a marine who had deserted from the Merenese navy and was down on his luck in a leaky tavern in Chemsk. It had been a plain enough piece then. That had been nearly thirty years ago, and he had been tinkering with it ever since, until there was more spellwork in it than gun. He had lengthened the barrel and bound it in rings of silver, using calculations that he stole from a scholar of Twilight’s Reach. The bolts were modeled on the sky-lances of the Dimans cavalry. The gem that powered it hung in a cradle of brass claws above the lock, and turned there, touching nothing, so that each of its faces could be spent in its turn. He had learned that from a long-eared gem cutter in Haesan. His pride and joy was the magazine, which let him change the gem in a single motion. He had worked that out over a bottle of blackgut with a mad, one-eared Velkin in Port Artorious. Rain had trained himself to need only the first shot. But it was always good to have another.",
+      "He would have liked a cigarette, but he could not risk the ember. He occupied himself with the rifle instead, running a finger over the sigils that he had carved along its barrel. He had won it from a marine who had deserted from the Merenese navy and was down on his luck in a leaky tavern in Chemsk. It had been a plain enough piece then. That had been nearly thirty years ago, and he had been tinkering with it ever since, until there was more spellwork in it than gun. He had lengthened the barrel and bound it in rings of silver, using calculations that he stole from a scholar of the Collegium. The bolts were modeled on the sky-lances of the Dimans cavalry. The gem that powered it hung in a cradle of brass claws above the lock, and turned there, touching nothing, so that each of its faces could be spent in its turn. He had learned that from a long-eared gem cutter in Haesan. His pride and joy was the magazine, which let him change the gem in a single motion. He had worked that out over a bottle of blackgut with a mad, one-eared Velkin in Port Artorious. Rain had trained himself to need only the first shot. But it was always good to have another.",
       {
        "art": {
         "src": "a-heart-that-loved-her/rifle.webp",
@@ -205,7 +205,10 @@
       },
       "It ducked. The bolt struck the wall.",
       "He threw the lever and pressed the priming switch. The gem needed two seconds to recharge. He emptied his lungs. He was so angry that his teeth ached. He was angry at this monster for existing. He was angry at Drift for being so stupid. But mostly he was angry at himself. He had looked away. He had let his partner down.",
-      "“*I’M NOT DEAD YET!*”",
+      {
+       "text": "“*I’M NOT DEAD YET!*”",
+       "shout": true
+      },
       "It came across the street through the shattered glass, thick with blood and with that unmistakable accent. It must have taken everything that she had left. It struck him like a slap and dragged him back from the dark place to which he had been going.",
       "Rain fired."
      ]
@@ -352,7 +355,10 @@
       "Then she was past him, darting from ledge to ledge down the front of the building, a white blur in the murk. She landed heavily in the street and went down on one knee. In another moment she would be gone.",
       "If she reached the alley, he would lose her. They would cast him out of the Corps. He would sooner be dead. The rifle was buzzing in his hand. He looked down at it, and at the cobblestones below, and an idea came to him. It was not a good one.",
       "He said a quick prayer to Minerva, and to Ingonyame, the hunter, and to any other god who might be listening. He hoped that they had more faith in him than he had in them. His heart was hammering. He had never felt so alive.",
-      "Rain let go."
+      {
+       "text": "Rain let go.",
+       "beat": true
+      }
      ]
     },
     {
@@ -672,7 +678,10 @@
      "blocks": [
       "*Back to where?* she wondered. She was so tired. She rolled onto her back and tried one last time to draw a breath, and there was none to be had. Darkness came down over her like a shroud. She had run to it, long ago. She had turned her back on the light so that she might belong to no one but herself, and now the price had come due, for her arrogance, and her foolishness, and her sins.",
       "And yet it was strange. She could hear something. It was very faint, and it was inside of her now. It was slow and steady, and it did not seem to be in any hurry to stop.",
-      "She lay in the dark, and she listened to it beat."
+      {
+       "text": "She lay in the dark, and she listened to it beat.",
+       "beat": true
+      }
      ]
     }
    ]

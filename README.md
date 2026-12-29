@@ -1,6 +1,6 @@
 # Aeterno: The World Map
 
-An interactive atlas of Aeterno. Point at a city or region for a summary, select it for the full entry, and open its histories and lore in a page that unfolds beside it. An encyclopedia and ten illustrated stories are linked to the map and to each other.
+An interactive atlas of Aeterno. Point at a city or region for a summary, select it for the full entry, and open its histories and lore in a page that unfolds beside it. An encyclopedia and ten stories, most of them illustrated, are linked to the map and to each other.
 
 **Live site:** https://pauldepew.github.io/World-Map/
 
@@ -57,6 +57,9 @@ A block is one of these:
 | `"Text with *emphasis*."` | A paragraph |
 | `{ "art": { "src", "width", "height", "alt", "layout" } }` | A drawing. `layout` is `plate`, `wide`, `bust` (small and centered), `left`, `right`, `half` (two side by side), `bleed` or `ghost`. `"enter": "left"` or `"right"` makes it arrive from the way it is moving |
 | `{ "text", "glimpses": [{ "on", "src", … }] }` | A paragraph where the words in `on` open a small sketch |
+| `{ "stage": { "src", "width", "height", "alt" }, "lines": [], "ambience" }` | A painting that fills the window while those lines of the story pass over it. `ambience` is optional weather inside the picture |
+| `{ "text", "beat": true }` | A line that stands alone |
+| `{ "text", "shout": true }` | A line that is shouted |
 | `{ "text", "voice": true }` | Words spoken by something vast |
 | `{ "verse": [] }` | A stanza, one string for each line |
 | `{ "sign", "label" }` | A painted sign, with a label for screen readers |

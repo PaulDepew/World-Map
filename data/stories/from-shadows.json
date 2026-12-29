@@ -131,7 +131,10 @@
       "His wife was not told of his disappearance until his landlord in Meren sent her a letter of collection. The man had found the room abandoned, assumed that his tenant had skipped town without paying, and confiscated his belongings until the bill was settled.",
       "A serving girl found the wedding ring in the courtyard. She held on to it for nearly a week before hunger drove her to sell it. She was given silver for it, and the gem was recut and the band melted down before she had even finished counting the coins.",
       "Lady Byrch was forced to marry her stepbrother, who had thrown his support behind Lord-Captain Mattias le Guen. In retaliation against Meren, he raised the cost of moorage for its trading vessels by a tenth, and in the next year Dewrun’s treasury grew by nearly as much.",
-      "It was what her husband had always wanted.",
+      {
+       "text": "It was what her husband had always wanted.",
+       "beat": true
+      },
       "A month later, a gentleman who gave his name as Lord Gwydion Byrch bought passage on a ship out of Port Artorious. He was remembered for his pale blue hat, and for his sapphire eyes."
      ]
     }
@@ -180,11 +183,17 @@
       "“And how are you doing?”",
       "She smiled at him tenderly. When he would not meet her gaze, she laid her head against his chest instead, and he put his arms around her and breathed in the scent of lavender. It lasted only a moment. She slipped away and hurried off, and he lost her among the white-clad healers.",
       "He went back to the waiting door and sighed as it closed behind him. He hummed a familiar song as it carried him on. Those pale blue eyes would not leave him, and as he tried to push them aside, they turned into the others: icy and calculating and wicked, watching with interest as the darkness swallowed him. A young boy was crying out for his mother.",
-      "*Help me!*",
+      {
+       "text": "*Help me!*",
+       "shout": true
+      },
       "The chime rang, and the door slid open. Isen stepped quickly out.",
       "His room was an unremarkable one, exactly like those given to every agent of Nocturne. There was a bed and a nightstand, a desk and a chair, an armoire, and a shelf for whatever books he had checked out of the library. There was a small window, too, and it could be made to look out upon anything that he liked. At present it showed the sun rising over the shores of the Farbank.",
       "It was his best memory. The family had gone on an outing to the coast, and his mother and his brothers had complained the whole time of the cold. Only he and his father had tried to fish, and neither of them had caught anything. His father had told him that this was the place where the light of dawn first touched the world.",
-      "That had been before.",
+      {
+       "text": "That had been before.",
+       "beat": true
+      },
       "Behind him, someone snapped a book shut and cleared his throat.",
       "Isen smiled. He did not turn around.",
       "“So,” he said, “you decided to come.”",
