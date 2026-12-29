@@ -34,6 +34,14 @@ for (const entry of lore) {
   for (const file of [entry.image, entry.thumb, entry.card, entry.photo?.image]) expect(!file || existsSync(`${root}assets/lore/${file}`), `${where}: missing picture ${file}`);
   expect((!entry.image || entry.alt) && (!entry.photo || entry.photo.alt), `${where}: a picture needs alt text`);
   for (const { id } of (entry.sections ?? []).flatMap(({ family = [] }) => family)) expect(known.lore.has(id) && lore.find((item) => item.id === id).card, `${where}: "${id}" needs an entry with a card to stand in a family`);
+  expect(!entry.shape || ['portrait', 'diagram'].includes(entry.shape), `${where}: no picture shape "${entry.shape}"`);
+  for (const { story, part, image, why } of [...(entry.read ?? []), ...(entry.source ? [{ ...entry.source, why: 'x' }] : [])]) {
+    const found = stories.find(({ id }) => id === story);
+    expect(found && why && (part === undefined || found.parts[part - 1]), `${where}: "${story}" needs to be a story, with a part that exists and a reason to read it`);
+    expect(!image || existsSync(`${root}assets/lore/${image}`), `${where}: missing picture ${image}`);
+  }
+  expect(new Set(entry.read?.map(({ story, part }) => `${story}/${part}`)).size === (entry.read?.length ?? 0), `${where}: suggests the same part of a story twice`);
+  expect(new Set(entry.see).size === (entry.see?.length ?? 0), `${where}: names the same entry twice in "see"`);
   expect(!entry.quiz || known.quiz.has(entry.quiz), `${where}: no quiz "${entry.quiz}"`);
 }
 for (const quiz of atlas.quizzes) {

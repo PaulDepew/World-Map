@@ -92,17 +92,40 @@ test('the Church shows its Family as portraits, each leading to its page and ope
   await expect(page).toHaveTitle('The Librarian | Aeterno'); // Escape closed the picture, and not the page
   await expect(entry(page).locator('.mentions')).toContainText('The Church of the Reverent Mother');
   await open(page, '#/encyclopedia/faiths');
-  await expect(entry(page).locator('.is-gallery .is-portrait')).toHaveCount(10);
+  const house = entry(page).locator('.is-gallery').filter({ has: page.getByRole('heading', { name: 'The Reverent Family' }) });
+  await expect(house.locator('.is-portrait')).toHaveCount(11);
 });
 
 test('every picture in the encyclopedia loads and has words for those who cannot see it', async ({ page }) => {
   await open(page);
   const broken = await page.evaluate(async () => {
     const entries = await (await fetch('data/lore.json')).json();
-    const files = entries.flatMap((item) => [item.image, item.thumb, item.card, item.photo?.image].filter(Boolean).map((file) => [file, item.id]));
+    const files = entries.flatMap((item) => [item.image, item.thumb, item.card, item.photo?.image, ...(item.read ?? []).map(({ image }) => image)].filter(Boolean).map((file) => [file, item.id]));
     const out = [];
     await Promise.all(files.map(async ([file, id]) => { const image = new Image(); image.src = `assets/lore/${file}`; try { await image.decode(); } catch { out.push(`${id}: ${file}`); } }));
     return [...out, ...entries.filter(({ image, alt }) => image && !alt).map(({ id }) => `${id}: no words`)];
   });
   expect(broken).toEqual([]);
+});
+
+test('every element has a picture, its story and its opposite, and the story leads back', async ({ page }) => {
+  await open(page, '#/encyclopedia/aether');
+  await expect(entry(page).locator('.is-gallery .is-portrait')).toHaveCount(14);
+  await open(page, '#/lore/pir');
+  await expect(entry(page).getByRole('button', { name: /^Look closer: A man with hair like fire/ })).toBeVisible();
+  await expect(entry(page).locator('.links').getByRole('link', { name: /^Kryos/ })).toBeVisible();
+  await expect(entry(page).locator('figcaption').getByRole('link', { name: 'The Ballad of the Solaris and Celestia' })).toHaveAttribute('href', '#/story/ballad/2');
+  const wall = entry(page).locator('.is-tale').filter({ hasText: 'The Wall' });
+  await expect(wall).toHaveAttribute('href', '#/story/the-wall');
+  await wall.click();
+  await expect(page.locator('#story-title')).toHaveText('The Wall');
+  await expect(page.locator('.afterword .mentions').getByRole('link', { name: 'Pir', exact: true })).toHaveAttribute('href', '#/lore/pir');
+});
+
+test('a people of many peoples shows each of them', async ({ page }) => {
+  await open(page, '#/lore/humans');
+  await expect(entry(page).locator('.family .is-portrait')).toHaveCount(9);
+  await entry(page).locator('.family .is-portrait').filter({ hasText: 'Sunwalkers' }).click();
+  await expect(page).toHaveTitle('Sunwalkers | Aeterno');
+  await expect(entry(page).locator('.is-tale')).toHaveCount(2);
 });

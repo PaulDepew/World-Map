@@ -18,8 +18,11 @@ export function encyclopediaViews(atlas, { rule, star, heading, iconOf, quizCard
       const category = atlas.category(route.id);
       const quiz = atlas.meta.quizzes.find(({ cat }) => cat === category.id);
       const entries = [...listOf(category)].map(([name, list]) => {
-        const gallery = list.filter(({ card }) => card).length > 3;
-        const items = list.map((item) => row(item, gallery));
+        const gallery = list.filter(({ card }) => card).length > 1;
+        // An overview of the group leads it. Then the portraits stand together, and entries without one follow.
+        const order = (item) => (item.sections?.some(({ family }) => family) ? 0 : item.card ? 1 : 2);
+        const shown = gallery ? [...list].sort((one, other) => order(one) - order(other)) : list;
+        const items = shown.map((item) => row(item, gallery));
         return { group: h('div', { class: `group is-lore${gallery ? ' is-gallery' : ''}` }, h('h3', {}, name), h('ul', {}, items.map((each) => each.row))), items, text: name.toLowerCase() };
       });
       const { input, empty } = filter(entries, `Filter ${category.name} by name`);
@@ -61,13 +64,22 @@ export function encyclopediaViews(atlas, { rule, star, heading, iconOf, quizCard
     const image = (props) => h('img', { src: `assets/lore/${art.image}`, alt: art.alt, ...props });
     return h('figure', { class: `figure${shape}` },
       h('button', { type: 'button', class: 'figure-open', onclick: () => look(image()) }, h('span', { class: 'sr' }, 'Look closer: '), image({ loading: 'lazy' })),
-      art.caption && h('figcaption', {}, art.caption));
+      (art.caption || art.source) && h('figcaption', {}, art.caption, art.source && [' From ', h('a', { href: partOf(art.source) }, atlas.story.get(art.source.story).title), '.']));
   }
-  const shapeOf = (item) => (item.cat === 'aether' ? ' is-diagram' : item.card && !item.sheet ? ' is-portrait' : '');
+  const partOf = ({ story, part }) => routeTo({ view: 'story', id: story, part: part > 1 ? part : undefined });
+
+  /** Stories worth reading for this entry, each opened at the part that matters. */
+  const suggestion = ({ story, part, image, why }) => {
+    const { title, parts, spoiler } = atlas.story.get(story);
+    return h('li', {}, h('a', { class: 'link is-tale', href: partOf({ story, part }) },
+      h('img', { src: `assets/lore/${image}`, alt: '', loading: 'lazy', width: 192, height: 192 }),
+      h('strong', {}, title), ' ', h('span', {}, why), ' ',
+      h('small', {}, [parts.length > 1 && parts[part - 1], spoiler && 'contains revelations'].filter(Boolean).join(', '))));
+  };
 
   function loreBody(item, route, w) {
-    const section = ({ title, body, items, list, verse, numbered, family }) => [heading(title), w.paragraphs(body),
-      family && h('ul', { class: 'family' }, family.map(({ id, text }) => h('li', {}, portraitLink(w.href('lore', id), atlas.lore.get(id), text)))),
+    const section = ({ title, body, items, list, verse, numbered, family, even }) => [heading(title), w.paragraphs(body),
+      family && h('ul', { class: `family${even ? ' is-even' : ''}` }, family.map(({ id, text }) => h('li', {}, portraitLink(w.href('lore', id), atlas.lore.get(id), text)))),
       list && w.list(list), items && w.runIn(items),
       numbered && h('ol', { class: 'plain' }, numbered.map((text) => h('li', {}, w.prose(text)))),
       verse && h('div', { class: 'verse' }, verse.map(({ lines, response }) => h('div', {}, h('p', {}, lines.map((line, at) => [at > 0 && h('br'), w.prose(line)])), response && h('p', { class: 'response' }, response))))];
@@ -75,21 +87,24 @@ export function encyclopediaViews(atlas, { rule, star, heading, iconOf, quizCard
     const from = atlas.mentionsOf('lore', item.id);
     const pick = (type) => from.filter((each) => each.type === type).map(({ id }) => id);
     const onMap = [...pick('place').filter((id) => atlas.place.get(id).lore?.includes(item.id)), ...pick('region').filter((id) => atlas.region.get(id).lore?.includes(item.id))];
-    const stories = pick('story');
+    const read = item.read ?? [];
+    const suggested = new Set([...read.map(({ story }) => story), item.source?.story]);
+    const stories = pick('story').filter((id) => !suggested.has(id));
     return [
       item.lead && h('p', { class: 'lead' }, item.lead),
-      item.image && figure(item, shapeOf(item)),
+      item.image && figure(item, item.shape ? ` is-${item.shape}` : ''),
       item.quote && h('blockquote', {}, h('p', {}, '“', w.prose(item.quote[0]), '”'), h('footer', {}, w.prose(item.quote[1]))),
       (item.stats || item.alias) && w.stats([['Also called', otherNames(item)], ...(item.stats ?? [])]),
       h('div', { class: 'body' }, item.draft && star(), w.paragraphs(item.body)),
       item.table && w.table(item.table),
       item.sections?.map(section),
       item.quiz && h('div', { class: 'quiz-slot' }, quizCard(atlas.quiz(item.quiz))),
+      read.length > 0 && [heading('Stories to Read'), h('ul', { class: 'links' }, read.map(suggestion))],
       onMap.length > 0 && [heading('On the Map'), h('div', { class: 'pairs' }, h('ul', { class: 'links' }, onMap.map((id) => w.card(atlas.place.has(id) && pick('place').includes(id) ? 'place' : 'region', id))))],
       see.length > 0 && [heading('See Also'), h('div', { class: 'pairs' }, w.cards('lore', see, (entry) => entry.kind))],
       item.photo && figure(item.photo, ' is-photo'),
-      stories.length > 0 && [heading('In the Stories'), h('ul', { class: 'inline' }, stories.map((id) => h('li', {}, w.name('story', atlas.story.get(id)))))],
-      w.mentioned('lore', item.id, [...marks('lore', see), ...marks('story', stories), ...marks('place', onMap), ...marks('region', onMap)]),
+      stories.length > 0 && [heading(read.length > 0 ? 'Also Named In' : 'In the Stories'), h('ul', { class: 'inline' }, stories.map((id) => h('li', {}, w.name('story', atlas.story.get(id)))))],
+      w.mentioned('lore', item.id, [...marks('lore', see), ...marks('story', [...suggested, ...stories]), ...marks('place', onMap), ...marks('region', onMap)]),
       draftNote(item),
     ];
   }

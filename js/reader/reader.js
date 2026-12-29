@@ -82,6 +82,7 @@ export function createReader(atlas, kit) {
       const ids = story.mentions.filter((mark) => mark.startsWith(`${type}/`)).map((mark) => mark.split('/')[1]);
       return ids.length > 0 && h('div', {}, h('dt', {}, title), h('dd', {}, h('ul', {}, ids.map((id) => h('li', {}, w.name(type, atlas.get(type, id)))))));
     };
+    const also = atlas.mentionsOf('story', story.id).filter(({ type, id }) => type === 'lore' && !story.mentions.includes(`lore/${id}`));
     const at = atlas.stories.indexOf(story);
     const next = atlas.stories[(at + 1) % atlas.stories.length];
     const mood = 'plain';
@@ -94,7 +95,8 @@ export function createReader(atlas, kit) {
         h('ul', {}, sketchbook.map((art) => h('li', { class: art.width / art.height > 1.9 ? 'is-long' : null }, drawing({ ...art, layout: 'study' }, look, h('figcaption', {}, art.name)))))),
       h('div', { class: 'leaf-out' },
         heading('Named in This Story'),
-        h('dl', { class: 'mentions' }, group('place', 'Places'), group('region', 'Lands and waters'), group('lore', 'Encyclopedia'), group('house', 'Houses')),
+        h('dl', { class: 'mentions' }, group('place', 'Places'), group('region', 'Lands and waters'), group('lore', 'Encyclopedia'), group('house', 'Houses'),
+          also.length > 0 && h('div', {}, h('dt', {}, 'Related reading'), h('dd', {}, h('ul', {}, also.map(({ id }) => h('li', {}, w.name('lore', atlas.get('lore', id)))))))),
         story.tale && [heading('As the World Tells It'), w.cards('tale', [story.tale])],
         heading('Next'),
         h('nav', { class: 'onward', 'aria-label': 'More stories' },

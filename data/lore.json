@@ -168,7 +168,16 @@
   "see": [
    "first-age",
    "the-watcher"
-  ]
+  ],
+  "image": "scenes/elysium.webp",
+  "thumb": "scenes/elysium-face.webp",
+  "card": "scenes/elysium-card.webp",
+  "alt": "Six laughing people of many colors stand in the sun among flowers and hold out their arms in welcome.",
+  "caption": "What a tired man hoped was waiting for him.",
+  "source": {
+   "story": "the-weight-of-duty",
+   "part": 2
+  }
  },
  {
   "id": "tartarus",
@@ -202,7 +211,15 @@
   ],
   "see": [
    "velkin"
-  ]
+  ],
+  "image": "scenes/the-shadows.webp",
+  "thumb": "scenes/the-shadows-face.webp",
+  "card": "scenes/the-shadows-card.webp",
+  "alt": "A stooped Velkin with a great locked chest upon his back holds up a lantern that burns pale green.",
+  "caption": "A peddler on the roads, with his wytchlight.",
+  "source": {
+   "story": "lucky-and-blues"
+  }
  },
  {
   "id": "the-hajra",
@@ -447,9 +464,26 @@
    "malicor",
    "dragon-song",
    "collegium-arcanum",
-   "star-pacts"
+   "star-pacts",
+   "dragon-sages",
+   "imperial-sorcery"
   ],
-  "quiz": "aether"
+  "quiz": "aether",
+  "shape": "diagram",
+  "read": [
+   {
+    "story": "the-great-hunt",
+    "part": 2,
+    "why": "Aether in the hands of people who thought that they had mastered it.",
+    "image": "scenes/read/the-great-hunt-star-plate.webp"
+   },
+   {
+    "story": "a-heart-that-loved-her",
+    "part": 1,
+    "why": "A hunter’s cold calculation against a fox’s old magic.",
+    "image": "scenes/read/a-heart-that-loved-her-fox-sigils.webp"
+   }
+  ]
  },
  {
   "id": "malicor",
@@ -477,7 +511,32 @@
   "see": [
    "the-dread",
    "ebongarde-school",
-   "moonless"
+   "moonless",
+   "black-wyrm",
+   "shades"
+  ],
+  "image": "scenes/malicor.webp",
+  "thumb": "scenes/malicor-face.webp",
+  "card": "scenes/malicor-card.webp",
+  "alt": "A great glass jar stands on a desk with its cloth pulled aside. Something black and glistening presses against the inside of the glass.",
+  "caption": "Kept in a jar, by a man who should have known better.",
+  "source": {
+   "story": "open-eyes",
+   "part": 4
+  },
+  "read": [
+   {
+    "story": "the-great-hunt",
+    "part": 4,
+    "why": "What it does to someone strong.",
+    "image": "scenes/read/the-great-hunt-joriel-pain.webp"
+   },
+   {
+    "story": "a-heart-that-loved-her",
+    "part": 2,
+    "why": "What it does to someone who chose wrongly.",
+    "image": "scenes/read/a-heart-that-loved-her-fox-snarl.webp"
+   }
   ]
  },
  {
@@ -545,9 +604,36 @@
   "see": [
    "aether",
    "adamantis",
-   "collegium-arcanum"
+   "collegium-arcanum",
+   "hydor",
+   "rockeaters",
+   "glasswalkers"
   ],
-  "quiz": "aether"
+  "quiz": "aether",
+  "image": "scenes/adamas.webp",
+  "thumb": "scenes/adamas-face.webp",
+  "card": "scenes/adamas-card.webp",
+  "alt": "A long, many-sided violet crystal with clouds inside it.",
+  "caption": "What it takes in, it does not let go.",
+  "source": {
+   "story": "the-dark-lord-of-destruction",
+   "part": 3
+  },
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "the-dark-lord-of-destruction",
+    "part": 3,
+    "why": "A very small wizard owns a very hungry stone.",
+    "image": "scenes/read/the-dark-lord-of-destruction-soul.webp"
+   },
+   {
+    "story": "lucky-and-blues",
+    "part": 2,
+    "why": "Blades slide from one man’s forearms like water.",
+    "image": "scenes/read/lucky-and-blues-lucky-steel.webp"
+   }
+  ]
  },
  {
   "id": "kryos",
@@ -614,9 +700,34 @@
   "see": [
    "aether",
    "kyronax",
-   "collegium-arcanum"
+   "collegium-arcanum",
+   "pir",
+   "hvitabjorn"
   ],
-  "quiz": "aether"
+  "quiz": "aether",
+  "image": "scenes/kryos.webp",
+  "thumb": "scenes/kryos-face.webp",
+  "card": "scenes/kryos-card.webp",
+  "alt": "Three snow-covered people sit against a black wall with their eyes closed, in the falling snow.",
+  "caption": "They sat down to rest.",
+  "source": {
+   "story": "the-wall",
+   "part": 3
+  },
+  "read": [
+   {
+    "story": "the-wall",
+    "part": 3,
+    "why": "Weeks in the snow, at the foot of something that is warm.",
+    "image": "scenes/read/the-wall-frozen.webp"
+   },
+   {
+    "story": "a-heart-that-loved-her",
+    "part": 2,
+    "why": "The snow on her sleeves is falling.",
+    "image": "scenes/read/a-heart-that-loved-her-silver.webp"
+   }
+  ]
  },
  {
   "id": "lumen",
@@ -683,9 +794,42 @@
   "see": [
    "aether",
    "dymmale",
-   "collegium-arcanum"
+   "collegium-arcanum",
+   "nox",
+   "star-pacts",
+   "the-knight"
   ],
-  "quiz": "aether"
+  "quiz": "aether",
+  "image": "scenes/lumen.webp",
+  "thumb": "scenes/lumen-face.webp",
+  "card": "scenes/lumen-card.webp",
+  "alt": "Two gauntlets are pressed together as if in prayer, and a blade of golden light rises from between them.",
+  "caption": "A blade with nothing in it but light.",
+  "source": {
+   "story": "the-great-hunt",
+   "part": 2
+  },
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "the-great-hunt",
+    "part": 2,
+    "why": "Star plate, and a sword made of nothing but light.",
+    "image": "scenes/read/the-great-hunt-star-stand.webp"
+   },
+   {
+    "story": "ballad",
+    "part": 1,
+    "why": "The oldest song about the Sun.",
+    "image": "scenes/read/ballad-taelos.webp"
+   },
+   {
+    "story": "the-wall",
+    "part": 5,
+    "why": "Light, from somebody who was tied down.",
+    "image": "scenes/read/the-wall-awakened.webp"
+   }
+  ]
  },
  {
   "id": "tempus",
@@ -752,9 +896,34 @@
   "see": [
    "aether",
    "tempesthor",
-   "collegium-arcanum"
+   "collegium-arcanum",
+   "aer",
+   "thunderstrikers"
   ],
-  "quiz": "aether"
+  "quiz": "aether",
+  "image": "scenes/tempus.webp",
+  "thumb": "scenes/tempus-face.webp",
+  "card": "scenes/tempus-card.webp",
+  "alt": "A red-haired girl kneels in a ragged cloak and watches yellow sparks leap from her fingers.",
+  "caption": "Sparks, and no storm to blame for them.",
+  "source": {
+   "story": "the-wall",
+   "part": 2
+  },
+  "read": [
+   {
+    "story": "the-wall",
+    "part": 2,
+    "why": "Sparks, a cave and a bear.",
+    "image": "scenes/read/the-wall-soli-sparks.webp"
+   },
+   {
+    "story": "from-shadows",
+    "part": 2,
+    "why": "Violet lightning in a hand that ought to be still.",
+    "image": "scenes/read/from-shadows-broken.webp"
+   }
+  ]
  },
  {
   "id": "gaea",
@@ -821,9 +990,35 @@
   "see": [
    "aether",
    "gaearis",
-   "collegium-arcanum"
+   "collegium-arcanum",
+   "interitus",
+   "kudaa",
+   "hirdtree"
   ],
-  "quiz": "aether"
+  "quiz": "aether",
+  "image": "scenes/gaea.webp",
+  "thumb": "scenes/gaea-face.webp",
+  "card": "scenes/gaea-card.webp",
+  "alt": "A smiling wooden mask with golden eyes, crowned with branches in new leaf.",
+  "caption": "Whatever wears it, the woods grow where it walks.",
+  "source": {
+   "story": "the-great-hunt",
+   "part": 4
+  },
+  "read": [
+   {
+    "story": "the-great-hunt",
+    "part": 4,
+    "why": "The forest gets up and walks.",
+    "image": "scenes/read/the-great-hunt-green.webp"
+   },
+   {
+    "story": "open-eyes",
+    "part": 4,
+    "why": "A boy, a flower and a very small kindness.",
+    "image": "scenes/read/open-eyes-etan-flower.webp"
+   }
+  ]
  },
  {
   "id": "est",
@@ -890,9 +1085,35 @@
   "see": [
    "aether",
    "essalron",
-   "collegium-arcanum"
+   "collegium-arcanum",
+   "non",
+   "the-smith",
+   "the-architect"
   ],
-  "quiz": "aether"
+  "quiz": "aether",
+  "image": "scenes/est.webp",
+  "thumb": "scenes/est-face.webp",
+  "card": "scenes/est-card.webp",
+  "alt": "An orb of liquid metal hangs in the air with two bright eyes, a small mouth and a curl of silver on top.",
+  "caption": "Matter that has made up its own mind.",
+  "source": {
+   "story": "open-eyes",
+   "part": 1
+  },
+  "read": [
+   {
+    "story": "open-eyes",
+    "part": 1,
+    "why": "An orb of living metal that would like something to eat.",
+    "image": "scenes/read/open-eyes-orb.webp"
+   },
+   {
+    "story": "ballad",
+    "part": 3,
+    "why": "What a pair of patient hands can make.",
+    "image": "scenes/read/ballad-forge.webp"
+   }
+  ]
  },
  {
   "id": "non",
@@ -959,9 +1180,34 @@
   "see": [
    "aether",
    "nonkar",
-   "collegium-arcanum"
+   "collegium-arcanum",
+   "est",
+   "hollow-pacts"
   ],
-  "quiz": "aether"
+  "quiz": "aether",
+  "image": "scenes/non.webp",
+  "thumb": "scenes/non-face.webp",
+  "card": "scenes/non-card.webp",
+  "alt": "A wall of solid black fills the sky and leans away out of sight. At the foot of it, very small, a red-haired girl puts out her hand.",
+  "caption": "There is nothing there. She is touching it.",
+  "source": {
+   "story": "the-wall",
+   "part": 2
+  },
+  "read": [
+   {
+    "story": "the-wall",
+    "part": 2,
+    "why": "A black wall in the snow, with no door in it.",
+    "image": "scenes/read/the-wall-the-wall.webp"
+   },
+   {
+    "story": "from-shadows",
+    "part": 2,
+    "why": "For an instant, every color in the room inverts.",
+    "image": "scenes/read/from-shadows-melting.webp"
+   }
+  ]
  },
  {
   "id": "hydor",
@@ -1028,9 +1274,35 @@
   "see": [
    "aether",
    "hydranor",
-   "collegium-arcanum"
+   "collegium-arcanum",
+   "adamas",
+   "endless-wave",
+   "gill"
   ],
-  "quiz": "aether"
+  "quiz": "aether",
+  "image": "scenes/hydor.webp",
+  "thumb": "scenes/hydor-face.webp",
+  "card": "scenes/hydor-card.webp",
+  "alt": "A big, gentle man and his small son sit together on a riverbank at dusk. The boy holds the rod, and his father points up at a star.",
+  "caption": "An evening by the river, remembered.",
+  "source": {
+   "story": "the-dark-lord-of-destruction",
+   "part": 2
+  },
+  "read": [
+   {
+    "story": "the-dark-lord-of-destruction",
+    "part": 2,
+    "why": "A river, a father and the names of the stars.",
+    "image": "scenes/read/the-dark-lord-of-destruction-fishing.webp"
+   },
+   {
+    "story": "lucky-and-blues",
+    "part": 1,
+    "why": "A tavern keeper who swears by the depths.",
+    "image": "scenes/read/lucky-and-blues-blue-pour.webp"
+   }
+  ]
  },
  {
   "id": "pir",
@@ -1097,9 +1369,33 @@
   "see": [
    "aether",
    "vesuvian",
-   "collegium-arcanum"
+   "collegium-arcanum",
+   "kryos"
   ],
-  "quiz": "aether"
+  "quiz": "aether",
+  "image": "scenes/pir.webp",
+  "thumb": "scenes/pir-face.webp",
+  "card": "scenes/pir-card.webp",
+  "alt": "A man with hair like fire braces behind a shield marked with the sun, and flames pour off the edge of it.",
+  "caption": "The Sun goes to war, as the bards have it.",
+  "source": {
+   "story": "ballad",
+   "part": 2
+  },
+  "read": [
+   {
+    "story": "ballad",
+    "part": 1,
+    "why": "Fire against the dark, as the bards sing it.",
+    "image": "scenes/read/ballad-taelos-shadow.webp"
+   },
+   {
+    "story": "the-wall",
+    "part": 1,
+    "why": "She has walked a very long way to be rid of it.",
+    "image": "scenes/read/the-wall-soli-glare.webp"
+   }
+  ]
  },
  {
   "id": "nox",
@@ -1166,9 +1462,35 @@
   "see": [
    "aether",
    "noxaris",
-   "collegium-arcanum"
+   "collegium-arcanum",
+   "lumen",
+   "otsukimi",
+   "the-shadows"
   ],
-  "quiz": "aether"
+  "quiz": "aether",
+  "image": "scenes/nox.webp",
+  "thumb": "scenes/nox-face.webp",
+  "card": "scenes/nox-card.webp",
+  "alt": "A black wolf the size of a horse, its jaws wide, tears itself up out of its own shadow on the floor.",
+  "caption": "It was lying on the floor all evening, and nobody noticed.",
+  "source": {
+   "story": "from-shadows",
+   "part": 2
+  },
+  "read": [
+   {
+    "story": "from-shadows",
+    "part": 2,
+    "why": "The shadows in the banquet hall belong to somebody.",
+    "image": "scenes/read/from-shadows-wolf-prowls.webp"
+   },
+   {
+    "story": "open-eyes",
+    "part": 4,
+    "why": "His shadow has too many hands.",
+    "image": "scenes/read/open-eyes-basten-shadow.webp"
+   }
+  ]
  },
  {
   "id": "aer",
@@ -1235,9 +1557,36 @@
   "see": [
    "aether",
    "aeriodon",
-   "collegium-arcanum"
+   "collegium-arcanum",
+   "tempus",
+   "kooshroo",
+   "whistlers"
   ],
-  "quiz": "aether"
+  "quiz": "aether",
+  "image": "scenes/aer.webp",
+  "thumb": "scenes/aer-face.webp",
+  "card": "scenes/aer-card.webp",
+  "alt": "A young woman stands barefoot on a windy hill with her arms open, laughing.",
+  "caption": "“Dance with them. Laugh with them.”",
+  "source": {
+   "story": "the-great-hunt",
+   "part": 4
+  },
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "the-great-hunt",
+    "part": 4,
+    "why": "A lullaby about the wind, and what happens when it is hummed.",
+    "image": "scenes/read/the-great-hunt-kaylin.webp"
+   },
+   {
+    "story": "lucky-and-blues",
+    "part": 3,
+    "why": "The King of the Birds has a son, and the candles gutter when he is angry.",
+    "image": "scenes/read/lucky-and-blues-bluejay.webp"
+   }
+  ]
  },
  {
   "id": "interitus",
@@ -1304,9 +1653,36 @@
   "see": [
    "aether",
    "interithor",
-   "collegium-arcanum"
+   "collegium-arcanum",
+   "gaea",
+   "heriodod",
+   "the-watcher"
   ],
-  "quiz": "aether"
+  "quiz": "aether",
+  "image": "scenes/interitus.webp",
+  "thumb": "scenes/interitus-face.webp",
+  "card": "scenes/interitus-card.webp",
+  "alt": "A fine old crown sits forgotten on a broken wall, wrapped in cobwebs.",
+  "caption": "Someone was finished with it. The spiders were not.",
+  "source": {
+   "story": "ballad",
+   "part": 3
+  },
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "ballad",
+    "part": 3,
+    "why": "The end of a city, and what one song cost.",
+    "image": "scenes/read/ballad-ruin.webp"
+   },
+   {
+    "story": "the-great-hunt",
+    "part": 4,
+    "why": "The hunt goes home, and something follows it.",
+    "image": "scenes/read/the-great-hunt-doe-bones.webp"
+   }
+  ]
  },
  {
   "id": "dragon-song",
@@ -1328,6 +1704,14 @@
    "Dragon Songs",
    "Dragon Song",
    "the Dragon Song"
+  ],
+  "read": [
+   {
+    "story": "lucky-and-blues",
+    "part": 1,
+    "why": "What a peddler might be paid for the way to a dragon’s egg.",
+    "image": "scenes/read/lucky-and-blues-bodgkin-goggles.webp"
+   }
   ]
  },
  {
@@ -1360,7 +1744,33 @@
   ],
   "see": [
    "hollow-pacts",
-   "aether"
+   "aether",
+   "joriel",
+   "empire-of-stars"
+  ],
+  "image": "scenes/star-pacts.webp",
+  "thumb": "scenes/star-pacts-face.webp",
+  "card": "scenes/star-pacts-card.webp",
+  "alt": "A knight stands in full pale plate worked with gold stars, his helm crested like a flame.",
+  "caption": "Star plate: Aether bound into star iron.",
+  "source": {
+   "story": "the-great-hunt",
+   "part": 2
+  },
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "the-great-hunt",
+    "part": 2,
+    "why": "An old general remembers that he is one.",
+    "image": "scenes/read/the-great-hunt-star-stand.webp"
+   },
+   {
+    "story": "the-great-hunt",
+    "part": 4,
+    "why": "A bond between a prince and a stag, stretched as far as it will go.",
+    "image": "scenes/read/the-great-hunt-kudaa-glow.webp"
+   }
   ]
  },
  {
@@ -1383,7 +1793,27 @@
   ],
   "see": [
    "star-pacts",
-   "non"
+   "non",
+   "the-dread",
+   "malicor"
+  ],
+  "image": "scenes/hollow-pacts.webp",
+  "thumb": "scenes/hollow-pacts-face.webp",
+  "card": "scenes/hollow-pacts-card.webp",
+  "alt": "A giant in black plate that drips as if it were wet rests his hand on a sword that is coming apart into darkness.",
+  "caption": "What the Hollow gives, it goes on taking.",
+  "source": {
+   "story": "the-great-hunt",
+   "part": 4
+  },
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "the-great-hunt",
+    "part": 4,
+    "why": "A knight in black armor that drips.",
+    "image": "scenes/read/the-great-hunt-valus.webp"
+   }
   ]
  },
  {
@@ -1503,9 +1933,35 @@
    "lysara",
    "white-rose",
    "thorned-path",
-   "folk-offerings"
+   "folk-offerings",
+   "saint-jaspers",
+   "artorious"
   ],
-  "quiz": "faith"
+  "quiz": "faith",
+  "image": "scenes/church-reverent-mother.webp",
+  "thumb": "scenes/church-reverent-mother-face.webp",
+  "card": "scenes/church-reverent-mother-card.webp",
+  "alt": "A king kneels alone, very small, beneath a towering window of colored glass that shows a red knight and a woman in white.",
+  "caption": "The window above the High Throne.",
+  "source": {
+   "story": "the-weight-of-duty",
+   "part": 1
+  },
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "the-weight-of-duty",
+    "part": 1,
+    "why": "A trial for black sorcery, beneath the colored glass.",
+    "image": "scenes/read/the-weight-of-duty-crowns.webp"
+   },
+   {
+    "story": "silverroots-and-starlight",
+    "part": 1,
+    "why": "The first High King teaches owls to pray, if you believe the monks.",
+    "image": "scenes/read/silverroots-and-starlight-owls.webp"
+   }
+  ]
  },
  {
   "id": "reverent-mother",
@@ -1563,7 +2019,22 @@
   "thumb": "portraits/mother-face.webp",
   "card": "portraits/mother-card.webp",
   "alt": "A veiled woman with long silver hair and one red lock stands in a small night garden, holding a pink rose in both hands. On a shelf beside her are a candle, a clay effigy, a mitten and half a loaf of bread.",
-  "caption": "The Mother in a poor family’s garden, beside the effigy they bought from a roadside vendor."
+  "caption": "The Mother in a poor family’s garden, beside the effigy they bought from a roadside vendor.",
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "the-weight-of-duty",
+    "part": 2,
+    "why": "A tired king goes looking for her peace.",
+    "image": "scenes/read/the-weight-of-duty-rhys-free.webp"
+   },
+   {
+    "story": "a-heart-that-loved-her",
+    "part": 2,
+    "why": "Somebody who does not expect to be forgiven.",
+    "image": "scenes/read/a-heart-that-loved-her-shiruku-rest.webp"
+   }
+  ]
  },
  {
   "id": "the-knight",
@@ -1617,7 +2088,16 @@
   "thumb": "portraits/knight-face.webp",
   "card": "portraits/knight-card.webp",
   "alt": "A broad, laughing warrior with hair like fire raises his hand to the rising sun beneath a city gate. Townsfolk wash at a fountain, and laundry hangs from the spear of an old statue.",
-  "caption": "The Knight greets the morning at a city gate. Someone has hung the washing on his statue."
+  "caption": "The Knight greets the morning at a city gate. Someone has hung the washing on his statue.",
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "lucky-and-blues",
+    "part": 1,
+    "why": "Two old friends tell the end of the dragons over a bottle.",
+    "image": "scenes/read/lucky-and-blues-bodgkin-grin.webp"
+   }
+  ]
  },
  {
   "id": "the-librarian",
@@ -1665,7 +2145,8 @@
   ],
   "see": [
    "otsukimi",
-   "moonless"
+   "moonless",
+   "solaris-celestia"
   ],
   "image": "portraits/librarian.webp",
   "thumb": "portraits/librarian-face.webp",
@@ -1675,6 +2156,21 @@
   "match": [
    "the Librarian",
    "the Watcher of Ink"
+  ],
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "a-heart-that-loved-her",
+    "part": 1,
+    "why": "Somebody who robbed the Moon’s library, and is not sorry.",
+    "image": "scenes/read/a-heart-that-loved-her-fox-sly.webp"
+   },
+   {
+    "story": "ballad",
+    "part": 3,
+    "why": "The Moon, writing by candlelight.",
+    "image": "scenes/read/ballad-selene-write.webp"
+   }
   ]
  },
  {
@@ -1725,7 +2221,11 @@
   "thumb": "portraits/smith-face.webp",
   "card": "portraits/smith-card.webp",
   "alt": "A white-haired smith with yellow eyes and soot upon his cheek bends over an anvil and draws a line of stars across it with a blade of light. A sun-shaped shield, a great chain and three locks hang on the wall.",
-  "caption": "The Smith at his anvil. The shield, the locks and the chain are his work."
+  "caption": "The Smith at his anvil. The shield, the locks and the chain are his work.",
+  "shape": "portrait",
+  "see": [
+   "the-architect"
+  ]
  },
  {
   "id": "the-crone",
@@ -1772,13 +2272,16 @@
    }
   ],
   "see": [
-   "wyrds"
+   "wyrds",
+   "wytches",
+   "folk-offerings"
   ],
   "image": "portraits/crone.webp",
   "thumb": "portraits/crone-face.webp",
   "card": "portraits/crone-card.webp",
   "alt": "A woman in a gown of leaves and a carved mask that hides her eyes holds out her hand. Antlers of living wood rise from her hair, grass dolls hang from the tree behind her, and pale spirit wolves lie among its roots.",
-  "caption": "The Crone among the grassmen, with a bowl of milk set out for her."
+  "caption": "The Crone among the grassmen, with a bowl of milk set out for her.",
+  "shape": "portrait"
  },
  {
   "id": "the-dancer",
@@ -1828,7 +2331,8 @@
   "thumb": "portraits/dancer-face.webp",
   "card": "portraits/dancer-card.webp",
   "alt": "A golden-haired woman in a red gown and a crown throws back her head and laughs, a flame dancing on her palm. All around her a crowd in red ribbons dances in the rain. In a dark doorway, a woman stands still with a knife.",
-  "caption": "The Dancer, on a night of the Mania. Not everyone has come to dance."
+  "caption": "The Dancer, on a night of the Mania. Not everyone has come to dance.",
+  "shape": "portrait"
  },
  {
   "id": "the-painter",
@@ -1875,13 +2379,15 @@
    }
   ],
   "see": [
-   "muses"
+   "muses",
+   "whistlers"
   ],
   "image": "portraits/painter.webp",
   "thumb": "portraits/painter-face.webp",
   "card": "portraits/painter-card.webp",
   "alt": "A pale young man in a dark hat and a coat flecked with paint stands in an attic among sleeping artists. Ribbons of color trail from his brush to a canvas, where a blue flower is painting itself.",
-  "caption": "The Painter, among people who wanted very badly to meet him, and are asleep."
+  "caption": "The Painter, among people who wanted very badly to meet him, and are asleep.",
+  "shape": "portrait"
  },
  {
   "id": "the-explorer",
@@ -1935,7 +2441,8 @@
   "thumb": "portraits/explorer-face.webp",
   "card": "portraits/explorer-card.webp",
   "alt": "A captain in a blue coat leans against a harbor chapel and tosses a gold coin upon a curl of water. Sailors tip a feast into the sea, families wave from the pier, and an old woman rows out toward a ship with an eye upon its sail.",
-  "caption": "The Explorer at a harbor chapel. A crew gives the sea its feast, and an old sailor sets out on the Last Voyage."
+  "caption": "The Explorer at a harbor chapel. A crew gives the sea its feast, and an old sailor sets out on the Last Voyage.",
+  "shape": "portrait"
  },
  {
   "id": "the-watcher",
@@ -1983,13 +2490,24 @@
   ],
   "see": [
    "elysium",
-   "tartarus"
+   "tartarus",
+   "heriodod",
+   "interitus"
   ],
   "image": "portraits/watcher.webp",
   "thumb": "portraits/watcher-face.webp",
   "card": "portraits/watcher-card.webp",
   "alt": "A man in a wide black hat and a ragged black coat holds up a lantern at a crossroads in the rain, a black coin in his other hand. The pale spirit of an old man steps down from a hearse, where a priest is covering his body.",
-  "caption": "The Watcher at a crossroads, for someone who has just stepped down from the wagon."
+  "caption": "The Watcher at a crossroads, for someone who has just stepped down from the wagon.",
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "lucky-and-blues",
+    "part": 2,
+    "why": "Two visitors who say that they were watching first.",
+    "image": "scenes/read/lucky-and-blues-seraphim.webp"
+   }
+  ]
  },
  {
   "id": "the-troubadour",
@@ -2047,7 +2565,8 @@
   "thumb": "portraits/troubadour-face.webp",
   "card": "portraits/troubadour-card.webp",
   "alt": "A smiling figure in a hood and a cloak of colored patches walks with a tall staff topped by a lyre.",
-  "caption": "The Troubadour, as the players dress him. The Church has no picture of him that it will admit to."
+  "caption": "The Troubadour, as the players dress him. The Church has no picture of him that it will admit to.",
+  "shape": "portrait"
  },
  {
   "id": "dread-father",
@@ -2116,7 +2635,22 @@
   "thumb": "portraits/dread-father-face.webp",
   "card": "portraits/dread-father-card.webp",
   "alt": "A crumbling fresco of a towering man in a dark cloak, his eyes hidden behind red glass and his face cracked with gold. Burning branches spread behind him. Beneath it six people kneel among candles and hold up hollow black masks.",
-  "caption": "A forbidden fresco, found beneath newer plaster. Somebody has been leaving candles."
+  "caption": "A forbidden fresco, found beneath newer plaster. Somebody has been leaving candles.",
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "the-great-hunt",
+    "part": 4,
+    "why": "The things that serve him, on the day of the Convergence.",
+    "image": "scenes/read/the-great-hunt-marzath.webp"
+   },
+   {
+    "story": "open-eyes",
+    "part": 2,
+    "why": "A scholar throws the evidence into the fire.",
+    "image": "scenes/read/open-eyes-krondys.webp"
+   }
+  ]
  },
  {
   "id": "prime-order",
@@ -2163,9 +2697,18 @@
    }
   ],
   "see": [
-   "dread-father"
+   "dread-father",
+   "nocturne"
   ],
-  "quiz": "faith"
+  "quiz": "faith",
+  "read": [
+   {
+    "story": "from-shadows",
+    "part": 2,
+    "why": "Two agents and a target, at a very good party.",
+    "image": "scenes/read/from-shadows-lady.webp"
+   }
+  ]
  },
  {
   "id": "moonless",
@@ -2214,12 +2757,30 @@
   "see": [
    "otsukimi",
    "the-librarian",
-   "saber-corps"
+   "saber-corps",
+   "solaris-celestia"
   ],
   "match": [
    "the Moonless"
   ],
-  "quiz": "faith"
+  "quiz": "faith",
+  "image": "scenes/moonless.webp",
+  "thumb": "scenes/moonless-face.webp",
+  "card": "scenes/moonless-card.webp",
+  "alt": "A fox-woman in bright silks and gold lifts her face to the light, three white tails spread behind her.",
+  "caption": "One of the Moonless, on the night of her third tail.",
+  "source": {
+   "story": "a-heart-that-loved-her",
+   "part": 2
+  },
+  "read": [
+   {
+    "story": "a-heart-that-loved-her",
+    "part": 2,
+    "why": "A hundred years’ hunger, and a cup of tea.",
+    "image": "scenes/read/a-heart-that-loved-her-fox-tails.webp"
+   }
+  ]
  },
  {
   "id": "hirdtree",
@@ -2263,7 +2824,9 @@
   ],
   "see": [
    "hirdmen",
-   "wytches"
+   "wytches",
+   "wyrds",
+   "griffons"
   ],
   "match": [
    "the Hirdtree",
@@ -2315,14 +2878,33 @@
   "see": [
    "kelleron",
    "broadfeet",
-   "dova"
+   "dova",
+   "the-shadows"
   ],
   "match": [
    "the Unity Accord",
    "the Unity Pact",
    "Unity Pact"
   ],
-  "quiz": "faith"
+  "quiz": "faith",
+  "image": "scenes/unity-accord-faith.webp",
+  "thumb": "scenes/unity-accord-faith-face.webp",
+  "card": "scenes/unity-accord-faith-card.webp",
+  "alt": "A lean man with untidy black hair and a torn shirt stands loose and balanced, one open palm raised.",
+  "caption": "The Pact, being enforced.",
+  "source": {
+   "story": "lucky-and-blues",
+   "part": 2
+  },
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "lucky-and-blues",
+    "part": 2,
+    "why": "Blood is not to be spilled here.",
+    "image": "scenes/read/lucky-and-blues-lucky-warn.webp"
+   }
+  ]
  },
  {
   "id": "mirage-of-truth",
@@ -2368,7 +2950,30 @@
    "sunwalkers",
    "glasswalkers"
   ],
-  "quiz": "faith"
+  "quiz": "faith",
+  "image": "scenes/mirage-of-truth.webp",
+  "thumb": "scenes/mirage-of-truth-face.webp",
+  "card": "scenes/mirage-of-truth-card.webp",
+  "alt": "A young man in a bright orange cloak rides a dappled horse over the dunes, laughing back over his shoulder and waving.",
+  "caption": "Out across the sands, and not yet out of sight.",
+  "source": {
+   "story": "the-wall",
+   "part": 2
+  },
+  "read": [
+   {
+    "story": "the-wall",
+    "part": 2,
+    "why": "A brother rides out across the glass sands.",
+    "image": "scenes/read/the-wall-izula-rides.webp"
+   },
+   {
+    "story": "silverroots-and-starlight",
+    "part": 1,
+    "why": "Five treaties, three proposals and a horse.",
+    "image": "scenes/read/silverroots-and-starlight-veyra.webp"
+   }
+  ]
  },
  {
   "id": "folk-offerings",
@@ -2412,7 +3017,9 @@
   ],
   "see": [
    "kokkemi",
-   "koke-gashira"
+   "koke-gashira",
+   "eight-whims",
+   "hospitality"
   ],
   "quiz": "faith"
  },
@@ -2507,10 +3114,19 @@
   ],
   "see": [
    "pridelands-abantu",
-   "the-challenge"
+   "the-challenge",
+   "abantu"
   ],
   "match": [
    "Ingonyame, the hunter"
+  ],
+  "read": [
+   {
+    "story": "a-heart-that-loved-her",
+    "part": 1,
+    "why": "A bad idea, and a quick prayer to go with it.",
+    "image": "scenes/read/a-heart-that-loved-her-drift-laugh.webp"
+   }
   ]
  },
  {
@@ -2552,6 +3168,27 @@
      "Honor the first snow; keep your stores full; never turn anyone away from your fire in his season."
     ]
    }
+  ],
+  "image": "scenes/hvitabjorn.webp",
+  "thumb": "scenes/hvitabjorn-face.webp",
+  "card": "scenes/hvitabjorn-card.webp",
+  "alt": "A girl crouches in the mouth of a snowy cave and drives a storm of colored sparks into the face of a rearing bear.",
+  "caption": "Only a cave bear, woken early. The northern folk would still call her lucky.",
+  "source": {
+   "story": "the-wall",
+   "part": 2
+  },
+  "see": [
+   "kryos",
+   "hirdmen"
+  ],
+  "read": [
+   {
+    "story": "the-wall",
+    "part": 2,
+    "why": "It was asleep. It would like to know who lit the fire.",
+    "image": "scenes/read/the-wall-bear.webp"
+   }
   ]
  },
  {
@@ -2592,6 +3229,29 @@
     "body": [
      "Read the flights before you travel; never cage what was born to fly; whistle your thanks when the wind turns fair."
     ]
+   }
+  ],
+  "image": "scenes/kooshroo.webp",
+  "thumb": "scenes/kooshroo-face.webp",
+  "card": "scenes/kooshroo-card.webp",
+  "alt": "An old man in a coat of feathers and colored scraps laughs with his arms spread wide, and birds perch all along them.",
+  "caption": "The birds carry messages for their king as well.",
+  "source": {
+   "story": "lucky-and-blues",
+   "part": 3
+  },
+  "shape": "portrait",
+  "see": [
+   "crowfeather",
+   "aer",
+   "whistlers"
+  ],
+  "read": [
+   {
+    "story": "lucky-and-blues",
+    "part": 3,
+    "why": "The King of the Birds, remembered by a friend.",
+    "image": "scenes/read/lucky-and-blues-king.webp"
    }
   ]
  },
@@ -2636,7 +3296,30 @@
    }
   ],
   "see": [
-   "silvaris"
+   "silvaris",
+   "gaea"
+  ],
+  "image": "scenes/kudaa.webp",
+  "thumb": "scenes/kudaa-face.webp",
+  "card": "scenes/kudaa-card.webp",
+  "alt": "A great red stag streaked with white stands with his head high beneath enormous antlers.",
+  "caption": "Kudaa, who lets no one ride him but one.",
+  "source": {
+   "story": "the-great-hunt"
+  },
+  "read": [
+   {
+    "story": "the-great-hunt",
+    "part": 1,
+    "why": "A stag, a prince and a race that nobody ordered.",
+    "image": "scenes/read/the-great-hunt-kudaa-leap.webp"
+   },
+   {
+    "story": "the-great-hunt",
+    "part": 2,
+    "why": "He bows to one person in the world.",
+    "image": "scenes/read/the-great-hunt-kudaa-bow.webp"
+   }
   ]
  },
  {
@@ -2678,6 +3361,10 @@
      "Do not fear the rot; let the earth have its share; give thanks when the mushrooms rise over a grave."
     ]
    }
+  ],
+  "see": [
+   "the-watcher",
+   "interitus"
   ]
  },
  {
@@ -2725,7 +3412,9 @@
   "card": "portraits/raythe-card.webp",
   "alt": "A page of drawings of a small, fluffy black wolf in a white mask with red markings. It sits, sleeps, laughs, hides behind someone’s hair and is startled by a spoon.",
   "caption": "A page of drawings. Nobody can say who made them, or why they made him so small.",
-  "sheet": true
+  "see": [
+   "shades"
+  ]
  },
  {
   "id": "eight-whims",
@@ -2770,6 +3459,10 @@
   "match": [
    "the Eight Whims",
    "the Whims"
+  ],
+  "see": [
+   "folk-offerings",
+   "kokkemi"
   ]
  },
  {
@@ -2870,7 +3563,17 @@
    }
   ],
   "see": [
-   "moonless"
+   "moonless",
+   "the-librarian",
+   "nox"
+  ],
+  "read": [
+   {
+    "story": "a-heart-that-loved-her",
+    "part": 2,
+    "why": "One of the sisters who follow the mask.",
+    "image": "scenes/read/a-heart-that-loved-her-silver-fan.webp"
+   }
   ]
  },
  {
@@ -2918,7 +3621,8 @@
    }
   ],
   "see": [
-   "empire-faith"
+   "empire-faith",
+   "child-of-the-dawn"
   ],
   "match": [
    "Manmaru al’Kaeru",
@@ -2966,9 +3670,19 @@
    }
   ],
   "see": [
-   "gill"
+   "gill",
+   "hydor",
+   "saltlicks"
   ],
-  "quiz": "faith"
+  "quiz": "faith",
+  "read": [
+   {
+    "story": "lucky-and-blues",
+    "part": 1,
+    "why": "His father was lord of the waves, and gave them up to go sailing on them.",
+    "image": "scenes/read/lucky-and-blues-blue-laugh.webp"
+   }
+  ]
  },
  {
   "id": "divine-order",
@@ -3066,7 +3780,15 @@
   "match": [
    "the creed of Horizon’s End"
   ],
-  "quiz": "faith"
+  "quiz": "faith",
+  "read": [
+   {
+    "story": "lucky-and-blues",
+    "part": 1,
+    "why": "A captain’s son swears an oath on it.",
+    "image": "scenes/read/lucky-and-blues-blue-gold.webp"
+   }
+  ]
  },
  {
   "id": "the-architect",
@@ -3115,7 +3837,29 @@
    "the Architect",
    "the Grand Design of the Architect"
   ],
-  "quiz": "faith"
+  "quiz": "faith",
+  "image": "scenes/the-architect.webp",
+  "thumb": "scenes/the-architect-face.webp",
+  "card": "scenes/the-architect-card.webp",
+  "alt": "An old craftsman leans close over his table and sets a small gear into a clockwork bird.",
+  "caption": "Every gear is a small prayer.",
+  "source": {
+   "story": "ballad"
+  },
+  "read": [
+   {
+    "story": "lucky-and-blues",
+    "part": 1,
+    "why": "A Velkin and a locked chest.",
+    "image": "scenes/read/lucky-and-blues-bodgkin-goggles.webp"
+   },
+   {
+    "story": "ballad",
+    "part": 3,
+    "why": "A father, a son and a little brass sky.",
+    "image": "scenes/read/ballad-orrery.webp"
+   }
+  ]
  },
  {
   "id": "solaris-celestia",
@@ -3159,14 +3903,40 @@
   ],
   "see": [
    "aelves",
-   "empire-of-stars"
+   "empire-of-stars",
+   "silvaris",
+   "moonless"
   ],
   "match": [
    "Solaris and Celestia",
    "the Solaris",
    "the Celestia"
   ],
-  "quiz": "faith"
+  "quiz": "faith",
+  "image": "scenes/solaris-celestia.webp",
+  "thumb": "scenes/solaris-celestia-face.webp",
+  "card": "scenes/solaris-celestia-card.webp",
+  "alt": "An illuminated page. A golden man of the sun and a silver woman of the moon reach for one another above a great black shape with wings.",
+  "caption": "The Sun, the Moon and the Dark, from an old copy of the Ballad.",
+  "source": {
+   "story": "ballad",
+   "part": 2
+  },
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "ballad",
+    "part": 2,
+    "why": "The song itself, and what lies under it.",
+    "image": "scenes/read/ballad-illumination.webp"
+   },
+   {
+    "story": "the-great-hunt",
+    "part": 1,
+    "why": "The last Solaris, wishing that he were not.",
+    "image": "scenes/read/the-great-hunt-silvaris-back.webp"
+   }
+  ]
  },
  {
   "id": "thorned-path",
@@ -3211,9 +3981,28 @@
   "see": [
    "rhemius",
    "aeryn",
-   "red-rose"
+   "red-rose",
+   "caledon-blood",
+   "church-reverent-mother"
   ],
-  "quiz": "faith"
+  "quiz": "faith",
+  "image": "scenes/thorned-path.webp",
+  "thumb": "scenes/thorned-path-face.webp",
+  "card": "scenes/thorned-path-card.webp",
+  "alt": "A man in a crown of thorns lifts his face to a storm.",
+  "caption": "The first of them, in his crown.",
+  "source": {
+   "story": "silverroots-and-starlight",
+   "part": 1
+  },
+  "read": [
+   {
+    "story": "silverroots-and-starlight",
+    "part": 1,
+    "why": "The exile who would not hold his tongue, as told by five drunks.",
+    "image": "scenes/read/silverroots-and-starlight-rhemius.webp"
+   }
+  ]
  },
  {
   "id": "dragon-sages",
@@ -3266,7 +4055,15 @@
    "Dragon Sage",
    "the Dragon Lords"
   ],
-  "quiz": "faith"
+  "quiz": "faith",
+  "read": [
+   {
+    "story": "lucky-and-blues",
+    "part": 1,
+    "why": "How the dragons ended, over black liquor.",
+    "image": "scenes/read/lucky-and-blues-bodgkin-grin.webp"
+   }
+  ]
  },
  {
   "id": "dymmale",
@@ -3299,7 +4096,17 @@
   ],
   "see": [
    "dragon-sages",
-   "lumen"
+   "lumen",
+   "the-knight",
+   "cyrene"
+  ],
+  "read": [
+   {
+    "story": "lucky-and-blues",
+    "part": 1,
+    "why": "Nobody ever found the place where he came to rest.",
+    "image": "scenes/read/lucky-and-blues-bodgkin-grin.webp"
+   }
   ]
  },
  {
@@ -3332,7 +4139,8 @@
   ],
   "see": [
    "dragon-sages",
-   "pir"
+   "pir",
+   "kyronax"
   ]
  },
  {
@@ -3398,7 +4206,8 @@
   ],
   "see": [
    "dragon-sages",
-   "nox"
+   "nox",
+   "dymmale"
   ]
  },
  {
@@ -3431,7 +4240,8 @@
   ],
   "see": [
    "dragon-sages",
-   "hydor"
+   "hydor",
+   "adamantis"
   ]
  },
  {
@@ -3497,7 +4307,8 @@
   ],
   "see": [
    "dragon-sages",
-   "aer"
+   "aer",
+   "tempesthor"
   ]
  },
  {
@@ -3563,7 +4374,8 @@
   ],
   "see": [
    "dragon-sages",
-   "est"
+   "est",
+   "nonkar"
   ]
  },
  {
@@ -3596,7 +4408,8 @@
   ],
   "see": [
    "dragon-sages",
-   "gaea"
+   "gaea",
+   "interithor"
   ]
  },
  {
@@ -3683,6 +4496,20 @@
   ],
   "sections": [
    {
+    "title": "The two peoples",
+    "family": [
+     {
+      "id": "pridelands-abantu",
+      "text": "The chains are broken. The roar remains."
+     },
+     {
+      "id": "empire-abantu",
+      "text": "The chains were never broken. They were gilded."
+     }
+    ],
+    "even": true
+   },
+   {
     "title": "The King of Beasts & the Divine Order",
     "body": [
      "Two creeds divide the Abantu soul. The Pridelands keep the way of the Ingonyame, the King of Beasts: the first Ingonyame was born in chains, forged in the gladiatorial pits of the Empire of Dawn, and in the arena’s dust he learned not just the art of war but the minds of his captors — how they ruled, and how they could fall. His rebellion broke the Empress’s armies and freed his people, and his legacy forged a culture where strength is the highest virtue but never mere brutality: strategy, cunning, and discipline matter as much as the arm that swings the blade, and there is no honor in preying upon the weak.",
@@ -3751,13 +4578,19 @@
    "Abantu"
   ],
   "see": [
-   "pridelands-abantu",
-   "empire-abantu",
    "ingonyame-wyrd",
    "divine-order"
   ],
   "thumb": "peoples/pridelands-abantu-face.webp",
-  "quiz": "people"
+  "quiz": "people",
+  "read": [
+   {
+    "story": "the-wall",
+    "part": 4,
+    "why": "A caravan, a raid and a child in the burning grass.",
+    "image": "scenes/read/the-wall-taelos.webp"
+   }
+  ]
  },
  {
   "id": "pridelands-abantu",
@@ -3801,7 +4634,8 @@
    "the-challenge",
    "ingonyame-wyrd"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/pridelands-abantu-card.webp"
  },
  {
   "id": "empire-abantu",
@@ -3847,7 +4681,8 @@
    "rank-and-silk",
    "imperial-sorcery"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/empire-abantu-card.webp"
  },
  {
   "id": "aelves",
@@ -3866,6 +4701,20 @@
    "a Vanwa grandmother, to her child"
   ],
   "sections": [
+   {
+    "title": "The two remnants",
+    "family": [
+     {
+      "id": "elenel",
+      "text": "The sealed remnant of Aelorion."
+     },
+     {
+      "id": "vanwa",
+      "text": "Exiles, wanderers, wyrd-bonded survivors."
+     }
+    ],
+    "even": true
+   },
    {
     "title": "The Ballad, the First Aelf & the Sky of Black Stars",
     "body": [
@@ -3922,13 +4771,27 @@
    "Aelven"
   ],
   "see": [
-   "elenel",
-   "vanwa",
    "empire-of-stars",
-   "solaris-celestia"
+   "solaris-celestia",
+   "the-hajra",
+   "star-pacts"
   ],
   "thumb": "peoples/elenel-face.webp",
-  "quiz": "people"
+  "quiz": "people",
+  "read": [
+   {
+    "story": "the-great-hunt",
+    "part": 1,
+    "why": "Princes, a monk, a seer and an old soldier, five days before the end.",
+    "image": "scenes/read/the-great-hunt-thalion.webp"
+   },
+   {
+    "story": "ballad",
+    "part": 3,
+    "why": "The song that cost them a city.",
+    "image": "scenes/read/ballad-city.webp"
+   }
+  ]
  },
  {
   "id": "elenel",
@@ -3966,9 +4829,25 @@
   ],
   "see": [
    "aelves",
-   "vanwa"
+   "vanwa",
+   "silvaris"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/elenel-card.webp",
+  "read": [
+   {
+    "story": "the-great-hunt",
+    "part": 1,
+    "why": "Their ancestors, when the empire still stood.",
+    "image": "scenes/read/the-great-hunt-lineup.webp"
+   },
+   {
+    "story": "lucky-and-blues",
+    "part": 1,
+    "why": "The lords of the Elenel have odd things to sell.",
+    "image": "scenes/read/lucky-and-blues-bodgkin-stool.webp"
+   }
+  ]
  },
  {
   "id": "vanwa",
@@ -4007,9 +4886,19 @@
   "see": [
    "aelves",
    "elenel",
-   "wyrds"
+   "wyrds",
+   "solaris-celestia"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/vanwa-card.webp",
+  "read": [
+   {
+    "story": "the-great-hunt",
+    "part": 5,
+    "why": "The last day of the city that they still sing about.",
+    "image": "scenes/read/the-great-hunt-elara.webp"
+   }
+  ]
  },
  {
   "id": "broadfeet",
@@ -4027,6 +4916,24 @@
    "the Unity Pact of Kelleron the Blessed"
   ],
   "sections": [
+   {
+    "title": "The three clans",
+    "family": [
+     {
+      "id": "bannermen",
+      "text": "If the grass is greener elsewhere, it is your duty to grow better grass."
+     },
+     {
+      "id": "riverkin",
+      "text": "There is always a bigger fish."
+     },
+     {
+      "id": "rockeaters",
+      "text": "The stone that knows you is always softer than the one that doesn’t."
+     }
+    ],
+    "even": true
+   },
    {
     "title": "The Greener Grass, the Bigger Fish, the Softer Stone",
     "body": [
@@ -4093,9 +5000,6 @@
    "Broadfoot"
   ],
   "see": [
-   "bannermen",
-   "riverkin",
-   "rockeaters",
    "kelleron",
    "unity-accord-faith"
   ],
@@ -4145,7 +5049,8 @@
    "Bannermen",
    "Bannerman"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/bannermen-card.webp"
  },
  {
   "id": "riverkin",
@@ -4187,7 +5092,8 @@
   "match": [
    "Riverkin"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/riverkin-card.webp"
  },
  {
   "id": "rockeaters",
@@ -4224,13 +5130,15 @@
    }
   ],
   "see": [
-   "broadfeet"
+   "broadfeet",
+   "adamas"
   ],
   "match": [
    "Rockeaters",
    "Rockeater"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/rockeaters-card.webp"
  },
  {
   "id": "dova",
@@ -4327,7 +5235,8 @@
    "the Dova",
    "Dova"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/dova-card.webp"
  },
  {
   "id": "exions",
@@ -4418,7 +5327,8 @@
    "Exions",
    "Exion"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/exions-card.webp"
  },
  {
   "id": "gill",
@@ -4502,13 +5412,29 @@
    }
   ],
   "see": [
-   "endless-wave"
+   "endless-wave",
+   "hydor"
   ],
   "match": [
    "the Gill",
    "Gill"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/gill-card.webp",
+  "read": [
+   {
+    "story": "silverroots-and-starlight",
+    "part": 1,
+    "why": "A scaled barkeep, drying a cup and hearing everything.",
+    "image": "scenes/read/silverroots-and-starlight-drinking.webp"
+   },
+   {
+    "story": "lucky-and-blues",
+    "part": 1,
+    "why": "Blue’s side of the bar.",
+    "image": "scenes/read/lucky-and-blues-blue-pour.webp"
+   }
+  ]
  },
  {
   "id": "shadowtouched",
@@ -4595,13 +5521,24 @@
   ],
   "see": [
    "point-of-oblivion",
-   "the-dread"
+   "the-dread",
+   "malicor",
+   "dread-father"
   ],
   "match": [
    "the Shadowtouched",
    "Shadowtouched"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/shadowtouched-card.webp",
+  "read": [
+   {
+    "story": "the-wall",
+    "part": 5,
+    "why": "A school for those that nobody else will teach.",
+    "image": "scenes/read/the-wall-tower.webp"
+   }
+  ]
  },
  {
   "id": "velkin",
@@ -4690,13 +5627,29 @@
   ],
   "see": [
    "the-architect",
-   "the-shadows"
+   "the-shadows",
+   "est"
   ],
   "match": [
    "the Velkin",
    "Velkin"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/velkin-card.webp",
+  "read": [
+   {
+    "story": "lucky-and-blues",
+    "part": 1,
+    "why": "Bodgkin Copperblack brings something expensive in from the dark.",
+    "image": "scenes/read/lucky-and-blues-bodgkin-goggles.webp"
+   },
+   {
+    "story": "lucky-and-blues",
+    "part": 3,
+    "why": "A squire in iron much too large for him.",
+    "image": "scenes/read/lucky-and-blues-bodgkin-armor.webp"
+   }
+  ]
  },
  {
   "id": "humans",
@@ -4714,17 +5667,7 @@
    "Where did we come from? Ask ten scholars and you will hear ten answers, and the Church will burn the eleventh. We are here now, and the age is ours. Let the rest stay buried.",
    "a Caledoni knight-confessor"
   ],
-  "see": [
-   "caledoni",
-   "aeriemen",
-   "merenese",
-   "frontiersmen",
-   "eprosi",
-   "sunwalkers",
-   "hirdmen",
-   "saltlicks",
-   "whistlers"
-  ],
+  "see": [],
   "thumb": "peoples/caledoni-face.webp",
   "match": [
    "humankind",
@@ -4732,7 +5675,65 @@
    "humanity",
    "Humanity"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "sections": [
+   {
+    "title": "The nine peoples",
+    "family": [
+     {
+      "id": "caledoni",
+      "text": "Faith and steel are inseparable."
+     },
+     {
+      "id": "aeriemen",
+      "text": "One hawk-eyed people, one stubborn mountain."
+     },
+     {
+      "id": "merenese",
+      "text": "Merchant princes of the waves."
+     },
+     {
+      "id": "frontiersmen",
+      "text": "The world is not inherited. It is earned."
+     },
+     {
+      "id": "eprosi",
+      "text": "Life without restraint."
+     },
+     {
+      "id": "sunwalkers",
+      "text": "Whoever holds your true name holds a thread of your truth."
+     },
+     {
+      "id": "hirdmen",
+      "text": "Civilization is a softening force."
+     },
+     {
+      "id": "saltlicks",
+      "text": "Dead men tell no tales."
+     },
+     {
+      "id": "whistlers",
+      "text": "No truth is fixed, and no person is ever truly finished."
+     }
+    ],
+    "even": true
+   }
+  ],
+  "read": [
+   {
+    "story": "silverroots-and-starlight",
+    "part": 1,
+    "why": "Five of them, in a tavern, being wrong about history.",
+    "image": "scenes/read/silverroots-and-starlight-friends.webp"
+   },
+   {
+    "story": "the-dark-lord-of-destruction",
+    "part": 1,
+    "why": "One village, and everybody in it.",
+    "image": "scenes/read/the-dark-lord-of-destruction-lineup.webp"
+   }
+  ]
  },
  {
   "id": "caledoni",
@@ -4813,14 +5814,37 @@
    "caledon-blood",
    "oathbound",
    "church-reverent-mother",
-   "honor-duels"
+   "honor-duels",
+   "artorious",
+   "white-rose"
   ],
   "match": [
    "Caledoni",
    "Caledonians",
    "Caledonian"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/caledoni-card.webp",
+  "read": [
+   {
+    "story": "the-weight-of-duty",
+    "part": 1,
+    "why": "The lords of the kingdom, on trial.",
+    "image": "scenes/read/the-weight-of-duty-lords.webp"
+   },
+   {
+    "story": "the-dark-lord-of-destruction",
+    "part": 2,
+    "why": "A village, a loaf of bread and a great deal of shouting.",
+    "image": "scenes/read/the-dark-lord-of-destruction-villagers.webp"
+   },
+   {
+    "story": "silverroots-and-starlight",
+    "part": 1,
+    "why": "What the taverns say about the royal blood.",
+    "image": "scenes/read/silverroots-and-starlight-kid.webp"
+   }
+  ]
  },
  {
   "id": "aeriemen",
@@ -4904,13 +5928,23 @@
    "humans",
    "collegium-arcanum",
    "thunderstrikers",
-   "griffons"
+   "griffons",
+   "tempus"
   ],
   "match": [
    "Aeriemen",
    "Aerieman"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/aeriemen-card.webp",
+  "read": [
+   {
+    "story": "silverroots-and-starlight",
+    "part": 1,
+    "why": "How not to bridle a griffon.",
+    "image": "scenes/read/silverroots-and-starlight-griffon.webp"
+   }
+  ]
  },
  {
   "id": "merenese",
@@ -4993,13 +6027,29 @@
   "see": [
    "humans",
    "horizons-end-creed",
-   "crystal-navy"
+   "crystal-navy",
+   "mattias"
   ],
   "match": [
    "the Merenese",
    "Merenese"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/merenese-card.webp",
+  "read": [
+   {
+    "story": "from-shadows",
+    "part": 1,
+    "why": "A banquet with the King of Meren.",
+    "image": "scenes/read/from-shadows-king.webp"
+   },
+   {
+    "story": "a-heart-that-loved-her",
+    "part": 1,
+    "why": "What became of one marine’s rifle.",
+    "image": "scenes/read/a-heart-that-loved-her-rifle-long.webp"
+   }
+  ]
  },
  {
   "id": "frontiersmen",
@@ -5083,7 +6133,8 @@
    "Frontiersmen",
    "Frontiersman"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/frontiersmen-card.webp"
  },
  {
   "id": "eprosi",
@@ -5162,13 +6213,29 @@
   "see": [
    "humans",
    "eprosi-senate",
-   "temple-of-blades"
+   "temple-of-blades",
+   "rhodryn"
   ],
   "match": [
    "the Eprosi",
    "Eprosi"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/eprosi-card.webp",
+  "read": [
+   {
+    "story": "lucky-and-blues",
+    "part": 2,
+    "why": "One of the greatest swordsmen in all of Aeterno. He says so.",
+    "image": "scenes/read/lucky-and-blues-arthur.webp"
+   },
+   {
+    "story": "lucky-and-blues",
+    "part": 3,
+    "why": "Whistler cloth, Eprosi silver.",
+    "image": "scenes/read/lucky-and-blues-bluejay.webp"
+   }
+  ]
  },
  {
   "id": "sunwalkers",
@@ -5247,14 +6314,30 @@
   "see": [
    "humans",
    "mirage-of-truth",
-   "glasswalkers"
+   "glasswalkers",
+   "ebongarde-school"
   ],
   "match": [
    "the Sunwalkers",
    "Sunwalkers",
    "Sunwalker"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/sunwalkers-card.webp",
+  "read": [
+   {
+    "story": "the-wall",
+    "part": 1,
+    "why": "Soli, a very long way from the sand.",
+    "image": "scenes/read/the-wall-soli-glare.webp"
+   },
+   {
+    "story": "the-wall",
+    "part": 5,
+    "why": "Her brother, and his cloak.",
+    "image": "scenes/read/the-wall-izula.webp"
+   }
+  ]
  },
  {
   "id": "hirdmen",
@@ -5334,14 +6417,16 @@
    "humans",
    "hirdtree",
    "wytches",
-   "grand-hunt"
+   "grand-hunt",
+   "hvitabjorn"
   ],
   "match": [
    "the Hirdmen",
    "Hirdmen",
    "Hirdman"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/hirdmen-card.webp"
  },
  {
   "id": "saltlicks",
@@ -5421,13 +6506,15 @@
   "see": [
    "humans",
    "horizons-end-creed",
-   "captain-sykes"
+   "captain-sykes",
+   "endless-wave"
   ],
   "match": [
    "Saltlicks",
    "Saltlick"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/saltlicks-card.webp"
  },
  {
   "id": "whistlers",
@@ -5510,13 +6597,30 @@
   ],
   "see": [
    "humans",
-   "the-troubadour"
+   "the-troubadour",
+   "crowfeather",
+   "aer"
   ],
   "match": [
    "Whistlers",
    "Whistler"
   ],
-  "quiz": "people"
+  "quiz": "people",
+  "card": "peoples/whistlers-card.webp",
+  "read": [
+   {
+    "story": "lucky-and-blues",
+    "part": 2,
+    "why": "A man with too many stories in his coat.",
+    "image": "scenes/read/lucky-and-blues-isaac.webp"
+   },
+   {
+    "story": "lucky-and-blues",
+    "part": 3,
+    "why": "Crowfeather, among his birds.",
+    "image": "scenes/read/lucky-and-blues-king.webp"
+   }
+  ]
  },
  {
   "id": "caledon-blood",
@@ -5592,6 +6696,30 @@
    "rhondys",
    "lady-veyra",
    "high-throne"
+  ],
+  "image": "scenes/caledon-blood.webp",
+  "thumb": "scenes/caledon-blood-face.webp",
+  "card": "scenes/caledon-blood-card.webp",
+  "alt": "A small lord stands in a farmyard with one hand on his heart while his black hair streams upward and turns to silver. A farmer drops his bucket, and two chickens faint.",
+  "caption": "The blood shows itself, in front of the poultry.",
+  "source": {
+   "story": "silverroots-and-starlight",
+   "part": 1
+  },
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "silverroots-and-starlight",
+    "part": 1,
+    "why": "What the taverns add.",
+    "image": "scenes/read/silverroots-and-starlight-stare.webp"
+   },
+   {
+    "story": "the-weight-of-duty",
+    "part": 1,
+    "why": "The last of them to sit there.",
+    "image": "scenes/read/the-weight-of-duty-rhys.webp"
+   }
   ]
  },
  {
@@ -5614,7 +6742,16 @@
    "rhys",
    "caledon-blood",
    "factions"
-  ]
+  ],
+  "image": "scenes/high-throne.webp",
+  "thumb": "scenes/high-throne-face.webp",
+  "card": "scenes/high-throne-card.webp",
+  "alt": "A crowned king sits slumped on a carved throne with one hand over his eyes.",
+  "caption": "The seat, and what it is like to sit there.",
+  "source": {
+   "story": "the-weight-of-duty",
+   "part": 1
+  }
  },
  {
   "id": "oathbound",
@@ -5654,7 +6791,17 @@
    "artorious",
    "saint-jaspers",
    "rashel"
-  ]
+  ],
+  "image": "scenes/oathbound.webp",
+  "thumb": "scenes/oathbound-face.webp",
+  "card": "scenes/oathbound-card.webp",
+  "alt": "A knight in grey plate and a long cloak stands with both hands on the pommel of her sword.",
+  "caption": "An Oathbound on guard.",
+  "source": {
+   "story": "the-weight-of-duty",
+   "part": 1
+  },
+  "shape": "portrait"
  },
  {
   "id": "anointing",
@@ -5823,7 +6970,15 @@
    "artorious",
    "rhys",
    "saint-jaspers"
-  ]
+  ],
+  "image": "scenes/relics.webp",
+  "thumb": "scenes/relics-face.webp",
+  "card": "scenes/relics-card.webp",
+  "alt": "A tall crown of three gold bands, woven around one another.",
+  "caption": "The high crown of Caledon.",
+  "source": {
+   "story": "the-weight-of-duty"
+  }
  },
  {
   "id": "ashguard",
@@ -5942,7 +7097,16 @@
    "white-rose",
    "thorned-path",
    "rhemius"
-  ]
+  ],
+  "image": "scenes/red-rose.webp",
+  "thumb": "scenes/red-rose-face.webp",
+  "card": "scenes/red-rose-card.webp",
+  "alt": "A single red rose grows out of bare rock beside the bare feet of a man in rags.",
+  "caption": "It grew where nothing grows.",
+  "source": {
+   "story": "silverroots-and-starlight",
+   "part": 1
+  }
  },
  {
   "id": "honor-duels",
@@ -6564,7 +7728,16 @@
    "the-hajra",
    "broadfeet",
    "velkin"
-  ]
+  ],
+  "image": "scenes/empire-of-stars.webp",
+  "thumb": "scenes/empire-of-stars-face.webp",
+  "card": "scenes/empire-of-stars-card.webp",
+  "alt": "A tall pale shield edged in gold, with interwoven golden circles and stars down the middle.",
+  "caption": "The circles of the empire, on the shield of one of its generals.",
+  "source": {
+   "story": "the-great-hunt"
+  },
+  "shape": "portrait"
  },
  {
   "id": "collegium-arcanum",
@@ -6687,7 +7860,17 @@
   "see": [
    "collegium-arcanum",
    "ebongarde-school"
-  ]
+  ],
+  "image": "scenes/twilight-council.webp",
+  "thumb": "scenes/twilight-council-face.webp",
+  "card": "scenes/twilight-council-card.webp",
+  "alt": "An old Magus in purple robes sewn with moons lifts one finger to make a point. Scrolls stick out from under his arm.",
+  "caption": "A Magus, about to be brief. He will not be.",
+  "source": {
+   "story": "the-weight-of-duty",
+   "part": 1
+  },
+  "shape": "portrait"
  },
  {
   "id": "ebongarde-school",
@@ -6708,7 +7891,17 @@
    "malicor",
    "dread-father",
    "collegium-arcanum"
-  ]
+  ],
+  "image": "scenes/ebongarde-school.webp",
+  "thumb": "scenes/ebongarde-school-face.webp",
+  "card": "scenes/ebongarde-school-card.webp",
+  "alt": "A black tower climbs into the stars from a wide court. One small figure stands in front of it, and throws three shadows.",
+  "caption": "The tower called Ebongarde.",
+  "source": {
+   "story": "the-wall",
+   "part": 5
+  },
+  "shape": "portrait"
  },
  {
   "id": "thunderstrikers",
@@ -6808,7 +8001,17 @@
   "see": [
    "moonless",
    "nightfangs"
-  ]
+  ],
+  "image": "scenes/saber-corps.webp",
+  "thumb": "scenes/saber-corps-face.webp",
+  "card": "scenes/saber-corps-card.webp",
+  "alt": "A tall hunter in a ragged coat stands on the ridge of a roof in the rain beside a very long rifle.",
+  "caption": "A hunter of the Corps at work.",
+  "source": {
+   "story": "a-heart-that-loved-her",
+   "part": 1
+  },
+  "shape": "portrait"
  },
  {
   "id": "blades-of-grass",
@@ -6947,7 +8150,17 @@
   ],
   "see": [
    "eprosi"
-  ]
+  ],
+  "image": "scenes/temple-of-blades.webp",
+  "thumb": "scenes/temple-of-blades-face.webp",
+  "card": "scenes/temple-of-blades-card.webp",
+  "alt": "A scarlet-skinned swordsman in a feathered hat and a dark coat leans on his rapier.",
+  "caption": "A champion of the Temple, by his own account.",
+  "source": {
+   "story": "lucky-and-blues",
+   "part": 2
+  },
+  "shape": "portrait"
  },
  {
   "id": "nocturne",
@@ -7013,7 +8226,26 @@
    "oathbound",
    "caledon-blood",
    "relics",
-   "high-throne"
+   "high-throne",
+   "the-dread",
+   "church-reverent-mother"
+  ],
+  "image": "scenes/artorious.webp",
+  "thumb": "scenes/artorious-face.webp",
+  "card": "scenes/artorious-card.webp",
+  "alt": "A king in white and gold armor walks out of a storm with a cracked sword. The clouds on either side of him have the faces of monsters, and they are drawing back.",
+  "caption": "The first High King and the Dread, as they tell it in the Soggy Feather.",
+  "source": {
+   "story": "silverroots-and-starlight",
+   "part": 1
+  },
+  "read": [
+   {
+    "story": "silverroots-and-starlight",
+    "part": 1,
+    "why": "The storm, the sword and the owls.",
+    "image": "scenes/read/silverroots-and-starlight-artorius.webp"
+   }
   ]
  },
  {
@@ -7033,7 +8265,26 @@
   "see": [
    "rhemius",
    "white-rose",
-   "caledon-blood"
+   "caledon-blood",
+   "church-reverent-mother"
+  ],
+  "image": "scenes/rhondys.webp",
+  "thumb": "scenes/rhondys-face.webp",
+  "card": "scenes/rhondys-card.webp",
+  "alt": "A stern man in black armor sits a black horse before a field of kneeling soldiers, a white rose at his breast.",
+  "caption": "The Iron Rose, not smiling.",
+  "source": {
+   "story": "silverroots-and-starlight",
+   "part": 1
+  },
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "silverroots-and-starlight",
+    "part": 1,
+    "why": "Forty years, and not one smile.",
+    "image": "scenes/read/silverroots-and-starlight-rhondys.webp"
+   }
   ]
  },
  {
@@ -7056,6 +8307,24 @@
    "red-rose",
    "aeryn",
    "caledon-blood"
+  ],
+  "image": "scenes/rhemius.webp",
+  "thumb": "scenes/rhemius-face.webp",
+  "card": "scenes/rhemius-card.webp",
+  "alt": "A barefoot man in a crown of thorns and a torn red coat opens his arms to a storm on a sea cliff.",
+  "caption": "On the cliffs of Thorngate, with something listening.",
+  "source": {
+   "story": "silverroots-and-starlight",
+   "part": 1
+  },
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "silverroots-and-starlight",
+    "part": 1,
+    "why": "He shouted at the sea until it answered.",
+    "image": "scenes/read/silverroots-and-starlight-rhemius.webp"
+   }
   ]
  },
  {
@@ -7075,7 +8344,26 @@
   ],
   "see": [
    "rhemius",
-   "thorned-path"
+   "thorned-path",
+   "red-rose"
+  ],
+  "image": "scenes/aeryn.webp",
+  "thumb": "scenes/aeryn-face.webp",
+  "card": "scenes/aeryn-card.webp",
+  "alt": "A young man with a lute on his back and a red rose on his coat strolls down the middle of a cathedral with his hands in his pockets.",
+  "caption": "Ten words, and three men knelt.",
+  "source": {
+   "story": "silverroots-and-starlight",
+   "part": 1
+  },
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "silverroots-and-starlight",
+    "part": 1,
+    "why": "Ten words in a cathedral.",
+    "image": "scenes/read/silverroots-and-starlight-aeryn.webp"
+   }
   ]
  },
  {
@@ -7093,7 +8381,26 @@
    "Lady Veyra"
   ],
   "see": [
-   "caledon-blood"
+   "caledon-blood",
+   "glasswalkers"
+  ],
+  "image": "scenes/lady-veyra.webp",
+  "thumb": "scenes/lady-veyra-face.webp",
+  "card": "scenes/lady-veyra-card.webp",
+  "alt": "Lady Veyra rides a horse that shines like gold across a desert of black glass, under a sky full of stars, with treaties at her saddle.",
+  "caption": "The Glass Wastes by night, and the horse.",
+  "source": {
+   "story": "silverroots-and-starlight",
+   "part": 1
+  },
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "silverroots-and-starlight",
+    "part": 1,
+    "why": "Across the glass, alone.",
+    "image": "scenes/read/silverroots-and-starlight-veyra.webp"
+   }
   ]
  },
  {
@@ -7141,6 +8448,23 @@
    "caledon-blood",
    "saint-jaspers",
    "mattias"
+  ],
+  "image": "scenes/rhys.webp",
+  "thumb": "scenes/rhys-face.webp",
+  "card": "scenes/rhys-card.webp",
+  "alt": "A stern king with grey in his hair and a heavy mustache wears a tall golden crown.",
+  "caption": "High King Rhys, hearing a case.",
+  "source": {
+   "story": "the-weight-of-duty",
+   "part": 1
+  },
+  "read": [
+   {
+    "story": "the-weight-of-duty",
+    "part": 1,
+    "why": "His last day.",
+    "image": "scenes/read/the-weight-of-duty-rhys-weary.webp"
+   }
   ]
  },
  {
@@ -7247,6 +8571,23 @@
    "relics",
    "rhys",
    "reverent-mother"
+  ],
+  "image": "scenes/saint-jaspers.webp",
+  "thumb": "scenes/saint-jaspers-face.webp",
+  "card": "scenes/saint-jaspers-card.webp",
+  "alt": "Jaspers Ash, a young squire with untidy hair, his face quiet.",
+  "caption": "Jaspers Ash, before he was a saint.",
+  "source": {
+   "story": "the-weight-of-duty",
+   "part": 2
+  },
+  "read": [
+   {
+    "story": "the-weight-of-duty",
+    "part": 2,
+    "why": "The night in the practice yard.",
+    "image": "scenes/read/the-weight-of-duty-jaspers-lunge.webp"
+   }
   ]
  },
  {
@@ -7269,6 +8610,23 @@
   ],
   "see": [
    "oathbound"
+  ],
+  "image": "scenes/rashel.webp",
+  "thumb": "scenes/rashel-face.webp",
+  "card": "scenes/rashel-card.webp",
+  "alt": "Rashel, dark-skinned and close-cropped in grey plate, bends over a squire’s arm and corrects his guard.",
+  "caption": "Rashel at a lesson. Olianse was asked to pose, and could not be found.",
+  "source": {
+   "story": "the-weight-of-duty",
+   "part": 2
+  },
+  "read": [
+   {
+    "story": "the-weight-of-duty",
+    "part": 1,
+    "why": "Two knights and a wager.",
+    "image": "scenes/read/the-weight-of-duty-olianse.webp"
+   }
   ]
  },
  {
@@ -7333,7 +8691,8 @@
   "thumb": "portraits/faceless-saint-face.webp",
   "card": "portraits/faceless-saint-card.webp",
   "alt": "A scarred, solemn man wrapped from chin to boots in a patched ochre cloak stands beside an enormous sword in a flooded cathedral. A small black wolf in a white mask sits happily on his head. Behind him is a row of stone kings, and the last of them has no face.",
-  "caption": "A painting, said to be copied from an older one. Nobody can explain the animal."
+  "caption": "A painting, said to be copied from an older one. Nobody can explain the animal.",
+  "shape": "portrait"
  },
  {
   "id": "basten-grimm",
@@ -7353,6 +8712,29 @@
   "see": [
    "ebongarde-school",
    "the-dread"
+  ],
+  "image": "scenes/basten-grimm.webp",
+  "thumb": "scenes/basten-grimm-face.webp",
+  "card": "scenes/basten-grimm-card.webp",
+  "alt": "A bearded man in a long traveling coat carries a small boy on his shoulders. Both of them are pointing at the same star.",
+  "caption": "The explorer at home, teaching the names of the stars.",
+  "source": {
+   "story": "open-eyes",
+   "part": 4
+  },
+  "read": [
+   {
+    "story": "open-eyes",
+    "part": 2,
+    "why": "The explorer comes home.",
+    "image": "scenes/read/open-eyes-basten-tales.webp"
+   },
+   {
+    "story": "the-wall",
+    "part": 3,
+    "why": "The master of the tower.",
+    "image": "scenes/read/the-wall-basten-look.webp"
+   }
   ]
  },
  {
@@ -7400,7 +8782,16 @@
   "thumb": "portraits/crowfeather-face.webp",
   "card": "portraits/crowfeather-card.webp",
   "alt": "An old man in a feathered top hat and a cloak of dark feathers sits on the step of a caravan and smokes a long pipe, smiling. Children and dogs listen at his feet, the smoke turns into a running fox, and his shadow on the wagon is a crow.",
-  "caption": "A story at dusk. Look at the shadow."
+  "caption": "A story at dusk. Look at the shadow.",
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "lucky-and-blues",
+    "part": 3,
+    "why": "He is not in it for long. He does not need to be.",
+    "image": "scenes/read/lucky-and-blues-king.webp"
+   }
+  ]
  },
  {
   "id": "gentleman-in-white",
@@ -7424,7 +8815,8 @@
   "thumb": "portraits/gentleman-in-white-face.webp",
   "card": "portraits/gentleman-in-white-card.webp",
   "alt": "A smiling, white-bearded gentleman in a white suit and a gold-lined cape tips his hat to a child in a doorway on a rainy street. White roses hang head down beside every door. In a puddle, his reflection has bare black branches.",
-  "caption": "A street in the rain. The roses were hung before he turned the corner."
+  "caption": "A street in the rain. The roses were hung before he turned the corner.",
+  "shape": "portrait"
  },
  {
   "id": "kelleron",
@@ -7513,6 +8905,24 @@
    "kudaa",
    "joriel",
    "empire-of-stars"
+  ],
+  "image": "scenes/silvaris.webp",
+  "thumb": "scenes/silvaris-face.webp",
+  "card": "scenes/silvaris-card.webp",
+  "alt": "A slender Aelf prince in a green cloak worked with gold looks up from under his hood, a long spear in his hand.",
+  "caption": "The Solaris, on the first morning of the hunt.",
+  "source": {
+   "story": "the-great-hunt",
+   "part": 1
+  },
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "the-great-hunt",
+    "part": 1,
+    "why": "He only wanted a moment to himself.",
+    "image": "scenes/read/the-great-hunt-silvaris-grin.webp"
+   }
   ]
  },
  {
@@ -7533,6 +8943,24 @@
   "see": [
    "silvaris",
    "star-pacts"
+  ],
+  "image": "scenes/joriel.webp",
+  "thumb": "scenes/joriel-face.webp",
+  "card": "scenes/joriel-card.webp",
+  "alt": "An old Aelf in a pale, travel-worn cloak stands with his fist to his chest, his chin lifted.",
+  "caption": "Joriel Brightleaf, probably singing.",
+  "source": {
+   "story": "the-great-hunt",
+   "part": 1
+  },
+  "shape": "portrait",
+  "read": [
+   {
+    "story": "the-great-hunt",
+    "part": 1,
+    "why": "The teacher, and the son who watches him.",
+    "image": "scenes/read/the-great-hunt-joriel-stern.webp"
+   }
   ]
  },
  {
@@ -7672,7 +9100,16 @@
   "see": [
    "thunderstrikers",
    "aeriemen"
-  ]
+  ],
+  "image": "scenes/griffons.webp",
+  "thumb": "scenes/griffons-face.webp",
+  "card": "scenes/griffons-card.webp",
+  "alt": "A curly-haired giant has a griffon in a headlock and is trying to put a bridle on it. The griffon looks appalled.",
+  "caption": "It has judged him. It has decided.",
+  "source": {
+   "story": "silverroots-and-starlight",
+   "part": 1
+  }
  },
  {
   "id": "heartrunner",
@@ -7692,7 +9129,16 @@
   "see": [
    "silvaris",
    "empire-of-stars"
-  ]
+  ],
+  "image": "scenes/heartrunner.webp",
+  "thumb": "scenes/heartrunner-face.webp",
+  "card": "scenes/heartrunner-card.webp",
+  "alt": "A small red dog with enormous ears, a vast tail and a worried look.",
+  "caption": "It has heard what you are thinking.",
+  "source": {
+   "story": "the-great-hunt",
+   "part": 2
+  }
  },
  {
   "id": "shades",
@@ -7711,7 +9157,16 @@
   "see": [
    "malicor",
    "the-dread"
-  ]
+  ],
+  "image": "scenes/shades.webp",
+  "thumb": "scenes/shades-face.webp",
+  "card": "scenes/shades-card.webp",
+  "alt": "A towering mass of smoke with two white eyes, standing upon bare human feet.",
+  "caption": "Look away.",
+  "source": {
+   "story": "the-great-hunt",
+   "part": 2
+  }
  },
  {
   "id": "black-wyrm",
@@ -7731,7 +9186,17 @@
   "see": [
    "the-dread",
    "malicor"
-  ]
+  ],
+  "image": "scenes/black-wyrm.webp",
+  "thumb": "scenes/black-wyrm-face.webp",
+  "card": "scenes/black-wyrm-card.webp",
+  "alt": "A long black wyrm with a ring of metal teeth, coiled upon itself.",
+  "caption": "Drawn a good deal larger than life.",
+  "source": {
+   "story": "the-great-hunt",
+   "part": 4
+  },
+  "shape": "portrait"
  },
  {
   "id": "wyldwalkers",
@@ -7787,7 +9252,16 @@
   ],
   "see": [
    "eprosi"
-  ]
+  ],
+  "image": "scenes/azure-cigarettes.webp",
+  "thumb": "scenes/azure-cigarettes-face.webp",
+  "card": "scenes/azure-cigarettes-card.webp",
+  "alt": "A weathered man in a blue coat and a wide hat smokes with his eyes half closed. The smoke is blue.",
+  "caption": "A blue one.",
+  "source": {
+   "story": "open-eyes",
+   "part": 1
+  }
  },
  {
   "id": "the-challenge",

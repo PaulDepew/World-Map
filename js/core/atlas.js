@@ -28,7 +28,7 @@ export function settlementSize(population) {
 
 const TYPES = ['place', 'region', 'house', 'tale', 'lore', 'story'];
 // Fields that hold ids, file names and the like, and not writing.
-const SILENT = new Set(['id', 'name', 'alias', 'match', 'image', 'alt', 'thumb', 'card', 'caption', 'photo', 'color', 'quiz', 'sigil', 'cat', 'group', 'see', 'lore', 'tales', 'stories', 'house', 'seat', 'realm', 'region', 'kind', 'draft', 'lead', 'title', 'era', 'latin', 'rank', 'element', 'sage']);
+const SILENT = new Set(['id', 'name', 'alias', 'match', 'image', 'alt', 'thumb', 'card', 'caption', 'photo', 'color', 'quiz', 'sigil', 'cat', 'group', 'see', 'lore', 'tales', 'stories', 'house', 'seat', 'realm', 'region', 'kind', 'draft', 'lead', 'title', 'era', 'latin', 'rank', 'element', 'sage', 'story', 'why', 'shape']);
 
 const byId = (list) => new Map(list.map((item) => [item.id, item]));
 const fold = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '').toLowerCase();
@@ -108,6 +108,7 @@ export class Atlas {
         for (const id of [...(item.lore ?? []), ...(item.see ?? []), ...(item.sections ?? []).flatMap(({ family = [] }) => family.map((each) => each.id))]) add('lore', id, from);
         for (const id of item.tales ?? []) add('tale', id, from);
         if (item.house) add('house', item.house, from);
+        for (const { story } of [...(item.read ?? []), ...(item.source ? [item.source] : [])]) add('story', story, from);
       }
     }
     for (const story of this.stories) {
