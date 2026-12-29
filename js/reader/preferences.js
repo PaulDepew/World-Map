@@ -54,7 +54,7 @@ export function createPreferences(root) {
       radios('Letters', 'face', [['book', 'Book'], ['plain', 'Plain']]),
       plays && radios('Pace of Play', 'pace', [['slow', 'Slow'], ['normal', 'Normal'], ['fast', 'Fast']]),
       tick('scenes', 'Scene colors', 'The page darkens and brightens with the story'),
-      tick('motion', 'Movement', 'Drawings arrive, pictures move and weather falls'),
+      tick('motion', 'Movement', 'Weather falls, paintings move, and some lines shake or darken the page'),
     ],
   };
 }

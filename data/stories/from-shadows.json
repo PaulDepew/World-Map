@@ -5,23 +5,107 @@
    "title": "Part One",
    "scenes": [
     {
+     "weather": "motes",
      "blocks": [
       "Lord Byrch reveled in the breathtaking flavors of succulent pork, roast vegetables, rich gravy and exceptional wine. The servers who wandered the hall bore decadent platters of the finest foods that the port city of Meren had to offer, and they went on heaping them onto his golden plate. He had called in a great many favors to get into this banquet, and he was determined to enjoy himself to the fullest.",
+      {
+       "art": {
+        "src": "from-shadows/byrch-eats.webp",
+        "width": 385,
+        "height": 406,
+        "alt": "Lord Byrch, crumbs in his beard and bliss on his face.",
+        "layout": "right"
+       }
+      },
       "It was not every day that a lord of his low rank could dine with the King of Meren. But times had changed since the death of High King Rhys, and the factions were promising everything under the moon to any lord who would back their candidate for the high throne. The largest of them would be able to press its man through the kingsmoot and install him in the highest seat in the world, comparable only to that of the Emperor of Dawn, on the far side of Taloa.",
       "By tradition, that seat went to a descendant of the legendary Artorious Caledon, so as to show no disloyalty to the hero who had saved humanity from the Empire of Dawn and its invasion. But Rhys had left no legitimate children, and the line of succession was unclear. It should have fallen to his brother, Rhodryn, but Rhodryn had renounced his claim when he exiled himself from the kingdom. Many stories were told about the reason. All that anyone could say for certain was that it had begun with a drunken insult at court, and had ended with Rhodryn murdering his wife and child in a fit of rage. No one had seen him since. It was said that he had drunk himself to death, years ago, somewhere near Hamerat.",
       "The favored candidate was the late king’s cousin, Lord-Captain Mattias le Guen. He had fought against the raids of the Army of Dawn in Epros, and he was a celebrated military man, supported by nearly all the lords of the Eastern Frontier and by the powerful Duchess of Dimans. His holdings on the Farbank had brought him enormous wealth, for he controlled the flow of dried bog sludge, a coveted ingredient in the sparkpowder made by the alchemysts of Dimans. It could be harvested only from the uninhabitable Bogflats at the heart of the continent, and to reach the Westlands it had to come down the Rend to Dimans, or else risk a voyage of nearly a year around the coast. Lord Byrch only wished that he had such luck.",
-      "He was here to support the King of Meren, who wanted the high throne for his own family, whether for himself or for his son. In turn, Byrch hoped to win some favor for his small trading company. His modest holdings in the Rivermire did not produce much in taxes, and attacks by bandits had grown so frequent that his subjects were having trouble paying what they owed. If he could only convince the king that the port at Dewrun would be useful to his navy and his shipping, all of that might change.",
+      {
+       "text": "He was here to support the King of Meren, who wanted the high throne for his own family, whether for himself or for his son. In turn, Byrch hoped to win some favor for his small trading company. His modest holdings in the Rivermire did not produce much in taxes, and attacks by bandits had grown so frequent that his subjects were having trouble paying what they owed. If he could only convince the king that the port at Dewrun would be useful to his navy and his shipping, all of that might change.",
+       "glimpses": [
+        {
+         "on": "for his son",
+         "src": "from-shadows/prince-laughs.webp",
+         "width": 402,
+         "height": 507,
+         "alt": "The Prince of Meren, laughing."
+        }
+       ]
+      },
       "The kings of Meren had long asserted that the Caledons had lost their right to rule, and that they alone had the strength to protect the High Kingdom. The claim was not so far from the truth. Their Triton ships and their marines had been integral to the kingdom’s new peace. A single blast from a Triton gun could obliterate nearly any port or vessel, and the marines would sweep up whatever was left, like a wave passing over the sand. But it was this very power that had kept Meren from the high throne for so many generations. Many lords resented it. The Eastern Alliance and the clans of the Wildmoors both stood opposed, and with the Duchess of Dimans, the Collegium and the Priests of the Mother, they could put nearly seventy-five thousand in the field against the little island kingdom: magi and acolytes, sword-champions and bear cavalry, thunderstrikers, moonbows and stormdancers, crusaders, wytch-lights, forest-stalkers and wildlings.",
+      {
+       "art": {
+        "src": "from-shadows/king.webp",
+        "width": 774,
+        "height": 1024,
+        "alt": "The King of Meren laughs on a throne carved like the stern of a galleon, robed in blue and gold waves.",
+        "layout": "plate"
+       }
+      },
       "That put Lord Byrch in a good bargaining position. The king would be eager for friends on the western continent.",
       "He relaxed his heavy body into his chair, challenging the ornate thing to hold together, and drank more of the wine. It was outstanding. He had heard about the exquisite vintages emerging from the Isle of Roses, and he was certain that the king would serve nothing less. He would have his steward try to obtain a cask when he returned.",
+      {
+       "art": {
+        "src": "from-shadows/byrch.webp",
+        "width": 639,
+        "height": 1020,
+        "alt": "Lord Byrch in a pale blue jacket and kilt, an enormous feathered hat upon his head and a goblet in his fist.",
+        "layout": "plate"
+       }
+      },
       "His family had never been ones for politics. He enjoyed his quiet life with them, and he was no great plotter, but neither was he so simple as to refuse them a more secure future. He looked down the long table to where the king was laughing loudly at a traveling band of performers from Epros, who were tumbling and leaping without the aid of any enchantment. Lord Byrch laughed along with him, more to be seen than out of any amusement. All down the table there were lords in finely embroidered silks and ladies with painted faces, laughing without mirth. They were here to be seen as well.",
+      {
+       "art": {
+        "src": "from-shadows/tumblers.webp",
+        "width": 651,
+        "height": 1005,
+        "alt": "Two tumblers from Epros: a man stands barefoot and balances a woman upside down on one raised hand.",
+        "layout": "plate"
+       }
+      },
       "They disgusted him. And yet here he was, playing the same games and wearing the same clothes, courting the favor of a man whom he would never see again in his life.",
+      {
+       "art": {
+        "src": "from-shadows/lord-right.webp",
+        "width": 419,
+        "height": 962,
+        "alt": "A narrow-faced lord in furs raises his goblet. A great emerald gleams on the hand that holds it.",
+        "layout": "right"
+       }
+      },
       "He thought of a rumor that he had heard from the merchants who came south from Stormheath. They spoke of another candidate, supported by the ancient clans of the Wildmoors. It was said that he was a direct descendant of Artorious, and that he had been blessed by the druids of Hirdwell. Byrch did not believe in such strange magics, though there was much to be said for the druids’ cryptic prophecies. They had foretold the invasion of Dawn, and the coming of the High King, and the incursion of the titans. High King Rahan’s inquisition had largely spared them, though that owed more to the strength of the clans and their determination to keep intruders from their sacred moors. A nobody from the northern wilds upon the High Throne of Caledon! It was folly. But it was an amusing thought.",
       "The king was gathering himself to take his leave. If Byrch was to make his move, it must be now.",
       "He gulped down the rest of his wine and pushed back his chair, wobbling a little on uncertain feet. He straightened his pale blue jacket with its white embroidery and made sure that all of the buttons were still holding. He brushed the crumbs from his chest and dabbed at a spot of gravy. He took up his large, pale blue hat, set it upon his head, and saw to it that the white ostrich feather he had bought on his travels to Adad was prominently displayed and the brim was properly pinned, as was the current fashion at court. The narrow-faced lord beside him, who wore a great emerald upon his right hand, raised a glass to wish him luck.",
-      "Lord Byrch spun on his heel to face the king. He said a small prayer to Minerva, as gamblers do, and took a step.",
-      "Before his boot could touch the floor, there came a flash of blackness. For an instant, every color in the room inverted. Then they were as they had been.",
-      "His boot hung in the air. The echoes of the banquet faded, and there was silence.",
+      {
+       "art": {
+        "src": "from-shadows/byrch-buttons.webp",
+        "width": 499,
+        "height": 634,
+        "alt": "Lord Byrch checks his buttons.",
+        "layout": "left"
+       }
+      },
+      {
+       "text": "Lord Byrch spun on his heel to face the king. He said a small prayer to Minerva, as gamblers do, and took a step.",
+       "hold": 1
+      },
+      {
+       "text": "Before his boot could touch the floor, there came a flash of blackness. For an instant, every color in the room inverted. Then they were as they had been.",
+       "hold": 2,
+       "arrive": "cut",
+       "effect": "invert"
+      },
+      {
+       "text": "His boot hung in the air. The echoes of the banquet faded, and there was silence.",
+       "hold": 2.5
+      }
+     ]
+    },
+    {
+     "quiet": true,
+     "mood": "frozen",
+     "weather": "still",
+     "blocks": [
       "The shadows grew long, and two figures stepped out of them, clad alike in jackets, trousers and boots of black, embroidered with silver. The man wore his jacket loose about his shoulders. He strolled along the top of the banquet table, picking scraps of meat from the plates and enjoying each morsel loudly. The woman moved with care. She examined every face intently, pushing aside food and goblets to be sure that she had a full view of it, before she went on to the next."
      ]
     }
@@ -31,40 +115,138 @@
    "title": "Part Two",
    "scenes": [
     {
+     "mood": "frozen",
+     "weather": "still",
      "blocks": [
       "Isen Grimm sucked the blood and fat from his fingers, his eyes closed and a look of boyish delight upon his face.",
+      {
+       "art": {
+        "src": "from-shadows/isen-crouch.webp",
+        "width": 549,
+        "height": 570,
+        "alt": "Isen Grimm crouches and licks his fingers, his black jacket loose about his shoulders.",
+        "layout": "plate"
+       }
+      },
       "Minerva Knight harrumphed.",
+      {
+       "art": {
+        "src": "from-shadows/minerva.webp",
+        "width": 388,
+        "height": 1023,
+        "alt": "Minerva Knight steps out of the dark in a fitted black uniform embroidered with silver.",
+        "layout": "plate"
+       }
+      },
       "He opened his eyes, his mood fouled. Then he ran his hands through his dark hair, stood to his full height, and grinned. His fangs were like a wolf’s, and they glinted red in the candlelight. His laugh echoed through the silent hall.",
+      {
+       "art": {
+        "src": "from-shadows/isen-grin.webp",
+        "width": 390,
+        "height": 445,
+        "alt": "Isen grins, all fangs.",
+        "layout": "left"
+       }
+      },
       "“And what do you find so funny?” she asked.",
       "“You will never find them that way.”",
       "“Oh? And what do you suggest that we do? Get fat and drunk while they carry out their schemes?”",
       "“No. I’m just saying that you will never find them by looking for a face. They have learned to hide the faces.”",
+      {
+       "art": {
+        "src": "from-shadows/minerva-portrait.webp",
+        "width": 461,
+        "height": 546,
+        "alt": "Minerva leans over a table and holds up a small portrait to compare it with a face.",
+        "layout": "plate"
+       }
+      },
       "“And why was I not told of this development?”",
       "“You’ve been playing sweetheart to that king you were so fond of,” said Isen. “You have been out of the field too long.”",
       "She said nothing to that. He took a particularly raw piece of beef from some lord’s plate and chewed on it lazily, the juices running down his jaw. When he wiped them away, he seemed to discover that he had begun to grow a beard, and he frowned. In all the time that she had known him, she had never once seen him ungroomed.",
+      {
+       "art": {
+        "src": "from-shadows/isen-cold.webp",
+        "width": 364,
+        "height": 434,
+        "alt": "Isen, looking down his nose.",
+        "layout": "right"
+       }
+      },
       "Then he sniffed the air, and the grin returned. He pointed to his nose and signaled to her for silence. He set the beef down on another lord’s plate and stalked away along the table.",
       "Minerva followed, watching him closely. He might be an arrogant prick, but he was one of the best agents that Nocturne had. And he was right. She had been out of the field for a long while. She did not know how the organization had found him, but that was true of many of its members. They had taken him in as a boy of around twelve. The Director herself had chosen him, in defiance of generations of tradition, and he had risen quickly. Others often claimed that it was favoritism. But whenever one of them challenged him to a Qi’Rama, he had shown them his… effectiveness.",
       "He growled softly. The scent was meandering about the room.",
       "“What is it?” she whispered.",
       "He held up a hand for quiet and went on. She matched his pace and tried to guess at what he was thinking, and his silence was infuriating. But she kept a level head. The one they hunted was dangerous, and would do very dangerous things if they did not stop him. After Rhys had died… No. She would not be caught with her guard down again. She pushed those memories away. She would not need them anymore.",
+      {
+       "art": {
+        "src": "from-shadows/minerva-doubt.webp",
+        "width": 377,
+        "height": 446,
+        "alt": "Minerva lowers her eyes.",
+        "layout": "left"
+       }
+      },
       "Isen nodded toward the head of the table. Slowly they made their way there, and she saw that he was closing in on the king.",
       "She looked from the serving boys to the nobles who sat frozen around their sovereign. His robe of blue and gold was patterned like the waves of the ocean, and it seemed to ripple in the candlelight. A thought came to her, and it alarmed her. Was *he* their target? How had the Prime Order put an agent in a place of such prominence? How long had the kingdom been compromised?",
+      {
+       "art": {
+        "src": "from-shadows/king-smug.webp",
+        "width": 320,
+        "height": 469,
+        "alt": "The King of Meren, smug beneath his crown.",
+        "layout": "right"
+       }
+      },
       "Blue energy gathered in her palm. The king’s smile was smug, ringed by a thin mustache and goatee. The longer she looked at it, the more she hated him.",
       "Isen’s hand had turned black. His fingers lengthened into something bestial, each one tipped with a razor claw. He put one to the king’s throat and growled.",
-      "*Do it*, she begged him silently. Then they would be done with this man for good. Who was he, to think that he could compare to a true king? To Rhys?"
+      {
+       "text": "*Do it*, she begged him silently. Then they would be done with this man for good. Who was he, to think that he could compare to a true king? To Rhys?",
+       "hold": 2
+      }
      ]
     },
     {
      "mood": "shadow",
+     "weather": "still",
      "blocks": [
       "Behind him, Isen felt the slight exhale of a breath.",
+      {
+       "art": {
+        "src": "from-shadows/lady.webp",
+        "width": 450,
+        "height": 958,
+        "alt": "A pale young noblewoman sits perfectly still at the table with her hands folded.",
+        "layout": "plate"
+       }
+      },
       "He spun with inhuman speed and seized a young noblewoman by the throat. She gagged as his monstrous hand tightened, and he lifted her from her chair. Her pale eyes pleaded with him to let go as the life drained out of her.",
       "Isen smiled. His jacket and his hair began to roil with shadow, and the shape of a wolf-beast rose about him, its red eyes radiant with joy. It was not the killing that he enjoyed so much as the knowledge that this one would never again be a pawn in the destruction of the universe. Willing or unwilling, that was all any of them were: insignificant pieces, moved about by the Prime Order and its leader, Carter Randall.",
+      {
+       "art": {
+        "src": "from-shadows/wolf-rises.webp",
+        "width": 650,
+        "height": 1022,
+        "alt": "Isen with his arms spread, and the shape of a huge wolf rising out of the smoke behind him.",
+        "layout": "plate"
+       }
+      },
       "He had believed that once with his whole heart. He had killed a great many pawns. It had begun to trouble him that there were always more.",
-      "The form in his grip shifted. In desperation the mage had let slip the magic that held the disguise, and there was a man there now, clawing uselessly at the arm that held him. The hardened shadow wore his fingers to bloody stumps. Isen waited until the struggle had gone out of the body. Then he snapped its neck, for good measure, and dropped it to the floor."
+      "The form in his grip shifted. In desperation the mage had let slip the magic that held the disguise, and there was a man there now, clawing uselessly at the arm that held him. The hardened shadow wore his fingers to bloody stumps. Isen waited until the struggle had gone out of the body. Then he snapped its neck, for good measure, and dropped it to the floor.",
+      {
+       "art": {
+        "src": "from-shadows/melting.webp",
+        "width": 470,
+        "height": 1010,
+        "alt": "The noblewoman’s face and gown run like wax, and there is a shaven-headed man underneath.",
+        "layout": "plate"
+       }
+      }
      ]
     },
     {
+     "mood": "frozen",
+     "weather": "still",
      "blocks": [
       "Minerva watched the shadows recede and fold themselves back into the jacket that hung from his shoulders. He pushed his jet-black hair into place. She realized that she had been holding her breath.",
       "“How did you know?” she asked.",
@@ -73,69 +255,338 @@
       "“You’re right,” she said. “I never would have found him with this.”",
       "She conjured a flame and burned the parchment between her fingers. Isen smiled, his fangs shining.",
       "“I’m glad you were listening. We’ll turn you back into an agent quicker than I’d thought.”",
-      "Pain lanced through her skull. It was a flash of death. She saw it as clearly as if it had already happened: Isen, smiling at her, and his head bursting into vapor.",
-      "She threw out her hand, and a hand of shadow shot across the room and knocked him from his feet. A beam of violet light passed through the place where he had been. It took five feet of the banquet table with it, and the people who were seated there. They had not had time to fall. The lords and ladies on either side sat smiling in silent ignorance, half of them ruined, their blood hanging about them in the air.",
-      "The edge of the spell had caught Minerva.",
+      {
+       "art": {
+        "src": "from-shadows/minerva-smile.webp",
+        "width": 368,
+        "height": 436,
+        "alt": "Minerva allows herself a small smile.",
+        "layout": "right"
+       }
+      },
+      {
+       "text": "Pain lanced through her skull. It was a flash of death. She saw it as clearly as if it had already happened: Isen, smiling at her, and his head bursting into vapor.",
+       "hold": 1.5,
+       "arrive": "cut",
+       "effect": "pulse"
+      },
+      {
+       "text": "She threw out her hand, and a hand of shadow shot across the room and knocked him from his feet. A beam of violet light passed through the place where he had been. It took five feet of the banquet table with it, and the people who were seated there. They had not had time to fall. The lords and ladies on either side sat smiling in silent ignorance, half of them ruined, their blood hanging about them in the air.",
+       "hold": 1,
+       "arrive": "cut",
+       "effect": "violet"
+      },
+      {
+       "art": {
+        "src": "from-shadows/minerva-shadow.webp",
+        "width": 855,
+        "height": 614,
+        "alt": "Minerva throws out her arm, and an enormous clawed hand of shadow bursts from it.",
+        "layout": "wide",
+        "enter": "right"
+       }
+      },
+      {
+       "text": "The edge of the spell had caught Minerva.",
+       "hold": 2
+      },
       "Then the pain came, and she screamed. She fell to the floor and writhed, her hand pressed to the side of her face. It was sliding. The skin and the muscle were melting from the bone and running out between her fingers.",
       "“I’m alive!” she shouted to Isen. The words came out muddied and wrong.",
-      "She heard footsteps. Through blurred vision, she saw the dead man standing. His head hung at an impossible angle, so that he was having trouble taking aim, and violet energy crackled around his outstretched hand. He was pointing it at the king. He was not incanting. He could not have been. He had no throat to do it with.",
+      {
+       "text": "She heard footsteps. Through blurred vision, she saw the dead man standing. His head hung at an impossible angle, so that he was having trouble taking aim, and violet energy crackled around his outstretched hand. He was pointing it at the king. He was not incanting. He could not have been. He had no throat to do it with.",
+       "hold": 2
+      },
+      {
+       "art": {
+        "src": "from-shadows/broken.webp",
+        "width": 434,
+        "height": 976,
+        "alt": "The dead man stands again. His head hangs on his shoulder, and violet lightning crawls over his open hand.",
+        "layout": "plate"
+       }
+      },
       "“He’s going for another!” she screamed.",
-      "There was a monstrous howl. She saw a shadowy beast rear up and vanish into the darkness of the floor. Before she could blink, its jaws erupted from the shadows beneath the mage and snapped off his arm at the elbow.",
+      {
+       "text": "There was a monstrous howl. She saw a shadowy beast rear up and vanish into the darkness of the floor. Before she could blink, its jaws erupted from the shadows beneath the mage and snapped off his arm at the elbow.",
+       "effect": "tremor"
+      },
+      {
+       "art": {
+        "src": "from-shadows/wolf.webp",
+        "width": 884,
+        "height": 532,
+        "alt": "A black wolf the size of a horse, jaws wide, tears itself up out of the floor.",
+        "layout": "wide",
+        "enter": "right"
+       }
+      },
       "Blood sprayed from the wound, but the thing was beyond pain now. It raised its other hand to the king. Before the energies could gather, Isen’s jaws closed around its throat. He tore the head clean from the body, and then the blood rage took him, and he ripped the rest to shreds.",
       "Minerva tried to channel healing into her melting skin. She had never been adept at it. She had always preferred more practical arts, such as looking like other people, or winning the confidence of her enemies, or moving unseen wherever she pleased. What little energy she could gather was enough to stop the burning. She felt the skin tighten like leather. She took away her hand, and on that side there was only blackness.",
       "She held off the panic that threatened to consume her. She did the breathing exercises that she had learned at the academy until her head was clear. Then she surveyed the room with the eye that was left to her. It was carnage. Splintered wood and torn bodies lay strewn among the frozen guests, and those who had been closest to the blast were painted red.",
       "She heard a low snarling. In the center of it all, the beast was feeding. It tore great chunks of meat from a pile of flesh and gulped them down, letting the blood pour from its jaws.",
-      "“Isen?” she said, and wished at once that she had not.",
+      {
+       "text": "“Isen?” she said, and wished at once that she had not.",
+       "hold": 1.5
+      },
       "The beast turned its head and regarded her with wild red eyes. It stalked toward her and rose upon its hind legs, and with each step the shadows fell away from it, until there was only a young man with a black jacket lying lazily across his shoulders. The whole front of him was stained with blood. He was licking it from his fingers.",
+      {
+       "art": {
+        "src": "from-shadows/wolf-prowls.webp",
+        "width": 850,
+        "height": 477,
+        "alt": "The wolf stalks forward with its head low and its red eyes fixed on you.",
+        "layout": "wide",
+        "enter": "right"
+       }
+      },
       "His dark eyes watched her as she struggled to rise. She stumbled and caught herself on a chair.",
       "“Well, that was fun,” he said coolly. “I like it when they have a little fight left in them, and that one had a few tricks up his sleeve. Thanks for the warning.”",
       "He smiled at her, all fangs, and tapped a finger against his head, and made the small sound of an explosion. She tried to smile back at him. It became a grimace.",
       "“Glad I could help. Now, shall we head back, so that I can at least try to die in a medical bed?”",
+      {
+       "art": {
+        "src": "from-shadows/minerva-wry.webp",
+        "width": 421,
+        "height": 516,
+        "alt": "Minerva tries to smile. One eye is gone, and the skin about it is scarred smooth.",
+        "layout": "right"
+       }
+      },
       "“You’ll be fine. But that scar will be around for a while. And I don’t know what they can do for that eye…”",
       "His face was always so composed. Now, as he looked her over, she saw genuine concern in it. It went through her like warm wine, and it was entirely the wrong thing to be feeling. She was maimed, and she was standing in a slaughterhouse. She told herself that it was only the shock.",
       "“We should call a clean-up crew,” he said, “and get out of here.”",
-      "He took her hand. From his jacket he drew a small disk of black stone, and he pressed his thumb to the sigil upon it. The colors of the room inverted."
+      {
+       "text": "He took her hand. From his jacket he drew a small disk of black stone, and he pressed his thumb to the sigil upon it. The colors of the room inverted.",
+       "hold": 2.5
+      },
+      {
+       "art": {
+        "src": "from-shadows/runemark.webp",
+        "width": 355,
+        "height": 398,
+        "alt": "A gloved hand holds up a disk of black stone with a glowing blue sigil.",
+        "layout": "plate"
+       }
+      }
      ]
     },
     {
+     "mood": "shadow",
+     "weather": "shadows",
      "blocks": [
-      "They were already waiting in the corners when the two agents had gone: twelve figures in grey, without faces. They knew their work. They swept, and they scrubbed, and they carried away what could not be scrubbed. They set in place five feet of table that matched the rest to the grain. They laid out the plates. Then they brought in the doubles, each in the proper silks, and seated them in the empty chairs, and tilted their heads until they were laughing at the right angle. The last of the twelve went from guest to guest and laid two fingers upon each brow.",
-      "High among the rafters, a raven watched them. It had no eyes. When they were finished, it spread its wings and folded itself into the dark."
+      {
+       "stage": {
+        "src": "from-shadows/cleanup.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "A gothic banquet hall by candlelight. Faceless grey figures sweep, scrub and straighten among the frozen guests, tilting a head here, setting a plate there. On a beam above them sits a raven."
+       },
+       "lines": [
+        "They were already waiting in the corners when the two agents had gone: twelve figures in grey, without faces. They knew their work. They swept, and they scrubbed, and they carried away what could not be scrubbed. They set in place five feet of table that matched the rest to the grain. They laid out the plates. Then they brought in the doubles, each in the proper silks, and seated them in the empty chairs, and tilted their heads until they were laughing at the right angle. The last of the twelve went from guest to guest and laid two fingers upon each brow.",
+        "High among the rafters, a raven watched them. It had no eyes. When they were finished, it spread its wings and folded itself into the dark."
+       ],
+       "ambience": "motes",
+       "at": [
+        50,
+        30
+       ],
+       "hold": 4,
+       "rest": 3
+      }
      ]
     },
     {
+     "weather": "motes",
      "blocks": [
-      "Lord Byrch’s boot struck the stone floor, and the sound of it echoed.",
+      {
+       "text": "Lord Byrch’s boot struck the stone floor, and the sound of it echoed.",
+       "hold": 1.5,
+       "effect": "invert"
+      },
       "He blinked. For a moment he had felt a chill, as though someone had opened a door upon winter. The narrow-faced lord was still raising a glass to him. The great emerald sparkled upon his left hand.",
-      "Byrch paused. Hadn’t it been…?",
+      {
+       "art": {
+        "src": "from-shadows/lord-left.webp",
+        "width": 434,
+        "height": 958,
+        "alt": "The narrow-faced lord raises his goblet again. The emerald gleams on the hand that holds it.",
+        "layout": "bust"
+       }
+      },
+      {
+       "text": "Byrch paused. Hadn’t it been…?",
+       "hold": 2
+      },
+      {
+       "art": {
+        "src": "from-shadows/byrch-worried.webp",
+        "width": 333,
+        "height": 403,
+        "alt": "Lord Byrch, puzzled.",
+        "layout": "bust"
+       }
+      },
       "But the king had risen and was making his way toward the door. Byrch hurried after him through the throng of servants. The other nobles had seen their chances walking away as well, and they rose and blocked his path. He would have called out, but decorum forbade him to raise his voice. Just short of the door, the king stopped and turned. Byrch’s heart leapt.",
+      {
+       "art": {
+        "src": "from-shadows/king-back.webp",
+        "width": 482,
+        "height": 813,
+        "alt": "The King of Meren walks away, his long wave-patterned robe trailing behind him.",
+        "layout": "plate",
+        "enter": "left"
+       }
+      },
       "The king merely waved to the gathering crowd and left the room. He was rubbing at his throat, as if something there itched.",
+      {
+       "art": {
+        "src": "from-shadows/king-throat.webp",
+        "width": 343,
+        "height": 641,
+        "alt": "The king, one hand at his throat.",
+        "layout": "bust"
+       }
+      },
       "The door closed, and its echo rang in Lord Byrch’s mind. Crushed, he returned to his seat and beckoned to a servant for more wine. As he drank, his father’s warnings came back to him.",
       "*Gwydion, get your head out of the clouds*, Camadyr Byrch had always told him. *We are men of the mud and clay.*",
+      {
+       "art": {
+        "src": "from-shadows/camadyr.webp",
+        "width": 550,
+        "height": 1019,
+        "alt": "Camadyr Byrch: broad, grey-bearded, wrapped in a muddy cloak, and not pleased.",
+        "layout": "plate"
+       }
+      },
       "*But Father!*",
       "*No, Gwydion! Your duty is here in Dewrun. It is not to go gallivanting off to some Tartarus-forsaken continent, chasing fairy tales and foolish dreams.*",
       "*How am I to bring glory to our house if I am not allowed to dream?*",
       "*Through hard work and careful planning! Now get this nonsense out of your head and get back to your lessons. Do you have any idea how much those tutors cost?*",
-      "Lord Byrch chuckled into his goblet. “More than they were worth, Father,” he said.",
+      {
+       "text": "Lord Byrch chuckled into his goblet. “More than they were worth, Father,” he said.",
+       "hold": 1.5
+      },
       "The banquet was winding down. He drained his cup, got quickly to his feet, and swayed. All about the room, women of the court were flirting with the nobles, and he knew that there would be one or two among them who might be enticed into the bed of a lord from the continent. He drew the ring from his left hand and slipped it into his pocket.",
       "He made his way toward a young woman with red hair, a freckled face, and eyes of the deepest blue. Her cream-colored dress was adorned with ribbons of pale blue, the very shade of his jacket. He smiled. It was as good an introduction as any.",
+      {
+       "art": {
+        "src": "from-shadows/vivi-fan.webp",
+        "width": 409,
+        "height": 356,
+        "alt": "A freckled young woman with piled red hair looks up over a blue lace fan.",
+        "layout": "right"
+       }
+      },
       "“Well, my lady, it seems that one of us may have to leave the party,” he said. “We have accidentally worn the same thing.” He extended his hand to her. “I am Lord Gwydion Byrch, of Dewrun in the Rivermire. And to whom does such a stunning visage belong?”",
       "She giggled as he kissed her hand, and she spread a fan before her face, so that only her eyes could be seen. He looked up, and he was lost in their sapphire depths. She drew him close and put her lips to his ear.",
+      {
+       "art": {
+        "src": "from-shadows/lebeaux.webp",
+        "width": 540,
+        "height": 1015,
+        "alt": "Madame Lebeaux in cream and pale blue ribbons lifts her skirts and hides her smile behind a fan.",
+        "layout": "plate"
+       }
+      },
       "“I am Madame Lebeaux,” whispered Vivi DuLac, “but my friends call me Merine. Maybe we should *both* leave.”",
-      "He felt a sharp sting in his neck. Then his mind went blank, and he followed her obediently out of the party and into a waiting carriage."
+      {
+       "art": {
+        "src": "from-shadows/vivi-face.webp",
+        "width": 615,
+        "height": 681,
+        "alt": "One face, torn down the middle. On the left it is laughing. On the right it is not.",
+        "layout": "plate"
+       }
+      },
+      {
+       "text": "He felt a sharp sting in his neck. Then his mind went blank, and he followed her obediently out of the party and into a waiting carriage.",
+       "hold": 2,
+       "effect": "dark"
+      },
+      {
+       "art": {
+        "src": "from-shadows/needle.webp",
+        "width": 330,
+        "height": 338,
+        "alt": "A lace-cuffed hand holds a needle.",
+        "layout": "half"
+       }
+      },
+      {
+       "art": {
+        "src": "from-shadows/byrch-dazed.webp",
+        "width": 380,
+        "height": 401,
+        "alt": "Lord Byrch, his eyes rolled back and empty, with a stranger’s hand on his collar.",
+        "layout": "half"
+       }
+      },
+      {
+       "art": {
+        "src": "from-shadows/carriage.webp",
+        "width": 851,
+        "height": 479,
+        "alt": "She leads a gentleman by the hand toward a waiting carriage.",
+        "layout": "wide",
+        "enter": "right"
+       }
+      }
      ]
     },
     {
+     "mood": "mist",
+     "weather": "rain",
      "blocks": [
       "Lord Byrch did not arrive at his boat the next day.",
       "His wife was not told of his disappearance until his landlord in Meren sent her a letter of collection. The man had found the room abandoned, assumed that his tenant had skipped town without paying, and confiscated his belongings until the bill was settled.",
-      "A serving girl found the wedding ring in the courtyard. She held on to it for nearly a week before hunger drove her to sell it. She was given silver for it, and the gem was recut and the band melted down before she had even finished counting the coins.",
+      {
+       "art": {
+        "src": "from-shadows/lady-byrch.webp",
+        "width": 566,
+        "height": 1013,
+        "alt": "Lady Byrch in a green gown, holding a sealed letter and looking out to the road.",
+        "layout": "bust"
+       }
+      },
+      {
+       "text": "A serving girl found the wedding ring in the courtyard. She held on to it for nearly a week before hunger drove her to sell it. She was given silver for it, and the gem was recut and the band melted down before she had even finished counting the coins.",
+       "hold": 2
+      },
+      {
+       "art": {
+        "src": "from-shadows/ring-girl.webp",
+        "width": 531,
+        "height": 1014,
+        "alt": "A serving girl kneels beneath a street lamp and holds a gold ring up to the light.",
+        "layout": "plate"
+       }
+      },
       "Lady Byrch was forced to marry her stepbrother, who had thrown his support behind Lord-Captain Mattias le Guen. In retaliation against Meren, he raised the cost of moorage for its trading vessels by a tenth, and in the next year Dewrun’s treasury grew by nearly as much.",
       {
        "text": "It was what her husband had always wanted.",
-       "beat": true
+       "beat": true,
+       "hold": 3.5,
+       "arrive": "slow"
       },
-      "A month later, a gentleman who gave his name as Lord Gwydion Byrch bought passage on a ship out of Port Artorious. He was remembered for his pale blue hat, and for his sapphire eyes."
+      {
+       "stage": {
+        "src": "from-shadows/vivi-byrch.webp",
+        "width": 1024,
+        "height": 1536,
+        "alt": "On a foggy quay, a stout gentleman in pale blue tips a huge feathered hat. Closer, beneath the brim, his eyes are a startling sapphire blue."
+       },
+       "lines": [
+        "A month later, a gentleman who gave his name as Lord Gwydion Byrch bought passage on a ship out of Port Artorious. He was remembered for his pale blue hat, and for his sapphire eyes."
+       ],
+       "camera": "in",
+       "at": [
+        80,
+        84
+       ],
+       "paper": true,
+       "hold": 3,
+       "rest": 4
+      }
      ]
     }
    ]
@@ -144,57 +595,197 @@
    "title": "Part Three",
    "scenes": [
     {
+     "mood": "shadow",
+     "weather": "shadows",
      "blocks": [
       "Isen and Minerva stood in a vast hallway of black marble.",
       "This was the Umbral Nexus. They made their way along it, watched by the faceless statues that flanked the walls, while a voice droned on from a crystal by the waiting area. After what felt like an age they came to a long desk of the same black stone, which stretched nearly the whole width of the hall. Behind it, a great letter N had been carved into the wall.",
       "Isen helped Minerva up to the desk.",
       "“Welcome home, Agent Grimm and Agent Knight,” said a flat voice from behind it. “Please scan your pins on the pad.”",
+      {
+       "art": {
+        "src": "from-shadows/basilia.webp",
+        "width": 335,
+        "height": 376,
+        "alt": "Basilia, grey and unimpressed.",
+        "layout": "right"
+       }
+      },
       "“We really don’t have time for this right now…” Minerva began.",
       "“Basilia, my darling!” said Isen. “You look lovely today. Is that a new dress? It looks absolutely ravishing on you. As you can see, Minerva here is a little hurt, and it would be wonderful if we could skip the formalities in order to get her to the medical ward. Could you be an absolute dear and help us?”",
       "Minerva peered over the counter. The woman behind it was small and plain, with grey skin that matched her drab dress and her tightly bound hair. She pointed a stubby finger at a dark pad in front of her.",
       "“All agents must check in using their pins,” she said. “You must then return your runemarks to the correct receptacle. We can’t bend the rules, even for you, Isen.”",
       "“Then would you at least let her rest here while I turn them in to Bobila? The woman can hardly stand, let alone walk.”",
       "Minerva felt her cheeks grow warm. She had not expected him to care so much for her well-being. But it had been a surprising day. It always was, in the service of Nocturne. She winced, and the grey woman gave her a blank stare, and then a wave of the hand that somehow managed to be both a dismissal and a yes.",
+      {
+       "art": {
+        "src": "from-shadows/minerva-turned.webp",
+        "width": 331,
+        "height": 504,
+        "alt": "Minerva in profile, her ruined eye closed.",
+        "layout": "left"
+       }
+      },
       "Isen eased her against the desk and held out his hand to her. She reached out to take it.",
       "He coughed. “Uh. Your runemark? And your pin?”",
       "“Oh! Yes. Here.”",
       "She fumbled for the black stone disk and unclipped the small pin from her jacket, avoiding his dark eyes. He took them and turned toward the far end of the room. She could have sworn that she saw a quick flash of a smile.",
+      {
+       "art": {
+        "src": "from-shadows/minerva-side.webp",
+        "width": 330,
+        "height": 502,
+        "alt": "Minerva’s other side, still perfect.",
+        "layout": "right"
+       }
+      },
       "What was the matter with her? She was a grown woman, and a spy. She had seen that same smile used on barmaids and on ambassadors. Rhys was not yet a year in his empty grave. She had saved Isen’s life, and he had held her upright, and her blood had not yet stopped pounding. That was all this was. It would pass. She told herself so, firmly, and went on watching him walk away.",
       "“He has always been very charming,” said Basilia. “Don’t think that you’re special. Bobila calls him her boyfriend, too.”",
       "Minerva shot her a hard look. It was returned with such bored flatness that she felt embarrassed at having let it bother her. She turned to watch the others instead, and had to stifle a pained laugh. No one would ever have guessed that the two receptionists were twins, unless they were lined up side by side. The other sister wore a dress of brilliant colors, and her hair was dyed more brightly still. She had climbed up onto the desk and was hugging Isen and beaming at him, and he was hugging her back. As he reached over to put the runemarks into their dark box, he produced a small butterscotch in waxed paper and set it delicately in her upturned palm. She squealed so loudly that he nearly dropped everything.",
+      {
+       "art": {
+        "src": "from-shadows/twins-desk.webp",
+        "width": 930,
+        "height": 638,
+        "alt": "Behind the great black desk sits Basilia, all in grey. On top of it stands her twin Bobila, arms flung wide, in every color there is.",
+        "layout": "wide"
+       }
+      },
       "He came back, handed Minerva her pin, and smiled at the grey lady.",
       "“May we proceed now, beautiful?”",
       "Basilia gave a flat nod. They went past the desk and around behind the great insignia, where there was a small black doorway in the black stone, nearly imperceptible unless you knew to look for it. Isen pressed the button beside it. A chime sounded, and it slid open upon a little chamber with a panel of buttons on the far wall. They stepped inside, and he pressed two of them.",
       "“You head straight to the hospital ward,” he told her. “I’ll take care of the report. And if you’re well enough, maybe I’ll bring you some dinner from the mess.”",
-      "She thought of the king’s throat beneath his claw, and how she had silently begged him to cut it. She thought of those red eyes, turning toward her from the feast. And he would bring her dinner. She did not know whether she wanted to laugh or to cry.",
+      {
+       "text": "She thought of the king’s throat beneath his claw, and how she had silently begged him to cut it. She thought of those red eyes, turning toward her from the feast. And he would bring her dinner. She did not know whether she wanted to laugh or to cry.",
+       "hold": 2
+      },
       "The door closed, and the room hummed around them."
      ]
     },
     {
+     "mood": "void",
      "blocks": [
       "It opened again upon a large white ward, sterile and bright, where nurses and doctors moved among the scattered beds. A nurse stopped in front of them. Her skin was a pale lavender that sparkled in the light, and her hair seemed to float around her head. She took one look at Minerva.",
       "“Maisy! Heida!” she shouted, in a surprisingly commanding voice. “Help me get her to a bed. Gabrielle, gather fresh bandages, and prepare a poultice of ember mint and berribi. Then bring a diffusion of sosso leaf and bitterbloom. Send Alia for boiled water. Hurry, everyone!”",
+      {
+       "art": {
+        "src": "from-shadows/trillium.webp",
+        "width": 604,
+        "height": 1024,
+        "alt": "Trillium Pearce, a lavender-skinned nurse with long pointed ears, flings out an arm and gives orders.",
+        "layout": "plate"
+       }
+      },
       "The nurses fell into order and led Minerva away. The lavender woman turned to follow them, but Isen caught her and pulled her to him. She spun out of his grasp to face him, wiggling her long, pointed ears in annoyance.",
+      {
+       "art": {
+        "src": "from-shadows/nurses.webp",
+        "width": 1915,
+        "height": 821,
+        "alt": "Four nurses hurry down a bright white ward with a bed, a lantern, clean linen and a steaming basin.",
+        "layout": "wide",
+        "enter": "right"
+       }
+      },
       "“What happened to Minerva?” asked Trillium Pearce.",
       "“She was caught at the edge of a nasty disintegration curse. You should have seen her face before she tried to heal it.”",
-      "Trillium did not smile. “The eye is gone,” she said quietly. “I could see that from here. She’ll keep the rest of her face, but it will never look the way it did.”",
+      {
+       "text": "Trillium did not smile. “The eye is gone,” she said quietly. “I could see that from here. She’ll keep the rest of her face, but it will never look the way it did.”",
+       "hold": 2
+      },
+      {
+       "art": {
+        "src": "from-shadows/trillium-stern.webp",
+        "width": 424,
+        "height": 333,
+        "alt": "Trillium does not smile.",
+        "layout": "right"
+       }
+      },
       "He had no jest for that. He took her hand and held it up and gazed deeply into her pale blue eyes. Then he looked quickly away, for it was his father who had looked back at him.",
       "She stepped in close and ran her palm along his coarse cheek.",
       "“And how are you doing?”",
+      {
+       "art": {
+        "src": "from-shadows/trillium-tender.webp",
+        "width": 372,
+        "height": 315,
+        "alt": "Trillium, tender.",
+        "layout": "left"
+       }
+      },
       "She smiled at him tenderly. When he would not meet her gaze, she laid her head against his chest instead, and he put his arms around her and breathed in the scent of lavender. It lasted only a moment. She slipped away and hurried off, and he lost her among the white-clad healers.",
+      {
+       "art": {
+        "src": "from-shadows/embrace.webp",
+        "width": 585,
+        "height": 477,
+        "alt": "Trillium lays her head against Isen’s chest, and he holds her.",
+        "layout": "plate"
+       }
+      }
+     ]
+    },
+    {
+     "quiet": true,
+     "mood": "shadow",
+     "weather": "shadows",
+     "blocks": [
       "He went back to the waiting door and sighed as it closed behind him. He hummed a familiar song as it carried him on. Those pale blue eyes would not leave him, and as he tried to push them aside, they turned into the others: icy and calculating and wicked, watching with interest as the darkness swallowed him. A young boy was crying out for his mother.",
       {
+       "art": {
+        "src": "from-shadows/isen-shock.webp",
+        "width": 346,
+        "height": 441,
+        "alt": "Isen, his eyes wide, somewhere else.",
+        "layout": "bust"
+       }
+      },
+      {
        "text": "*Help me!*",
-       "shout": true
+       "shout": true,
+       "hold": 1.5,
+       "arrive": "cut",
+       "effect": "dark"
       },
       "The chime rang, and the door slid open. Isen stepped quickly out.",
+      {
+       "art": {
+        "src": "from-shadows/isen-back.webp",
+        "width": 461,
+        "height": 602,
+        "alt": "Isen from behind, walking away, his jacket trailing off into smoke.",
+        "layout": "plate",
+        "enter": "left"
+       }
+      }
+     ]
+    },
+    {
+     "quiet": true,
+     "blocks": [
       "His room was an unremarkable one, exactly like those given to every agent of Nocturne. There was a bed and a nightstand, a desk and a chair, an armoire, and a shelf for whatever books he had checked out of the library. There was a small window, too, and it could be made to look out upon anything that he liked. At present it showed the sun rising over the shores of the Farbank.",
-      "It was his best memory. The family had gone on an outing to the coast, and his mother and his brothers had complained the whole time of the cold. Only he and his father had tried to fish, and neither of them had caught anything. His father had told him that this was the place where the light of dawn first touched the world.",
+      {
+       "text": "It was his best memory. The family had gone on an outing to the coast, and his mother and his brothers had complained the whole time of the cold. Only he and his father had tried to fish, and neither of them had caught anything. His father had told him that this was the place where the light of dawn first touched the world.",
+       "hold": 2
+      },
       {
        "text": "That had been before.",
-       "beat": true
+       "beat": true,
+       "hold": 3.5,
+       "arrive": "slow"
+      }
+     ]
+    },
+    {
+     "quiet": true,
+     "mood": "shadow",
+     "weather": "shadows",
+     "blocks": [
+      {
+       "text": "Behind him, someone snapped a book shut and cleared his throat.",
+       "hold": 1.5
       },
-      "Behind him, someone snapped a book shut and cleared his throat.",
       "Isen smiled. He did not turn around.",
       "“So,” he said, “you decided to come.”",
       "“It’s not every day that one is asked to a private meeting with the famous Isen Grimm of Nocturne,” said Carter Randall. “I could not pass up an opportunity like that. And, depending on what you have to say, I could always kill you right here and be done with it.”",
@@ -206,9 +797,27 @@
       "After a long while, Carter spoke, and his words echoed in the little room.",
       "“So you are serious. What a fascinating turn of events.”",
       "“I’m glad not to disappoint the man who will destroy the universe.”",
-      "“I am trying to *save* the universe…”",
-      "Isen tossed him the runemark. He leaned back in his chair and drank deeply from his glass.",
-      "“I’m here to be convinced,” Isen said."
+      {
+       "stage": {
+        "src": "from-shadows/meeting.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "A small dark room, with a false sunrise over the sea in its window. Isen lounges with a glass of wine and tosses a black stone disk across to Carter Randall, who sits smiling in a white and gold suit with a cup of tea. A raven looks in through the glass."
+       },
+       "lines": [
+        "“I am trying to *save* the universe…”",
+        "Isen tossed him the runemark. He leaned back in his chair and drank deeply from his glass.",
+        "“I’m here to be convinced,” Isen said."
+       ],
+       "ambience": "motes",
+       "camera": "back",
+       "at": [
+        50,
+        25
+       ],
+       "hold": 3,
+       "rest": 5
+      }
      ]
     }
    ]
@@ -216,9 +825,156 @@
  ],
  "coda": [
   "The conversation above took place in Agent Grimm’s private quarters. It was witnessed by one of Raven Black’s familiars, and it was reported to the Director, Sable Black, on the same night. No action was taken. I have never learned why.",
+  {
+   "art": {
+    "src": "from-shadows/sable-reads.webp",
+    "width": 432,
+    "height": 637,
+    "alt": "Sable Black frowns over a report.",
+    "layout": "plate"
+   }
+  },
   "I knew nothing of it until years afterward. I found it in the archive while I was looking for something else.",
   "He did bring me dinner.",
-  "Historical report, redacted. Minerva Knight, former agent of Nocturne"
+  {
+   "art": {
+    "src": "from-shadows/minerva-bed.webp",
+    "width": 696,
+    "height": 503,
+    "alt": "Minerva sits up in a hospital bed with half of her face bandaged. On the table beside her there is dinner beneath a silver cover.",
+    "layout": "plate"
+   }
+  },
+  "Historical report, redacted. Minerva Knight, former agent of Nocturne",
+  {
+   "art": {
+    "src": "from-shadows/minerva-patch.webp",
+    "width": 374,
+    "height": 516,
+    "alt": "Minerva Knight in her old uniform, one shoulder torn, with a black patch over her eye.",
+    "layout": "plate"
+   }
+  }
  ],
- "sketchbook": []
+ "sketchbook": [
+  {
+   "name": "Minerva Knight, before",
+   "src": "from-shadows/minerva-face.webp",
+   "width": 356,
+   "height": 477,
+   "alt": "Minerva looks straight ahead, a white streak in her dark hair."
+  },
+  {
+   "name": "Minerva Knight, at the desk",
+   "src": "from-shadows/minerva-stands.webp",
+   "width": 466,
+   "height": 1024,
+   "alt": "Minerva leans on a black marble desk, holding herself upright."
+  },
+  {
+   "name": "Lord Byrch, at his best",
+   "src": "from-shadows/byrch-proud.webp",
+   "width": 497,
+   "height": 629,
+   "alt": "Lord Byrch with a hand on his stomach and his chin in the air."
+  },
+  {
+   "name": "The King of Meren, plotting",
+   "src": "from-shadows/king-broods.webp",
+   "width": 364,
+   "height": 569,
+   "alt": "The king strokes his chin."
+  },
+  {
+   "name": "The Prince of Meren",
+   "src": "from-shadows/prince.webp",
+   "width": 637,
+   "height": 1536,
+   "alt": "The prince leans on a ship’s rail in blue and gold."
+  },
+  {
+   "name": "The Prince, looking at a chair",
+   "src": "from-shadows/prince-throne.webp",
+   "width": 464,
+   "height": 546,
+   "alt": "The prince, seen from behind, faces the throne his father is sitting on."
+  },
+  {
+   "name": "The Prince, plotting",
+   "src": "from-shadows/prince-broods.webp",
+   "width": 468,
+   "height": 619,
+   "alt": "The prince strokes his chin exactly as his father does."
+  },
+  {
+   "name": "Vivi, practicing",
+   "src": "from-shadows/vivi-mirror.webp",
+   "width": 483,
+   "height": 377,
+   "alt": "Vivi rehearses a laugh in the mirror."
+  },
+  {
+   "name": "Side by side",
+   "src": "from-shadows/twins.webp",
+   "width": 597,
+   "height": 578,
+   "alt": "Basilia and Bobila, one in grey and one in every color, with the very same face."
+  },
+  {
+   "name": "Basilia, delighted",
+   "src": "from-shadows/basilia-blinks.webp",
+   "width": 322,
+   "height": 379,
+   "alt": "Basilia, her eyes half closed."
+  },
+  {
+   "name": "Bobila",
+   "src": "from-shadows/bobila.webp",
+   "width": 429,
+   "height": 388,
+   "alt": "Bobila beaming under rainbow curls."
+  },
+  {
+   "name": "Bobila, with a sweet",
+   "src": "from-shadows/bobila-sweet.webp",
+   "width": 505,
+   "height": 386,
+   "alt": "Bobila laughs and holds up a wrapped candy."
+  },
+  {
+   "name": "Trillium, on duty",
+   "src": "from-shadows/trillium-calls.webp",
+   "width": 444,
+   "height": 337,
+   "alt": "Trillium calling out."
+  },
+  {
+   "name": "Trillium, off duty",
+   "src": "from-shadows/trillium-worry.webp",
+   "width": 400,
+   "height": 343,
+   "alt": "Trillium looks up, worried."
+  },
+  {
+   "name": "A dressing",
+   "src": "from-shadows/bandage.webp",
+   "width": 421,
+   "height": 413,
+   "alt": "Lavender hands wind a clean bandage."
+  },
+  {
+   "name": "The Director",
+   "src": "from-shadows/sable.webp",
+   "width": 685,
+   "height": 1536,
+   "alt": "Sable Black stands at a window with a raven on her arm and the shadow of wings behind her."
+  },
+  {
+   "name": "The Director",
+   "src": "from-shadows/sable-face.webp",
+   "width": 484,
+   "height": 684,
+   "alt": "Sable Black, watching."
+  }
+ ]
 }

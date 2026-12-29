@@ -5,6 +5,7 @@
    "title": "Part One",
    "scenes": [
     {
+     "weather": "leaves",
      "blocks": [
       "The tall pines were bathed in early morning light as the sun rose over the grand city of T’Arhriel. Its alabaster towers stood bright against the green canopy, as though the city had risen from the depths of the dark forest that surrounded it. Stone houses lined the paved streets in geometric perfection, climbing a great boulevard flanked by ancient ash trees whose leaves glinted with veins of living gold. At the city’s heart stood an enormous citadel, its green banners bearing interwoven circles of gold: the ancestral symbol of the Empire of Stars.",
       "The city was beginning to wake. Merchants opened their shops, bakers set out fresh loaves, and farmers hauled the day’s goods toward the central plaza. Through the gathering crowd, five sets of hooves thundered down the cobblestones toward the outer walls.",
@@ -192,6 +193,7 @@
      ]
     },
     {
+     "weather": "motes",
      "blocks": [
       "They traveled until dusk in almost complete silence, or as complete a silence as Joriel’s constant singing would allow. At last they came to the campsite the scouts had prepared, near the place where the pack had last been seen. Dahlia and Elara went to perform their ablutions, and Joriel sent Thalion to search the surrounding forest for enemies. Whatever he thought of his bastard son, there was no better tracker or bowman under the stars.",
       "Elara cooked the evening meal while Dahlia remarked on every step of it, though Elara knew precisely how much spice to add. Soon the rich aroma had everyone’s mouths watering. Thalion returned and rolled out his meager blanket, and the stew was poured into wooden bowls and passed around. Dahlia said a short prayer to the gods, and they fell upon their food.",
@@ -291,6 +293,7 @@
      ]
     },
     {
+     "weather": "embers",
      "blocks": [
       "High in a tree overlooking the campfire, Thalion watched his father get drunk.",
       "He could not hear the words, but he could read lips, and even slurred with wine they cut him deeply. *The man I consider a son.*",
@@ -312,6 +315,7 @@
    "title": "Part Two",
    "scenes": [
     {
+     "weather": "motes",
      "blocks": [
       "Silvaris struggled to shake off sleep as gentle hands shook him awake. They had not drunk much of the wine, but not much of that wine was always too much. He blinked the sand from his eyes, and Joriel’s excited face came into focus. The old Aelf was holding a tuft of red fur.",
       "“Sire, they are near! Just beyond the next valley, and heading in our direction. The lady smiles on us this day! The only emperor ever to take a heartrunner on his first hunt was the first emperor himself. Ha! We might make a decent emperor of you yet. Get up! We leave as soon as the camp is struck.”",
@@ -350,6 +354,7 @@
      ]
     },
     {
+     "weather": "leaves",
      "blocks": [
       "A flash of red broke through the brush, and the muted thunder of hooves followed close behind it.",
       "It had taken them only until midday to find the pack, drinking at a nearby stream. Cutting one away had been simple enough. Catching it was another matter.",
@@ -457,7 +462,10 @@
        "hold": 3,
        "arrive": "slow"
       },
-      "There was a brilliant flash. A bolt of pure light struck the shade, and it howled and recoiled, black ooze running from the wound. Then someone was standing between Silvaris and the monster. It was Joriel. His gauntlets blazed with energy, and he was shouting orders that Silvaris could not make out. A second bolt flew past, and more of the shadow burned away.",
+      {
+       "text": "There was a brilliant flash. A bolt of pure light struck the shade, and it howled and recoiled, black ooze running from the wound. Then someone was standing between Silvaris and the monster. It was Joriel. His gauntlets blazed with energy, and he was shouting orders that Silvaris could not make out. A second bolt flew past, and more of the shadow burned away.",
+       "effect": "flood"
+      },
       {
        "text": "Joriel struck his gauntlets together. From them grew armor of alabaster white and gold filigree, covering him from head to foot. This was star plate, forged by the high alchemysts of Talearon, who had bound aether into star iron. It was among the highest honors the empire could bestow, and few living warriors had been granted it. A shield bearing the sigil of the Empire of Stars unfolded from his left hand, and he raised it against a spray of black malicor. The foul stuff hissed against the metal and could not pass.",
        "glimpses": [
@@ -470,17 +478,21 @@
         }
        ]
       },
-      "Joriel might be old now, but he had been one of the greatest generals the empire had ever known. Tales of his battles had filled Silvaris’s dreams as a boy. It was another thing entirely to see him fight.",
       {
-       "art": {
+       "stage": {
         "src": "the-great-hunt/star-plate.webp",
         "width": 1024,
         "height": 782,
-        "alt": "Joriel in white and gold armor crashes down behind a tall shield, light streaming from him.",
-        "layout": "wide"
-       }
+        "alt": "Joriel in white and gold armor crashes down behind a tall shield, light streaming from him."
+       },
+       "lines": [
+        "Joriel might be old now, but he had been one of the greatest generals the empire had ever known. Tales of his battles had filled Silvaris’s dreams as a boy. It was another thing entirely to see him fight.",
+        "The old warrior leapt with uncanny speed and struck the shade with his heel. Its body collapsed inward, leaving a crater of congealed smoke. He landed in a crouch, and a spear of gold spun out from his right palm. The shade shrank from him, drawing itself into a dense and boiling mass."
+       ],
+       "paper": true,
+       "hold": 3,
+       "rest": 1.5
       },
-      "The old warrior leapt with uncanny speed and struck the shade with his heel. Its body collapsed inward, leaving a crater of congealed smoke. He landed in a crouch, and a spear of gold spun out from his right palm. The shade shrank from him, drawing itself into a dense and boiling mass.",
       "Strong arms closed around Silvaris’s chest from behind.",
       "“Elara, get him away!” Joriel’s voice rang like metal inside his helm. “Thalion, on my mark!”",
       "Another bolt of light struck home, and malicor burst from the wound. Elara grunted as it hissed against her back. She tightened her grip on Silvaris and leapt, carrying him clear of the grove and into the surrounding trees.",
@@ -540,6 +552,7 @@
      ]
     },
     {
+     "weather": "leaves",
      "blocks": [
       "Thalion kept the bow trained on his friend until he was sure that he was unconscious.",
       "What had come over him? What had that *been?*",
@@ -583,6 +596,7 @@
    "scenes": [
     {
      "mood": "void",
+     "weather": "stars",
      "blocks": [
       "Silvaris walked, though he did not know where he was going. His boots echoed through an endless white void.",
       "He stopped and studied each direction in turn. He drew aether into his eyes to sharpen them until he could have seen the smallest detail, but there was none to see. It felt as if he were moving forward, yet no matter how fast he went, he never seemed to arrive anywhere.",
@@ -623,7 +637,8 @@
       {
        "text": "The head snapped upright.",
        "hold": 1.5,
-       "arrive": "cut"
+       "arrive": "cut",
+       "effect": "tremor"
       },
       "It stared into him. Moments stretched into years. He stood in defiance of that gaze and reached for his aether, and found himself cut off from it. The air fled his lungs. He fell to his knees.",
       "“Helpless,” said the creature. “Like a baby, plucked limb from limb by a hungry predator. Its life serves to sustain the strong. Are *you* strong?”",
@@ -721,6 +736,7 @@
      ]
     },
     {
+     "weather": "motes",
      "blocks": [
       "The moon was full. Elara sat by the dying fire and changed Dahlia’s bandages. Her calloused hands worked with a tenderness that belied her hard nature. The cloths were damp again almost as soon as she had laid them down, and she realized that it was with her own tears.",
       "She did not wish suffering upon others. She sought to bear it for them. But how was she to take this pain upon herself? Dahlia had not deserved it. She was too sweet, too innocent. And for what? For a festival gift? There was no point to any of it…",
@@ -740,6 +756,7 @@
      ]
     },
     {
+     "weather": "stars",
      "blocks": [
       "Thalion lay staring up at the night sky. The stars danced through the heavens without a care to hold them down.",
       "Silvaris’s hand rested on his chest, its warmth trying to reach through his cold skin. Something was wrong. He tried to piece together the past few hours, but each time he grasped at a memory, it slipped away like smoke. He remembered the fire. He remembered laughing. After that there was only a blank white light, and then this.",
@@ -765,6 +782,7 @@
    "title": "Part Four",
    "scenes": [
     {
+     "weather": "leaves",
      "blocks": [
       "Thalion’s eyes flew open. The morning light blinded him, and he threw up his hands to defend himself. One of them struck something. A wooden bowl of porridge went tumbling into the dirt.",
       "Silvaris stood over him with a second bowl in his hand, snickering, a bit of the mush escaping his lips.",
@@ -812,6 +830,7 @@
      ]
     },
     {
+     "weather": "leaves",
      "blocks": [
       "How did he feel about this? What was happening to him?",
       "For two days he had been moving through a fog that made him unsure of his own thoughts. Joriel was his father, but he had never been fatherly. He had treated Thalion as an inconvenience and a punishment, and had saved all of his tenderness for Silvaris. And yet, without him, Thalion would never have met that nervous boy in the halls of the citadel…",
@@ -847,6 +866,7 @@
      ]
     },
     {
+     "weather": "leaves",
      "blocks": [
       "A sharp cry of pain broke through the trees.",
       "They leapt from their mounts and rolled into the underbrush. Silvaris reached through the bond and told Kudaa to take the doe with him, but not to go far. When he looked to where Thalion had landed, he was already climbing, his ebonbow in hand and an arrow nocked. Their eyes met, and they both understood. Thalion would go above, and Silvaris below.",
@@ -977,6 +997,7 @@
      ]
     },
     {
+     "weather": "leaves",
      "blocks": [
       "From his perch among the branches, Thalion watched it hang in the air. It shimmered with every color he could imagine, and with some that he had never seen. For a moment its light fell full upon him, and he felt its warmth.",
       "Then it shot into the sky. Valus grabbed for it, but it slipped through his fingers and was gone.",
@@ -1056,6 +1077,7 @@
      ]
     },
     {
+     "weather": "embers",
      "blocks": [
       "Thalion had known the bond between Silvaris and Kudaa all his life, but he had never seen them move like this. They were almost too fast to follow. He felt a moment of fear as his best friend drew away from him and was lost among the trees.",
       "Silvaris was safe, then. That was what mattered. *That is your first duty.* He turned aside, hoping to lure the creatures in the wrong direction, and laughed as two of them came after him.",
@@ -1079,6 +1101,7 @@
      ]
     },
     {
+     "weather": "leaves",
      "blocks": [
       "The trees flew by in a blur. Silvaris had never pushed so much of his power into Kudaa. Glowing lines wound their way through the stag’s fur, and he shot forward like a bolt of light.",
       {
@@ -1137,7 +1160,8 @@
       {
        "text": "It took hold of his arm and wrenched it upward.",
        "hold": 1,
-       "arrive": "cut"
+       "arrive": "cut",
+       "effect": "tremor"
       },
       "“An arm, at least. That will be ours.”",
       "Silvaris cried out. And through the bond, faint and far away, he felt his pain answered with fury.",
@@ -1184,6 +1208,7 @@
     },
     {
      "quiet": true,
+     "weather": "motes",
      "blocks": [
       "He opened his eyes to the forest canopy. Every bone in his body ached. A masked face came into view above him, its painted smile empty and serene, and he felt the bond press gently against his mind.",
       "“Get up, lifebringer,” said Kudaa.",
@@ -1210,6 +1235,7 @@
    "title": "Part Five",
    "scenes": [
     {
+     "weather": "leaves",
      "blocks": [
       "Thalion broke through the tree line, he and his mount both soaked in sweat. They had ridden through the night, and it was now morning. He saw figures upon the pine ridge and made out Elara, and the doe, and Dahlia lying on the planks behind it. He waved, and Elara waved back.",
       "“Where is the Solaris?” she called. There was an edge of distress in her voice.",
@@ -1242,36 +1268,43 @@
     {
      "quiet": true,
      "mood": "dread",
+     "weather": "embers",
      "blocks": [
       "The others gathered themselves behind the Solaris without a word. They had just started toward the gleaming alabaster walls when Thalion looked up, and his eyes widened. He raised his hand to the sky.",
       "“What is that?”",
       "The clouds above the city had begun to turn. They wound themselves into a great spiral, and at its center the heavens opened upon another sky, pale and unnatural, scattered with black stars. The wind rose to a gale, and the travelers were forced to halt. Silvaris shielded his eyes. Twelve figures stood arrayed around the opening, each glowing with a different color, and the air hummed with a dozen resonances at once. He could swear that he heard chanting on the wind. In the center of the void there appeared a small orb of inverted light.",
       "A deep voice thundered through their minds. They fell to the earth, convulsing in pain, as Kato’Ra’El spoke.",
       {
-       "text": "“*Empire of insignificant mud. How far you have traveled, and how arrogant you have grown in your excess. You claim a title and a power that are not your own. They were stolen by a harlot and given to her bastard child, a stolen toy for it to play with.*",
-       "voice": true
-      },
-      {
-       "text": "“*You think that you are of the stars. But I know your lies, and I know your truths. I, the father of all things, have come to show you the consequences of your hubris.*",
-       "voice": true
-      },
-      {
-       "text": "“*Today, you will know dread.*”",
-       "voice": true
-      },
-      {
-       "art": {
+       "stage": {
         "src": "the-great-hunt/black-stars.webp",
         "width": 1024,
         "height": 1536,
-        "alt": "The clouds above the forest wind into a spiral around a black star. Twelve robed figures hang in a ring about it, and a pillar of light falls to the earth. On a ridge below, five small figures watch.",
-        "layout": "bleed"
-       }
+        "alt": "The sky has opened into a whirlpool with a black sun at its heart, ringed by twelve robed figures each edged in a different color. On the ridge below, five small people and a great antlered creature look up."
+       },
+       "lines": [
+        "“*Empire of insignificant mud. How far you have traveled, and how arrogant you have grown in your excess. You claim a title and a power that are not your own. They were stolen by a harlot and given to her bastard child, a stolen toy for it to play with.*",
+        "“*You think that you are of the stars. But I know your lies, and I know your truths. I, the father of all things, have come to show you the consequences of your hubris.*",
+        "“*Today, you will know dread.*”"
+       ],
+       "ambience": "embers",
+       "camera": "down",
+       "at": [
+        50,
+        0
+       ],
+       "hold": 4,
+       "rest": 4
       },
       "Silvaris struggled to raise his head. The orb was growing. Its strange light turned the alabaster walls of T’Arhriel to a dull grey. The winds shifted and began to pull toward it. The chanting grew louder and louder, and even the trees bent toward the center.",
       "Below, the banners were still flying. It was the eve of the Convergence, and the city was full. His mother was there, and his father. Tybus was there, and Selinor. So were the people of silver and brass, who had crossed the sea of stars to honor him.",
-      "The orb blazed brighter than the noonday sun and bathed the world in stark black and white. Time stood still. Then the light descended in a pillar that swallowed everything it touched, felling trees and flinging ancient boulders from the earth as a child flings its toys.",
-      "There was a crack that seemed to deafen the world. The orb burst, and the pillar turned black. The grand alabaster city vanished behind a wall of black fire.",
+      {
+       "text": "The orb blazed brighter than the noonday sun and bathed the world in stark black and white. Time stood still. Then the light descended in a pillar that swallowed everything it touched, felling trees and flinging ancient boulders from the earth as a child flings its toys.",
+       "effect": "flood"
+      },
+      {
+       "text": "There was a crack that seemed to deafen the world. The orb burst, and the pillar turned black. The grand alabaster city vanished behind a wall of black fire.",
+       "effect": "dark"
+      },
       "The blast hurled them backward. The ground shattered and heaved beneath them. Thalion was slammed to the earth. Elara was thrown to her knees, and she flung herself across Dahlia, sheltering her with her own body. Her eyes were open. She saw all of it. Kudaa drove his hooves into the hillside, and Silvaris clung to his fur as the roar came over them and his senses went dark.",
       {
        "text": "An eternity seemed to pass. Wave upon wave broke against them. Then, little by little, they subsided.",
@@ -1282,6 +1315,7 @@
     {
      "quiet": true,
      "mood": "mist",
+     "weather": "ash",
      "blocks": [
       {
        "text": "Silvaris looked up.",
@@ -1319,7 +1353,8 @@
        "text": "The citadel was gone. T’Arhriel was gone.",
        "beat": true,
        "hold": 5,
-       "arrive": "slow"
+       "arrive": "slow",
+       "effect": "pulse"
       }
      ]
     }

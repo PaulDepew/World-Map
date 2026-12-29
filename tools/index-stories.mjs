@@ -12,7 +12,7 @@ export function indexStories() {
   return read('stories').map((story) => {
     const { parts, coda } = read(`stories/${story.id}`);
     const seen = new Set();
-    const words = (block) => (typeof block === 'string' ? [block] : block.verse ?? block.lines ?? [block.text ?? '']);
+    const words = (block) => (typeof block === 'string' ? [block] : block.verse ?? block.lines?.flat() ?? [block.text ?? '']);
     for (const block of [...parts.flatMap(({ scenes }) => scenes.flatMap(({ blocks }) => blocks)), ...coda]) for (const text of words(block)) link(text, seen);
     for (const id of story.places) seen.add(`place/${id}`);
     const skip = new Set(story.unlisted ?? []);

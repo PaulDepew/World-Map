@@ -5,6 +5,7 @@
    "title": "Part One",
    "scenes": [
     {
+     "weather": "motes",
      "blocks": [
       "Rupert threw open the shutters and inhaled deeply, and the fresh morning air cut through his sleepiness.",
       "There was a strange scent on it. It was not one of the usual smells of the village, and he could not put his finger on what it was. Salt? Rotten meat? He took another deep breath, but this time his nostrils were filled with the flaky, buttery aroma of fresh bread. It was so intoxicating that it nearly dragged him out of the window, and he forgot the other smell entirely.",
@@ -184,6 +185,7 @@
    "title": "Part Two",
    "scenes": [
     {
+     "weather": "leaves",
      "blocks": [
       "Rupert’s mouth watered as his nose led him down the muddy path to the village. It was a treacherous path, but his feet had walked it so many times that he knew its every bend and twist. Soon the short trees gave way to squat wooden houses, their sod roofs green with the growth of spring.",
       {
@@ -262,6 +264,10 @@
         "It had been a long time. But Rupert still remembered those spring evenings by the river, when his father had taught him how to fish and told him the names of the lights in the sky. He had been so quiet and so kind then, as if he were somebody else. If he had some of this bread, maybe he would be happy again."
        ],
        "ambience": "wytchlight",
+       "at": [
+        50,
+        12
+       ],
        "hold": 4,
        "rest": 2
       },
@@ -300,6 +306,10 @@
         "A man was walking through the thicket. He wore mismatched armor, and he carried a cudgel and a long knife. Rupert looked again and saw another man behind him, and then another. There were a great many of them, all in tattered armor that did not match, and they were moving slowly and quietly toward the village.",
         "He crept along behind them. From the direction of the bakery he could hear the constable and his men, who had come looking for him, and Mistress Banach shouting. Rupert did not want to be found. He crawled into a nearby bush and lay still."
        ],
+       "at": [
+        50,
+        10
+       ],
        "hold": 3.5,
        "rest": 1
       },
@@ -328,6 +338,7 @@
     {
      "quiet": true,
      "mood": "shadow",
+     "weather": "shadows",
      "blocks": [
       {
        "text": "There was the thrum of bowstrings. The call became a wet, choking sound, and then it stopped.",
@@ -339,7 +350,8 @@
        "text": "He was still humming long after everything had gone quiet.",
        "beat": true,
        "hold": 3,
-       "arrive": "slow"
+       "arrive": "slow",
+       "effect": "dark"
       },
       "When at last he crawled out of the bush, the sun was low, and the smoke lay over the rooftops like a second sky. He called out. No one answered him. He called again, louder, and still there was no one.",
       {
@@ -368,6 +380,7 @@
    "title": "Part Three",
    "scenes": [
     {
+     "weather": "ash",
      "blocks": [
       "Tyberius’s nose twitched as the afternoon breeze brought him the smell of ash and decay.",
       "His excitement grew. Each hop was taking him closer and closer to ultimate power, and his small mouth watered at the thought of the necrotic energies he was about to collect, for he sensed a great corruption ahead of him. Since the death of the High King, the pillaging of these remote villages had become commonplace, and it was easy for him to come along afterward and “clean up,” as it were. Each body, depending on its freshness, could provide him with necrotic energy for his quest. The turn of events had been most agreeable to him. It had also caused such chaos among the Twilight Council that he had been able to escape them, and he had so far evaded all detection, thanks in part to his new body.",
@@ -390,6 +403,10 @@
        },
        "lines": [
         "A low chuckle started in his throat as he thought of who he had once been: a young and ambitious mage, set firmly upon the path to ultimate power. The Council had never been able to see his genius."
+       ],
+       "at": [
+        50,
+        30
        ],
        "hold": 3,
        "rest": 1
@@ -424,7 +441,10 @@
         "layout": "bust"
        }
       },
-      "The mud had begun to mat his fur. Tyberius stopped and muttered a few words that seemed to hang in the air and reverberate among the trees. His eyes glowed black. Slowly he rose from the ground, and a slight breeze bore him forward, against the wind.",
+      {
+       "text": "The mud had begun to mat his fur. Tyberius stopped and muttered a few words that seemed to hang in the air and reverberate among the trees. His eyes glowed black. Slowly he rose from the ground, and a slight breeze bore him forward, against the wind.",
+       "effect": "violet"
+      },
       {
        "art": {
         "src": "the-dark-lord-of-destruction/tyb-float.webp",
@@ -482,6 +502,11 @@
         "Candlelight showed beneath the door. He watched the shadows for a while. Nothing moved. He put out one small paw and pushed."
        ],
        "ambience": "embers",
+       "camera": "in",
+       "at": [
+        60,
+        45
+       ],
        "hold": 4,
        "rest": 2
       },
@@ -495,6 +520,7 @@
     {
      "quiet": true,
      "mood": "dread",
+     "weather": "embers",
      "blocks": [
       "The crystal in his pouch started to hum.",
       {
@@ -508,6 +534,11 @@
         "Tyberius took it out. Its purple hue had turned to blood red. He raised it to his eye and looked through it at the boy, or at what should have been the boy. The image was distorted and full of shadow. As he gazed at it, the shadow turned its head. It had bright, glowing eyes, and it smiled at him, and the mage was chilled to the bone.",
         "He put the stone away very quickly."
        ],
+       "camera": "in",
+       "at": [
+        65,
+        25
+       ],
        "hold": 5,
        "rest": 2
       }
@@ -515,6 +546,7 @@
     },
     {
      "quiet": true,
+     "weather": "ash",
      "blocks": [
       "The child was staring up at him, his eyes red and puffy from crying. But there was wonder in them now, and confusion. All at once he burst out laughing.",
       "“W-w-what *are* you?”",
@@ -616,7 +648,10 @@
         "layout": "right"
        }
       },
-      "Bolts of dark energy leapt from his small paws. They struck the boy in the chest, and sank into him, and were gone. Tyberius tried again. Again the spell vanished, and the boy looked at him with a stupid grin that stretched from ear to ear.",
+      {
+       "text": "Bolts of dark energy leapt from his small paws. They struck the boy in the chest, and sank into him, and were gone. Tyberius tried again. Again the spell vanished, and the boy looked at him with a stupid grin that stretched from ear to ear.",
+       "effect": "violet"
+      },
       {
        "art": {
         "src": "the-dark-lord-of-destruction/tyb-cast.webp",
@@ -651,7 +686,10 @@
        }
       },
       "“I… I don’t think you should go in there,” the boy called after him. There was fear in his voice. “What if you wake Dad? Then he gets really angry, and he starts to yell. And when he gets really mad he screams at Mom, and they fight, and he breaks stuff. But she says that he is just trying to love her and isn’t expressing himself correctly. I don’t really know what that means.”",
-      "Tyberius could already smell what lay beyond. He pushed the board open with his paw. It slammed shut in his face and very nearly clipped his whiskers.",
+      {
+       "text": "Tyberius could already smell what lay beyond. He pushed the board open with his paw. It slammed shut in his face and very nearly clipped his whiskers.",
+       "effect": "tremor"
+      },
       {
        "art": {
         "src": "the-dark-lord-of-destruction/tyb-shock.webp",
@@ -683,6 +721,7 @@
     {
      "quiet": true,
      "mood": "shadow",
+     "weather": "shadows",
      "blocks": [
       "Tyberius put his head through the gap.",
       {
@@ -696,6 +735,7 @@
     },
     {
      "quiet": true,
+     "weather": "ash",
      "blocks": [
       "“See?” said Tyberius, in his own voice. “All taken care of. Now, do you have any things? Go and gather them, and meet me out front.”",
       "“But what about Mom and Jenna?” said the boy. “Won’t they miss me?”",
@@ -720,6 +760,7 @@
     {
      "quiet": true,
      "mood": "dread",
+     "weather": "embers",
      "blocks": [
       "He leapt from the boy’s head and hung there in the air. His voice deepened. The sky darkened, and the sunlight seemed to shudder and turn itself inside out.",
       "“Young Rupert, do you solemnly swear fealty to the dark, in exchange for great and terrible powers? Raise your hand, and make the covenant with me, Tyberius Cottonfluff, Dark Lord of Destruction!”",
@@ -731,6 +772,7 @@
     },
     {
      "quiet": true,
+     "weather": "fireflies",
      "blocks": [
       "“Rupert,” he said, “do you know the way to the nearest village from here?”",
       "“Of course. Dewrun is just two days across the marsh flats.”",
@@ -753,7 +795,8 @@
        "text": "“Good,” said Rupert.",
        "beat": true,
        "hold": 3.5,
-       "arrive": "slow"
+       "arrive": "slow",
+       "effect": "pulse"
       },
       {
        "stage": {
@@ -768,6 +811,10 @@
         "But Rupert did not hear him. He had a quest. He had a quest for ultimate power and for eternal vengeance against his enemies. He had seen their faces from the bush, every one of them, and he had not forgotten a single one. Those men would pay. He would make them all pay."
        ],
        "ambience": "embers",
+       "at": [
+        50,
+        30
+       ],
        "hold": 3,
        "rest": 4
       }

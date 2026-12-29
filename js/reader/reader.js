@@ -3,6 +3,8 @@ import { routeTo } from '../core/router.js';
 import { bookmark } from '../core/store.js';
 import { createAmbience } from './ambience.js';
 import { block, drawing, picture } from './blocks.js';
+import { createEffects } from './effects.js';
+import { eyes, mark as sign } from './marks.js';
 import { createPlayer, playIcon } from './play.js';
 import { createPreferences } from './preferences.js';
 
@@ -16,6 +18,7 @@ export function createReader(atlas, kit) {
   const root = $('#reader');
   const preferences = createPreferences(root);
   const player = createPlayer(root, preferences);
+  const effects = createEffects(root, preferences);
   const { writer, heading, minutes } = kit;
   let open = null; // { id, lines, starts, stop }
 
@@ -65,7 +68,10 @@ export function createReader(atlas, kit) {
       return h('section', { class: 'part', 'aria-labelledby': `part-${number}` }, part.scenes.map((scene, at) => {
         const next = scene.mood ?? 'plain';
         const faded = fade(next);
-        return [faded, h('div', { class: 'scene', 'data-mood': next },
+        // Something is watching in the dark. It looks away when it is looked at.
+        const watchers = scene.watched ? [8, 27, 46, 68, 88].map((top, which) => eyes(which % 2 ? 'left' : 'right', top)) : [];
+        if (scene.watched) faded?.append(eyes('left', 62), eyes('right', 38));
+        return [faded, h('div', { class: 'scene', 'data-mood': next, 'data-weather': scene.weather ?? null }, watchers,
           at === 0 && h('h2', { class: 'part-title', id: `part-${number}`, tabindex: '-1' }, part.title),
           at > 0 && !scene.quiet && h('div', { class: 'break', role: 'separator', 'aria-label': 'Scene break' }, h('span', { 'aria-hidden': 'true' }, '✦')),
           h('div', { class: `column${at === 0 ? ' is-first' : ''}` }, scene.blocks.map((each) => block(each, look))))];
@@ -113,8 +119,8 @@ export function createReader(atlas, kit) {
       h('button', { type: 'button', class: 'reader-button', popovertarget: 'reader-parts', 'aria-label': 'Contents' }, icon('M4 5h12M4 10h12M4 15h12')),
       h('button', { type: 'button', class: 'reader-button', popovertarget: 'reader-settings', 'aria-label': 'Reading settings' }, h('span', { class: 'aa', 'aria-hidden': 'true' }, 'Aa')),
       h('a', { class: 'reader-button', href: '#/', 'aria-label': 'Close the story and return to the map' }, icon('M4 4l12 12M16 4 4 16')),
-      thread, menu, settings);
-    return { node, where, thread };
+      thread, sign(story.cover.mark), menu, settings);
+    return { node, where };
   }
 
   /** Bring something to the top of the page and put the reader's place there. */
@@ -127,7 +133,7 @@ export function createReader(atlas, kit) {
   }
 
   /** Follow the scroll: how far along, which part, and where to pick up next time. */
-  function follow(story, { where, thread }) {
+  function follow(story, { where, node }) {
     const { lines, starts } = open;
     let waiting = false;
     let last = root.scrollTop;
@@ -141,7 +147,8 @@ export function createReader(atlas, kit) {
       const end = lines.at(-1).getBoundingClientRect().bottom;
       const share = Math.min(1, Math.max(0, (root.clientHeight * 0.75 - first) / Math.max(1, end - first)));
       const begun = first < line;
-      thread.style.setProperty('--share', begun ? share : 0);
+      node.style.setProperty('--share', begun ? share : 0);
+      node.toggleAttribute('data-begun', begun);
       const part = starts.findLastIndex((start) => start.getBoundingClientRect().top < line);
       where.textContent = part >= 0 && story.parts.length > 1 ? story.parts[part] : '';
       root.classList.toggle('is-reading', begun && top > last + 2 ? true : top < last - 2 || !begun ? false : root.classList.contains('is-reading'));
@@ -161,6 +168,19 @@ export function createReader(atlas, kit) {
     }, { root, rootMargin: '0px 0px -12% 0px' });
     for (const art of root.querySelectorAll('.art')) watcher.observe(art);
     return watcher;
+  }
+
+  /** The air above the page takes the weather of the scene in the middle of the window. */
+  function air(canvas) {
+    const sky = createAmbience(canvas, null, preferences.state.motion);
+    let scene = null;
+    const look = () => { if (scene) sky.turn(scene.dataset.weather, getComputedStyle(scene).colorScheme !== 'dark'); };
+    const watcher = new IntersectionObserver((entries) => {
+      for (const { isIntersecting, target } of entries) if (isIntersecting) scene = target;
+      look();
+    }, { root, rootMargin: '-50% 0px -49.9% 0px' });
+    for (const each of root.querySelectorAll('.scene, .cover')) watcher.observe(each);
+    return { setMoving(value) { sky.setMoving(value); look(); }, stop() { watcher.disconnect(); sky.stop(); } };
   }
 
   function hide() {
@@ -204,13 +224,13 @@ export function createReader(atlas, kit) {
     const top = bar(story);
     root.style.setProperty('--tone', story.cover.tone);
     root.classList.remove('is-reading');
-    root.replaceChildren(top.node, face.node, h('article', { class: 'book', 'aria-labelledby': 'story-title' }, ...pages(text).flat(Infinity).filter(Boolean)), afterword(story, text), player.node);
+    root.replaceChildren(top.node, face.node, h('article', { class: 'book', 'aria-labelledby': 'story-title' }, ...pages(text).flat(Infinity).filter(Boolean)), afterword(story, text), h('canvas', { class: 'air', 'aria-hidden': 'true' }), effects.node, player.node);
     document.body.dataset.reading = '';
     root.hidden = false;
     root.scrollTop = 0;
-    const weather = [createAmbience(face.canvas, story.cover.ambience, preferences.state.motion), ...[...root.querySelectorAll('.panorama .weather')].map((canvas) => createAmbience(canvas, canvas.dataset.ambience, preferences.state.motion))];
-    const watcher = reveal();
-    open = { id: story.id, weather, lines: [...root.querySelectorAll('.book [data-line]')], starts: [...root.querySelectorAll('.part-title')], stop() { for (const each of weather) each.stop(); watcher.disconnect(); } };
+    const weather = [air(root.querySelector('.air')), createAmbience(face.canvas, story.cover.ambience, preferences.state.motion), ...[...root.querySelectorAll('.panorama .weather')].map((canvas) => createAmbience(canvas, canvas.dataset.ambience, preferences.state.motion))];
+    const watchers = [reveal(), effects.watch()];
+    open = { id: story.id, weather, lines: [...root.querySelectorAll('.book [data-line]')], starts: [...root.querySelectorAll('.part-title')], stop() { for (const each of weather) each.stop(); for (const each of watchers) each.disconnect(); } };
     follow(story, top);
     if (route.part) jump(open.starts[route.part - 1]); else $('#story-title').focus({ preventScroll: true });
     return true;

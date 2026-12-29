@@ -6,6 +6,7 @@
    "scenes": [
     {
      "mood": "mist",
+     "weather": "rain",
      "blocks": [
       "People hurried past in the rain, and Indigo ignored them. From the shadows of the alley, he surveyed the old manor house across the street.",
       "The ember of his azure cigarette glowed, illuminating a tired face, an unkempt beard, and hair as white as bone. Blue smoke hung heavy in the night air and tangled itself around him. Ash fell from the tip. He exhaled, and more of the smoke swirled out to join the rest.",
@@ -154,6 +155,7 @@
    "title": "Part Two",
    "scenes": [
     {
+     "weather": "motes",
      "blocks": [
       "Father had not been the same since he returned from his expedition to the far continent of Taloa.",
       "He had always come home with fantastical stories. This time he had hardly left his study. He was often absent from dinner, and he stayed awake at strange hours, and noises came from behind his door that echoed through the dark house.",
@@ -400,7 +402,8 @@
        "text": "Two eyes looked back at him.",
        "beat": true,
        "hold": 3.5,
-       "arrive": "slow"
+       "arrive": "slow",
+       "effect": "dark"
       },
       "A small mouth formed beneath them, and out of it came that same bubbling coo. He knew those eyes. He had known them all his life. The mouth twisted and strained.",
       {
@@ -422,6 +425,8 @@
     {
      "quiet": true,
      "mood": "shadow",
+     "weather": "shadows",
+     "watched": true,
      "blocks": [
       "The floor creaked. Before he could move, there was a hand over his mouth, and something pinched in the side of his neck. Then he was let go, and his legs folded under him.",
       "His father stood over him with a metal syringe in his hand. His blue eyes were as cold as ice.",
@@ -443,7 +448,8 @@
       "Darkness crept in around the edges. The last thing he heard was his father’s voice, warm with anticipation.",
       {
        "text": "“Maybe now you will finally open your eyes.”",
-       "hold": 2.5
+       "hold": 2.5,
+       "effect": "dark"
       }
      ]
     }
@@ -495,6 +501,7 @@
      ]
     },
     {
+     "weather": "smoke",
      "blocks": [
       "A week had passed. Etan sat lazily against the side of the box, throwing a ball of smoke at the wall and catching it as it bounced.",
       "He had learned the trick of it. He condensed the smoke into his body, and what had once taken all of his effort he could now do with relative ease. He had learned that he had no need to eat or drink, but only to replace, now and again, the smoke that he had lost. And he had learned that he could command the small thread of it that rose from the candle. He had made the ball from that, to occupy his hands.",
@@ -516,6 +523,7 @@
     {
      "quiet": true,
      "mood": "void",
+     "weather": "smoke",
      "blocks": [
       "That night, he closed his eyes and let himself go.",
       "There was no pain. It was worse than that. It was peaceful. He streamed upward through the hole and spread out into the room, thinner and thinner, and something whispered to him that he need not come back.",
@@ -533,6 +541,7 @@
     },
     {
      "quiet": true,
+     "weather": "smoke",
      "blocks": [
       "He pulled. Piece by piece he dragged himself together, until he was standing outside the glass upon his own two feet, and shaking.",
       "He held out his hand. The ball of smoke shot into it and hardened into the shape of a key. It did not fit the lock, but he could feel the pins, and he adjusted it until they gave. He muffled the hinges with a wrapping of smoke and crept into the hallway. He had walked this route a thousand times in his mind. He went up the stairs, making himself so light that they did not creak, and came to his brother’s door. He said a small prayer and turned the handle.",
@@ -585,6 +594,8 @@
     {
      "quiet": true,
      "mood": "shadow",
+     "weather": "shadows",
+     "watched": true,
      "blocks": [
       "His father was sitting at the head of the long table, writing in the dark. There were seven places laid, and the food upon the plates had been there for days.",
       {
@@ -713,6 +724,11 @@
         "“That was pretty clever,” he said. “Maybe I misjudged you, son.”",
         "He started to laugh."
        ],
+       "camera": "out",
+       "at": [
+        45,
+        20
+       ],
        "hold": 3.5,
        "rest": 2.5
       },
@@ -726,13 +742,15 @@
     {
      "quiet": true,
      "mood": "mist",
+     "weather": "rain",
      "blocks": [
       "He burst through the front door into the pouring rain, with Hestin hovering in the smoke at his shoulder. He ran through the garden and tore open the gate. Behind him the laughter went on and on. And above it, from the high window in the tower, he heard a small voice.",
       {
        "text": "“*ETAN!*”",
        "shout": true,
        "hold": 1.5,
-       "arrive": "cut"
+       "arrive": "cut",
+       "effect": "tremor"
       },
       {
        "text": "He stopped.",
@@ -753,11 +771,13 @@
        "text": "He did not turn around. He began to walk, and then he ran.",
        "beat": true,
        "hold": 3,
-       "arrive": "slow"
+       "arrive": "slow",
+       "effect": "pulse"
       }
      ]
     },
     {
+     "weather": "motes",
      "blocks": [
       "He had gone nearly all the way to the port of San Sorellia before he felt that he could rest. There he stowed away on a ship, and it carried him to Valego. He sustained himself upon the fumes of an old oil lamp, until he found a pack of cigarettes that one of the Salarezian sailors had left behind. They were not wrapped in the white paper that the men of the kingdom preferred, but in the petals of a blue flower that grew in those parts, and they smelled of citrus. He took to them. He found that the smoke he drew from them left him with an indigo hue.",
       "He was penniless, and he had no name that he cared to give. He wandered the free cities in search of work, until he fell in with an overly happy man who was always whistling, and who asked him no questions about the color of his skin or the silver thing that rode upon his shoulder. Isaac only asked whether he would like some company. They traveled together for a long time. It was Isaac who told him that a person ought to have a name, and who first called him by the one that he had kept.",
@@ -771,6 +791,10 @@
        "lines": [
         "But he had never been able to learn that tune without thinking of a garden, and four small figures in it, a long way down."
        ],
+       "at": [
+        50,
+        55
+       ],
        "hold": 5,
        "rest": 3
       }
@@ -778,6 +802,7 @@
     },
     {
      "mood": "mist",
+     "weather": "rain",
      "blocks": [
       "Indigo let out a breath of blue smoke and pushed the memories from his mind.",
       "Dawn had come. The rain had stopped, and the business of the town was getting under way. The baker’s boy went by with his cart. A woman carried milk. Indigo studied their faces as they passed before the gate. None of them looked at the house. He had noticed that people in Grimfort never did.",
@@ -830,6 +855,11 @@
         "It burned there, small and steady behind the grimy glass. He did not breathe. He did not blink. A shadow crossed in front of it. Then the light went out, and there was only the window, and the grey sky reflected in it."
        ],
        "ambience": "rain",
+       "camera": "up",
+       "at": [
+        50,
+        0
+       ],
        "hold": 5,
        "rest": 3
       },

@@ -5,6 +5,8 @@
    "title": "Part One",
    "scenes": [
     {
+     "mood": "gilded",
+     "weather": "motes",
      "blocks": [
       "It was a near perfect day in Caervaryn, and High King Rhys Caledon was attempting to conceal his boredom.",
       {
@@ -249,11 +251,13 @@
        "text": "The spears flew.",
        "beat": true,
        "hold": 0.5,
-       "arrive": "cut"
+       "arrive": "cut",
+       "effect": "tremor"
       },
       {
        "text": "Thirty-two shafts of radiant light pierced the cowering man. He screamed. Wherever the light touched him, his body simply ceased to be. The crowd cried out in horror as every trace of him was destroyed, and then the light faded, and there was nothing left but a crater in the marble, without so much as a pebble of rubble at its center.",
-       "hold": 2.5
+       "hold": 2.5,
+       "effect": "pulse"
       },
       "The king turned and walked with purpose back to his throne. He sat slowly and watched the stunned faces of his court, and he tried to hide how badly he needed to catch his breath.",
       {
@@ -292,6 +296,11 @@
         "*I am sorry, Artorious. I do not know how you did it. It takes all I have to keep this remnant of your legacy from tearing itself apart. How much strength did it take to build? How can I inspire the nations, when I cannot even inspire your sword?*"
        ],
        "ambience": "motes",
+       "camera": "down",
+       "at": [
+        50,
+        0
+       ],
        "hold": 4,
        "rest": 2.5
       },
@@ -524,6 +533,7 @@
     {
      "quiet": true,
      "mood": "light",
+     "weather": "leaves",
      "blocks": [
       "Where the next room should have been, the king saw a bright spring day. He saw fields of sweet grass and flowers, and fruit trees in abundance. A group of people in simple tunics came running toward the opening and beckoned to him. Carter laid a hand on his back and pushed him gently through.",
       {
@@ -576,6 +586,7 @@
      ]
     },
     {
+     "weather": "motes",
      "blocks": [
       "Carter Randall surveyed the king’s empty room. He leafed through his book until he found a single page. Then he went to the door and stood flat against the wall beside it.",
       "He heard the page boy returning.",
@@ -658,6 +669,7 @@
     },
     {
      "mood": "shadow",
+     "weather": "shadows",
      "blocks": [
       "The creature lashed out. A black tentacle drove straight into her open mouth and choked off the scream, and the ooze poured into her. It lifted her slowly from the floor. Her body convulsed, and black fluid burst from her eyes, her ears and her nose. After a horribly long moment, she dropped to the ground with a sickening thud. Then she was made to rise.",
       "She stepped toward the door with a halting, mechanical gait. Watching her, Carter could feel only pity. These were the necessary casualties. Without the loss of the king there would be no catalyst, and without a catalyst there would be no army to fight the Dread.",
@@ -674,6 +686,7 @@
      ]
     },
     {
+     "weather": "motes",
      "blocks": [
       "Jaspers Ash had been training all day, and he was still not satisfied with his form.",
       {
@@ -823,6 +836,7 @@
     {
      "quiet": true,
      "mood": "light",
+     "weather": "motes",
      "blocks": [
       "All at once, the pain left him. His mind went still. He saw a beautiful woman with red hair, made of the purest light that he had ever seen, and she was reaching out to him. As her warm embrace enveloped him, he knew a calm that he had never felt in all his life. Her voice was like honey.",
       {
@@ -856,17 +870,19 @@
         "layout": "bust"
        }
       },
-      "He smiled, and everything else fell away. She pressed herself into him, and the two of them were one."
+      "He smiled, and everything else fell away. She pressed herself into him, and the two of them were one.",
+      {
+       "text": "The creature reeled back, screaming, its arms severed from its body.",
+       "hold": 1,
+       "arrive": "cut",
+       "effect": "flood"
+      }
      ]
     },
     {
      "quiet": true,
+     "mood": "blind",
      "blocks": [
-      {
-       "text": "The creature reeled back, screaming, its arms severed from its body.",
-       "hold": 1,
-       "arrive": "cut"
-      },
       "Jaspers stood burned and blinded, holding the golden hilt aloft, and from it there rose a blade of light. Where that light fell, the black ooze bubbled and vanished. The creature shrank from it. He turned his unseeing eyes toward her, and there was a resolute pity on what remained of his face. When he spoke, his voice was gentle, and it was not only his own.",
       {
        "art": {
@@ -921,6 +937,11 @@
         "Two figures stood in the hallway. Their dark forms seemed to swallow the motes of light from the air around them. It was they who were crying out for help. They were more of the same horrid mimics, set there to lure in the unsuspecting.",
         "He had stayed to save them, and there had been no one left to save."
        ],
+       "camera": "in",
+       "at": [
+        49,
+        20
+       ],
        "hold": 3.5,
        "rest": 3
       },
@@ -936,6 +957,7 @@
      ]
     },
     {
+     "weather": "ash",
      "blocks": [
       "When the guards finally arrived, they found Jaspers out of breath and covered in burns. He held the golden hilt of the king’s sword weakly in one hand. In the other he held the high crown, half covered in black ooze.",
       {
@@ -975,7 +997,10 @@
        "text": "“The king is dead,” said Jaspers. “Go and alert the council, and send word to Dimans and Meren.”",
        "hold": 2
       },
-      "“What did you say? The king is *dead?*”",
+      {
+       "text": "“What did you say? The king is *dead?*”",
+       "effect": "dark"
+      },
       "The young man raised his sword in salute. Then a great shudder passed through him, and he collapsed to the floor. The blade of light drew itself back into the hilt, and the gold lay gleaming in the dark.",
       "The captain ran to him and found him unconscious. He called for his men to secure the room and to carry the boy to the healers. He ordered them, also, to keep him under guard.",
       "Then he stood and surveyed the carnage as his tired eyes adjusted to the gloom. Black liquid was splattered over everything. He searched every corner of the king’s chambers, and then he searched them again.",

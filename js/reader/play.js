@@ -2,6 +2,8 @@ import { h, svg } from '../core/dom.js';
 
 /** Words a minute at each pace. The reader's own habits then nudge it: see `learn`. */
 export const PACES = { slow: 160, normal: 220, fast: 300 };
+/** How fast all of Play runs: the reading, the rests and the turning of the page. 1 is the unhurried speed they were set at. */
+export const SPEED = 1.5;
 const TOP = 76; // room kept clear above a passage, and below it for the controls
 const BOTTOM = 116;
 
@@ -55,6 +57,7 @@ export function createPlayer(root, preferences) {
     const first = items[from];
     const read = (node) => (wordsIn(node) / speed()) * 60000;
     if (first.matches('.part-title')) return { from, to: from, hold: 1900 };
+    if (first.matches('.panorama-end')) return { from, to: from, hold: 1200 + extra(first) };
     if (first.matches('.break')) return { from, to: from, hold: 900 };
     if (first.matches('.is-half')) return { from, to: items[from + 1]?.matches('.is-half') ? from + 1 : from, hold: 2300 + extra(first) };
     if (first.matches('.coin-table')) return { from, to: from, hold: 2200 };
@@ -87,6 +90,7 @@ export function createPlayer(root, preferences) {
     const room = root.clientHeight - TOP - BOTTOM;
     const pinned = preferences.state.motion && first.closest('.panorama');
     if (pinned && first.matches('.art')) return { views: 1, top: root.scrollTop + pinned.getBoundingClientRect().top + 2 };
+    if (first.matches('.panorama-end')) return { views: 1, top: root.scrollTop + first.getBoundingClientRect().bottom - root.clientHeight - 1 };
     const boxes = items.slice(from, to + 1).map((each) => each.getBoundingClientRect());
     const high = Math.min(...boxes.map(({ top }) => top));
     const height = Math.max(...boxes.map(({ bottom }) => bottom)) - high;
@@ -104,7 +108,7 @@ export function createPlayer(root, preferences) {
     tall = root.scrollHeight;
     const far = Math.abs(top - from);
     if (!preferences.state.motion || far < 2) { root.scrollTop = top; expected = root.scrollTop; then(); return; }
-    const lasts = arrive === 'cut' ? 340 : Math.min(2600, 520 + far * 0.95) * (arrive === 'slow' ? 1.5 : 1);
+    const lasts = (arrive === 'cut' ? 340 : Math.min(2600, 520 + far * 0.95) * (arrive === 'slow' ? 1.5 : 1)) / SPEED;
     const began = performance.now();
     const move = (now) => {
       const t = Math.min(1, Math.max(0, (now - began) / lasts));
@@ -125,6 +129,7 @@ export function createPlayer(root, preferences) {
     clock = null;
     if (from >= items.length) { finish(); return; }
     stop = { ...plan(from), view };
+    stop.hold /= SPEED;
     // Pictures further on are fetched now, so that they are there when the page arrives.
     for (const each of items.slice(from, stop.to + 7)) for (const image of each.querySelectorAll('img[loading="lazy"]')) image.loading = 'eager';
     const { views, top } = place(stop);
@@ -193,7 +198,7 @@ export function createPlayer(root, preferences) {
   }
 
   function turnOn(from) {
-    items = [...root.querySelectorAll('.part-title, .break, .book [data-line], .book .art, .coin-table, .found p, .found .art')].filter((each) => !each.closest('.sketch'));
+    items = [...root.querySelectorAll('.part-title, .break, .book [data-line], .book .art, .panorama-end, .coin-table, .found p, .found .art')].filter((each) => !each.closest('.sketch') && (preferences.state.motion || !each.matches('.panorama-end')));
     on = true;
     stop = null;
     past = [];

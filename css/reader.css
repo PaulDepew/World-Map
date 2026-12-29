@@ -3,30 +3,62 @@
  * Each scene has its own paper. Where two meet, a .fade runs from one color to the other.
  */
 .reader {
-  --plain: #ebe4cc; --mist: #ccd4d2; --shadow: #0d1012; --stars: #0b1028; --void: #fcfcf9; --light: #f8e9b8; --dread: #17171a;
+  --plain: #ebe4cc; --mist: #ccd4d2; --shadow: #0d1012; --stars: #0b1028; --void: #fcfcf9; --light: #f8e9b8; --dread: #17171a; --gilded: #f4e4ae; --frozen: #d5e1ea; --blind: #08090b;
   position: fixed; z-index: 1300; inset: 0; overflow: hidden scroll; overscroll-behavior: contain; scroll-padding-top: 76px;
   background: var(--shadow); color: var(--text); scrollbar-color: #56605e #14181a;
   font-size: calc(1.1875rem * var(--size, 1));
 }
 .reader:focus { outline: none; }
-.reader[data-page="night"] { --plain: #14181b; --mist: #161d21; --void: #202429; --light: #2a2415; }
+.reader[data-page="night"] { --plain: #14181b; --mist: #161d21; --void: #202429; --light: #2a2415; --gilded: #2b2310; --frozen: #1b2730; }
 
 /* The colors of each kind of scene */
 .scene { --page: var(--plain); --type: #1f1b14; --soft: #574d3b; --mark: #7a2416; --edge: #b9ab84; position: relative; padding-bottom: 1px; background: var(--page); color: var(--type); }
 .scene[data-mood="mist"] { --page: var(--mist); --type: #182022; --soft: #3f4c50; --mark: #1f4a61; --edge: #95a3a3; }
 .scene[data-mood="void"] { --page: var(--void); --type: #17181a; --soft: #55585c; --mark: #45484c; --edge: #c5c7c9; }
 .scene[data-mood="light"] { --page: var(--light); --type: #2a200c; --soft: #5f4d1f; --mark: #7d4a08; --edge: #cdb56e; }
-.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"]), .reader[data-page="night"] .scene { --type: #dfdfd2; --soft: #a9b0a6; --mark: #e6c66e; --edge: #4c5655; color-scheme: dark; }
+.scene[data-mood="gilded"] { --page: var(--gilded); --type: #2a1f08; --soft: #5c4714; --mark: #7a4200; --edge: #c9a94e; }
+.scene[data-mood="frozen"] { --page: var(--frozen); --type: #131d26; --soft: #3c4b59; --mark: #15496b; --edge: #8fa5b6; }
+.reader[data-scenes="on"] .scene[data-mood="gilded"] { background-image: linear-gradient(var(--page), transparent 46vh, transparent calc(100% - 46vh), var(--page)), linear-gradient(90deg, rgb(206 146 24 / .42), transparent 20%, transparent 80%, rgb(206 146 24 / .42)); }
+.reader[data-scenes="on"] .scene[data-mood="frozen"] { background-image: linear-gradient(var(--page), transparent 46vh, transparent calc(100% - 46vh), var(--page)), linear-gradient(90deg, rgb(120 160 190 / .5), transparent 20%, transparent 80%, rgb(120 160 190 / .5)); }
+.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"]), .reader[data-page="night"] .scene { --type: #dfdfd2; --soft: #a9b0a6; --mark: #e6c66e; --edge: #4c5655; color-scheme: dark; }
 .scene[data-mood="shadow"] { --page: var(--shadow); } .scene[data-mood="shadow"][data-mood] { --mark: #a9dc9c; }
+.scene[data-mood="blind"] { --page: var(--blind); } .scene[data-mood="blind"][data-mood] { --mark: #f0d27a; }
 .scene[data-mood="dread"] { --page: var(--dread); } .scene[data-mood="dread"][data-mood] { --mark: #dcdcdc; }
 .scene[data-mood="stars"] {
   --page: var(--stars);
   background-image: radial-gradient(1.2px 1.2px at 22px 34px, #fff, transparent), radial-gradient(1px 1px at 118px 92px, #cfd8ff, transparent), radial-gradient(1.6px 1.6px at 204px 158px, #fff3cf, transparent), radial-gradient(1px 1px at 66px 214px, #fff, transparent), radial-gradient(1.1px 1.1px at 168px 268px, #bcd, transparent);
   background-color: var(--page); background-size: 240px 300px;
 }
-.fade { height: 34vh; background: linear-gradient(var(--from), var(--to)); }
-.fade[data-from="plain"] { --from: var(--plain); } .fade[data-from="mist"] { --from: var(--mist); } .fade[data-from="shadow"] { --from: var(--shadow); } .fade[data-from="stars"] { --from: var(--stars); } .fade[data-from="void"] { --from: var(--void); } .fade[data-from="light"] { --from: var(--light); } .fade[data-from="dread"] { --from: var(--dread); }
-.fade[data-to="plain"] { --to: var(--plain); } .fade[data-to="mist"] { --to: var(--mist); } .fade[data-to="shadow"] { --to: var(--shadow); } .fade[data-to="stars"] { --to: var(--stars); } .fade[data-to="void"] { --to: var(--void); } .fade[data-to="light"] { --to: var(--light); } .fade[data-to="dread"] { --to: var(--dread); }
+.fade { position: relative; height: 34vh; background: linear-gradient(var(--from), var(--to)); }
+.fade[data-from="plain"] { --from: var(--plain); } .fade[data-from="mist"] { --from: var(--mist); } .fade[data-from="shadow"] { --from: var(--shadow); } .fade[data-from="stars"] { --from: var(--stars); } .fade[data-from="void"] { --from: var(--void); } .fade[data-from="light"] { --from: var(--light); } .fade[data-from="dread"] { --from: var(--dread); } .fade[data-from="gilded"] { --from: var(--gilded); } .fade[data-from="frozen"] { --from: var(--frozen); } .fade[data-from="blind"] { --from: var(--blind); }
+.fade[data-to="plain"] { --to: var(--plain); } .fade[data-to="mist"] { --to: var(--mist); } .fade[data-to="shadow"] { --to: var(--shadow); } .fade[data-to="stars"] { --to: var(--stars); } .fade[data-to="void"] { --to: var(--void); } .fade[data-to="light"] { --to: var(--light); } .fade[data-to="dread"] { --to: var(--dread); } .fade[data-to="gilded"] { --to: var(--gilded); } .fade[data-to="frozen"] { --to: var(--frozen); } .fade[data-to="blind"] { --to: var(--blind); }
+
+/* Blind: only what is near the middle of the page can be made out. */
+.reader[data-motion="on"][data-scenes="on"] .scene[data-mood="blind"]::before { content: ""; position: sticky; z-index: 1; top: 0; display: block; height: 100vh; height: 100svh; margin-bottom: -100vh; margin-bottom: -100svh; background: radial-gradient(ellipse max(62vw, 420px) 58svh at 50% 48%, transparent 48%, rgb(4 5 6 / .9)); pointer-events: none; }
+
+/* Weather in the air of a scene. It falls in the margins, and thinly over the words. */
+.air { position: fixed; z-index: 1; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity .5s; pointer-events: none; -webkit-mask: linear-gradient(90deg, #000, #000 calc(50% - 23em), rgb(0 0 0 / .22) calc(50% - 17em), rgb(0 0 0 / .22) calc(50% + 17em), #000 calc(50% + 23em)); mask: linear-gradient(90deg, #000, #000 calc(50% - 23em), rgb(0 0 0 / .22) calc(50% - 17em), rgb(0 0 0 / .22) calc(50% + 17em), #000 calc(50% + 23em)); }
+.air.is-falling { opacity: .8; }
+.reader[data-motion="off"] .air { display: none; }
+
+/* What happens once: a veil over the whole window, seen for about a second */
+.veil { position: fixed; z-index: 4; inset: 0; display: none; opacity: 0; pointer-events: none; }
+.veil[data-kind] { display: block; }
+.veil[data-kind="dark"] { background: #000; }
+.veil[data-kind="flood"] { background: radial-gradient(circle at 50% 50%, #fffdf0, #ffe9a6 60%, #f3bd55); }
+.veil[data-kind="violet"] { background: radial-gradient(circle at 50% 50%, rgb(150 70 230 / .3), rgb(74 14 130)); }
+.veil[data-kind="blue"] { background: radial-gradient(circle at 50% 50%, rgb(110 180 255 / .35), rgb(20 60 150)); }
+.veil[data-kind="pulse"] { background: radial-gradient(ellipse at 50% 50%, transparent 35%, rgb(104 6 14 / .9)); }
+.veil[data-kind="invert"] { -webkit-backdrop-filter: invert(1); backdrop-filter: invert(1); }
+.veil[data-kind="ring"] { inset: calc(50% - 75vmax); background: radial-gradient(circle closest-side, transparent 54%, var(--tone) 54.4%, var(--tone) 54.8%, transparent 55.2%, transparent 76%, var(--tone) 76.4%, var(--tone) 77.2%, transparent 77.6%, transparent 97%, var(--tone) 97.6%, var(--tone) 99%, transparent 99.6%); }
+
+/* Eyes in the dark */
+.eyes { position: absolute; top: var(--at); width: 78px; fill: #e6efb4; filter: drop-shadow(0 0 7px rgb(214 236 130 / .55)); pointer-events: none; }
+.eyes ellipse { fill: #0b0f10; }
+.eyes.is-left { left: calc(25% - 13em); } .eyes.is-right { right: calc(25% - 13em); }
+.fade .eyes.is-left { left: 14%; } .fade .eyes.is-right { right: 14%; }
+.reader[data-scenes="off"] .eyes { display: none; }
+@media (max-width: 1180px) { .scene > .eyes { display: none; } }
 
 /* Scene colors can be turned off, and then every scene is on the plain page. */
 .reader[data-scenes="off"] .fade { height: 0; }
@@ -43,6 +75,8 @@
 .reader-title { flex: 1; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 12px; align-items: baseline; min-width: 0; margin: 0; text-align: center; }
 .reader-title span { overflow: hidden; font: 400 1.25rem/1.15 var(--display); white-space: nowrap; text-overflow: ellipsis; }
 .reader-title small { color: #b9c4c2; font-size: .9375rem; }
+.thread-mark { position: absolute; bottom: -12px; left: clamp(14px, var(--share, 0) * 100%, 100% - 14px); width: 22px; height: 22px; fill: var(--tone); stroke: #0a0d0f; stroke-width: 1.4; paint-order: stroke; translate: -50%; filter: drop-shadow(0 1px 2px rgb(0 0 0 / .5)); pointer-events: none; }
+.reader-bar:not([data-begun]) .thread-mark { display: none; }
 .thread { position: absolute; right: 0; bottom: 0; left: 0; height: 3px; background: var(--tone); transform: scaleX(var(--share, 0)); transform-origin: 0 50%; }
 .reader-menu { position: fixed; inset: 62px 10px auto auto; width: min(330px, calc(100vw - 20px)); max-height: calc(100dvh - 76px); margin: 0; padding: 16px 20px 20px; overflow: auto; background: var(--ink-2); border: 1px solid var(--yellow-dim); color: var(--text); font: 400 1.0625rem/1.4 var(--body); }
 .reader-menu h2 { margin: 0 0 10px; color: var(--yellow); font: 400 1.5rem/1.1 var(--display); }
@@ -134,27 +168,45 @@
 .beat, .shout, .voice { clear: both; }
 
 /* A painting that fills the window while the story passes over it */
-.panorama { position: relative; clear: both; width: 100vw; margin: 3.5em 0 3.5em 50%; translate: -50%; background: #07090b; view-timeline: --panorama block; }
+.panorama { position: relative; z-index: 2; clear: both; width: 100vw; margin: 3.5em 0 3.5em 50%; translate: -50%; background: #07090b; view-timeline: --panorama block; }
 .panorama-view { position: sticky; top: 0; display: grid; height: 100vh; height: 100svh; overflow: hidden; }
 .art.is-panorama { display: grid; min-height: 0; height: 100%; margin: 0; mix-blend-mode: normal; }
 .art.is-panorama .art-open { display: grid; justify-items: center; min-height: 0; height: 100%; overflow: hidden; }
 .art.is-panorama .art-open:focus-visible { outline-offset: -5px; outline-color: #fff; }
-.art.is-panorama img { width: 100%; height: 100%; max-height: none; min-height: 0; object-fit: cover; }
+.art.is-panorama img { width: 100%; height: 100%; max-height: none; min-height: 0; object-fit: cover; object-position: var(--x, 50%) var(--y, 50%); transform-origin: var(--x, 50%) var(--y, 50%); }
+.panorama:is([data-camera="up"], [data-camera="down"]) .art.is-panorama img { transform-origin: var(--x, 50%) 0; }
 .panorama-lines { position: relative; padding-bottom: 1px; pointer-events: none; }
 .panorama-lines p { width: min(34em, 100% - 32px); margin: 0 auto 58vh; padding: .9em 1.25em 1em; background: rgb(9 12 14 / .9); border-left: 3px solid var(--tone); color: #efede2; pointer-events: auto; }
-.panorama-lines p:last-child { margin-bottom: 20vh; }
+.panorama-lines p:last-child { margin-bottom: 100vh; margin-bottom: 100svh; }
+.panorama-lines .stanza { margin-bottom: 58vh !important; } .panorama-lines .stanza:last-child { margin-bottom: 100vh !important; }
+.panorama.is-silent .panorama-lines { height: 80vh; height: 80svh; }
+.panorama-end { height: 1px; margin-top: -1px; }
+.panorama + .panorama { margin-top: -3.5em; }
 @media (min-aspect-ratio: 1/1) { .panorama.is-high .art.is-panorama img { width: auto; -webkit-mask: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); } }
+/* A drawing on paper can be crossed in the same way. The page itself is the wall it hangs on. */
+.panorama.is-paper { background: var(--page); }
+.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"]) .panorama.is-paper, .reader[data-page="night"] .panorama.is-paper { --page: #ebe4cc; --type: #1f1b14; --mark: #7a2416; }
+.is-paper .panorama-view { align-items: center; background: var(--page); }
+.panorama.is-paper .art.is-panorama img { width: 100%; object-fit: contain; mix-blend-mode: multiply; }
+.panorama.is-paper .art.is-panorama .art-open { overflow: visible; }
+.panorama.is-paper.is-broad .art.is-panorama { height: min(100%, 78svh); }
+.is-paper .panorama-lines p { background: color-mix(in srgb, var(--page) 93%, transparent); border-left-color: var(--mark); color: var(--type); box-shadow: 0 0 0 1px color-mix(in srgb, var(--type) 18%, transparent); }
+@media (max-aspect-ratio: 1/1) { .panorama.is-paper .art.is-panorama img { object-fit: cover; } .panorama.is-paper.is-broad .art.is-panorama { height: 62svh; } }
 /* On a wide screen a tall painting stands at the left, and its words pass beside it. */
 @media (min-aspect-ratio: 4/3) and (min-width: 960px) {
   .reader[data-motion="on"] .panorama.is-high .art-open { justify-content: start; padding-left: 11vw; }
+  .reader[data-motion="on"] .panorama.is-high .art.is-panorama img { width: calc(100svh * var(--r)); }
+  .reader[data-motion="on"] .panorama:is([data-camera="up"], [data-camera="down"]) .art.is-panorama img { transform-origin: 20% 0; }
   .reader[data-motion="on"] .panorama.is-high .panorama-lines { margin-left: calc(14vw + 67svh); }
   .reader[data-motion="on"] .panorama.is-high .panorama-lines p { width: min(27em, 100% - 5vw); margin-left: 0; font-size: 1.12em; }
 }
 /* With movement turned off, nothing is pinned and the words sit under the picture. */
 .reader[data-motion="off"] .panorama-view { position: static; height: auto; }
 .reader[data-motion="off"] .panorama .art.is-panorama img { width: min(100%, 96svh * var(--r)); height: auto; }
-.reader[data-motion="off"] .panorama .weather { display: none; }
-.reader[data-motion="off"] .panorama-lines { padding: 1.4em 0 .6em; } .reader[data-motion="off"] .panorama-lines p { margin-bottom: 1em; }
+.reader[data-motion="off"] :is(.panorama .weather, .panorama-end) { display: none; }
+.reader[data-motion="off"] .panorama.is-silent .panorama-lines { height: auto; padding: 0; }
+.reader[data-motion="off"] .panorama.is-paper .art.is-panorama { height: auto; }
+.reader[data-motion="off"] .panorama-lines { padding: 1.4em 0 .6em; } .reader[data-motion="off"] .panorama-lines p { margin-bottom: 1em !important; }
 .reader[data-motion="off"] .beat { margin-block: 3em !important; }
 
 /* Drawings. On a light page the paper of the drawing is the page. On a dark one, it is a loose sheet. */
@@ -162,9 +214,9 @@
 .art img { display: block; width: min(100%, var(--fit)); height: auto; margin: 0 auto; }
 .art:is(.is-left, .is-right, .is-bust) { --tall: min(70vh, 520px); }
 .art-open { display: block; width: 100%; padding: 0; background: none; border: 0; cursor: zoom-in; }
-.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"]) .art:not(.is-bleed, .is-panorama), .reader[data-page="night"] .scene .art:not(.is-bleed, .is-panorama) { width: min(100%, var(--fit) + 28px); padding: 14px; background: #ebe4cc; box-shadow: 0 12px 34px rgb(0 0 0 / .6); mix-blend-mode: normal; }
-.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"]) .art:not(.is-bleed, .is-panorama) img, .reader[data-page="night"] .scene .art:not(.is-bleed, .is-panorama) img { mix-blend-mode: multiply; }
-.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"]) .art.is-wide, .reader[data-page="night"] .scene .art.is-wide { width: min(940px, 94vw) !important; }
+.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"]) .art:not(.is-bleed, .is-panorama), .reader[data-page="night"] .scene .art:not(.is-bleed, .is-panorama) { width: min(100%, var(--fit) + 28px); padding: 14px; background: #ebe4cc; box-shadow: 0 12px 34px rgb(0 0 0 / .6); mix-blend-mode: normal; }
+.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"]) .art:not(.is-bleed, .is-panorama) img, .reader[data-page="night"] .scene .art:not(.is-bleed, .is-panorama) img { mix-blend-mode: multiply; }
+.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"]) .art.is-wide, .reader[data-page="night"] .scene .art.is-wide { width: min(940px, 94vw) !important; }
 .reader[data-scenes="off"][data-page="parchment"] .scene .art:not(.is-bleed, .is-panorama) { padding: 0; background: none; box-shadow: none; mix-blend-mode: multiply; }
 .art.is-wide { width: min(940px, 94vw); margin-left: 50%; translate: -50%; }
 .art.is-wide img { width: min(100%, var(--tall) * var(--r)); }
@@ -175,7 +227,7 @@
 /* Two drawings that belong side by side */
 .art.is-half { float: left; width: 48%; margin: 1.6em 1%; }
 .art.is-half + :not(.is-half), :not(.is-half) + .art.is-half { clear: both; }
-.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"]) .art.is-half.is-half, .reader[data-page="night"] .scene .art.is-half.is-half { width: 48%; padding: 9px; }
+.scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"]) .art.is-half.is-half, .reader[data-page="night"] .scene .art.is-half.is-half { width: 48%; padding: 9px; }
 .art.is-bleed { width: 100vw; margin: 3em 0 3em 50%; translate: -50%; mix-blend-mode: normal; overflow: hidden; }
 .art.is-bleed img { width: min(100%, 1020px); -webkit-mask: linear-gradient(transparent, #000 9%, #000 91%, transparent); mask: linear-gradient(transparent, #000 9%, #000 91%, transparent); }
 @media (min-width: 1020px) { .art.is-left { margin-left: -7em; } .art.is-right { margin-right: -7em; } .art.is-left, .art.is-right { width: 310px; } }
@@ -190,15 +242,43 @@
   .reader[data-motion="on"] .art.is-ghost { animation: ghost linear both; animation-timeline: view(); }
   /* The camera: a wide painting is crossed from one side to the other on a narrow screen, and every painting is slowly approached. */
   .reader[data-motion="on"] .panorama .is-panorama img { animation: approach linear both; animation-timeline: --panorama; animation-range: contain; }
-  .reader[data-motion="on"] .beat { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% cover 34%; }
+  .reader[data-motion="on"] .panorama[data-camera="back"] .is-panorama img { animation-name: camera-back; }
+  .reader[data-motion="on"] .panorama[data-camera="in"] .is-panorama img { animation-name: camera-in; }
+  .reader[data-motion="on"] .panorama[data-camera="out"] .is-panorama img { animation-name: camera-out; }
+  .reader[data-motion="on"] .panorama[data-camera="down"] .is-panorama img { animation-name: camera-down; }
+  .reader[data-motion="on"] .panorama[data-camera="up"] .is-panorama img { animation-name: camera-up; }
+  /* A wide window shows a wide painting whole, so there the camera goes in close to cross it. */
+  @media (min-aspect-ratio: 4/3) {
+    .reader[data-motion="on"] .panorama.is-broad[data-camera="across"] .is-panorama img { animation-name: camera-sweep; }
+    .reader[data-motion="on"] .panorama.is-broad[data-camera="back"] .is-panorama img { animation-name: camera-sweep-back; }
+  }
+  .reader[data-motion="on"] .eyes { animation: watch linear both; animation-timeline: view(); }
+  .reader[data-motion="on"] .column .pebble { animation: pebble-falls linear both; animation-timeline: view(); animation-range: entry 0% cover 30%; }
+  .reader[data-motion="on"] .beat { animation: line-rises linear both; animation-timeline: view(); animation-range: entry 0% cover 34%; }
   .reader[data-motion="on"] .shout { animation: burst linear both; animation-timeline: view(); animation-range: entry 0% cover 24%; }
   .reader[data-motion="on"] .art.is-bleed img { animation: loom linear both; animation-timeline: view(); }
 }
 @keyframes ghost { 0%, 14% { opacity: 0; } 38%, 58% { opacity: 1; } 80%, 100% { opacity: 0; } }
 @keyframes approach { from { object-position: 0 40%; scale: 1.02; } to { object-position: 100% 60%; scale: 1.09; } }
-@keyframes rise { from { opacity: 0; transform: translateY(30px); } }
+@keyframes camera-back { from { object-position: 100% 40%; scale: 1.02; } to { object-position: 0 60%; scale: 1.09; } }
+@keyframes camera-sweep { from { transform-origin: 0 var(--y); transform: scale(1.45); } 68% { transform-origin: 100% var(--y); transform: scale(1.45); } 96%, to { transform-origin: 100% var(--y); transform: none; } }
+@keyframes camera-sweep-back { from { transform-origin: 100% var(--y); transform: scale(1.45); } 68% { transform-origin: 0 var(--y); transform: scale(1.45); } 96%, to { transform-origin: 0 var(--y); transform: none; } }
+@keyframes camera-in { from { transform: none; } to { transform: scale(2); } }
+@keyframes camera-out { from { transform: scale(2.2); } 85%, to { transform: none; } }
+/* A tall painting is climbed or descended up close, and then the camera draws back and shows all of it. */
+@keyframes camera-down { from { transform: scale(1.75); } 62% { transform: translateY(-75%) scale(1.75); } 94%, to { transform: none; } }
+@keyframes camera-up { from { transform: translateY(-75%) scale(1.75); } 62% { transform: scale(1.75); } 94%, to { transform: none; } }
+@keyframes watch { 0%, 12% { transform: scaleY(0); } 18%, 40% { transform: none; } 47%, to { transform: scaleY(0); } }
+@keyframes pebble-falls { from { opacity: 0; transform: translateY(-16px) rotate(-60deg); } }
+@keyframes line-rises { from { opacity: 0; transform: translateY(30px); } }
 @keyframes burst { from { opacity: 0; transform: scale(1.7) rotate(-3deg); } }
 @keyframes loom { from { scale: 1; } to { scale: 1.12; } }
+
+/* A white pebble beside the text, and all of them in a row */
+.column p:has(> .pebble) { position: relative; }
+.pebble { display: block; width: 15px; height: 11px; background: radial-gradient(circle at 36% 28%, #fff, #ecebe4 45%, #b4b3a8); border-radius: 52% 48% 46% 54% / 56% 52% 48% 44%; box-shadow: 1px 2px 2px rgb(40 34 20 / .45), 0 0 0 1px rgb(60 54 40 / .6); }
+.column .pebble { position: absolute; bottom: .42em; left: -21px; }
+.pebbles { display: flex; justify-content: center; gap: 11px; margin: .2em 0 1.8em; } .pebbles .pebble:nth-child(3n) { rotate: 24deg; } .pebbles .pebble:nth-child(4n) { rotate: -18deg; }
 
 /* Words that hide a sketch */
 .glimpse { display: inline; padding: 0; background: none; border: 0; border-bottom: 2px dotted var(--mark); color: inherit; font: inherit; text-align: inherit; }
@@ -258,9 +338,9 @@
   .art.is-left, .art.is-right { float: none; width: auto; margin: 1.8em auto; }
   .art.is-bust { width: auto; }
   .art:is(.is-left, .is-right, .is-bust) img { width: min(74%, 330px, var(--fit)); } .art.is-tall { --tall: 72vh; }
-  .scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"]) .art:is(.is-left, .is-right) img, .reader[data-page="night"] .art:is(.is-left, .is-right) img { width: min(100%, 300px, var(--fit)); }
+  .scene:is([data-mood="shadow"], [data-mood="stars"], [data-mood="dread"], [data-mood="blind"]) .art:is(.is-left, .is-right) img, .reader[data-page="night"] .art:is(.is-left, .is-right) img { width: min(100%, 300px, var(--fit)); }
   .art.is-wide { width: 100vw; }
   .stanza { text-align: left; } .stanza .line { padding-left: 1.3em; text-indent: -1.3em; }
   .sketchbook ul { grid-template-columns: 1fr 1fr; gap: 22px 14px; } .sketchbook .is-long { grid-column: 1 / -1; }
 }
-@media print { .reader { position: static; overflow: visible; } .reader-bar, .weather, .cover-start, .cover-hint, .player { display: none; } .reader .art { mask: none !important; } .panorama-view { position: static; height: auto; } .panorama-lines p { margin: 1em auto; } }
+@media print { .reader { position: static; overflow: visible; } .reader-bar, .weather, .air, .veil, .eyes, .cover-start, .cover-hint, .player { display: none; } .reader .art { mask: none !important; } .panorama-view { position: static; height: auto; } .panorama-lines p { margin: 1em auto !important; } }

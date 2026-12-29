@@ -5,6 +5,7 @@
    "title": "Part One",
    "scenes": [
     {
+     "weather": "smoke",
      "blocks": [
       "Shiruku exhaled slowly and let the blue-tinged, sweet-smelling smoke hang about her head.",
       "From the tall window she could see the docks of Meren and the lanterns of the ships, flickering as they bobbed in the bay. She loved to watch the city at night. She loved the nameless, faceless people who hurried by below, and she made up stories for them as they passed, giving their lives complexities and dramas that they did not deserve. It amused her.",
@@ -125,6 +126,7 @@
     },
     {
      "mood": "mist",
+     "weather": "rain",
      "blocks": [
       {
        "text": "Rain had counted to three before he took his breath.",
@@ -215,17 +217,20 @@
        "text": "“*I’M NOT DEAD YET!*”",
        "shout": true,
        "hold": 1,
-       "arrive": "cut"
+       "arrive": "cut",
+       "effect": "tremor"
       },
       "It came across the street through the shattered glass, thick with blood and with that unmistakable accent. It must have taken everything that she had left. It struck him like a slap and dragged him back from the dark place to which he had been going.",
       {
        "text": "Rain fired.",
        "hold": 1.5,
-       "arrive": "cut"
+       "arrive": "cut",
+       "effect": "blue"
       }
      ]
     },
     {
+     "weather": "rain",
      "blocks": [
       "Shiruku snarled and clawed at the hands that held her.",
       "They had torn free of her grip the moment that she was distracted. They had closed upon her arm above the wound, with her fist still inside of it, and they had crushed the bones. She could not pull loose. She slashed at them until she had bared the tendons, and they did not give at all. It should have been impossible. There was hardly any blood left in that body.",
@@ -244,15 +249,19 @@
         }
        ]
       },
-      "There was no time. Her face narrowed, and white fur flowed over her skin. She followed the tunnel that the bolt had left in the fog, back across the street to a rooftop, and let her eyes turn red. A wicked spirit squatted there. Threads of aether smoked up from its brow like a pair of horns. It was pointing a long metal tube at her, and she heard the soft pop as it fired.",
       {
-       "art": {
+       "stage": {
         "src": "a-heart-that-loved-her/fox-crouch.webp",
         "width": 1033,
         "height": 692,
-        "alt": "Shiruku in her fox form, crouched low on clawed hands, two white tails raised behind her.",
-        "layout": "wide"
-       }
+        "alt": "Shiruku in her fox form, crouched low on clawed hands, two white tails raised behind her."
+       },
+       "lines": [
+        "There was no time. Her face narrowed, and white fur flowed over her skin. She followed the tunnel that the bolt had left in the fog, back across the street to a rooftop, and let her eyes turn red. A wicked spirit squatted there. Threads of aether smoked up from its brow like a pair of horns. It was pointing a long metal tube at her, and she heard the soft pop as it fired."
+       ],
+       "paper": true,
+       "hold": 2.5,
+       "rest": 1
       },
       "She could not dodge. But she was not one to die so easily.",
       "She had challenged the Moon herself, and stolen from her library, and won her freedom. She was one of the Moonless. She followed Otsukimi, who had begun with nothing and had taken what she wanted from heaven itself. *Never be what they are reaching for*, that was her teaching. Shiruku plunged down into the depths of herself, to where a torrent raged in the dark, and she laid hold of it. Its fury rushed into her. Blue patterns kindled beneath the white fur. As the last of the window burst inward, she smiled slyly, and she whispered, and a thousand faint voices whispered with her.",
@@ -270,6 +279,7 @@
     },
     {
      "mood": "mist",
+     "weather": "rain",
      "blocks": [
       {
        "text": "Had Drift always been on top?",
@@ -302,6 +312,7 @@
      ]
     },
     {
+     "weather": "rain",
      "blocks": [
       "The lamp had worked. She had guessed that he could see the heat of her, and so she had given him something hotter to look at. But his last bolt had laid open her thigh.",
       "Shiruku sprawled on the floor of the hall. Behind her, the fire had already taken the bedroom and was devouring the fine old paneling between her and the front door. She put a stick between her teeth, seized another that was burning, and pressed the glowing end into the wound. Her flesh hissed. The stick in her mouth snapped in two. After an agonizing moment, she threw the ember away and spat out the pieces.",
@@ -325,6 +336,7 @@
     },
     {
      "mood": "mist",
+     "weather": "rain",
      "blocks": [
       "She was beautiful, Rain thought. It was the first time that he had really looked at her, standing there against the flames in her white fur, with gold in her ears and that absurd, bright hair loose about her shoulders. But many monsters were beautiful. It was how they hunted. Drift had drilled that lesson into him.",
       "He exhaled and fired.",
@@ -335,8 +347,12 @@
     },
     {
      "mood": "mist",
+     "weather": "rain",
      "blocks": [
-      "The bolt had taken her in the left shoulder, only inches above her heart. The cold air rushed over her and drove off the pain, and Shiruku came back to herself. She was falling. She reached behind her and felt the warm bundle, still pulsing, and she almost laughed at how absurd it was.",
+      {
+       "text": "The bolt had taken her in the left shoulder, only inches above her heart. The cold air rushed over her and drove off the pain, and Shiruku came back to herself. She was falling. She reached behind her and felt the warm bundle, still pulsing, and she almost laughed at how absurd it was.",
+       "effect": "dark"
+      },
       "The apartment was on the fifth floor. The street was coming up very fast.",
       "She spread her limbs wide to slow herself, and turned in the air. There was nothing on the face of the building to catch hold of but some ornate stone gargoyles. She tried. Her claws shrieked across one frightful face after another, but her left arm hung useless, and she could not hold on. She was thrown clear. Then something moved above her, where nothing should have been.",
       {
@@ -348,20 +364,29 @@
     },
     {
      "mood": "mist",
+     "weather": "rain",
      "blocks": [
       "As he fell, Rain felt the hook catch on the roof above. The rope burned through his glove, and his plunge began to curve inward toward the wall. He had her. He watched the bolt bore its way toward the center of her chest, and in spite of everything, he felt joy rising in him. For as badly as it had gone, this had been a magnificent hunt. He bared his teeth behind the mask.",
       "She was looking at him. She was smiling, too.",
       "She flung up her ruined left arm and swung it into the path of the bolt. It pierced her palm and nailed her to the side of the building. She planted both feet against the stone and pulled. The hand split. It tore free of the shaft in two pieces. Then she was crouching sideways upon the wall, with her tails braced to either side of her, and blood raining down from the stump.",
-      "She sprang straight at him.",
       {
-       "art": {
+       "stage": {
         "src": "a-heart-that-loved-her/fox-leap.webp",
         "width": 618,
         "height": 589,
-        "alt": "The fox springs through the air with her claws spread.",
-        "layout": "wide",
-        "enter": "right"
-       }
+        "alt": "The fox springs through the air with her claws spread."
+       },
+       "lines": [
+        "She sprang straight at him."
+       ],
+       "camera": "in",
+       "at": [
+        74,
+        30
+       ],
+       "paper": true,
+       "hold": 2,
+       "rest": 1.5
       },
       "He was hanging in midair with a rope in one hand and a rifle in the other. There were a hundred things in his coat that might have saved him, and he could not reach any of them. He could let go, but he would not fall quickly enough. He saw her jaws open. He looked into those narrow yellow eyes and saw the mindless, driving hunger there, and he knew it. It was the same face that he wore beneath his mask. They were the same, the two of them.",
       "He had one choice left, and he truly did not want to make it.",
@@ -389,6 +414,7 @@
     },
     {
      "mood": "mist",
+     "weather": "rain",
      "blocks": [
       "What a fool he was, to have let her go! Were these the nightmares that had killed so many of her sisters? They still fought like pups. But she would remember this one, with his long red hair and his dull mask. He had taken her hand. He had driven her to extremes that she had not touched in a century. She respected him for it, even if he was outmatched.",
       "The cobblestones had cracked beneath her. Across the street was the mouth of an alley, and in it there was good, deep darkness. The pulse against her back was growing faint. *Hold on*, she told it. She gathered every muscle that she had and leapt.",
@@ -401,6 +427,7 @@
     },
     {
      "mood": "mist",
+     "weather": "rain",
      "blocks": [
       {
        "text": "*Got you!*",
@@ -562,7 +589,8 @@
       {
        "text": "*Three!*",
        "hold": 1.5,
-       "arrive": "cut"
+       "arrive": "cut",
+       "effect": "pulse"
       },
       {
        "art": {
@@ -733,6 +761,7 @@
     {
      "quiet": true,
      "mood": "shadow",
+     "weather": "shadows",
      "blocks": [
       "*Back to where?* she wondered. She was so tired. She rolled onto her back and tried one last time to draw a breath, and there was none to be had. Darkness came down over her like a shroud. She had run to it, long ago. She had turned her back on the light so that she might belong to no one but herself, and now the price had come due, for her arrogance, and her foolishness, and her sins.",
       "And yet it was strange. She could hear something. It was very faint, and it was inside of her now. It was slow and steady, and it did not seem to be in any hurry to stop.",
@@ -740,7 +769,8 @@
        "text": "She lay in the dark, and she listened to it beat.",
        "beat": true,
        "hold": 5,
-       "arrive": "slow"
+       "arrive": "slow",
+       "effect": "pulse"
       }
      ]
     }

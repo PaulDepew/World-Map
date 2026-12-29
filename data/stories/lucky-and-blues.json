@@ -6,6 +6,7 @@
    "scenes": [
     {
      "mood": "shadow",
+     "weather": "wytchlight",
      "blocks": [
       "The shadows whipped around the small figure as he made his way through the seemingly endless dark.",
       "He wore a heavy cloak, and on his back he carried an ornate chest of dark wood, inlaid with spirals of silver, that was nearly as large as he was. Long, slender fingers reached up to adjust his dark-lensed goggles and the cloth wrapped about his face. Then he lifted a large lantern from his side. It shed a pale green light, and the roiling shadows seemed to draw back from it, revealing a signpost with an arrow on it, painted in faded letters:",
@@ -30,6 +31,7 @@
     },
     {
      "quiet": true,
+     "weather": "motes",
      "blocks": [
       "The tavern was warm. Bodgkin brushed the dust of the road from his cloak and made his way to the bar. In the corner, a slender woman with dark skin and long, tufted ears was singing something slow and sad. A harpist accompanied her with his eyes closed, lost in the song. He might have been her twin, but for the black patterns that ran in lines across his skin. Bodgkin stopped to watch them, and for an instant the woman’s jet-black eyes met his. He looked away and hurried on. He put his chest down beside the bar, stepped up on it, and climbed onto the worn cloth of a stool.",
       {
@@ -159,6 +161,7 @@
    "title": "Part Two",
    "scenes": [
     {
+     "weather": "motes",
      "blocks": [
       "He sat in the dining room that evening and ate some sort of roasted meat that the homunculi had cooked.",
       "A wandering mage had left them behind when she could not pay her bill, and they had proven useful, since neither Lucky nor Blue could cook. Most of the tavern had come about that way. The locks upon the rooms were the work of a grateful arcanesmith, who had broken a bottle of rare pegasus blood liquor. Each was bound to its own wooden key by a magical seal. Blue had raised the price of the rooms after that, but Bodgkin had not minded. He had tried to study the lock on his own door, and it seemed to work much as his box did: nothing would open it but the proper key or the proper hand. He did not understand it any better than that. His people had once been the finest makers in the world, before the Aelves put them in chains for it. That knowledge had burned with all the rest. He was only a merchant. What he understood about magic was the coin that it could bring.",
@@ -168,18 +171,22 @@
         "width": 550,
         "height": 734,
         "alt": "A homunculus staggers under a tower of dirty plates.",
-        "layout": "left"
+        "layout": "bust"
        }
       },
-      "He speared a roast potato and chewed absently as he surveyed the room. It was busier than usual. People of every kind could be found upon the roads of the Shadows, some by choice, and some because they were lost, and all of them doing their best to survive. There were men with the hides and the faces of animals, and folk of every shade and hue. Once he had even seen a creature that was made entirely of some thick liquid, but they had found no common tongue, and he had never seen another like it.",
       {
-       "art": {
+       "stage": {
         "src": "lucky-and-blues/patrons.webp",
         "width": 1913,
         "height": 822,
-        "alt": "Seven strangers along the bar: a boar in a waistcoat, a lynx, a hooded figure with a green lantern, a blue-skinned woman, and others stranger still.",
-        "layout": "wide"
-       }
+        "alt": "Seven strangers along the bar: a boar in a waistcoat, a lynx, a hooded figure with a green lantern, a blue-skinned woman, and others stranger still."
+       },
+       "lines": [
+        "He speared a roast potato and chewed absently as he surveyed the room. It was busier than usual. People of every kind could be found upon the roads of the Shadows, some by choice, and some because they were lost, and all of them doing their best to survive. There were men with the hides and the faces of animals, and folk of every shade and hue. Once he had even seen a creature that was made entirely of some thick liquid, but they had found no common tongue, and he had never seen another like it."
+       ],
+       "paper": true,
+       "hold": 3,
+       "rest": 1.5
       },
       "On the stage, Lysarra was singing about the death of a lover. It was a very old song, and a popular one. In most places they sang it for the Sun and the Moon. But out here they sang it for the Shadow. They sang of how he had fallen, and of the Moon’s despair for him, and how she had turned her face from all the world and gone on searching for him in the dark. She let the last notes hang in the air. For a moment no one moved. Then the crowd roared, and she smiled and dropped a quick curtsy, and at once she was surrounded.",
       {
@@ -416,13 +423,15 @@
        "text": "It rang.",
        "beat": true,
        "hold": 3.5,
-       "arrive": "slow"
+       "arrive": "slow",
+       "effect": "ring"
       },
       "Bodgkin had never been able to describe what happened next. He heard the note begin. Then he heard it end, and between the one and the other there was nothing. But Lucky was no longer where he had been. He was standing a yard to the left, breathing hard, and his knuckles were split and bloody. The coin was lying in his open palm. His eyes were closed, and his lips moved. *Thank you, Mother*, he seemed to say.",
       {
        "text": "And the strangers came apart.",
        "beat": true,
-       "hold": 2.5
+       "hold": 2.5,
+       "effect": "tremor"
       },
       "Blow after blow fell upon them, all in the same instant, and there was no one there to strike them. Their beautiful faces split and buckled and turned black. Blue had been in the middle of a wild swing that could not have touched anything. Now, somehow, his feet were planted differently, and the arc of his blade led directly to a long white neck. He felt it. He did not question it. He threw all of his weight behind the stroke.",
       "Orange blood sprayed across his face. The creature was fast, even then. It got its one hand in the way of the blade, or its head would have left its shoulders. Both of them crashed to the floor. Lucky and Blue stood over them and raised their arms to finish it, but there was nothing beneath them but mist. It poured across the boards, under the door, and out into the dark.",
@@ -491,6 +500,7 @@
    "scenes": [
     {
      "mood": "stars",
+     "weather": "stars",
      "blocks": [
       "A few minutes earlier, and a very great distance away, Isaac Randall had been riding through the stars.",
       "He whistled as he went, with one hand buried in Cirrus’s soft red fur and the other holding on to his hat. The great dog bounded through the cosmos at the speed of light, and space bent around them as they passed. Isaac stretched out his arm and let his palm float in the current. There were threads here, millions upon millions of them, humming with the energies of life. Every so often he plucked one, and it showed him where it led.",
@@ -572,21 +582,26 @@
       "“I…” Bodgkin frowned. “I can’t really remember. It’s all such a blur…”",
       "He trailed off. His round black eyes had begun to glaze. He swayed, and Isaac crossed the room in time to catch him, and lowered him into the chair by the desk. There was nothing wrong with him that Isaac could see, but he did not respond to his name. Isaac hesitated. Then he laid his palm on the Velkin’s brow.",
       "“I’m sorry, friend,” he said. “This might be painful.”",
-      "The threads of Bodgkin’s mind unfurled before him. They were badly frayed. He examined them one after another until he came upon one that had been knotted up with all the rest, and he began gently to unravel it. Bodgkin’s breath grew shallow and fast. Isaac stopped at once. He held his fingers just above the delicate strands instead, and felt for their vibration, and listened.",
       {
-       "art": {
+       "stage": {
         "src": "lucky-and-blues/isaac-threads.webp",
         "width": 1071,
         "height": 601,
-        "alt": "Isaac reaches out, and golden threads unfurl from his fingers.",
-        "layout": "wide"
-       }
+        "alt": "Isaac reaches out, and golden threads unfurl from his fingers."
+       },
+       "lines": [
+        "The threads of Bodgkin’s mind unfurled before him. They were badly frayed. He examined them one after another until he came upon one that had been knotted up with all the rest, and he began gently to unravel it. Bodgkin’s breath grew shallow and fast. Isaac stopped at once. He held his fingers just above the delicate strands instead, and felt for their vibration, and listened."
+       ],
+       "paper": true,
+       "hold": 3,
+       "rest": 2
       }
      ]
     },
     {
      "quiet": true,
      "mood": "shadow",
+     "weather": "embers",
      "blocks": [
       "He saw a camp full of joyful people, singing and dancing in a desolate canyon. A girl with grey skin and rectangular pupils caught him by the hands and pulled him into the ring around the fire.",
       {
@@ -655,7 +670,10 @@
     {
      "quiet": true,
      "blocks": [
-      "Something struck him. He was hurled out of the memory, and he was back in the drab little room, with his hand still raised and the threads outstretched before him. The one that he had been following had been cut off clean.",
+      {
+       "text": "Something struck him. He was hurled out of the memory, and he was back in the drab little room, with his hand still raised and the threads outstretched before him. The one that he had been following had been cut off clean.",
+       "effect": "tremor"
+      },
       "He drew back his palm. The threads slid away, and Bodgkin’s eyes came slowly into focus.",
       "“Isaac?” he said. “When did you get here? I’m sorry. I must have dozed off.”",
       "“All is well, my friend,” said Isaac, when he could trust his voice. “Please, relax.”",
@@ -794,6 +812,7 @@
     },
     {
      "mood": "stars",
+     "weather": "stars",
      "blocks": [
       "Bodgkin clung to the silky red fur with his fingers, his toes and his tail as the great dog bounded through the dark. Isaac laughed at him.",
       {

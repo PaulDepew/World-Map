@@ -1,6 +1,7 @@
 // Checks the data files for broken links and missing fields: npm run check
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { KINDS } from '../js/reader/ambience.js';
 import { indexStories } from './index-stories.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -41,7 +42,11 @@ for (const quiz of atlas.quizzes) {
   expect(existsSync(`${root}assets/lore/${quiz.image}`), `${where}: missing picture ${quiz.image}`);
   expect(quiz.name && quiz.title && quiz.lead && quiz.questions && quiz.minutes, `${where}: name, title, lead, questions and minutes are all needed`);
 }
-const moods = ['mist', 'shadow', 'stars', 'void', 'light', 'dread'];
+const moods = ['mist', 'shadow', 'stars', 'void', 'light', 'dread', 'gilded', 'frozen', 'blind'];
+const effects = ['dark', 'flood', 'violet', 'blue', 'pulse', 'invert', 'ring', 'tremor'];
+const cameras = ['across', 'back', 'in', 'out', 'down', 'up'];
+const marks = ['coin', 'crown', 'eye', 'leaf', 'moon', 'paw', 'pebble', 'rabbit', 'raven', 'star'];
+const weathers = Object.keys(KINDS);
 const indexed = indexStories();
 stories.forEach((story, at) => {
   const where = `stories/${story.id}`;
@@ -60,9 +65,17 @@ stories.forEach((story, at) => {
   }
   if (existsSync(`${root}assets/stories/${story.id}`)) for (const file of readdirSync(`${root}assets/stories/${story.id}`)) expect(used.has(`${story.id}/${file}`), `${where}: picture ${file} is never used`);
   for (const block of blocks) for (const { on } of block.glimpses ?? []) expect(block.text.includes(on), `${where}: no "${on}" in the paragraph that hides a sketch there`), expect(!on.includes('*'), `${where}: "${on}" may not include emphasis`);
-  for (const { stage, lines } of blocks) if (stage) expect(lines?.length > 0 && lines.every((line) => typeof line === 'string'), `${where}: the scene ${stage.src} needs its lines of the story`);
+  for (const { stage, lines } of blocks) if (stage) expect(Array.isArray(lines) && lines.flat().every((line) => line && typeof line === 'string'), `${where}: the scene ${stage.src} needs a list of its lines, which may be empty`);
+  for (const { stage, camera, at, ambience, effect, lastEffect } of blocks) {
+    expect([effect, lastEffect].every((name) => !name || effects.includes(name)), `${where}: unknown effect "${effect ?? lastEffect}"`);
+    if (!stage) continue;
+    expect(!camera || cameras.includes(camera), `${where}: unknown camera "${camera}"`);
+    expect(!at || (at.length === 2 && at.every((n) => n >= 0 && n <= 100)), `${where}: the camera of ${stage.src} needs a point given as two percentages`);
+    expect(!ambience || weathers.includes(ambience), `${where}: unknown ambience "${ambience}"`);
+  }
+  expect(weathers.includes(story.cover.ambience) && marks.includes(story.cover.mark), `${where}: a cover needs an ambience and a mark that exist`);
   for (const { hold, rest, arrive } of blocks) expect([hold, rest].every((time) => time === undefined || (time > 0 && time <= 8)) && [undefined, 'slow', 'cut'].includes(arrive), `${where}: hold and rest are seconds, up to 8, and arrive is slow or cut`);
-  for (const { mood } of text.parts.flatMap(({ scenes }) => scenes)) expect(!mood || moods.includes(mood), `${where}: unknown mood "${mood}"`);
+  for (const { mood, weather } of text.parts.flatMap(({ scenes }) => scenes)) expect(!mood || moods.includes(mood), `${where}: unknown mood "${mood}"`), expect(!weather || weathers.includes(weather), `${where}: unknown weather "${weather}"`);
   expect(story.cover.art || existsSync(`${root}assets/sigils/${story.cover.sigil}.svg`), `${where}: a cover needs a picture or a sigil`);
   expect(JSON.stringify(story.parts) === JSON.stringify(text.parts.map(({ title }) => title)), `${where}: its list of parts does not match its text`);
   story.places.forEach((id) => expect(known.place.has(id), `${where}: no place "${id}"`));
@@ -106,6 +119,10 @@ for (const tale of tales) {
 }
 talesExist(atlas.kingdom, 'atlas/kingdom');
 atlas.kingdom.order.forEach((id) => expect(known.region.has(id) && regions.find((item) => item.id === id).gives, `atlas/kingdom: "${id}" needs gives and takes`));
+
+// Every stylesheet shares one set of animation names, and a second one with the same name silently replaces the first.
+const animations = readdirSync(`${root}css`).filter((name) => name.endsWith('.css')).flatMap((name) => [...readFileSync(`${root}css/${name}`, 'utf8').matchAll(/@keyframes ([\w-]+)/g)].map((match) => match[1]));
+animations.forEach((name, at) => expect(animations.indexOf(name) === at, `css: two animations are named "${name}"`));
 
 const used = new Set([...places, ...houses].map((item) => item.sigil).concat('unrecorded'));
 const unused = readdirSync(`${root}assets/sigils`).map((name) => name.replace('.svg', '')).filter((name) => !used.has(name));

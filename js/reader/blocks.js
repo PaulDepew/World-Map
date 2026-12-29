@@ -57,24 +57,37 @@ function coin([lady, glass]) {
   return h('div', { class: 'coin-table' }, button, said);
 }
 
+const verse = (lines) => lines.map((line) => [h('span', { class: 'line' }, emphasis(line)), ' ']);
+
 /**
  * A painting that fills the window and holds still while its lines of the story pass over it. The stylesheet
- * moves the picture with the scroll. With movement turned off, it is a picture with its text underneath.
+ * moves the camera with the scroll: `camera` is the way it goes, and `at` is the point it goes to or comes from.
+ * With movement turned off, it is a picture with its text underneath. It may have no lines, and only be looked at.
  */
-function panorama({ stage: art, lines, ambience }, look) {
-  return h('div', { class: `panorama ${art.width > art.height ? 'is-broad' : 'is-high'}` },
+function panorama({ stage: art, lines, ambience, camera = 'across', at = [50, 50], paper, rest }, look) {
+  const node = h('div', { class: `panorama ${art.width > art.height ? 'is-broad' : 'is-high'}${paper ? ' is-paper' : ''}${lines.length ? '' : ' is-silent'}`, 'data-camera': camera },
     h('div', { class: 'panorama-view' }, drawing({ ...art, layout: 'panorama' }, look), ambience && h('canvas', { class: 'weather', 'aria-hidden': 'true', 'data-ambience': ambience })),
-    h('div', { class: 'panorama-lines' }, lines.map((line) => h('p', { 'data-line': '' }, emphasis(line)))));
+    h('div', { class: 'panorama-lines' }, lines.map((line) => (Array.isArray(line) ? h('p', { class: 'stanza', 'data-line': '' }, verse(line)) : h('p', { 'data-line': '' }, emphasis(line))))),
+    // Where the words have gone and the whole painting is seen. Play rests here.
+    h('div', { class: 'panorama-end', 'aria-hidden': 'true', 'data-hold': rest ?? null, 'data-arrive': 'slow' }));
+  node.style.setProperty('--x', `${at[0]}%`);
+  node.style.setProperty('--y', `${at[1]}%`);
+  return node;
 }
+
+/** Pebbles in a row, one for each person who came to a wall and was not let in. */
+const pebbles = (count) => h('div', { class: 'pebbles', 'aria-hidden': 'true' }, Array.from({ length: count }, () => h('i', { class: 'pebble' })));
 
 /** One block of a story, as described in the README. */
 export function block(each, look) {
   const node = shape(each, look);
   // Timing for Play, set by hand: how long to rest here, in seconds, and how the page arrives.
-  const timed = node.matches('[data-line], .art') ? node : node.querySelector('[data-line], .art');
+  const timed = node.matches('[data-line], .art') ? node : node.querySelector('.art.is-panorama') ?? node.querySelector('[data-line], .art') ?? node;
   if (each.hold) timed.dataset.hold = each.hold;
   if (each.arrive) timed.dataset.arrive = each.arrive;
-  if (each.rest) node.querySelector('p:last-child').dataset.hold = each.rest;
+  if (each.effect) timed.dataset.effect = each.effect;
+  if (each.lastEffect) node.querySelector('p:last-child').dataset.effect = each.lastEffect;
+  if (each.pebble) timed.prepend(h('i', { class: 'pebble', 'aria-hidden': 'true' }));
   return node;
 }
 
@@ -82,8 +95,9 @@ function shape(each, look) {
   if (typeof each === 'string') return h('p', { 'data-line': '' }, emphasis(each));
   if (each.art) return drawing(each.art, look);
   if (each.stage) return panorama(each, look);
-  if (each.verse) return h('p', { class: 'stanza', 'data-line': '' }, each.verse.map((line) => [h('span', { class: 'line' }, emphasis(line)), ' ']));
+  if (each.verse) return h('p', { class: 'stanza', 'data-line': '' }, verse(each.verse));
   if (each.glimpses) return withGlimpses(each, look);
+  if (each.pebbles) return pebbles(each.pebbles);
   if (each.coin) return coin(each.coin);
   if (each.sign) return h('p', { class: 'sign', 'data-line': '' }, h('span', { 'aria-hidden': 'true' }, each.sign), h('span', { class: 'sr' }, each.label));
   return h('p', { class: ['voice', 'beat', 'shout'].find((way) => each[way]) ?? null, 'data-line': '' }, emphasis(each.text));

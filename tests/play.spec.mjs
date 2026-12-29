@@ -14,7 +14,7 @@ test('Play is only ever started by the reader, and only where there are drawings
   await page.waitForTimeout(1500);
   expect(await top(page)).toBe(0);
   await expect(controls(page)).toBeHidden();
-  await open(page, '#/story/the-wall');
+  await open(page, '#/story/silverroots-and-starlight');
   await expect(page.getByRole('link', { name: 'Begin' })).toBeVisible();
   await expect(page.locator('.play-switch')).toHaveCount(0);
 });
@@ -119,4 +119,31 @@ test('nothing on the page moves when pictures load, and Play is not interrupted 
   await page.waitForTimeout(12_000);
   await expect(page.getByRole('button', { name: 'Pause' })).toBeVisible();
   expect(await page.locator('.is-now').first().evaluate((node) => node.matches('.part-title'))).toBe(false);
+});
+
+test('Play runs at one and a half times the unhurried speed, in every part of it', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' }); // so that the page is there at once, and only the rests are measured
+  await begin(page, '#/story/from-shadows');
+  const line = page.locator('.player-line');
+  const rest = () => line.evaluate((node) => node.getAnimations()[0]?.effect.getTiming().duration ?? 0);
+  await expect.poll(rest).toBeCloseTo(1900 / 1.5, 0); // a chapter title
+  await page.getByRole('button', { name: 'On to the next passage' }).click();
+  await expect.poll(async () => page.locator('p.is-now').count()).toBeGreaterThan(0);
+  const pace = await page.evaluate(() => {
+    const words = [...document.querySelectorAll('p.is-now')].reduce((sum, node) => sum + node.textContent.trim().split(/\s+/).length, 0);
+    return words / (document.querySelector('.player-line').getAnimations()[0].effect.getTiming().duration / 60_000);
+  });
+  expect(pace).toBeGreaterThan(260);
+  expect(pace).toBeLessThan(360);
+});
+
+test('Play stops once the words have gone, to look at the whole of a painting', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'the same on a phone');
+  await open(page, '#/story/ballad');
+  await page.locator('.panorama.is-silent').first().evaluate((node) => node.scrollIntoView());
+  await page.locator('.reader-bar').getByRole('button', { name: 'Play the story' }).click();
+  await expect(page.locator('.panorama.is-silent .art.is-now')).toHaveCount(1);
+  await page.getByRole('button', { name: 'On to the next passage' }).click();
+  await expect(page.locator('.panorama.is-silent .panorama-end.is-now')).toHaveCount(1);
+  await expect.poll(() => page.locator('.panorama-end.is-now').evaluate((node) => Math.round(node.getBoundingClientRect().bottom - innerHeight))).toBeLessThan(4);
 });

@@ -100,8 +100,9 @@ test('drawings open larger, sketches hide behind words, and the coin flips', asy
 test('every picture loads, once, and has words for those who cannot see it', async ({ page }) => {
   test.setTimeout(240_000);
   await open(page);
-  for (const { id, drawings = 0 } of read('stories')) {
+  for (const { id, title, drawings = 0 } of read('stories')) {
     await page.evaluate((to) => { location.hash = to; }, `#/story/${id}`);
+    await expect(page.locator('#story-title')).toHaveText(title); // and not the story before it
     await expect(page.locator('#reader .afterword')).toBeAttached();
     await expect(page).toHaveURL(new RegExp(`${id}$`));
     const pictures = await page.locator('#reader img[src*="assets/stories"]').evaluateAll((all) => Promise.all(all.map(async (image) => {
@@ -140,9 +141,10 @@ test('a painting fills the window and holds still while its lines pass over it',
 
 test('no story is wider than the window', async ({ page }) => {
   await open(page);
-  for (const { id } of read('stories')) {
+  for (const { id, title } of read('stories')) {
     await page.evaluate((to) => { location.hash = to; }, `#/story/${id}`);
     await expect(page).toHaveURL(new RegExp(`${id}$`));
+    await expect(page.locator('#story-title')).toHaveText(title); // and not the story before it
     await expect(page.locator('#reader .afterword')).toBeAttached();
     expect(await reader(page).evaluate((node) => node.scrollWidth - node.clientWidth), id).toBe(0);
   }
@@ -165,4 +167,46 @@ test('going quickly from story to story ends on the last one', async ({ page }) 
   await page.evaluate(() => { location.hash = '#/story/the-wall'; location.hash = '#/'; });
   await page.waitForTimeout(500);
   await expect(reader(page)).toBeHidden();
+});
+
+test('the camera, the weather and what happens once all follow the story, and stop when movement is off', async ({ page }) => {
+  await open(page, '#/story/from-shadows');
+  const veil = page.locator('.veil');
+  await page.evaluate(() => { // note what the veil shows, as it can be over before it is looked for
+    window.seen = [];
+    new MutationObserver(([{ target }]) => { if (target.dataset.kind) window.seen.push(target.dataset.kind); }).observe(document.querySelector('.veil'), { attributes: true });
+  });
+  const line = page.locator('[data-effect="invert"]').first();
+  const visit = () => line.evaluate((node) => { node.scrollIntoView({ block: 'center' }); });
+  await visit();
+  await expect.poll(() => page.evaluate(() => window.seen)).toEqual(['invert']);
+  await expect(veil).toBeHidden(); // and it is over by itself
+  await reader(page).evaluate((node) => { node.scrollTop = 0; });
+  await page.waitForTimeout(200);
+  await visit();
+  await page.waitForTimeout(300);
+  expect(await page.evaluate(() => window.seen)).toEqual(['invert']); // only ever once
+  await page.locator('[data-weather="still"] p').first().evaluate((node) => node.scrollIntoView({ block: 'center' }));
+  await expect(page.locator('.air')).toHaveClass(/is-falling/);
+  const zoom = (share) => page.locator('.panorama[data-camera="in"]').evaluate(async (node, part) => {
+    const root = document.querySelector('#reader');
+    root.scrollTop += node.getBoundingClientRect().top + part * (node.offsetHeight - root.clientHeight);
+    await new Promise((done) => { requestAnimationFrame(() => requestAnimationFrame(done)); });
+    return node.querySelector('img').getBoundingClientRect().height / root.clientHeight;
+  }, share);
+  expect((await zoom(0.95)) / (await zoom(0.05))).toBeGreaterThan(1.6);
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('about:blank');
+  await open(page, '#/story/from-shadows');
+  await visit();
+  await page.waitForTimeout(400);
+  await expect(veil).toBeHidden();
+  await expect(page.locator('.air')).toBeHidden();
+  expect(Math.abs((await zoom(0.95)) - (await zoom(0.05)))).toBeLessThan(0.01);
+});
+
+test('eleven pebbles are left beside The Wall, and none of them is read aloud', async ({ page }) => {
+  await open(page, '#/story/the-wall');
+  await expect(page.locator('.column p > .pebble[aria-hidden="true"]')).toHaveCount(11);
+  await expect(page.locator('.found .pebbles[aria-hidden="true"] .pebble')).toHaveCount(11);
 });

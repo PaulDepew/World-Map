@@ -44,6 +44,7 @@
   "cover": {
    "ambience": "stars",
    "tone": "#f0d68a",
+   "mark": "moon",
    "art": {
     "src": "ballad/selene-night.webp",
     "width": 485,
@@ -51,7 +52,7 @@
     "alt": "Selene from behind, dark-haired and cloaked, looks out from a balcony at the moon over a ruined city."
    }
   },
-  "drawings": 53
+  "drawings": 62
  },
  {
   "id": "the-great-hunt",
@@ -122,6 +123,7 @@
   "cover": {
    "ambience": "leaves",
    "tone": "#e0705a",
+   "mark": "star",
    "art": {
     "src": "the-great-hunt/kudaa.webp",
     "width": 638,
@@ -208,6 +210,7 @@
   "cover": {
    "ambience": "embers",
    "tone": "#e8c65a",
+   "mark": "crown",
    "art": {
     "src": "the-weight-of-duty/relic-crown.webp",
     "width": 604,
@@ -263,8 +266,9 @@
    "region/rivermire"
   ],
   "cover": {
-   "ambience": "embers",
+   "ambience": "fireflies",
    "tone": "#b59af0",
+   "mark": "rabbit",
    "art": {
     "src": "the-dark-lord-of-destruction/tyberius.webp",
     "width": 429,
@@ -346,8 +350,15 @@
   "cover": {
    "ambience": "shadows",
    "tone": "#8fb7c4",
-   "sigil": "meren"
-  }
+   "mark": "raven",
+   "art": {
+    "src": "from-shadows/isen.webp",
+    "width": 564,
+    "height": 1024,
+    "alt": "Isen Grimm strolls down the middle of a laid banquet table with his hands in his pockets, his jacket coming apart into shadow."
+   }
+  },
+  "drawings": 72
  },
  {
   "id": "the-wall",
@@ -412,8 +423,15 @@
   "cover": {
    "ambience": "snow",
    "tone": "#e98a5c",
-   "sigil": "ebongarde"
-  }
+   "mark": "pebble",
+   "art": {
+    "src": "the-wall/soli.webp",
+    "width": 509,
+    "height": 1023,
+    "alt": "Soli walks toward you through falling snow in a torn cloak, her head down and her red hair blazing."
+   }
+  },
+  "drawings": 62
  },
  {
   "id": "open-eyes",
@@ -468,6 +486,7 @@
   "cover": {
    "ambience": "rain",
    "tone": "#8fb0f0",
+   "mark": "eye",
    "art": {
     "src": "open-eyes/indigo.webp",
     "width": 552,
@@ -538,6 +557,7 @@
   "cover": {
    "ambience": "wytchlight",
    "tone": "#9fd88f",
+   "mark": "coin",
    "art": {
     "src": "lucky-and-blues/bodgkin.webp",
     "width": 734,
@@ -616,6 +636,7 @@
   "cover": {
    "ambience": "rain",
    "tone": "#e0a33a",
+   "mark": "paw",
    "art": {
     "src": "a-heart-that-loved-her/street.webp",
     "width": 1536,
@@ -670,7 +691,8 @@
   "cover": {
    "ambience": "stars",
    "tone": "#cfd6e6",
-   "sigil": "caervaryn"
+   "sigil": "caervaryn",
+   "mark": "leaf"
   }
  }
 ]

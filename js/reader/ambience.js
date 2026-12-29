@@ -1,34 +1,35 @@
 /**
- * Weather for a story's cover or for a scene, drawn on one small canvas. It runs only while its picture is on screen
- * and the tab is in front, and holds still for anyone who has asked for less movement.
+ * Weather for a story's cover, for a painting, or for the air above the page, drawn on one small canvas. It runs only
+ * while its picture is on screen and the tab is in front, and holds still for anyone who has asked for less movement.
  */
 const rand = (low, high) => low + Math.random() * (high - low);
 
-// Each kind: how many motes per million pixels, how one is made, how it moves in a second, and how it is drawn.
-const KINDS = {
+// Each kind: how many motes per million pixels, its color on a dark page and in ink on a light one, how a mote is made,
+// how it moves in a second, and how it is drawn.
+export const KINDS = {
   rain: {
-    density: 190, tint: '200,214,226',
+    density: 190, tint: '200,214,226', ink: '58,80,92',
     make: () => ({ speed: rand(620, 980), long: rand(12, 26), alpha: rand(0.1, 0.35) }),
     move: (mote, t) => { mote.y += mote.speed * t; mote.x -= mote.speed * 0.12 * t; },
     draw: (pen, mote) => { pen.beginPath(); pen.moveTo(mote.x, mote.y); pen.lineTo(mote.x + mote.long * 0.12, mote.y - mote.long); pen.stroke(); },
   },
   snow: {
-    density: 130, tint: '240,244,246',
+    density: 130, tint: '240,244,246', ink: '255,255,255',
     make: () => ({ speed: rand(18, 60), size: rand(0.8, 2.8), alpha: rand(0.3, 0.85), sway: rand(0, 7) }),
     move: (mote, t, now) => { mote.y += mote.speed * t; mote.x += Math.sin(now / 1400 + mote.sway) * 14 * t; },
   },
   embers: {
-    density: 60, tint: '255,150,70',
+    density: 60, tint: '255,150,70', ink: '188,72,16',
     make: () => ({ speed: rand(-70, -22), size: rand(0.8, 2.4), alpha: rand(0.3, 0.95), sway: rand(0, 7), glow: true }),
     move: (mote, t, now) => { mote.y += mote.speed * t; mote.x += Math.sin(now / 900 + mote.sway) * 22 * t; },
   },
   wytchlight: {
-    density: 38, tint: '168,235,150',
+    density: 38, tint: '168,235,150', ink: '58,118,48',
     make: () => ({ speed: rand(-16, -4), size: rand(1.2, 3.2), alpha: rand(0.25, 0.8), sway: rand(0, 7), glow: true, pulse: true }),
     move: (mote, t, now) => { mote.y += mote.speed * t; mote.x += Math.cos(now / 2300 + mote.sway) * 12 * t; },
   },
   smoke: {
-    density: 26, tint: '120,176,236',
+    density: 26, tint: '120,176,236', ink: '52,92,150',
     make: () => ({ speed: rand(-30, -10), size: rand(16, 60), alpha: rand(0.02, 0.07), sway: rand(0, 7) }),
     move: (mote, t, now) => { mote.y += mote.speed * t; mote.x += Math.sin(now / 2600 + mote.sway) * 18 * t; },
   },
@@ -38,25 +39,43 @@ const KINDS = {
     move: (mote, t, now) => { mote.x += mote.speed * t; mote.y += Math.sin(now / 3000 + mote.sway) * 10 * t; },
   },
   stars: {
-    density: 170, tint: '232,236,255',
+    density: 170, tint: '232,236,255', ink: '120,110,80',
     make: () => ({ speed: rand(1, 5), size: rand(0.5, 1.7), alpha: rand(0.25, 0.95), sway: rand(0, 7), pulse: true }),
     move: (mote, t) => { mote.x -= mote.speed * t; },
   },
   motes: {
-    density: 70, tint: '255,226,150',
+    density: 70, tint: '255,226,150', ink: '150,104,24',
     make: () => ({ speed: rand(3, 14), size: rand(0.6, 1.8), alpha: rand(0.2, 0.7), sway: rand(0, 7), pulse: true }),
     move: (mote, t, now) => { mote.y += mote.speed * t; mote.x += Math.sin(now / 2400 + mote.sway) * 9 * t; },
   },
   leaves: {
-    density: 34, tint: '232,196,104',
+    density: 34, tint: '232,196,104', ink: '156,84,22',
     make: () => ({ speed: rand(16, 46), size: rand(1.4, 3.4), alpha: rand(0.25, 0.7), sway: rand(0, 7), glow: true }),
     move: (mote, t, now) => { mote.x += mote.speed * t; mote.y += (Math.sin(now / 1100 + mote.sway) * 20 + 9) * t; },
+  },
+  fireflies: {
+    density: 26, tint: '246,224,110', ink: '166,120,10',
+    make: () => ({ speed: rand(-9, 9), size: rand(1.2, 2.6), alpha: rand(0.35, 0.95), sway: rand(0, 7), glow: true, pulse: true }),
+    move: (mote, t, now) => { mote.y += Math.sin(now / 1700 + mote.sway * 2) * 16 * t; mote.x += (Math.cos(now / 2100 + mote.sway) * 20 + mote.speed) * t; },
+  },
+  ash: {
+    density: 90, tint: '176,180,180', ink: '88,84,80',
+    make: () => ({ speed: rand(9, 30), size: rand(0.7, 2.3), alpha: rand(0.25, 0.7), sway: rand(0, 7) }),
+    move: (mote, t, now) => { mote.y += mote.speed * t; mote.x += Math.sin(now / 2000 + mote.sway) * 18 * t; },
+  },
+  // Dust in a moment that has stopped: it hangs where it is.
+  still: {
+    density: 90, tint: '214,232,246', ink: '70,96,120',
+    make: () => ({ size: rand(0.7, 2.2), alpha: rand(0.3, 0.8) }),
+    move: () => {},
   },
 };
 const dot = (pen, mote) => { pen.beginPath(); pen.arc(mote.x, mote.y, mote.size, 0, Math.PI * 2); pen.fill(); if (mote.glow) { pen.globalAlpha *= 0.22; pen.beginPath(); pen.arc(mote.x, mote.y, mote.size * 3.4, 0, Math.PI * 2); pen.fill(); } };
 
-export function createAmbience(canvas, name, moving) {
-  const kind = KINDS[name];
+export function createAmbience(canvas, name, moving) { // `name` may be left out, and nothing falls until `turn` names something
+  let kind = KINDS[name];
+  let light = false;
+  let change = 0;
   const pen = canvas.getContext('2d');
   let motes = [];
   let frame = 0;
@@ -72,13 +91,14 @@ export function createAmbience(canvas, name, moving) {
     canvas.width = Math.round(width * ratio);
     canvas.height = Math.round(height * ratio);
     pen.setTransform(ratio, 0, 0, ratio, 0, 0);
-    const count = Math.min(260, Math.round((width * height * kind.density) / 1e6));
+    const count = kind ? Math.min(260, Math.round((width * height * kind.density) / 1e6)) : 0;
     motes = Array.from({ length: count }, () => ({ x: rand(0, width), y: rand(0, height), size: 1, ...kind.make() }));
     paint(0);
   }
   function paint(now) {
     pen.clearRect(0, 0, width, height);
-    pen.fillStyle = pen.strokeStyle = `rgb(${kind.tint})`;
+    if (!kind) return;
+    pen.fillStyle = pen.strokeStyle = `rgb(${(light && kind.ink) || kind.tint})`;
     for (const mote of motes) {
       pen.globalAlpha = mote.alpha * (mote.pulse ? 0.65 + 0.35 * Math.sin(now / 700 + mote.sway * 3) : 1);
       (kind.draw ?? dot)(pen, mote);
@@ -98,7 +118,7 @@ export function createAmbience(canvas, name, moving) {
   }
   function update() {
     cancelAnimationFrame(frame);
-    if (moving && seen && !document.hidden) { last = performance.now(); frame = requestAnimationFrame(tick); }
+    if (moving && kind && seen && !document.hidden) { last = performance.now(); frame = requestAnimationFrame(tick); }
   }
 
   const sized = new ResizeObserver(fit);
@@ -108,8 +128,22 @@ export function createAmbience(canvas, name, moving) {
   document.addEventListener('visibilitychange', update);
 
   return {
+    /** Let one weather clear and another come in. `onLight` is whether the page beneath is a light one. */
+    turn(next, onLight) {
+      if (KINDS[next] === kind && onLight === light) return;
+      clearTimeout(change);
+      canvas.classList.remove('is-falling');
+      change = setTimeout(() => {
+        kind = KINDS[next];
+        light = onLight;
+        fit();
+        update();
+        canvas.classList.toggle('is-falling', Boolean(kind));
+      }, 500);
+    },
     setMoving(value) { moving = value; update(); },
     stop() {
+      clearTimeout(change);
       moving = false;
       update();
       sized.disconnect();
