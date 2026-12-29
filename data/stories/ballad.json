@@ -131,7 +131,9 @@
         "The skies became their battlefield. Flame and shadow clashed across the heavens, each striving for dominion over the other, and the whole of the firmament trembled. But Taelos was driven by an unyielding love, and with each moment he burned brighter. His passion blazed until it scorched the heavens themselves. The Shadows, once so formidable, quailed before him, and flickered, and faded to whispers upon the wind.",
         "With a triumphant roar, Taelos stood victorious over the darkness that had sought to steal his love."
        ],
-       "ambience": "stars"
+       "ambience": "stars",
+       "hold": 4,
+       "rest": 2
       },
       "But he had burned too brightly. When he turned to Selene in his glory, she could not endure the sight of him. She fled from the flames to the farthest reaches of the sky, and there she was forced to dwell, on the far side of the world from her beloved Sun.",
       "So the lovers were parted forever. Taelos crosses the dome of heaven by day, calling to her. Selene follows the opposite path by night and bathes the world in soft silver light. Each longs for the touch of the other, and never shall they meet.",
@@ -157,7 +159,9 @@
       "This is the tale as it has always been told. The bards sing it mournfully, and all who hear it are reminded of the price that love sometimes demands.",
       {
        "text": "No one who sings it knows that it is a lie.",
-       "beat": true
+       "beat": true,
+       "hold": 3.5,
+       "arrive": "slow"
       }
      ]
     }
@@ -169,7 +173,10 @@
     {
      "mood": "shadow",
      "blocks": [
-      "I am Selene, whom they call the Moon, and I never loved the Sun.",
+      {
+       "text": "I am Selene, whom they call the Moon, and I never loved the Sun.",
+       "hold": 2
+      },
       {
        "art": {
         "src": "ballad/selene-hood.webp",
@@ -200,7 +207,9 @@
         "We fought beside one another when the world was in chains, he and I and all the rest whom you now kneel to. He was brave and he was radiant, and he knew it. I trusted him with my life. I did not love him.",
         "I loved Lycius. I have never loved another."
        ],
-       "ambience": "embers"
+       "ambience": "embers",
+       "hold": 4,
+       "rest": 3.5
       },
       "The songs call him a wicked shade, twisted by envy. He is the most just man I have ever known. When our war was won, and others among us chose to remain and be worshipped, he and I chose to keep our watch in the shadows, where someone must. We seldom walked among the gods in those days. We had our work, and we had each other, and it was enough.",
       {
@@ -279,7 +288,10 @@
         "layout": "right"
        }
       },
-      "When she came to us, she was carrying his child.",
+      {
+       "text": "When she came to us, she was carrying his child.",
+       "hold": 2
+      },
       "She did not weep. She sat before us with her hands folded over her belly, and she was more afraid than I had ever seen her on any field of battle. “He will come back,” she told us. “One day he will come back, and he will know.”",
       "She did not fear for herself. She feared for the child. Carter had never been able to look upon a flaw in his design without correcting it.",
       {
@@ -292,10 +304,16 @@
        }
       },
       "The child would be radiant. No one who saw her could doubt that she was the daughter of the Sun. That much could not be hidden. But her mother could be.",
-      "And so we made a song.",
+      {
+       "text": "And so we made a song.",
+       "hold": 1.5
+      },
       "If the child must have a mother, let it be the Moon. I offered my name. I offered it freely, for Pyrha was dear to me, and at the time I believed that it was only a name. We told of a forbidden love, so beautiful that no one would think to question it.",
       "But I had a husband, and all who knew us knew it. A love story that ignored him would have been doubted from the first. There had to be a jealous rival. There had to be a villain.",
-      "It was Lycius who said it. “Then let it be me,” he told us. “I am already in the shadows.”",
+      {
+       "text": "It was Lycius who said it. “Then let it be me,” he told us. “I am already in the shadows.”",
+       "hold": 2.5
+      },
       {
        "art": {
         "src": "ballad/lycius.webp",
@@ -317,7 +335,9 @@
       },
       {
        "text": "I did not weep until I heard it sung.",
-       "beat": true
+       "beat": true,
+       "hold": 3.5,
+       "arrive": "slow"
       },
       {
        "art": {
@@ -357,7 +377,10 @@
         "layout": "bust"
        }
       },
-      "Then Carter came home.",
+      {
+       "text": "Then Carter came home.",
+       "hold": 2.5
+      },
       "I do not know who told him. Perhaps no one did. Perhaps he heard the ballad sung somewhere along the road, and listened to it, and knew at once that it was false, for he had known me, and he had known Lycius. A man so brilliant would not have needed long to find whose name was missing from it.",
       {
        "art": {
@@ -378,7 +401,10 @@
         "layout": "plate"
        }
       },
-      "They say that he destroyed the Aelves for their arrogance. That is true. It is not the whole of the truth. He was a husband who had been betrayed, and he put out every light in the sky so that he would not have to look at it.",
+      {
+       "text": "They say that he destroyed the Aelves for their arrogance. That is true. It is not the whole of the truth. He was a husband who had been betrayed, and he put out every light in the sky so that he would not have to look at it.",
+       "hold": 3
+      },
       {
        "art": {
         "src": "ballad/city.webp",
@@ -426,10 +452,15 @@
         "layout": "bust"
        }
       },
-      "You may look up tonight and see me there, pale and alone. Do not pity me. I am not longing for the Sun.",
+      {
+       "text": "You may look up tonight and see me there, pale and alone. Do not pity me. I am not longing for the Sun.",
+       "hold": 2
+      },
       {
        "text": "I look down, into the shadows, for my husband. And every night, he looks up.",
-       "voice": true
+       "voice": true,
+       "hold": 5,
+       "arrive": "slow"
       },
       {
        "art": {

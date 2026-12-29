@@ -261,7 +261,9 @@
        "lines": [
         "It had been a long time. But Rupert still remembered those spring evenings by the river, when his father had taught him how to fish and told him the names of the lights in the sky. He had been so quiet and so kind then, as if he were somebody else. If he had some of this bread, maybe he would be happy again."
        ],
-       "ambience": "wytchlight"
+       "ambience": "wytchlight",
+       "hold": 4,
+       "rest": 2
       },
       "Rupert narrowed his eyes and studied the room beyond the window. The kitchen looked empty, though he could hear someone banging pans in the back. If he was quick, and he only took one…",
       "He stretched out both of his hands. It was nearly beyond his reach, and he had to lift himself off the ground to get to it. His fingers closed around the warm, soft loaf.",
@@ -282,7 +284,9 @@
       "His veins turned to ice. He thought of how angry his father would be if he came home without it. But his father did not know about the bread, he realized, and he would never know if Rupert did not tell him. That made him feel much better. He lay back to bathe in the warm midday sun and listen to the birds.",
       {
        "text": "There were no birds.",
-       "beat": true
+       "beat": true,
+       "hold": 3,
+       "arrive": "slow"
       },
       "He listened harder. He could hear no animals at all. He sat up, and the smell from that morning came to him again, the smell of salt and rotten meat, so strong this time that he covered his nose and mouth.",
       {
@@ -295,7 +299,9 @@
        "lines": [
         "A man was walking through the thicket. He wore mismatched armor, and he carried a cudgel and a long knife. Rupert looked again and saw another man behind him, and then another. There were a great many of them, all in tattered armor that did not match, and they were moving slowly and quietly toward the village.",
         "He crept along behind them. From the direction of the bakery he could hear the constable and his men, who had come looking for him, and Mistress Banach shouting. Rupert did not want to be found. He crawled into a nearby bush and lay still."
-       ]
+       ],
+       "hold": 3.5,
+       "rest": 1
       },
       {
        "art": {
@@ -323,14 +329,23 @@
      "quiet": true,
      "mood": "shadow",
      "blocks": [
-      "There was the thrum of bowstrings. The call became a wet, choking sound, and then it stopped.",
+      {
+       "text": "There was the thrum of bowstrings. The call became a wet, choking sound, and then it stopped.",
+       "hold": 1.5,
+       "arrive": "cut"
+      },
       "Rupert did not know what was happening. He was afraid that if he came out, he would be punished. So he hid, and the screaming began, and it went on and on. He put his hands over his ears. He hummed a song that his grandmother had taught him, over and over, as loudly as he dared, to drown out the sounds that were ringing inside his head.",
       {
        "text": "He was still humming long after everything had gone quiet.",
-       "beat": true
+       "beat": true,
+       "hold": 3,
+       "arrive": "slow"
       },
       "When at last he crawled out of the bush, the sun was low, and the smoke lay over the rooftops like a second sky. He called out. No one answered him. He called again, louder, and still there was no one.",
-      "There was only one road home, and it went through the middle of the village. Rupert walked it. He passed the bakery, and the well, and the green where the river speakers danced. He knew everyone there. He knew all of their names. He looked at each of them as he went by, and not one of them looked back.",
+      {
+       "text": "There was only one road home, and it went through the middle of the village. Rupert walked it. He passed the bakery, and the well, and the green where the river speakers danced. He knew everyone there. He knew all of their names. He looked at each of them as he went by, and not one of them looked back.",
+       "hold": 1.5
+      },
       {
        "art": {
         "src": "the-dark-lord-of-destruction/villagers.webp",
@@ -341,7 +356,10 @@
        }
       },
       "He did not cry. Somewhere between the well and his own front gate, something deep inside him gave way without a sound, and something else came up through the place where it had been. It was cold and black, and there was no end to it. It ran down his arms and into his fingers. The puddles trembled as he stepped over them. Behind him, all along the road, the fires bent low and went out.",
-      "He came to his house and stood before it. He had not yet lifted his hand when the door swung open."
+      {
+       "text": "He came to his house and stood before it. He had not yet lifted his hand when the door swung open.",
+       "hold": 1.5
+      }
      ]
     }
    ]
@@ -372,7 +390,9 @@
        },
        "lines": [
         "A low chuckle started in his throat as he thought of who he had once been: a young and ambitious mage, set firmly upon the path to ultimate power. The Council had never been able to see his genius."
-       ]
+       ],
+       "hold": 3,
+       "rest": 1
       },
       "They had called it a crime. He had studied malicor, and the black arts, and the Dread itself, and he would do it again tomorrow. How was a thing ever to be understood if no one had the courage to look at it? True knowledge lay in the dark, and someone had to go in after it. The Council were content to lock their doors, and forbid the very words, and call their ignorance wisdom. And when one mage among them dared to discover something, they had put him in chains for it, and then they had put him in *this*.",
       {
@@ -461,7 +481,9 @@
        "lines": [
         "Candlelight showed beneath the door. He watched the shadows for a while. Nothing moved. He put out one small paw and pushed."
        ],
-       "ambience": "embers"
+       "ambience": "embers",
+       "hold": 4,
+       "rest": 2
       },
       "The door swung lazily inward. He saw a hovel, badly torn up. But a candle was burning on a little table, beside a plate of moldy, half-eaten food. Someone had been here recently. He crept inside. There was a ransacked kitchen, and a small cradle, and an inner room, crudely partitioned and closed off with a board. In the far corner there was a straw pallet, and on it was a blanket, and the blanket was very obviously moving.",
       "Tyberius spent a drop of the crystal’s power, and a patch of the dirty straw began to smolder. He spent a second and blew a gentle breeze upon it, and flames leapt up. They crept toward the thing beneath the blanket. It shifted away from them. It shifted again, but it did not leave the pallet. At last it ran out of straw, and the filthy blanket caught fire, and a young boy burst out from under it with a yell and dove behind the cradle.",
@@ -485,7 +507,9 @@
        "lines": [
         "Tyberius took it out. Its purple hue had turned to blood red. He raised it to his eye and looked through it at the boy, or at what should have been the boy. The image was distorted and full of shadow. As he gazed at it, the shadow turned its head. It had bright, glowing eyes, and it smiled at him, and the mage was chilled to the bone.",
         "He put the stone away very quickly."
-       ]
+       ],
+       "hold": 5,
+       "rest": 2
       }
      ]
     },
@@ -508,7 +532,10 @@
       "“What is nec-ro-tic?” asked the boy. “Or an al-mir-jazz? Silly bunny!”",
       "He laughed harder. Tyberius lowered himself, for he was not comfortable on his hind legs for long, and rage boiled within him. How easy it would be to obliterate the child on the spot! But his powers were limited at present, and that strange energy made him uneasy. And the crystal had never turned that color before. These were interesting phenomena. He wished to study them further.",
       "“What happened to this village, boy?” he said.",
-      "The laughter ceased at once.",
+      {
+       "text": "The laughter ceased at once.",
+       "hold": 2
+      },
       "“I asked you what happened here. What are you doing among these ruins?”",
       "The boy’s stare had gone vacant. When he answered, his voice was flat.",
       {
@@ -531,9 +558,15 @@
         "layout": "plate"
        }
       },
-      "“And Jenna just kept crying and crying, and she wouldn’t shut *up!* So I threw her in Mom and Dad’s room. And then it was finally quiet.”",
+      {
+       "text": "“And Jenna just kept crying and crying, and she wouldn’t shut *up!* So I threw her in Mom and Dad’s room. And then it was finally quiet.”",
+       "hold": 2.5
+      },
       "He wiped his nose on his arm.",
-      "“I’ve been sitting on my pallet like a good son ever since, waiting for them to wake up. It’s been a few days now. But they work so hard. They must have been really tired.”",
+      {
+       "text": "“I’ve been sitting on my pallet like a good son ever since, waiting for them to wake up. It’s been a few days now. But they work so hard. They must have been really tired.”",
+       "hold": 2
+      },
       {
        "art": {
         "src": "the-dark-lord-of-destruction/rupert-pallet.webp",
@@ -543,8 +576,14 @@
         "layout": "plate"
        }
       },
-      "Tyberius thought of the bones in the thicket. He looked at the black stain in the cradle, and at the moldy plate, and at the length of the boy’s hair. A few days? It had been months.",
-      "He opened his mouth to say so, and found that he had closed it again.",
+      {
+       "text": "Tyberius thought of the bones in the thicket. He looked at the black stain in the cradle, and at the moldy plate, and at the length of the boy’s hair. A few days? It had been months.",
+       "hold": 2
+      },
+      {
+       "text": "He opened his mouth to say so, and found that he had closed it again.",
+       "hold": 2
+      },
       {
        "art": {
         "src": "the-dark-lord-of-destruction/tyb-sad.webp",
@@ -646,7 +685,10 @@
      "mood": "shadow",
      "blocks": [
       "Tyberius put his head through the gap.",
-      "The smell nearly knocked him unconscious. Decay did not usually disturb him. But what he looked upon in that small room shook him more than he would ever admit. They had been there for a very long time. Someone had tucked a blanket around them. Someone had laid out blackberries in a row beside them, day after day, and the oldest had turned to dust.",
+      {
+       "text": "The smell nearly knocked him unconscious. Decay did not usually disturb him. But what he looked upon in that small room shook him more than he would ever admit. They had been there for a very long time. Someone had tucked a blanket around them. Someone had laid out blackberries in a row beside them, day after day, and the oldest had turned to dust.",
+       "hold": 3
+      },
       "He withdrew his head and swallowed hard. Then he drew a drop of power from the crystal and cast his voice into the room behind him.",
       "“Yes, you can take the damn boy,” it said, in a deep growl. “Just leave me alone!”",
       "Rupert flinched. It must have been a fair likeness."
@@ -659,8 +701,14 @@
       "“But what about Mom and Jenna?” said the boy. “Won’t they miss me?”",
       "Tyberius’s heart sagged a little. It must be something that would let the boy walk out of that house and never look back. He called up another drop.",
       "“Take the stupid boy,” said a woman’s voice. “I don’t care. He was just a burden anyway.”",
-      "He knew as soon as he had spoken that it was wrong. Rupert’s eyes filled. But he went quickly to what was left of the pallet, and tied some half-burned rags into a bundle, and followed Tyberius out of the house. He did not say a word.",
-      "Tyberius looked around at the burned village, and then at the child, who was crying very quietly. He hopped up on top of the boy’s head and put his paws over his eyes, so that he would not see it as they passed.",
+      {
+       "text": "He knew as soon as he had spoken that it was wrong. Rupert’s eyes filled. But he went quickly to what was left of the pallet, and tied some half-burned rags into a bundle, and followed Tyberius out of the house. He did not say a word.",
+       "hold": 2
+      },
+      {
+       "text": "Tyberius looked around at the burned village, and then at the child, who was crying very quietly. He hopped up on top of the boy’s head and put his paws over his eyes, so that he would not see it as they passed.",
+       "hold": 2.5
+      },
       "“Your first lesson,” he said gruffly, “is to use the magics around you to enhance your other senses. Make your way out of the village without the use of your eyes.”",
       "“Easy,” Rupert scoffed, sniffling. “I can do that already.”",
       "He sniffed the air and was off, faster than Tyberius had thought that a human could move. He did not stumble once. Only when they had come to the thicket did he slow.",
@@ -689,15 +737,23 @@
       "“Then your next task is to test your physical prowess. Carry me to Dewrun, where we shall enact the next part of my dark plan.”",
       "“Dark plan? What is that? What are you planning to do?”",
       "“To obtain ultimate power,” said Tyberius, “and to enact eternal vengeance upon my enemies.”",
-      "The boy was silent for a moment.",
+      {
+       "text": "The boy was silent for a moment.",
+       "hold": 2
+      },
       "“Like those men who came to my village?” he said.",
       "Tyberius lifted his head.",
-      "There was nothing vacant in the boy’s voice now. It was quiet, and it was perfectly clear. There had been no confusion in it, Tyberius realized, and there never had been. The sleeping parents, the long day’s work, the blackberry juice: the child had not believed a word of it. He knew what was in that room. He knew what had been in the cradle. He had known when he heard his mother’s voice come through the door, and he had known who was speaking. He had pretended, to Tyberius and perhaps to himself, because as long as he was pretending he did not have to say it.",
+      {
+       "text": "There was nothing vacant in the boy’s voice now. It was quiet, and it was perfectly clear. There had been no confusion in it, Tyberius realized, and there never had been. The sleeping parents, the long day’s work, the blackberry juice: the child had not believed a word of it. He knew what was in that room. He knew what had been in the cradle. He had known when he heard his mother’s voice come through the door, and he had known who was speaking. He had pretended, to Tyberius and perhaps to himself, because as long as he was pretending he did not have to say it.",
+       "hold": 2
+      },
       "What a curious creature he was.",
       "“Yes, Rupert,” he said. “Like the men who came to your village.”",
       {
        "text": "“Good,” said Rupert.",
-       "beat": true
+       "beat": true,
+       "hold": 3.5,
+       "arrive": "slow"
       },
       {
        "stage": {
@@ -711,7 +767,9 @@
         "“Slow down! *SLOW DOWN, CHILD!*”",
         "But Rupert did not hear him. He had a quest. He had a quest for ultimate power and for eternal vengeance against his enemies. He had seen their faces from the bush, every one of them, and he had not forgotten a single one. Those men would pay. He would make them all pay."
        ],
-       "ambience": "embers"
+       "ambience": "embers",
+       "hold": 3,
+       "rest": 4
       }
      ]
     }

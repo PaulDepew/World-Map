@@ -3,6 +3,7 @@ import { routeTo } from '../core/router.js';
 import { bookmark } from '../core/store.js';
 import { createAmbience } from './ambience.js';
 import { block, drawing, picture } from './blocks.js';
+import { createPlayer, playIcon } from './play.js';
 import { createPreferences } from './preferences.js';
 
 const icon = (...paths) => svg('svg', { viewBox: '0 0 20 20', 'aria-hidden': 'true' }, ...paths.map((d) => svg('path', { d })));
@@ -14,6 +15,7 @@ const icon = (...paths) => svg('svg', { viewBox: '0 0 20 20', 'aria-hidden': 'tr
 export function createReader(atlas, kit) {
   const root = $('#reader');
   const preferences = createPreferences(root);
+  const player = createPlayer(root, preferences);
   const { writer, heading, minutes } = kit;
   let open = null; // { id, lines, starts, stop }
 
@@ -43,7 +45,9 @@ export function createReader(atlas, kit) {
         (story.notes.length > 0 || story.spoiler) && h('div', { class: 'cover-notes' },
           story.notes.length > 0 && h('p', {}, h('strong', {}, 'Contains. '), `${story.notes.map((note, index) => (index ? note[0].toLowerCase() + note.slice(1) : note)).join(', ')}.`),
           story.spoiler && h('p', {}, h('strong', {}, 'Reveals. '), story.spoiler)),
-        h('div', { class: 'cover-start' }, start)));
+        h('div', { class: 'cover-start' }, start,
+          story.drawings && h('button', { type: 'button', class: 'begin is-quiet play-switch', 'aria-pressed': 'false', onclick: () => player.toggle(mark ? open.lines[mark.at] : open.starts[0]) }, h('span', {}, playIcon(), 'Play'))),
+        story.drawings && h('p', { class: 'cover-hint' }, 'Play turns the pages for you, at your pace. Tap the page to pause, or scroll to take over.')));
     return { node, canvas };
   }
 
@@ -101,10 +105,11 @@ export function createReader(atlas, kit) {
     const thread = h('span', { class: 'thread', 'aria-hidden': 'true' });
     const menu = h('div', { id: 'reader-parts', class: 'reader-menu', popover: 'auto' }, h('h2', {}, 'Contents'), h('ol', {},
       story.parts.map((title, index) => h('li', {}, h('a', { href: routeTo({ view: 'story', id: story.id, part: index + 1 }), onclick: () => menu.hidePopover() }, title)))));
-    const settings = h('div', { id: 'reader-settings', class: 'reader-menu', popover: 'auto' }, preferences.controls());
+    const settings = h('div', { id: 'reader-settings', class: 'reader-menu', popover: 'auto' }, preferences.controls(Boolean(story.drawings)).filter(Boolean));
     const node = h('div', { class: 'reader-bar' },
       h('a', { class: 'reader-button', href: '#/stories', 'aria-label': 'Back to Stories' }, icon('M12 4 6 10l6 6'), h('span', {}, 'Stories')),
       h('p', { class: 'reader-title' }, h('span', {}, story.title), where),
+      story.drawings && h('button', { type: 'button', class: 'reader-button play-switch', 'aria-label': 'Play the story', 'aria-pressed': 'false', onclick: () => player.toggle() }, playIcon()),
       h('button', { type: 'button', class: 'reader-button', popovertarget: 'reader-parts', 'aria-label': 'Contents' }, icon('M4 5h12M4 10h12M4 15h12')),
       h('button', { type: 'button', class: 'reader-button', popovertarget: 'reader-settings', 'aria-label': 'Reading settings' }, h('span', { class: 'aa', 'aria-hidden': 'true' }, 'Aa')),
       h('a', { class: 'reader-button', href: '#/', 'aria-label': 'Close the story and return to the map' }, icon('M4 4l12 12M16 4 4 16')),
@@ -160,6 +165,7 @@ export function createReader(atlas, kit) {
 
   function hide() {
     if (!open) return;
+    player.turnOff(false);
     open.stop();
     open = null;
     root.onscroll = null;
@@ -198,7 +204,7 @@ export function createReader(atlas, kit) {
     const top = bar(story);
     root.style.setProperty('--tone', story.cover.tone);
     root.classList.remove('is-reading');
-    root.replaceChildren(top.node, face.node, h('article', { class: 'book', 'aria-labelledby': 'story-title' }, ...pages(text).flat(Infinity).filter(Boolean)), afterword(story, text));
+    root.replaceChildren(top.node, face.node, h('article', { class: 'book', 'aria-labelledby': 'story-title' }, ...pages(text).flat(Infinity).filter(Boolean)), afterword(story, text), player.node);
     document.body.dataset.reading = '';
     root.hidden = false;
     root.scrollTop = 0;

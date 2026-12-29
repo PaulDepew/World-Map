@@ -247,11 +247,19 @@
       "He held two fingers upright before his face, as if in prayer, and looked upon the wretched being at his feet. In that stark light, the man seemed so pitiful and so small. But Rhys knew the great evil that he represented. Straining as if beneath a heavy weight, he pointed.",
       {
        "text": "The spears flew.",
-       "beat": true
+       "beat": true,
+       "hold": 0.5,
+       "arrive": "cut"
       },
-      "Thirty-two shafts of radiant light pierced the cowering man. He screamed. Wherever the light touched him, his body simply ceased to be. The crowd cried out in horror as every trace of him was destroyed, and then the light faded, and there was nothing left but a crater in the marble, without so much as a pebble of rubble at its center.",
+      {
+       "text": "Thirty-two shafts of radiant light pierced the cowering man. He screamed. Wherever the light touched him, his body simply ceased to be. The crowd cried out in horror as every trace of him was destroyed, and then the light faded, and there was nothing left but a crater in the marble, without so much as a pebble of rubble at its center.",
+       "hold": 2.5
+      },
       "The king turned and walked with purpose back to his throne. He sat slowly and watched the stunned faces of his court, and he tried to hide how badly he needed to catch his breath.",
-      "In the crowd he saw a pair of eyes. They were the deepest blue he had ever known.",
+      {
+       "text": "In the crowd he saw a pair of eyes. They were the deepest blue he had ever known.",
+       "hold": 2
+      },
       {
        "art": {
         "src": "the-weight-of-duty/blue-eyes.webp",
@@ -283,7 +291,9 @@
         "He pushed the thought aside and said a silent prayer to his ancestor.",
         "*I am sorry, Artorious. I do not know how you did it. It takes all I have to keep this remnant of your legacy from tearing itself apart. How much strength did it take to build? How can I inspire the nations, when I cannot even inspire your sword?*"
        ],
-       "ambience": "motes"
+       "ambience": "motes",
+       "hold": 4,
+       "rest": 2.5
       },
       "The Magus was still staring at the crater. Rhys kept himself from slumping and addressed him directly.",
       "“Magus, I sentence the rest of these men to be stripped of their titles and holdings and given thirty years’ labor in service to the crown. See that they are shorn and that their orders are filed with the steward. These are the words of the High King, and his mercy. Guards, see everyone out, and return the convicted to their cells. Court is adjourned.”",
@@ -408,7 +418,10 @@
        }
       },
       "He shook his head, laughing. “Always the ray of sunshine, Minerva. Always…”",
-      "But when he looked up, she was gone. Points of blue light were fading in the place where she had stood.",
+      {
+       "text": "But when he looked up, she was gone. Points of blue light were fading in the place where she had stood.",
+       "hold": 1.5
+      },
       "He should have remembered. She had never been one for goodbyes.",
       "He lifted his exhausted frame from the throne. Deep blue eyes and an echo of pure laughter passed through his mind, and he pushed them aside. Vivi was long gone. He reached toward the heavens and stretched until the blood returned to his cramped muscles. Sitting for so long had not been comfortable, but it was his duty as king to judge the accused by the laws of the land.",
       {
@@ -522,7 +535,10 @@
         "layout": "right"
        }
       },
-      "The doorway closed behind him.",
+      {
+       "text": "The doorway closed behind him.",
+       "hold": 2
+      },
       "The strangers surrounded him with warm welcomes and drew him toward their village. They were of the Aetherkin, though he did not know it, and they were of every color and shape and size. A few bore extra or unfamiliar limbs where he would never have expected them. They laughed and teased his mustache as he tried to speak with them. Their words were foreign to his ears. He thought of his kingdom. He thought of the name that had been spoken in his hall, and of the enemies who would come for his empty throne. He had to go back. He turned to look for the door, and there was only the grass, waving in the sun.",
       {
        "art": {
@@ -544,7 +560,10 @@
         "layout": "bust"
        }
       },
-      "He could no longer remember what it was. His fears melted away, and he let them lead him down to the village, and the sound of music called him home to Elysium.",
+      {
+       "text": "He could no longer remember what it was. His fears melted away, and he let them lead him down to the village, and the sound of music called him home to Elysium.",
+       "hold": 3
+      },
       {
        "art": {
         "src": "the-weight-of-duty/rhys-free.webp",
@@ -590,7 +609,10 @@
         "layout": "plate"
        }
       },
-      "He made himself watch. He had promised never to harm a Caledon. He had made no such promise to the page, and he would not pretend to himself that he had not chosen this. There must be an empty throne. There must be four claimants to it, and four armies, and swords in the hands of every able man in the kingdom. It was a necessary sacrifice, in the grand plan to save the universe.",
+      {
+       "text": "He made himself watch. He had promised never to harm a Caledon. He had made no such promise to the page, and he would not pretend to himself that he had not chosen this. There must be an empty throne. There must be four claimants to it, and four armies, and swords in the hands of every able man in the kingdom. It was a necessary sacrifice, in the grand plan to save the universe.",
+       "hold": 2
+      },
       {
        "art": {
         "src": "the-weight-of-duty/carter-stern.webp",
@@ -600,7 +622,10 @@
         "layout": "bust"
        }
       },
-      "There came a hesitant knock at the door."
+      {
+       "text": "There came a hesitant knock at the door.",
+       "hold": 1.5
+      }
      ]
     },
     {
@@ -748,8 +773,14 @@
       "“Help me! Please!”",
       "His eyes scanned the room for something he could use. There was nothing within his reach, and whatever he found, the ooze would only destroy it.",
       "There was another door behind him, small and plain, the one that the servants used. It stood ajar. He could be through it in three strides. No one would blame him. He was only a squire, unarmed but for a hilt without a blade, and he had been brought here against his will. He could find the captain. He could fetch help.",
-      "The voices beyond the door were still screaming. By the time that help arrived, they would have stopped.",
-      "Jaspers turned his back on the open door and raised the hilt of the High King.",
+      {
+       "text": "The voices beyond the door were still screaming. By the time that help arrived, they would have stopped.",
+       "hold": 2
+      },
+      {
+       "text": "Jaspers turned his back on the open door and raised the hilt of the High King.",
+       "hold": 2
+      },
       {
        "art": {
         "src": "the-weight-of-duty/jaspers-hold.webp",
@@ -783,7 +814,9 @@
       "The creature reached him. Its hands closed over his face and clawed at his eyes and his mouth, and the ooze ran over his skin, burning and melting. He had never known that there could be such pain.",
       {
        "text": "He did not let go of the hilt.",
-       "beat": true
+       "beat": true,
+       "hold": 3,
+       "arrive": "slow"
       }
      ]
     },
@@ -829,7 +862,11 @@
     {
      "quiet": true,
      "blocks": [
-      "The creature reeled back, screaming, its arms severed from its body.",
+      {
+       "text": "The creature reeled back, screaming, its arms severed from its body.",
+       "hold": 1,
+       "arrive": "cut"
+      },
       "Jaspers stood burned and blinded, holding the golden hilt aloft, and from it there rose a blade of light. Where that light fell, the black ooze bubbled and vanished. The creature shrank from it. He turned his unseeing eyes toward her, and there was a resolute pity on what remained of his face. When he spoke, his voice was gentle, and it was not only his own.",
       {
        "art": {
@@ -852,8 +889,15 @@
         "layout": "right"
        }
       },
-      "He struck off her head before it could finish.",
-      "“Not anymore, my lady,” he said softly.",
+      {
+       "text": "He struck off her head before it could finish.",
+       "hold": 2,
+       "arrive": "cut"
+      },
+      {
+       "text": "“Not anymore, my lady,” he said softly.",
+       "hold": 2
+      },
       "He cut at the thing until it no longer moved. Then he rose to his full height, his tired muscles filled with a strength that he did not recognize, and turned toward the door. The cries for help went on. He tried to see what was before him, and there was only darkness. He touched his face. His fingers met melted and scarred flesh where his eyes should have been.",
       "*Let me guide you*, said the voice.",
       {
@@ -876,14 +920,19 @@
        "lines": [
         "Two figures stood in the hallway. Their dark forms seemed to swallow the motes of light from the air around them. It was they who were crying out for help. They were more of the same horrid mimics, set there to lure in the unsuspecting.",
         "He had stayed to save them, and there had been no one left to save."
-       ]
+       ],
+       "hold": 3.5,
+       "rest": 3
       },
       "“What shall I do, Mother?” he asked aloud.",
       "*I have shown you the path*, she answered. *It is you who must now walk it.*",
       "From farther down the hallway came other voices. There were servants behind those doors, and these screams were real.",
       "Jaspers understood. He raised the sword of light, and the shapes before him grew sharp with shadow. The nearest turned toward him. He leapt at it and slashed through the place where its head should be, and before the body had fallen, he had crossed to the other and done the same. They dropped to the floor, and the ooze within them boiled away to nothing. He had not saved their lives. But he had set them free.",
       "He strode to the next door and threw it open. Four more figures turned toward him, amid a cacophony of terror. He held up the gleaming sword and said a quick prayer. Then he roared and charged into the room.",
-      "The Mother would protect him. She had shown him the path, and now he was walking it."
+      {
+       "text": "The Mother would protect him. She had shown him the path, and now he was walking it.",
+       "hold": 2
+      }
      ]
     },
     {
@@ -922,7 +971,10 @@
         "layout": "left"
        }
       },
-      "“The king is dead,” said Jaspers. “Go and alert the council, and send word to Dimans and Meren.”",
+      {
+       "text": "“The king is dead,” said Jaspers. “Go and alert the council, and send word to Dimans and Meren.”",
+       "hold": 2
+      },
       "“What did you say? The king is *dead?*”",
       "The young man raised his sword in salute. Then a great shudder passed through him, and he collapsed to the floor. The blade of light drew itself back into the hilt, and the gold lay gleaming in the dark.",
       "The captain ran to him and found him unconscious. He called for his men to secure the room and to carry the boy to the healers. He ordered them, also, to keep him under guard.",
@@ -938,7 +990,9 @@
       },
       {
        "text": "There was no sign of the body.",
-       "beat": true
+       "beat": true,
+       "hold": 4,
+       "arrive": "slow"
       }
      ]
     }

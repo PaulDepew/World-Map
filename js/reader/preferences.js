@@ -2,7 +2,7 @@ import { h, calmMotion } from '../core/dom.js';
 import { recall, remember } from '../core/store.js';
 
 const SIZES = [0.9, 1, 1.125, 1.25, 1.5];
-const CHOICES = { page: ['parchment', 'night'], face: ['book', 'plain'] };
+const CHOICES = { page: ['parchment', 'night'], face: ['book', 'plain'], pace: ['normal', 'slow', 'fast'] };
 
 /** How the page looks. Applied as data attributes on the reader, so that the stylesheet does the rest. */
 export function createPreferences(root) {
@@ -12,6 +12,8 @@ export function createPreferences(root) {
     size: SIZES[saved?.size] ? saved.size : 1,
     page: pick('page'),
     face: pick('face'),
+    pace: pick('pace'),
+    tune: saved?.tune >= 0.55 && saved.tune <= 1.8 ? saved.tune : 1, // what Play has learned of this reader's speed
     scenes: saved?.scenes !== false,
     motion: typeof saved?.motion === 'boolean' ? saved.motion : !calmMotion(),
   };
@@ -25,9 +27,9 @@ export function createPreferences(root) {
     root.style.setProperty('--size', SIZES[state.size]);
     for (const listen of listeners) listen(state);
   }
-  function set(name, value) { state[name] = value; remember('reading', state); apply(); }
+  function set(name, value) { state[name] = value; if (name === 'pace') state.tune = 1; remember('reading', state); apply(); }
 
-  const radios = (legend, name, options) => h('fieldset', {}, h('legend', {}, legend), h('div', { class: 'choices' }, options.map(([value, label]) =>
+  const radios = (legend, name, options) => h('fieldset', {}, h('legend', {}, legend), h('div', { class: `choices${options.length === 3 ? ' is-three' : ''}` }, options.map(([value, label]) =>
     h('label', {}, h('input', { type: 'radio', name: `reader-${name}`, value, checked: state[name] === value, onchange: () => set(name, value) }), h('span', {}, label)))));
   const tick = (name, label, note) => h('label', { class: 'tick' }, h('input', { type: 'checkbox', checked: state[name], onchange: ({ target }) => set(name, target.checked) }), h('span', {}, label, h('small', {}, note)));
 
@@ -44,13 +46,15 @@ export function createPreferences(root) {
   apply();
   return {
     state,
+    set,
     onChange(listen) { listeners.push(listen); },
-    controls: () => [
+    controls: (plays) => [
       h('h2', {}, 'Reading'), sizer(),
       radios('Page', 'page', [['parchment', 'Parchment'], ['night', 'Night']]),
       radios('Letters', 'face', [['book', 'Book'], ['plain', 'Plain']]),
+      plays && radios('Pace of Play', 'pace', [['slow', 'Slow'], ['normal', 'Normal'], ['fast', 'Fast']]),
       tick('scenes', 'Scene colors', 'The page darkens and brightens with the story'),
-      tick('motion', 'Movement', 'Drawings arrive, and weather falls on the covers'),
+      tick('motion', 'Movement', 'Drawings arrive, pictures move and weather falls'),
     ],
   };
 }

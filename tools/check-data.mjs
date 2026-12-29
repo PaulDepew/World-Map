@@ -61,6 +61,7 @@ stories.forEach((story, at) => {
   if (existsSync(`${root}assets/stories/${story.id}`)) for (const file of readdirSync(`${root}assets/stories/${story.id}`)) expect(used.has(`${story.id}/${file}`), `${where}: picture ${file} is never used`);
   for (const block of blocks) for (const { on } of block.glimpses ?? []) expect(block.text.includes(on), `${where}: no "${on}" in the paragraph that hides a sketch there`), expect(!on.includes('*'), `${where}: "${on}" may not include emphasis`);
   for (const { stage, lines } of blocks) if (stage) expect(lines?.length > 0 && lines.every((line) => typeof line === 'string'), `${where}: the scene ${stage.src} needs its lines of the story`);
+  for (const { hold, rest, arrive } of blocks) expect([hold, rest].every((time) => time === undefined || (time > 0 && time <= 8)) && [undefined, 'slow', 'cut'].includes(arrive), `${where}: hold and rest are seconds, up to 8, and arrive is slow or cut`);
   for (const { mood } of text.parts.flatMap(({ scenes }) => scenes)) expect(!mood || moods.includes(mood), `${where}: unknown mood "${mood}"`);
   expect(story.cover.art || existsSync(`${root}assets/sigils/${story.cover.sigil}.svg`), `${where}: a cover needs a picture or a sigil`);
   expect(JSON.stringify(story.parts) === JSON.stringify(text.parts.map(({ title }) => title)), `${where}: its list of parts does not match its text`);

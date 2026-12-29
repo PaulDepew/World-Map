@@ -78,7 +78,10 @@
        }
       },
       "Indigo looked across the street.",
-      "“I am home,” he said.",
+      {
+       "text": "“I am home,” he said.",
+       "hold": 2
+      },
       "He took his fingers from his temple and let go of the spell. He could feel her trying to reach him again. He had been trained to resist such intrusions, and he was able to put it aside, though her relentless effort was certainly annoying. His cigarette had gone out. He summoned a small blue flame above his dark leather glove, relit it, drew in deeply, and let out a great swirling breath to thicken the fog that clung about him.",
       "The street had finally gone quiet. He looked both ways, just to be sure, and crossed it to the gate of the house. He stopped a single pace short. The smoke wafted after him, trying to catch up.",
       {
@@ -231,7 +234,8 @@
       },
       {
        "text": "It was facing the stairs.",
-       "beat": true
+       "beat": true,
+       "hold": 2.5
       },
       "A small hand touched his shoulder, and he nearly leapt out of his skin.",
       "“Etan?” said Isen. He had wandered out of bed, seen the light on the stairs, and come to investigate, and his sleepy voice carried all the way down. “Can you get me some water? I don’t want to walk through the dark alone.”",
@@ -376,7 +380,10 @@
         "enter": "right"
        }
       },
-      "The room was empty.",
+      {
+       "text": "The room was empty.",
+       "hold": 2
+      },
       "The bed was made, and nothing seemed to have been touched. There was a book on the pillow with a ribbon to mark the page. “Hestin?” he said. He flung open the armoire. He tore the covers from the bed. There was no trace of him, and panic was rising in Etan’s chest, when he heard a strange bubbling sound behind him.",
       "He turned. On his brother’s desk stood a small vase, filled with some metallic liquid. It was swirling. As he drew nearer, it climbed toward the rim, as if it had heard him.",
       {
@@ -391,10 +398,15 @@
       "Curious and desperate, he leaned over it and looked in.",
       {
        "text": "Two eyes looked back at him.",
-       "beat": true
+       "beat": true,
+       "hold": 3.5,
+       "arrive": "slow"
       },
       "A small mouth formed beneath them, and out of it came that same bubbling coo. He knew those eyes. He had known them all his life. The mouth twisted and strained.",
-      "“Et… an…”",
+      {
+       "text": "“Et… an…”",
+       "hold": 2.5
+      },
       "He recoiled in horror. This was his brother. This was all that was left of him. Hestin, who was so kind, who was forever hiding in the library with his nose in a book, was a puddle of silver in the bottom of a vase.",
       {
        "art": {
@@ -415,7 +427,10 @@
       "His father stood over him with a metal syringe in his hand. His blue eyes were as cold as ice.",
       "“As you can see, the experiment was not a complete success,” said Basten. “He has lost ninety-five percent of his body mass, along with most of his intelligence and his memories. But he has successfully become one with the quicksilver. In this form he is fully amorphous. He has no need to eat, or sleep, or drink, and he is functionally immortal, so long as the majority of him stays together. I have adjusted the calculations. This next experiment will not have the same flaws.”",
       "“Father?” said Etan weakly.",
-      "Invisible ropes coiled around him. His father raised a hand, and he rose from the floor and went drifting down the hallway. The ceiling slid by above him. A door stood open a crack, and he saw his mother there. She had both of her hands pressed over her mouth. She looked at him. Then she looked at her husband, and she closed the door.",
+      {
+       "text": "Invisible ropes coiled around him. His father raised a hand, and he rose from the floor and went drifting down the hallway. The ceiling slid by above him. A door stood open a crack, and he saw his mother there. She had both of her hands pressed over her mouth. She looked at him. Then she looked at her husband, and she closed the door.",
+       "hold": 2.5
+      },
       {
        "art": {
         "src": "open-eyes/sabine-door.webp",
@@ -426,7 +441,10 @@
        }
       },
       "Darkness crept in around the edges. The last thing he heard was his father’s voice, warm with anticipation.",
-      "“Maybe now you will finally open your eyes.”"
+      {
+       "text": "“Maybe now you will finally open your eyes.”",
+       "hold": 2.5
+      }
      ]
     }
    ]
@@ -450,7 +468,8 @@
       },
       {
        "text": "It was him. It was he who was escaping.",
-       "beat": true
+       "beat": true,
+       "hold": 3
       },
       "Beyond the glass, his father sat at a table, writing diligently. He looked up, and his eyebrows rose.",
       "“You’ve finally awoken. I was afraid that you would sleep the whole time your body was disintegrating. As you can tell, the experiment was a success, but I did overlook one small issue. In combining your form with the essence of smoke, I failed to consider that your new body would be unable to hold itself together. For the past…” He checked his watch. “…thirty-seven hours, you have been slowly dissipating. Out of fatherly kindness, I put you in that box to stave off the effects for as long as possible. But it will be up to you to find a way to keep yourself together. Once you have figured that out, the next step will be how to get out.”",
@@ -517,7 +536,10 @@
      "blocks": [
       "He pulled. Piece by piece he dragged himself together, until he was standing outside the glass upon his own two feet, and shaking.",
       "He held out his hand. The ball of smoke shot into it and hardened into the shape of a key. It did not fit the lock, but he could feel the pins, and he adjusted it until they gave. He muffled the hinges with a wrapping of smoke and crept into the hallway. He had walked this route a thousand times in his mind. He went up the stairs, making himself so light that they did not creak, and came to his brother’s door. He said a small prayer and turned the handle.",
-      "It was unlocked.",
+      {
+       "text": "It was unlocked.",
+       "hold": 1.5
+      },
       "His father never left that door unlocked. Etan stood there with his hand upon it. On the carpet beneath the keyhole lay a tortoiseshell hairpin, bent at the end. It was his mother’s.",
       "Sabine Grimm had known all along. She had known, and she had closed her door. But some time in the past week she had come down this hallway in the dark, with her hands shaking, and done the only brave thing of which she was capable. He picked up the pin. He thanked Minerva for his luck, and then he thanked his mother, and he slipped inside.",
       {
@@ -607,7 +629,8 @@
          "height": 639,
          "alt": "Basten laughing, his spectacles pushed up into his hair."
         }
-       ]
+       ],
+       "hold": 2
       },
       {
        "art": {
@@ -624,7 +647,11 @@
       "“It’s just as you said. I have opened my eyes. I can finally see things as they truly are.” The laughter died. “I can see the monster that you have become.”",
       "His father waved a dismissive hand.",
       "“Ah. Unfortunate. Well, hopefully Isen will prove more open-minded.”",
-      "Etan hurled the knife.",
+      {
+       "text": "Etan hurled the knife.",
+       "hold": 0.5,
+       "arrive": "cut"
+      },
       "Basten smiled and lifted his palm, and the blade dissolved around it into nothing.",
       {
        "art": {
@@ -660,11 +687,20 @@
        }
       },
       "“There was no other way,” he said. He was not saying it to Hestin. “There was… no other way.”",
-      "He let the knife go, and the body slumped to the floor.",
+      {
+       "text": "He let the knife go, and the body slumped to the floor.",
+       "hold": 2
+      },
       "His knees would not hold him, and he clung to the table. He made himself look. The man on the floor had carried him upon his shoulders. Remorse twisted inside of him, and the weight of what he had done settled on him, and he was fifteen years old. He turned to go. He did not know where. He would have to wake the others. He would have to tell his mother.",
-      "Behind him, someone sighed.",
+      {
+       "text": "Behind him, someone sighed.",
+       "hold": 2
+      },
       "“What a bother,” said his father. “I hate it when this happens.”",
-      "Etan turned around.",
+      {
+       "text": "Etan turned around.",
+       "hold": 1.5
+      },
       "The eyes in the severed head were open. They surveyed the room until they came upon the body. The dark ooze that had been pouring out of it shot across the floorboards and fastened upon the neck, and tendril by tendril, it drew the two halves together. The body pushed itself upright, one limb after another. It bent and picked up its own head and set it upon the stump. The black stuff bubbled and closed. Basten rolled his shoulders and cracked his neck with a sickening snap, and beneath those insane blue eyes, there spread a proud smile.",
       {
        "stage": {
@@ -676,9 +712,15 @@
        "lines": [
         "“That was pretty clever,” he said. “Maybe I misjudged you, son.”",
         "He started to laugh."
-       ]
+       ],
+       "hold": 3.5,
+       "rest": 2.5
       },
-      "Etan ran."
+      {
+       "text": "Etan ran.",
+       "hold": 1,
+       "arrive": "cut"
+      }
      ]
     },
     {
@@ -688,18 +730,30 @@
       "He burst through the front door into the pouring rain, with Hestin hovering in the smoke at his shoulder. He ran through the garden and tore open the gate. Behind him the laughter went on and on. And above it, from the high window in the tower, he heard a small voice.",
       {
        "text": "“*ETAN!*”",
-       "shout": true
+       "shout": true,
+       "hold": 1.5,
+       "arrive": "cut"
       },
-      "He stopped.",
+      {
+       "text": "He stopped.",
+       "hold": 2
+      },
       "The rain was very loud. He could have told himself that he had imagined it. He stood in the road with his back to the house, and he knew exactly who it was. It was the voice that had asked him for a glass of water. *I don’t want to walk through the dark alone.*",
       {
        "text": "“*Etan! Wait! Please! Don’t leave us here!*”",
-       "shout": true
+       "shout": true,
+       "hold": 1.5,
+       "arrive": "cut"
       },
-      "He knew that if he turned around, he would go back. And he knew that if he went back, he would never leave.",
+      {
+       "text": "He knew that if he turned around, he would go back. And he knew that if he went back, he would never leave.",
+       "hold": 2
+      },
       {
        "text": "He did not turn around. He began to walk, and then he ran.",
-       "beat": true
+       "beat": true,
+       "hold": 3,
+       "arrive": "slow"
       }
      ]
     },
@@ -716,7 +770,9 @@
        },
        "lines": [
         "But he had never been able to learn that tune without thinking of a garden, and four small figures in it, a long way down."
-       ]
+       ],
+       "hold": 5,
+       "rest": 3
       }
      ]
     },
@@ -749,7 +805,10 @@
         "layout": "plate"
        }
       },
-      "Indigo looked up.",
+      {
+       "text": "Indigo looked up.",
+       "hold": 1
+      },
       {
        "art": {
         "src": "open-eyes/indigo-up.webp",
@@ -770,7 +829,9 @@
         "In the high window at the top of the tower, someone had lit a candle.",
         "It burned there, small and steady behind the grimy glass. He did not breathe. He did not blink. A shadow crossed in front of it. Then the light went out, and there was only the window, and the grey sky reflected in it."
        ],
-       "ambience": "rain"
+       "ambience": "rain",
+       "hold": 5,
+       "rest": 3
       },
       "He watched for a very long time. It did not come again.",
       {
@@ -785,10 +846,15 @@
         }
        ]
       },
-      "His father was in there. He was still alive. And he was not alone.",
+      {
+       "text": "His father was in there. He was still alive. And he was not alone.",
+       "hold": 2
+      },
       {
        "text": "Indigo would keep his eyes open for as long as they needed to be.",
-       "beat": true
+       "beat": true,
+       "hold": 3,
+       "arrive": "slow"
       }
      ]
     }

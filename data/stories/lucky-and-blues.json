@@ -251,7 +251,11 @@
        }
       },
       "They fell to arguing about it. Bodgkin sipped at his Firejack, and it burned all the way down. He truly hated the stuff. As he set the glass back on the bar, every breath of air seemed to go out of the room.",
-      "The door banged open.",
+      {
+       "text": "The door banged open.",
+       "hold": 1.5,
+       "arrive": "cut"
+      },
       "The music stopped. Two figures in hooded white cloaks strode in. They walked to the center of the hall and halted there, and their hoods turned slowly from one side to the other. Then they threw them back.",
       "Bodgkin forgot to breathe. They had the shape of men, more or less, but they had been drawn too long, and all of their angles were too sharp. Their skin was the color of snow. In place of hair, a pale and holy fire clung about their heads. Their robes were white, and their loose trousers were tucked into boots of wrapped white cloth. Their eyes were black, and a white static moved in them. They were two of the most beautiful creatures that he had ever seen, and every hair upon his ears was standing on end.",
       {
@@ -337,7 +341,11 @@
         "layout": "left"
        }
       },
-      "“*RUN!*” yelled Lucky, and there was fear in his voice.",
+      {
+       "text": "“*RUN!*” yelled Lucky, and there was fear in his voice.",
+       "hold": 1,
+       "arrive": "cut"
+      },
       "All hell broke loose. Patrons scrambled over one another to hide or to flee, though where they meant to flee to, they had no idea. The strangers struck, and struck again, almost too fast to see, trying to get past Lucky to the small Velkin behind him, and their blows slid from his forearms like water. Then there was a roar, and Blue came flying through the air with the cleaver raised above his head. One of the pair spun aside. The blade passed through the space where its neck had been and buried itself in the floor. The creature swung down at Blue’s throat with the back of its hand. With a crack of splintering wood, he tore the cleaver free and brought it up, faster than any man of his size had a right to. The spine of it met the thing’s elbow and bent it the wrong way.",
       {
        "art": {
@@ -374,7 +382,10 @@
        }
       },
       "They came together with a crash. Bodgkin dragged himself beneath a table with his hand clamped to his shoulder. He could scarcely follow what he was seeing. Blades sprang from the strangers’ hands out of nowhere, and they twisted their bodies into impossible shapes to escape every counterblow. Even with one arm, the wounded one was too much for Blue. Small cuts were opening all over him. The cleaver was getting slower. Lucky still moved as casually as if he were dancing, but there was sweat running down his face, and Bodgkin saw his eyes flick toward his friend.",
-      "Lucky put a hand in his pocket and took out a coin.",
+      {
+       "text": "Lucky put a hand in his pocket and took out a coin.",
+       "hold": 1.5
+      },
       {
        "art": {
         "src": "lucky-and-blues/coin-flip.webp",
@@ -403,20 +414,29 @@
       },
       {
        "text": "It rang.",
-       "beat": true
+       "beat": true,
+       "hold": 3.5,
+       "arrive": "slow"
       },
       "Bodgkin had never been able to describe what happened next. He heard the note begin. Then he heard it end, and between the one and the other there was nothing. But Lucky was no longer where he had been. He was standing a yard to the left, breathing hard, and his knuckles were split and bloody. The coin was lying in his open palm. His eyes were closed, and his lips moved. *Thank you, Mother*, he seemed to say.",
       {
        "text": "And the strangers came apart.",
-       "beat": true
+       "beat": true,
+       "hold": 2.5
       },
       "Blow after blow fell upon them, all in the same instant, and there was no one there to strike them. Their beautiful faces split and buckled and turned black. Blue had been in the middle of a wild swing that could not have touched anything. Now, somehow, his feet were planted differently, and the arc of his blade led directly to a long white neck. He felt it. He did not question it. He threw all of his weight behind the stroke.",
       "Orange blood sprayed across his face. The creature was fast, even then. It got its one hand in the way of the blade, or its head would have left its shoulders. Both of them crashed to the floor. Lucky and Blue stood over them and raised their arms to finish it, but there was nothing beneath them but mist. It poured across the boards, under the door, and out into the dark.",
-      "It was very quiet.",
+      {
+       "text": "It was very quiet.",
+       "hold": 3
+      },
       "Blue ran to the threshold and looked out into the shadows. He looked back at his friend, and his eye was cold and intent.",
       "“Lucky?”",
       "Lucky scanned the darkness for a long moment. Then his body loosened. He waved a hand, stumbled back to the bar, reached across it for a bottle of starshine, and drank deeply. He let out a loud breath. The bottle came down hard on the counter, and his head came down next to it, and he did not spill a drop.",
-      "Blue let the cleaver fall, and the thud of it echoed.",
+      {
+       "text": "Blue let the cleaver fall, and the thud of it echoed.",
+       "hold": 2
+      },
       "“Lycel!” he shouted. “Play a happy one! There’s a round of Firejack on the bar! Come and get a pour, you mangy gawkers!”",
       {
        "text": "The harp struck up a lively tune. Lysarra’s voice shook a little on the first line, and then it steadied. Slowly the patrons crept back to their tables. Blue put two fingers in his mouth and whistled, and the homunculi came out of the kitchen. He pointed to what was left of the chevalier. They dragged it away between them, and a moment later one of them came back with a mop and a bucket.",
@@ -446,7 +466,10 @@
       "“It was fun while it lasted, hey?” he said.",
       "“I’m sorry that it had to come to this,” said Blue. He did not sound like a man who had won anything.",
       "Bodgkin hopped down and crossed the tavern. No one would look at him. He climbed the stairs and went along the hallway to his room, and as he fitted his key into the lock, he heard something on the other side of the door. He stopped with his hand on the latch.",
-      "Someone was whistling.",
+      {
+       "text": "Someone was whistling.",
+       "hold": 2
+      },
       "He pushed the door open. A man in a wide-brimmed hat was lounging against his chest. He lifted a hand in greeting.",
       "“Evening, friend,” he said. “It seems a fine predicament that you’ve got yourself into.”",
       {
@@ -525,8 +548,14 @@
       "Bodgkin had always loved to collect interesting things. But whatever was in there, Isaac knew it. He could not have said how he knew, only that a deep dread had begun to grow in him. He ran a finger along the silver, and the lid came loose at his touch, for he had been the one who made it. He reached down into the darkness within. There were all manner of things in there that he would dearly have liked to stop and look at. He pushed past them. His hand brushed against a roll of smooth old hide, and heat ran up his arm.",
       "He drew it out, untied it, and spread it upon the bed. The black cord bit him.",
       "He looked down. There was a neat cut across his thumb. A few drops of blood fell onto the map, and they did not soak in. They moved. They ran out in fine red lines across the faded land, and formed themselves into markings, and then into writing. It was a script that had been old before there were men to read it. Everyone would have told him that this was a map to a dragon’s egg. That was not what it said.",
-      "There was only one word. Isaac’s mouth fell open.",
-      "*Hajra*, he read.",
+      {
+       "text": "There was only one word. Isaac’s mouth fell open.",
+       "hold": 2
+      },
+      {
+       "text": "*Hajra*, he read.",
+       "hold": 2.5
+      },
       "A key turned in the lock. He made himself lean back against the chest, as casually as he could, and he began to whistle."
      ]
     },
@@ -682,7 +711,10 @@
        }
       },
       "At his belt hung a pair of long, hooked blades, black as a raven’s claws. Isaac knew those talons. He had learned to throw with them.",
-      "*How could he have found me so quickly?*",
+      {
+       "text": "*How could he have found me so quickly?*",
+       "hold": 2
+      },
       "He went to the bar and laid the copied key upon the counter. Then he picked up two full mugs that belonged to somebody else and kept walking.",
       "“Isaac?” said Blue. “You young pup, where have you been? You still owe me five sovereigns from…”",
       "A hand came to rest on Isaac’s chest. Lucky had sat up. He was looking at the man in the corner, and then at Isaac, and there was a warning in his eyes.",
@@ -730,7 +762,10 @@
        }
       },
       "He took a step, and then he turned back. He put his hand on his brother’s hair, very lightly, as he used to.",
-      "“I should have taken you with me,” he said.",
+      {
+       "text": "“I should have taken you with me,” he said.",
+       "hold": 3
+      },
       "He walked out of the tavern and into the shadows. A few moments later, a small hooded figure with a very large chest upon its back hurried across the room after him and out the door.",
       {
        "art": {
@@ -742,7 +777,10 @@
        }
       },
       "Bluejay could only watch them go. When at last the breath came back to him, he sat for a long time with his fists clenched on the tabletop, and anger boiled within him. He had been so close. He had been too cocky, and he had let himself be talked to. He would never make that mistake again.",
-      "He touched his hair. Then he realized what he was doing, and he snatched his hand away.",
+      {
+       "text": "He touched his hair. Then he realized what he was doing, and he snatched his hand away.",
+       "hold": 3
+      },
       {
        "art": {
         "src": "lucky-and-blues/bluejay-hair.webp",

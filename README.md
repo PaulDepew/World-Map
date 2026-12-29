@@ -64,6 +64,8 @@ A block is one of these:
 | `{ "verse": [] }` | A stanza, one string for each line |
 | `{ "sign", "label" }` | A painted sign, with a label for screen readers |
 
+Any block may also carry timing for Play, which turns the pages by itself (see `js/reader/play.js`). `"hold": 3` rests there for three seconds longer than the words need, and `"arrive"` is `slow` or `cut`. On a painting, `hold` is the time it has to itself and `rest` is the silence after its last line. Play works without any of this, and it is offered on every story that has drawings.
+
 Drawings go in `assets/stories/<story id>`, cut out on pure white, as WebP. The white takes the color of the page. Every drawing needs alt text and can be used only once, and `npm run check` makes sure of both. A story's `cover` in `stories.json` has a `tone` color, an `ambience` (see `js/reader/ambience.js`), and either `art` or a `sigil`.
 
 ## How it is organized

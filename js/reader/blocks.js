@@ -11,8 +11,12 @@ export const picture = ({ src, width, height, alt }, props = {}) => h('img', { s
 export function drawing(art, look, extra) {
   const shape = art.width / art.height;
   const tall = shape < 0.62 ? ' is-tall' : shape > 1.9 ? ' is-long' : '';
-  return h('figure', { class: `art is-${art.layout ?? 'plate'}${tall}`, 'data-enter': art.enter ?? null },
+  const figure = h('figure', { class: `art is-${art.layout ?? 'plate'}${tall}`, 'data-enter': art.enter ?? null },
     h('button', { type: 'button', class: 'art-open', onclick: () => look(art) }, h('span', { class: 'sr' }, 'Look closer: '), picture(art)), extra);
+  // The stylesheet keeps the right space for a picture from these, so that nothing moves when it loads.
+  figure.style.setProperty('--w', art.width);
+  figure.style.setProperty('--r', shape);
+  return figure;
 }
 
 /** Words in the text that hide a small sketch. The sketch opens under the paragraph, or in the margin where there is one. */
@@ -65,6 +69,16 @@ function panorama({ stage: art, lines, ambience }, look) {
 
 /** One block of a story, as described in the README. */
 export function block(each, look) {
+  const node = shape(each, look);
+  // Timing for Play, set by hand: how long to rest here, in seconds, and how the page arrives.
+  const timed = node.matches('[data-line], .art') ? node : node.querySelector('[data-line], .art');
+  if (each.hold) timed.dataset.hold = each.hold;
+  if (each.arrive) timed.dataset.arrive = each.arrive;
+  if (each.rest) node.querySelector('p:last-child').dataset.hold = each.rest;
+  return node;
+}
+
+function shape(each, look) {
   if (typeof each === 'string') return h('p', { 'data-line': '' }, emphasis(each));
   if (each.art) return drawing(each.art, look);
   if (each.stage) return panorama(each, look);
