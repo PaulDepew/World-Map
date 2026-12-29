@@ -31,8 +31,9 @@ for (const entry of lore) {
   const where = `lore/${entry.id}`;
   expect(known.category.has(entry.cat), `${where}: no category "${entry.cat}"`);
   expect(entry.name && entry.kind && entry.group && entry.lead && entry.body?.length, `${where}: name, kind, group, lead and body are all needed`);
-  for (const file of [entry.image, entry.thumb]) expect(!file || existsSync(`${root}assets/lore/${file}`), `${where}: missing picture ${file}`);
-  expect(!entry.image || entry.alt, `${where}: a picture needs alt text`);
+  for (const file of [entry.image, entry.thumb, entry.card, entry.photo?.image]) expect(!file || existsSync(`${root}assets/lore/${file}`), `${where}: missing picture ${file}`);
+  expect((!entry.image || entry.alt) && (!entry.photo || entry.photo.alt), `${where}: a picture needs alt text`);
+  for (const { id } of (entry.sections ?? []).flatMap(({ family = [] }) => family)) expect(known.lore.has(id) && lore.find((item) => item.id === id).card, `${where}: "${id}" needs an entry with a card to stand in a family`);
   expect(!entry.quiz || known.quiz.has(entry.quiz), `${where}: no quiz "${entry.quiz}"`);
 }
 for (const quiz of atlas.quizzes) {

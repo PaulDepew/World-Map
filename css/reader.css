@@ -224,6 +224,10 @@
 .art.is-left { float: left; clear: both; margin-right: 1.5em; } .art.is-right { float: right; clear: both; margin-left: 1.5em; }
 .art.is-bust { width: min(310px, 74%); }
 .art:is(.is-plate, .is-bust, .is-wide, .is-bleed, .is-ghost) { clear: both; }
+/* A finished painting, framed, and a photograph, which is only itself */
+.reader .book .art.is-painting.is-painting, .reader .found .art.is-photo.is-photo { background: none; mix-blend-mode: normal; }
+.reader .book .art.is-painting.is-painting { width: min(100%, var(--fit)); padding: 0; box-shadow: 0 14px 40px rgb(0 0 0 / .55); clear: both; } .reader .art:is(.is-painting, .is-photo) img { mix-blend-mode: normal !important; }
+.reader .found .art.is-photo.is-photo { width: min(230px, 66%); margin: 1.5em auto 1.3em; padding: 8px 8px 3px; background: #e6e1d3; box-shadow: 0 3px 9px rgb(40 30 10 / .45); rotate: 2.4deg; } .art.is-photo img { filter: sepia(.3) contrast(.94); }
 /* Two drawings that belong side by side */
 .art.is-half { float: left; width: 48%; margin: 1.6em 1%; }
 .art.is-half + :not(.is-half), :not(.is-half) + .art.is-half { clear: both; }
@@ -316,13 +320,6 @@
 .onward { display: grid; gap: 8px; }
 .unopened { min-height: 100%; padding: 20vh 24px; font: 400 1.25rem/1.5 var(--book); text-align: center; } .unopened h1 { color: var(--mark); font: 400 2.5rem/1 var(--display); } .unopened h1:focus { outline: none; } .unopened a { color: var(--mark); }
 .reader .scene :focus-visible { outline-color: var(--mark); }
-
-/* A drawing, looked at closely */
-.look { max-width: 96vw; max-height: 96dvh; padding: 14px 14px 6px; background: #ebe4cc; border: 0; box-shadow: 0 20px 70px rgb(0 0 0 / .7); color: #1f1b14; text-align: center; }
-.look[open] { display: grid; justify-items: center; gap: 4px; }
-.look::backdrop { background: rgb(6 8 9 / .86); }
-.look img { max-width: 100%; max-height: calc(96dvh - 76px); width: auto; height: auto; mix-blend-mode: multiply; }
-.look .reader-button:hover { color: #7a2416; } .look :focus-visible { outline-color: #7a2416; }
 
 @media (max-width: 860px) {
   .cover.has-art:not(.is-full) { grid-template-columns: minmax(0, 1fr); gap: 0; align-content: center; }

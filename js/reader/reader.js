@@ -1,4 +1,5 @@
 import { $, h, svg, formatNumber } from '../core/dom.js';
+import { look as lookAt, lookAway } from '../core/look.js';
 import { routeTo } from '../core/router.js';
 import { bookmark } from '../core/store.js';
 import { createAmbience } from './ambience.js';
@@ -22,13 +23,8 @@ export function createReader(atlas, kit) {
   const { writer, heading, minutes } = kit;
   let open = null; // { id, lines, starts, stop }
 
-  // The drawing that is being looked at closely.
-  const looking = h('dialog', { class: 'look', 'aria-label': 'Drawing', onclick: ({ target }) => { if (target === looking) looking.close(); } });
-  document.body.append(looking);
-  const look = (art) => {
-    looking.replaceChildren(picture(art, { loading: 'eager' }), h('button', { type: 'button', class: 'reader-button', onclick: () => looking.close() }, 'Close'));
-    looking.showModal();
-  };
+  // A drawing, looked at closely.
+  const look = (art) => lookAt(picture(art, { loading: 'eager' }), { cutout: art.layout !== 'photo' && art.layout !== 'painting', name: 'Drawing' });
 
   function cover(story, mark) {
     const { cover: face } = story;
@@ -190,7 +186,7 @@ export function createReader(atlas, kit) {
     open = null;
     root.onscroll = null;
     root.hidden = true;
-    if (looking.open) looking.close();
+    lookAway();
     root.replaceChildren();
     delete document.body.dataset.reading;
   }

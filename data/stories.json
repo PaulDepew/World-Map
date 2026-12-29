@@ -52,7 +52,7 @@
     "alt": "Selene from behind, dark-haired and cloaked, looks out from a balcony at the moon over a ruined city."
    }
   },
-  "drawings": 62
+  "drawings": 65
  },
  {
   "id": "the-great-hunt",
@@ -358,7 +358,7 @@
     "alt": "Isen Grimm strolls down the middle of a laid banquet table with his hands in his pockets, his jacket coming apart into shadow."
    }
   },
-  "drawings": 72
+  "drawings": 73
  },
  {
   "id": "the-wall",
@@ -535,6 +535,7 @@
   "mentions": [
    "lore/aelves",
    "lore/captain-sykes",
+   "lore/crowfeather",
    "lore/cyrene",
    "lore/dymmale",
    "lore/elenel",

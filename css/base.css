@@ -67,6 +67,14 @@ a { color: var(--yellow); }
 /* A story covers the window. What lies under it leaves the tab order and the accessibility tree, and keeps its size. */
 body[data-reading] > :is(.bar, .stage, .panel) { visibility: hidden; }
 
+/* A picture, looked at closely */
+.look { max-width: 96vw; max-height: 96dvh; padding: 14px 14px 6px; background: #14181a; border: 0; box-shadow: 0 20px 70px rgb(0 0 0 / .7); color: #e8ece6; text-align: center; }
+.look[open] { display: grid; justify-items: center; gap: 4px; }
+.look::backdrop { background: rgb(6 8 9 / .86); }
+.look img { max-width: 100%; max-height: calc(96dvh - 76px); width: auto; height: auto; }
+.look-close { min-width: 44px; height: 44px; padding: 0 14px; background: none; border: 1px solid transparent; font: 400 1.1875rem/1 var(--label); letter-spacing: .04em; } .look-close:hover { border-color: currentColor; }
+.look.is-cutout { background: #ebe4cc; color: #1f1b14; } .look.is-cutout img { mix-blend-mode: multiply; } .look.is-cutout :focus-visible { outline-color: #7a2416; }
+
 /* Top bar */
 .bar { position: relative; z-index: 1200; display: flex; align-items: center; gap: 24px; padding: 0 16px; background: var(--ink); }
 .brand { margin: 0; font: 700 2rem/1 var(--title); letter-spacing: .01em; text-transform: uppercase; }

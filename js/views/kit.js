@@ -42,6 +42,7 @@ export function createKit(atlas) {
     const fresh = (text) => linked(text, new Set(self ? [self] : [])); // tables are looked up, not read through, so every cell links
     const w = {
       prose,
+      href: (type, id) => hrefFor(route, type, id),
       name: (type, item) => h('a', { href: hrefFor(route, type, item.id) }, item.name ?? item.title),
       paragraphs: (texts = []) => texts.map((text) => h('p', {}, prose(text))),
       list: (items) => h('ul', { class: 'plain' }, items.map((item) => h('li', {}, prose(item)))),
@@ -100,5 +101,8 @@ export function createKit(atlas) {
 
   const itemLink = (href, icon, title, note, stub) => h('a', { class: `item${stub ? ' is-stub' : ''}`, href }, icon && h('img', { src: icon, alt: '', loading: 'lazy' }), h('span', {}, title, note && h('small', {}, note), stub && h('span', { class: 'sr' }, ' (in process)')));
 
-  return { rule, star, heading, minutes, drafted, iconOf, quizCard, quizCards, hrefFor, writer, marks, process, draftNote, share, crumbs, storiesOf, otherNames, filter, itemLink };
+  /** A portrait with a name beneath it, for people who are known by their faces. */
+  const portraitLink = (href, item, note) => h('a', { class: 'item is-portrait', href }, h('img', { src: `assets/lore/${item.card}`, alt: '', loading: 'lazy', width: 330, height: 440 }), h('span', {}, item.name, note && h('small', {}, note)));
+
+  return { rule, star, heading, minutes, drafted, iconOf, quizCard, quizCards, hrefFor, writer, marks, process, draftNote, share, crumbs, storiesOf, otherNames, filter, itemLink, portraitLink };
 }

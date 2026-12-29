@@ -128,6 +128,25 @@ a.button { display: inline-grid; place-items: center; }
 .figure { margin: 0 0 18px; }
 .figure img { display: block; width: 100%; max-height: 460px; object-fit: contain; object-position: 50% 0; }
 .figure.is-diagram { padding: 4px; background: #0a0d0f; }
+.figure-open { display: block; width: 100%; padding: 0; background: none; border: 0; cursor: zoom-in; }
+.figure figcaption { margin-top: 7px; color: var(--muted); font: italic 400 1rem/1.35 var(--quote); }
+.figure.is-portrait { max-width: 360px; margin-inline: auto; } .figure.is-portrait img { max-height: none; aspect-ratio: 2 / 3; object-fit: cover; border: 1px solid var(--yellow-dim); }
+.figure.is-photo { clear: both; width: 190px; margin: 34px 14px 12px auto; padding: 7px 7px 3px; background: #dcd7c9; box-shadow: 0 4px 14px rgb(0 0 0 / .5); rotate: 2.6deg; } .figure.is-photo img { filter: sepia(.3) contrast(.94); }
+.figure.is-photo figcaption { margin: 4px 2px 5px; color: #4a4335; font-size: .875rem; line-height: 1.25; }
+
+/* Portraits in rows. In the Church's own order, the Mother stands over the rest, and one of the Family stands apart. */
+.leaf .item.is-portrait { display: block; height: 100%; padding: 0; background: var(--ink-3); border: 1px solid var(--line); border-radius: 0; color: var(--text); line-height: 1.2; text-decoration: none; }
+.leaf .item.is-portrait:hover { background: var(--hover); border-color: var(--yellow); }
+.group.is-lore .item.is-portrait img, .item.is-portrait img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; border-radius: 0; object-fit: cover; }
+.item.is-portrait span { display: block; padding: 8px 10px 9px; color: var(--yellow); font: 400 1.125rem/1.1 var(--display); } .item.is-portrait small { margin-top: 3px; color: var(--muted); font: 400 .9375rem/1.25 var(--body); }
+.group.is-gallery > ul, .family { display: grid; grid-template-columns: repeat(auto-fill, minmax(124px, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.group.is-gallery > ul li:not(:has(.is-portrait)) { grid-column: 1 / -1; }
+.family { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.family .item.is-portrait span { padding: 7px 7px 8px; font-size: 1.0625rem; text-wrap: balance; }
+.family li:is(:first-child, :last-child) { grid-column: 1 / -1; } .leaf .family li:is(:first-child, :last-child) .item { display: grid; grid-template-columns: 150px 1fr; align-items: center; }
+.family li:first-child .item.is-portrait span { padding-inline: 20px; font-size: 1.625rem; } .family li:last-child .item.is-portrait span { padding-inline: 20px; font-size: 1.1875rem; }
+.leaf .family li:last-child .item { grid-template-columns: 96px 1fr; border-style: dashed; } .family li:last-child { margin-top: 10px; }
+
 .leaf blockquote { margin: 0 0 18px; padding: 2px 0 2px 16px; border-left: 3px solid var(--yellow-dim); }
 .leaf blockquote p { margin: 0; font: italic 400 1.1875rem/1.4 var(--quote); }
 .leaf blockquote footer { margin-top: 4px; color: var(--muted); }

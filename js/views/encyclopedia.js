@@ -1,24 +1,26 @@
 import { h } from '../core/dom.js';
+import { look } from '../core/look.js';
 import { routeTo } from '../core/router.js';
 
 /** The encyclopedia, its entries and the Grand Design. */
-export function encyclopediaViews(atlas, { rule, star, heading, iconOf, quizCard, quizCards, writer, marks, draftNote, share, crumbs, otherNames, filter, itemLink }) {
+export function encyclopediaViews(atlas, { rule, star, heading, iconOf, quizCard, quizCards, writer, marks, draftNote, share, crumbs, otherNames, filter, itemLink, portraitLink }) {
   function encyclopedia(route) {
     const listOf = (category) => {
       const groups = new Map();
       for (const item of atlas.entries.filter(({ cat }) => cat === category.id)) groups.set(item.group, [...(groups.get(item.group) ?? []), item]);
       return groups;
     };
-    const row = (item, note = item.kind) => ({
-      row: h('li', {}, itemLink(routeTo({ view: 'lore', id: item.id }), iconOf('lore', item), item.name, note)),
+    const row = (item, face) => ({
+      row: h('li', {}, face && item.card ? portraitLink(routeTo({ view: 'lore', id: item.id }), item) : itemLink(routeTo({ view: 'lore', id: item.id }), iconOf('lore', item), item.name, item.kind)),
       text: [item.name, ...(item.alias ?? [])].join(' ').toLowerCase(),
     });
     if (route.id) {
       const category = atlas.category(route.id);
       const quiz = atlas.meta.quizzes.find(({ cat }) => cat === category.id);
       const entries = [...listOf(category)].map(([name, list]) => {
-        const items = list.map((item) => row(item));
-        return { group: h('div', { class: 'group is-lore' }, h('h3', {}, name), h('ul', {}, items.map((each) => each.row))), items, text: name.toLowerCase() };
+        const gallery = list.filter(({ card }) => card).length > 3;
+        const items = list.map((item) => row(item, gallery));
+        return { group: h('div', { class: `group is-lore${gallery ? ' is-gallery' : ''}` }, h('h3', {}, name), h('ul', {}, items.map((each) => each.row))), items, text: name.toLowerCase() };
       });
       const { input, empty } = filter(entries, `Filter ${category.name} by name`);
       return { title: category.name, nodes: [
@@ -54,8 +56,18 @@ export function encyclopediaViews(atlas, { rule, star, heading, iconOf, quizCard
     ] };
   }
 
+  /** A picture that opens larger when it is selected. */
+  function figure(art, shape) {
+    const image = (props) => h('img', { src: `assets/lore/${art.image}`, alt: art.alt, ...props });
+    return h('figure', { class: `figure${shape}` },
+      h('button', { type: 'button', class: 'figure-open', onclick: () => look(image()) }, h('span', { class: 'sr' }, 'Look closer: '), image({ loading: 'lazy' })),
+      art.caption && h('figcaption', {}, art.caption));
+  }
+  const shapeOf = (item) => (item.cat === 'aether' ? ' is-diagram' : item.card && !item.sheet ? ' is-portrait' : '');
+
   function loreBody(item, route, w) {
-    const section = ({ title, body, items, list, verse, numbered }) => [heading(title), w.paragraphs(body),
+    const section = ({ title, body, items, list, verse, numbered, family }) => [heading(title), w.paragraphs(body),
+      family && h('ul', { class: 'family' }, family.map(({ id, text }) => h('li', {}, portraitLink(w.href('lore', id), atlas.lore.get(id), text)))),
       list && w.list(list), items && w.runIn(items),
       numbered && h('ol', { class: 'plain' }, numbered.map((text) => h('li', {}, w.prose(text)))),
       verse && h('div', { class: 'verse' }, verse.map(({ lines, response }) => h('div', {}, h('p', {}, lines.map((line, at) => [at > 0 && h('br'), w.prose(line)])), response && h('p', { class: 'response' }, response))))];
@@ -66,7 +78,7 @@ export function encyclopediaViews(atlas, { rule, star, heading, iconOf, quizCard
     const stories = pick('story');
     return [
       item.lead && h('p', { class: 'lead' }, item.lead),
-      item.image && h('figure', { class: item.cat === 'aether' ? 'figure is-diagram' : 'figure' }, h('img', { src: `assets/lore/${item.image}`, alt: item.alt, loading: 'lazy' })),
+      item.image && figure(item, shapeOf(item)),
       item.quote && h('blockquote', {}, h('p', {}, '“', w.prose(item.quote[0]), '”'), h('footer', {}, w.prose(item.quote[1]))),
       (item.stats || item.alias) && w.stats([['Also called', otherNames(item)], ...(item.stats ?? [])]),
       h('div', { class: 'body' }, item.draft && star(), w.paragraphs(item.body)),
@@ -75,6 +87,7 @@ export function encyclopediaViews(atlas, { rule, star, heading, iconOf, quizCard
       item.quiz && h('div', { class: 'quiz-slot' }, quizCard(atlas.quiz(item.quiz))),
       onMap.length > 0 && [heading('On the Map'), h('div', { class: 'pairs' }, h('ul', { class: 'links' }, onMap.map((id) => w.card(atlas.place.has(id) && pick('place').includes(id) ? 'place' : 'region', id))))],
       see.length > 0 && [heading('See Also'), h('div', { class: 'pairs' }, w.cards('lore', see, (entry) => entry.kind))],
+      item.photo && figure(item.photo, ' is-photo'),
       stories.length > 0 && [heading('In the Stories'), h('ul', { class: 'inline' }, stories.map((id) => h('li', {}, w.name('story', atlas.story.get(id)))))],
       w.mentioned('lore', item.id, [...marks('lore', see), ...marks('story', stories), ...marks('place', onMap), ...marks('region', onMap)]),
       draftNote(item),

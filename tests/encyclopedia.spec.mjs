@@ -73,3 +73,36 @@ test('a quiz opens from its card and from search, and Back returns to the atlas'
   await expect(page).toHaveURL('https://pauldepew.github.io/Faiths-of-Aeterno/');
   await page.close();
 });
+
+test('the Church shows its Family as portraits, each leading to its page and opening larger', async ({ page }) => {
+  await open(page, '#/lore/church-reverent-mother');
+  const family = entry(page).locator('.family .item');
+  await expect(family).toHaveCount(10);
+  await family.filter({ hasText: 'The Librarian' }).click();
+  await expect(page).toHaveTitle('The Librarian | Aeterno');
+  await expect(entry(page).locator('.figure figcaption')).toBeVisible();
+  await entry(page).getByRole('button', { name: /^Look closer: A hooded woman/ }).click();
+  const viewer = page.getByRole('dialog', { name: 'Picture' });
+  await expect(viewer.getByRole('img')).toBeVisible();
+  const box = await viewer.boundingBox();
+  const { width, height } = page.viewportSize();
+  expect(box.x >= 0 && box.y >= 0 && box.x + box.width <= width && box.y + box.height <= height).toBe(true);
+  await page.keyboard.press('Escape');
+  await expect(viewer).toBeHidden();
+  await expect(page).toHaveTitle('The Librarian | Aeterno'); // Escape closed the picture, and not the page
+  await expect(entry(page).locator('.mentions')).toContainText('The Church of the Reverent Mother');
+  await open(page, '#/encyclopedia/faiths');
+  await expect(entry(page).locator('.is-gallery .is-portrait')).toHaveCount(10);
+});
+
+test('every picture in the encyclopedia loads and has words for those who cannot see it', async ({ page }) => {
+  await open(page);
+  const broken = await page.evaluate(async () => {
+    const entries = await (await fetch('data/lore.json')).json();
+    const files = entries.flatMap((item) => [item.image, item.thumb, item.card, item.photo?.image].filter(Boolean).map((file) => [file, item.id]));
+    const out = [];
+    await Promise.all(files.map(async ([file, id]) => { const image = new Image(); image.src = `assets/lore/${file}`; try { await image.decode(); } catch { out.push(`${id}: ${file}`); } }));
+    return [...out, ...entries.filter(({ image, alt }) => image && !alt).map(({ id }) => `${id}: no words`)];
+  });
+  expect(broken).toEqual([]);
+});

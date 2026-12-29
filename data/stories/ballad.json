@@ -287,6 +287,15 @@
       },
       {
        "art": {
+        "src": "ballad/carter-young.webp",
+        "width": 900,
+        "height": 1350,
+        "alt": "Carter Randall as a young man, smiling behind round red spectacles, a book under his arm. On the table behind him lie a war map, a rose, a feather, a dagger and a half-eaten pie, and there is a hat or a shield or a shawl on every chair.",
+        "layout": "painting"
+       }
+      },
+      {
+       "art": {
         "src": "ballad/orrery.webp",
         "width": 765,
         "height": 529,
@@ -330,6 +339,15 @@
        ],
        "hold": 3,
        "rest": 4
+      },
+      {
+       "art": {
+        "src": "ballad/carter-jars.webp",
+        "width": 900,
+        "height": 1350,
+        "alt": "Carter Randall, older, his fists closed and burning branches at his shoulders. Shelves of tiny worlds in jars crowd the walls. On the table are a covered dinner, an unopened letter and a lyre with a broken string, and the door stands open.",
+        "layout": "painting"
+       }
       },
       "Taelos was here. He was warm, and she had been cold for such a long time. I will not excuse what they did. But I will not call it wicked, either. She was lonely, and he saw her. That was all.",
       {
@@ -620,6 +638,15 @@
     "height": 481,
     "alt": "Lycius looks up from beneath the brim of his hat, very nearly smiling.",
     "layout": "plate"
+   }
+  },
+  {
+   "art": {
+    "src": "ballad/photograph.webp",
+    "width": 720,
+    "height": 439,
+    "alt": "An old photograph of twelve people crowded around a table by candlelight, some of them laughing. One of them has a small animal on his head.",
+    "layout": "photo"
    }
   }
  ],

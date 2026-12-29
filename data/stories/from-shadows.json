@@ -835,6 +835,15 @@
    }
   },
   "I knew nothing of it until years afterward. I found it in the archive while I was looking for something else.",
+  {
+   "art": {
+    "src": "from-shadows/photograph.webp",
+    "width": 720,
+    "height": 439,
+    "alt": "An old photograph of twelve people crowded around a table by candlelight, some of them laughing. One of them has a small animal on his head.",
+    "layout": "photo"
+   }
+  },
   "He did bring me dinner.",
   {
    "art": {

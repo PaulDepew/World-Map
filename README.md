@@ -35,7 +35,7 @@ All the writing is in `data/`. Edit the files on GitHub or in any text editor.
 
 - **Fill in a place that is in process.** Add a `body`, which is a list of paragraphs. The entry and its map marker change by themselves.
 - **Every other field is optional.** `lead`, `pop`, `people`, `trades`, `govern`, `leader`, `defenses`, `faith`, `fame`, `role` and `hooks` appear when they are present.
-- **Add to the encyclopedia.** An entry in `lore.json` needs an `id`, `name`, `cat` (a category from `atlas.json`), `group`, `kind`, `lead` and `body`. It may also have `sections`, `stats`, `quote`, `table`, `see` and a picture from `assets/lore`.
+- **Add to the encyclopedia.** An entry in `lore.json` needs an `id`, `name`, `cat` (a category from `atlas.json`), `group`, `kind`, `lead` and `body`. It may also have `sections`, `stats`, `quote`, `table`, `see` and an `image` from `assets/lore` with its `alt` text and a `caption`. A portrait also has a `thumb` for lists and a `card` for galleries, and a category with more than three cards in a group shows them as portraits. A section with a `family` list, as on the Church's page, sets portraits in the Church's own order.
 - **Links make themselves.** Write plain text. The first mention of any known name on a page becomes a link, and the page it leads to lists it under “Mentioned in”. If an entry goes by other names, list the exact phrases in its `match`. To stop a name from linking, add `"nolink": true`.
 - **Feature a page on a city.** Put its `id` in the city's `lore` list. For a short history, use the `tales` list.
 - **Link a quiz.** The quizzes are listed under `quizzes` in `atlas.json`. Each shows on the Encyclopedia page, on its category, in search, and on every entry in `lore.json` that names its `id` in a `quiz` field.
@@ -55,7 +55,7 @@ A block is one of these:
 | Block | Shows |
 | --- | --- |
 | `"Text with *emphasis*."` | A paragraph |
-| `{ "art": { "src", "width", "height", "alt", "layout" } }` | A drawing. `layout` is `plate`, `wide`, `bust` (small and centered), `left`, `right`, `half` (two side by side), `bleed` or `ghost`. `"enter": "left"` or `"right"` makes it arrive from the way it is moving |
+| `{ "art": { "src", "width", "height", "alt", "layout" } }` | A drawing. `layout` is `plate`, `wide`, `bust` (small and centered), `left`, `right`, `half` (two side by side), `bleed`, `ghost`, `painting` (a finished picture, not a cut-out) or `photo`. `"enter": "left"` or `"right"` makes it arrive from the way it is moving |
 | `{ "text", "glimpses": [{ "on", "src", … }] }` | A paragraph where the words in `on` open a small sketch |
 | `{ "stage": { "src", "width", "height", "alt" }, "lines": [], "ambience", "camera", "at" }` | A painting that fills the window while those lines of the story pass over it. With no lines, it is only looked at. `ambience` is optional weather inside the picture. `camera` is `across`, `back`, `in`, `out`, `down` or `up`, and `at` is the point it goes to or comes from, as two percentages. `"paper": true` is for a cut-out drawing |
 | `{ "text", "beat": true }` | A line that stands alone |
@@ -75,7 +75,7 @@ Drawings go in `assets/stories/<story id>`, cut out on pure white, as WebP. The 
 
 | Folder | Holds |
 | --- | --- |
-| `js/core` | Data, links between pages, addresses, saved settings, building elements |
+| `js/core` | Data, links between pages, addresses, saved settings, building elements, the picture viewer |
 | `js/map` | The map and its hover card |
 | `js/ui` | The sidebar and search |
 | `js/views` | The sidebar's pages, one file for each kind |
