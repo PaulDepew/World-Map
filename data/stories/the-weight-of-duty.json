@@ -186,7 +186,163 @@
        "camera": "down",
        "lit": "sun",
        "hold": 2.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "the-weight-of-duty/tycho-lost-depth.webp",
+        "air": "dust",
+        "light": "pale",
+        "cuts": [
+         "His arms",
+         "His eyes turned",
+         "His jaw",
+         "and he howled",
+         "When he spoke",
+         "and the words"
+        ],
+        "stir": [
+         [
+          22,
+          3,
+          8,
+          5,
+          2.4,
+          3.0,
+          1.8,
+          2
+         ],
+         [
+          20,
+          60,
+          20,
+          8,
+          3.0,
+          2.4,
+          1.7,
+          1.1
+         ],
+         [
+          50,
+          88,
+          46,
+          10,
+          4.8,
+          2.4,
+          1.6,
+          2.2
+         ]
+        ],
+        "shots": [
+         {
+          "x": 28,
+          "y": 78,
+          "zoom": 1.2,
+          "ambient": 0.06,
+          "lamp": 0.8,
+          "lampX": 25,
+          "lampY": 76,
+          "reach": 7,
+          "stir": 0.3,
+          "shade": 0.62,
+          "focus": 0.28
+         },
+         {
+          "x": 38,
+          "y": 36,
+          "zoom": 0.7,
+          "ambient": 0.13,
+          "lamp": 1.1,
+          "lampX": 35,
+          "lampY": 30,
+          "reach": 3.5,
+          "focus": 0.31
+         },
+         {
+          "x": 40,
+          "y": 36,
+          "zoom": 1.05,
+          "ambient": 0.13,
+          "lampX": 40,
+          "lampY": 35,
+          "reach": 4.5,
+          "shake": 0.35,
+          "stir": 0.6,
+          "focus": 0.3
+         },
+         {
+          "x": 26,
+          "y": 6,
+          "zoom": 1.9,
+          "ambient": 0.12,
+          "lampX": 26,
+          "lampY": 6,
+          "reach": 9,
+          "shake": 0.1,
+          "focus": 0.21
+         },
+         {
+          "x": 28,
+          "y": 7,
+          "zoom": 2.3,
+          "ambient": 0.1,
+          "lampX": 28,
+          "lampY": 7,
+          "reach": 10,
+          "shake": 0.3,
+          "focus": 0.21
+         },
+         {
+          "x": 27,
+          "y": 12,
+          "zoom": 1.3,
+          "ambient": 0.15,
+          "lamp": 1.2,
+          "lampX": 27,
+          "lampY": 10,
+          "reach": 5,
+          "shake": 1,
+          "stir": 1.6,
+          "focus": 0.19
+         },
+         {
+          "x": 52,
+          "y": 86,
+          "zoom": 1.1,
+          "ambient": 0.1,
+          "lamp": 1,
+          "lampX": 48,
+          "lampY": 84,
+          "reach": 5,
+          "shake": 0.15,
+          "stir": 2,
+          "focus": 0.64
+         },
+         {
+          "x": 66,
+          "y": 84,
+          "zoom": 1.5,
+          "ambient": 0.09,
+          "lampX": 66,
+          "lampY": 84,
+          "reach": 7,
+          "stir": 2.6,
+          "focus": 0.53
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.17,
+          "lamp": 1.15,
+          "lampX": 35,
+          "lampY": 35,
+          "reach": 2,
+          "shake": 0,
+          "stir": 1.4,
+          "shade": 0.45,
+          "focus": 0.27
+         }
+        ]
+       }
       },
       "“You hide behind the legacy of your ancestors and their whore mother. But soon you too shall feel the full force of the Dread Lord’s terrible power, you wretched pretender. He shall usher in an era of nightmares before he unites us all in bliss. Only the faithful shall share in his rewards and rule this new perfection!”",
       "He fell again to his knees, and his voice became a scream.",
@@ -229,7 +385,159 @@
        "camera": "up",
        "lit": "sun",
        "hold": 2.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "the-weight-of-duty/rhys-depth.webp",
+        "air": "dust",
+        "cuts": [
+         "and the high crown",
+         "Above him",
+         "as if waiting",
+         "His hand went",
+         "just as",
+         "Its icy touch",
+         "Without its"
+        ],
+        "stir": [
+         [
+          16,
+          62,
+          12,
+          22,
+          2.4,
+          1.8,
+          1.7,
+          0.9
+         ],
+         [
+          78,
+          64,
+          10,
+          20,
+          2.4,
+          1.8,
+          1.7,
+          0.9
+         ]
+        ],
+        "shots": [
+         {
+          "x": 50,
+          "y": 94,
+          "zoom": 0.9,
+          "ambient": 0.06,
+          "lamp": 0.8,
+          "lampX": 50,
+          "lampY": 92,
+          "reach": 7,
+          "shade": 0.6,
+          "focus": 0.89
+         },
+         {
+          "x": 50,
+          "y": 28,
+          "zoom": 0.72,
+          "ambient": 0.14,
+          "lamp": 1.1,
+          "lampX": 50,
+          "lampY": 22,
+          "reach": 3.5,
+          "driftY": 0.01,
+          "focus": 0.55
+         },
+         {
+          "x": 50,
+          "y": 8,
+          "zoom": 1.25,
+          "ambient": 0.13,
+          "lamp": 1.1,
+          "lampX": 50,
+          "lampY": 6,
+          "reach": 6,
+          "glow": 0.87,
+          "driftY": 0,
+          "focus": 0.35
+         },
+         {
+          "x": 50,
+          "y": 6,
+          "zoom": 0.8,
+          "ambient": 0.15,
+          "lampX": 50,
+          "lampY": 0,
+          "reach": 4,
+          "glow": 0.62,
+          "focus": 0.31
+         },
+         {
+          "x": 48,
+          "y": 12,
+          "zoom": 1.35,
+          "ambient": 0.12,
+          "lampX": 49,
+          "lampY": 11,
+          "reach": 7,
+          "glow": 0.25,
+          "focus": 0.36
+         },
+         {
+          "x": 66,
+          "y": 46,
+          "zoom": 1.2,
+          "ambient": 0.13,
+          "lampX": 64,
+          "lampY": 45,
+          "reach": 7,
+          "glow": 0.56,
+          "focus": 0.68
+         },
+         {
+          "x": 64,
+          "y": 46,
+          "zoom": 1.45,
+          "ambient": 0.12,
+          "lampX": 63,
+          "reach": 9,
+          "glow": 0.74,
+          "focus": 0.77
+         },
+         {
+          "x": 64,
+          "y": 47,
+          "zoom": 1.5,
+          "ambient": 0.09,
+          "lamp": 0.8,
+          "glow": -0.31,
+          "reach": 8,
+          "focus": 0.77
+         },
+         {
+          "x": 50,
+          "y": 40,
+          "zoom": 0.35,
+          "ambient": 0.09,
+          "lamp": 0.85,
+          "lampX": 50,
+          "lampY": 20,
+          "reach": 4,
+          "glow": 0.0,
+          "focus": 0.67
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.17,
+          "lamp": 1.15,
+          "lampX": 50,
+          "lampY": 18,
+          "reach": 2,
+          "glow": 0.43,
+          "shade": 0.45,
+          "focus": 0.71
+         }
+        ]
+       }
       },
       "But he was still of Caledon blood, and he was still the High King. His family’s sword had not chosen him. That did not mean that other relics had not.",
       "How dared this man speak so boldly, and in so public a place? How dared he insult the Reverent Mother and the legacy of the king’s own family? Rhys tried to speak evenly, but anger betrayed him, and his voice filled the hall.",
@@ -313,7 +621,148 @@
         0
        ],
        "hold": 4,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "the-weight-of-duty/glass-depth.webp",
+        "air": "dust",
+        "cuts": [
+         "I do not know",
+         "It takes all",
+         "How much strength",
+         "How can I",
+         "when I cannot"
+        ],
+        "stir": [
+         [
+          72,
+          28,
+          18,
+          12,
+          2.4,
+          2.4,
+          1.7,
+          1
+         ]
+        ],
+        "shots": [
+         {
+          "x": 50,
+          "y": 92,
+          "zoom": 1.7,
+          "ambient": 0.3,
+          "glow": 0.37,
+          "lamp": 0.6,
+          "lampX": 50,
+          "lampY": 84,
+          "reach": 6,
+          "blur": 0.012,
+          "shade": 0.6,
+          "focus": 0.83
+         },
+         {
+          "x": 50,
+          "y": 86,
+          "zoom": 1.3,
+          "over": 0.14,
+          "ambient": 0.55,
+          "glow": 0.5,
+          "lamp": 0.5,
+          "blur": 0.006,
+          "focus": 0.77
+         },
+         {
+          "x": 30,
+          "y": 19,
+          "zoom": 1.9,
+          "over": 0,
+          "ambient": 0.56,
+          "glow": 0.56,
+          "lamp": 0.5,
+          "lampX": 28,
+          "lampY": 16,
+          "reach": 5,
+          "blur": 0.006,
+          "focus": 0.06
+         },
+         {
+          "x": 33,
+          "y": 34,
+          "zoom": 2,
+          "ambient": 0.54,
+          "glow": 0.62,
+          "lampX": 33,
+          "lampY": 36,
+          "blur": 0.006,
+          "focus": 0.23
+         },
+         {
+          "x": 50,
+          "y": 52,
+          "zoom": 2,
+          "ambient": 0.48,
+          "glow": 0.81,
+          "lampX": 50,
+          "lampY": 52,
+          "reach": 6,
+          "blur": 0.006,
+          "shake": 0.3,
+          "focus": 0.11
+         },
+         {
+          "x": 50,
+          "y": 34,
+          "zoom": 1.05,
+          "ambient": 0.62,
+          "glow": 0.81,
+          "lampX": 50,
+          "lampY": 25,
+          "reach": 3,
+          "blur": 0.0,
+          "shake": 0,
+          "driftX": 0.01,
+          "focus": 0.05
+         },
+         {
+          "x": 50,
+          "y": 88,
+          "zoom": 1.6,
+          "ambient": 0.5,
+          "glow": 0.31,
+          "lampX": 50,
+          "lampY": 84,
+          "reach": 5,
+          "blur": 0.009,
+          "driftX": 0,
+          "focus": 0.8
+         },
+         {
+          "x": 34,
+          "y": 62,
+          "zoom": 1.6,
+          "ambient": 0.42,
+          "glow": -0.25,
+          "lamp": 0.3,
+          "lampX": 34,
+          "lampY": 60,
+          "blur": 0.006,
+          "focus": 0.17
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.85,
+          "glow": 0.68,
+          "lamp": 0.5,
+          "lampX": 50,
+          "lampY": 25,
+          "reach": 3,
+          "blur": 0.0,
+          "shade": 0.3,
+          "focus": 0.11
+         }
+        ]
+       }
       },
       "The Magus was still staring at the crater. Rhys kept himself from slumping and addressed him directly.",
       "“Magus, I sentence the rest of these men to be stripped of their titles and holdings and given thirty years’ labor in service to the crown. See that they are shorn and that their orders are filed with the steward. These are the words of the High King, and his mercy. Guards, see everyone out, and return the convicted to their cells. Court is adjourned.”",
@@ -508,7 +957,136 @@
        ],
        "lit": "fire",
        "hold": 2.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "the-weight-of-duty/carter-read-depth.webp",
+        "air": "dust",
+        "hue": "red",
+        "cuts": [
+         "A man was seated",
+         "He was dressed",
+         "his hair and beard",
+         "A scar across",
+         "He was lazily",
+         "Slowly he raised",
+         "though they were"
+        ],
+        "stir": [],
+        "shots": [
+         {
+          "x": 30,
+          "y": 88,
+          "zoom": 0.9,
+          "ambient": 0.04,
+          "lamp": 0.6,
+          "lampX": 30,
+          "lampY": 86,
+          "reach": 8,
+          "shade": 0.68,
+          "focus": 0.78
+         },
+         {
+          "x": 12,
+          "y": 25,
+          "zoom": 0.8,
+          "ambient": 0.06,
+          "lamp": 0.85,
+          "lampX": 12,
+          "lampY": 22,
+          "reach": 7,
+          "driftX": 0.012,
+          "focus": 0.33
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0.1,
+          "ambient": 0.09,
+          "lamp": 1,
+          "lampX": 45,
+          "lampY": 35,
+          "reach": 3.6,
+          "driftX": 0,
+          "focus": 0.7
+         },
+         {
+          "x": 36,
+          "y": 38,
+          "zoom": 0.72,
+          "ambient": 0.14,
+          "lamp": 1.1,
+          "lampX": 36,
+          "lampY": 34,
+          "reach": 4.5,
+          "focus": 0.36
+         },
+         {
+          "x": 42,
+          "y": 16,
+          "zoom": 1.1,
+          "ambient": 0.13,
+          "lampX": 42,
+          "lampY": 15,
+          "reach": 7,
+          "focus": 0.4
+         },
+         {
+          "x": 45,
+          "y": 14,
+          "zoom": 1.35,
+          "ambient": 0.13,
+          "lampX": 44,
+          "lampY": 14,
+          "reach": 8,
+          "focus": 0.42
+         },
+         {
+          "x": 62,
+          "y": 29,
+          "zoom": 1.05,
+          "ambient": 0.13,
+          "lampX": 62,
+          "lampY": 28,
+          "reach": 6,
+          "focus": 0.71
+         },
+         {
+          "x": 46,
+          "y": 14,
+          "zoom": 1.25,
+          "ambient": 0.09,
+          "lamp": 0.95,
+          "lampX": 46,
+          "lampY": 14,
+          "reach": 9,
+          "glow": 0.74,
+          "focus": 0.4
+         },
+         {
+          "x": 46,
+          "y": 13,
+          "zoom": 1.6,
+          "ambient": 0.05,
+          "lamp": 0.8,
+          "reach": 11,
+          "glow": 1.61,
+          "focus": 0.41
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.16,
+          "lamp": 1.15,
+          "lampX": 45,
+          "lampY": 30,
+          "reach": 2.3,
+          "glow": 0.62,
+          "shade": 0.45,
+          "focus": 0.7
+         }
+        ]
+       }
       },
       "“Who are you?” Rhys demanded. “Who sent you? Would you kill me in my smallclothes, coward? I will gut you just the bloody same…”",
       "The stranger lifted a white-gloved hand and snapped the book shut. The sound echoed through the ornate room, and the candles bent in a wind that Rhys could not feel. Unhurried, the man removed his round spectacles and tucked them into his robes.",
@@ -793,7 +1371,152 @@
        "camera": "up",
        "lit": "wytch",
        "hold": 2.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "the-weight-of-duty/rowena-lost-depth.webp",
+        "air": "mist",
+        "light": "wytch",
+        "cuts": [
+         "She moved",
+         "She raised",
+         "They fixed",
+         "and for a moment",
+         "Then she growled"
+        ],
+        "stir": [
+         [
+          42,
+          42,
+          6,
+          14,
+          1.2,
+          3.0,
+          1.6,
+          1.4
+         ],
+         [
+          24,
+          58,
+          12,
+          18,
+          3.6,
+          2.4,
+          1.6,
+          1.3
+         ],
+         [
+          62,
+          78,
+          18,
+          16,
+          3.6,
+          2.4,
+          1.6,
+          1.2
+         ]
+        ],
+        "shots": [
+         {
+          "x": 50,
+          "y": 95,
+          "zoom": 0.85,
+          "ambient": 0.05,
+          "lamp": 0.5,
+          "lampX": 45,
+          "lampY": 93,
+          "reach": 7,
+          "shade": 0.65,
+          "focus": 0.67
+         },
+         {
+          "x": 40,
+          "y": 20,
+          "zoom": 0.78,
+          "ambient": 0.12,
+          "lamp": 0.65,
+          "lampX": 40,
+          "lampY": 16,
+          "reach": 5,
+          "driftX": 0.01,
+          "focus": 0.37
+         },
+         {
+          "x": 45,
+          "y": 45,
+          "zoom": 0.45,
+          "ambient": 0.12,
+          "lampX": 45,
+          "lampY": 40,
+          "reach": 3.2,
+          "shake": 0.35,
+          "driftX": -0.012,
+          "stir": 1.8,
+          "focus": 0.5
+         },
+         {
+          "x": 32,
+          "y": 7,
+          "zoom": 1.25,
+          "ambient": 0.1,
+          "lampX": 32,
+          "lampY": 6,
+          "reach": 9,
+          "shake": 0,
+          "driftX": 0,
+          "focus": 0.41
+         },
+         {
+          "x": 14,
+          "y": 21,
+          "zoom": 1.1,
+          "ambient": 0.12,
+          "lampX": 14,
+          "lampY": 20,
+          "reach": 7,
+          "focus": 0.89
+         },
+         {
+          "x": 34,
+          "y": 20,
+          "zoom": 0.6,
+          "ambient": 0.08,
+          "lamp": 0.53,
+          "lampX": 34,
+          "lampY": 15,
+          "reach": 4.5,
+          "dolly": -0.05,
+          "focus": 0.44
+         },
+         {
+          "x": 33,
+          "y": 8,
+          "zoom": 1.4,
+          "ambient": 0.13,
+          "lamp": 0.74,
+          "lampX": 33,
+          "lampY": 8,
+          "reach": 8,
+          "shake": 1,
+          "dolly": 0.05,
+          "focus": 0.38
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.17,
+          "lamp": 0.71,
+          "lampX": 45,
+          "lampY": 25,
+          "reach": 1.9,
+          "shake": 0,
+          "dolly": 0,
+          "stir": 1,
+          "shade": 0.45,
+          "focus": 0.53
+         }
+        ]
+       }
       },
       "Jaspers remembered the elegant Lady Rowena from his patrols of the castle. She had always been kind to him. Pity threatened to overwhelm him, and he stood frozen until a drop of the black ooze struck his forearm.",
       {
@@ -878,7 +1601,176 @@
        "camera": "up",
        "lit": "heaven",
        "hold": 3,
-       "rest": 4
+       "rest": 4,
+       "film": {
+        "depth": "the-weight-of-duty/pyrha-depth.webp",
+        "air": "dust",
+        "hue": "red",
+        "light": "pale",
+        "cuts": [
+         "His mind",
+         "He saw a",
+         "made of the",
+         "and she was",
+         "As her warm",
+         "he knew a",
+         "Her voice"
+        ],
+        "stir": [
+         [
+          76,
+          28,
+          18,
+          14,
+          5.4,
+          4.8,
+          1.6,
+          1.4
+         ],
+         [
+          18,
+          26,
+          14,
+          14,
+          4.8,
+          4.2,
+          1.6,
+          1.3
+         ],
+         [
+          36,
+          82,
+          30,
+          14,
+          3.0,
+          1.8,
+          1.6,
+          0.9
+         ]
+        ],
+        "shots": [
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.02,
+          "lamp": 0.3,
+          "lampX": 40,
+          "lampY": 30,
+          "reach": 12,
+          "stir": 1,
+          "shade": 0.7,
+          "focus": 0.76
+         },
+         {
+          "x": 40,
+          "y": 50,
+          "zoom": 0.1,
+          "ambient": 0.12,
+          "lamp": 0.8,
+          "lampX": 42,
+          "lampY": 30,
+          "reach": 4,
+          "focus": 0.81
+         },
+         {
+          "x": 45,
+          "y": 80,
+          "zoom": 0.5,
+          "ambient": 0.2,
+          "lamp": 1,
+          "lampX": 45,
+          "lampY": 76,
+          "reach": 3.5,
+          "air": 1.4,
+          "focus": 0.82
+         },
+         {
+          "x": 38,
+          "y": 12,
+          "zoom": 0.95,
+          "ambient": 0.22,
+          "lamp": 1.1,
+          "lampX": 38,
+          "lampY": 10,
+          "reach": 5,
+          "glow": 0.22,
+          "focus": 0.24
+         },
+         {
+          "x": 40,
+          "y": 40,
+          "zoom": 0.35,
+          "ambient": 0.26,
+          "lamp": 1.3,
+          "lampX": 40,
+          "lampY": 30,
+          "reach": 2.2,
+          "glow": 0.19,
+          "focus": 0.72
+         },
+         {
+          "x": 72,
+          "y": 30,
+          "zoom": 1,
+          "ambient": 0.22,
+          "lamp": 1.1,
+          "lampX": 72,
+          "lampY": 30,
+          "reach": 5,
+          "focus": 0.79
+         },
+         {
+          "x": 38,
+          "y": 18,
+          "zoom": 0.72,
+          "ambient": 0.28,
+          "lamp": 1.25,
+          "lampX": 38,
+          "lampY": 16,
+          "reach": 3,
+          "dolly": 0.05,
+          "focus": 0.43
+         },
+         {
+          "x": 40,
+          "y": 20,
+          "zoom": 1.1,
+          "ambient": 0.22,
+          "lamp": 1.1,
+          "lampX": 38,
+          "lampY": 19,
+          "reach": 5.5,
+          "glow": 0.37,
+          "dolly": 0,
+          "focus": 0.53
+         },
+         {
+          "x": 38,
+          "y": 8,
+          "zoom": 1.3,
+          "ambient": 0.22,
+          "lampX": 38,
+          "lampY": 8,
+          "reach": 6,
+          "glow": 0.19,
+          "focus": 0.4
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.28,
+          "lamp": 1.2,
+          "lampX": 42,
+          "lampY": 28,
+          "reach": 1.6,
+          "glow": 0.19,
+          "shade": 0.4,
+          "focus": 0.76
+         }
+        ]
+       }
       },
       {
        "text": "*Don’t worry, my son. Your mother is here. I will make things better. You need only do as I tell you.*",
@@ -929,7 +1821,155 @@
        "camera": "up",
        "lit": "sun",
        "hold": 3,
-       "rest": 3
+       "rest": 3,
+       "film": {
+        "depth": "the-weight-of-duty/saint-depth.webp",
+        "air": "ash",
+        "cuts": [
+         "and from it",
+         "Where that light",
+         "The creature",
+         "He turned",
+         "and there was",
+         "When he spoke",
+         "and it was not"
+        ],
+        "stir": [
+         [
+          38,
+          20,
+          14,
+          3,
+          2.4,
+          2.4,
+          1.8,
+          2
+         ]
+        ],
+        "shots": [
+         {
+          "x": 50,
+          "y": 30,
+          "zoom": 0.95,
+          "ambient": 0.03,
+          "lamp": 0.6,
+          "lampX": 50,
+          "lampY": 31,
+          "reach": 16,
+          "glow": 0.87,
+          "shade": 0.68,
+          "focus": 0.75
+         },
+         {
+          "x": 48,
+          "y": 32,
+          "zoom": 0.72,
+          "ambient": 0.11,
+          "lamp": 1.05,
+          "lampX": 48,
+          "lampY": 30,
+          "reach": 6,
+          "glow": 0.5,
+          "focus": 0.77
+         },
+         {
+          "x": 50,
+          "y": 12,
+          "zoom": 0.62,
+          "ambient": 0.1,
+          "lamp": 1.2,
+          "lampX": 50,
+          "lampY": 12,
+          "reach": 5,
+          "glow": 1.61,
+          "driftY": 0.012,
+          "focus": 0.33
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0.2,
+          "ambient": 0.14,
+          "lamp": 1.3,
+          "lampX": 50,
+          "lampY": 20,
+          "reach": 2,
+          "glow": 1.24,
+          "driftY": 0,
+          "air": 1.8,
+          "focus": 0.68
+         },
+         {
+          "x": 50,
+          "y": 85,
+          "zoom": 0.6,
+          "ambient": 0.07,
+          "lamp": 0.9,
+          "lampX": 50,
+          "lampY": 70,
+          "reach": 4,
+          "glow": 0.62,
+          "air": 1,
+          "focus": 0.67
+         },
+         {
+          "x": 40,
+          "y": 20,
+          "zoom": 0.95,
+          "ambient": 0.12,
+          "lamp": 1.1,
+          "lampX": 42,
+          "lampY": 19,
+          "reach": 10,
+          "glow": 0.56,
+          "focus": 0.37
+         },
+         {
+          "x": 40,
+          "y": 19,
+          "zoom": 1.12,
+          "ambient": 0.11,
+          "reach": 12,
+          "focus": 0.37
+         },
+         {
+          "x": 44,
+          "y": 24,
+          "zoom": 0.8,
+          "ambient": 0.12,
+          "lampX": 46,
+          "lampY": 22,
+          "reach": 7,
+          "glow": 0.74,
+          "focus": 0.38
+         },
+         {
+          "x": 48,
+          "y": 16,
+          "zoom": 0.55,
+          "ambient": 0.13,
+          "lamp": 1.25,
+          "lampX": 50,
+          "lampY": 12,
+          "reach": 3.5,
+          "glow": 1.36,
+          "focus": 0.07
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.17,
+          "lamp": 1.2,
+          "lampX": 50,
+          "lampY": 25,
+          "reach": 1.5,
+          "glow": 0.99,
+          "shade": 0.45,
+          "focus": 0.68
+         }
+        ]
+       }
       },
       "“Be at peace, daughter. I am sorry for the torment that they have put you through.”",
       "He brought down the blade, and black ooze poured from the wound. Out of the creature’s mouth came a forced imitation of Lady Rowena’s voice.",
@@ -981,7 +2021,151 @@
         20
        ],
        "hold": 3.5,
-       "rest": 3
+       "rest": 3,
+       "film": {
+        "depth": "the-weight-of-duty/mimics-depth.webp",
+        "air": "dust",
+        "light": "pale",
+        "cuts": [
+         "Their dark forms",
+         "It was they",
+         "They were more",
+         "set there",
+         "and there had been"
+        ],
+        "stir": [
+         [
+          38,
+          13,
+          6,
+          6,
+          3.0,
+          2.4,
+          1.8,
+          2
+         ],
+         [
+          56,
+          18,
+          6,
+          6,
+          3.0,
+          2.4,
+          1.8,
+          2
+         ]
+        ],
+        "shots": [
+         {
+          "x": 50,
+          "y": 56,
+          "zoom": 2.6,
+          "ambient": 0.44,
+          "glow": 0.5,
+          "lamp": 0.6,
+          "lampX": 50,
+          "lampY": 56,
+          "reach": 8,
+          "blur": 0.009,
+          "shade": 0.5,
+          "focus": 0.0
+         },
+         {
+          "x": 48,
+          "y": 30,
+          "zoom": 1.25,
+          "ambient": 0.88,
+          "glow": 0.5,
+          "lamp": 0.4,
+          "blur": 0.0048,
+          "dolly": 0.02,
+          "focus": 0.7
+         },
+         {
+          "x": 48,
+          "y": 30,
+          "zoom": 1.6,
+          "ambient": 0.7,
+          "glow": -0.31,
+          "lamp": 0.2,
+          "blur": 0.009,
+          "air": 2.2,
+          "dolly": 0.04,
+          "focus": 0.7
+         },
+         {
+          "x": 39,
+          "y": 18,
+          "zoom": 2.7,
+          "ambient": 0.96,
+          "glow": 0.0,
+          "lamp": 0.6,
+          "lampX": 39,
+          "lampY": 16,
+          "reach": 6,
+          "blur": 0.015,
+          "air": 0.6,
+          "focus": 0.69
+         },
+         {
+          "x": 57,
+          "y": 20,
+          "zoom": 2.7,
+          "ambient": 0.96,
+          "lampX": 57,
+          "lampY": 20,
+          "blur": 0.015,
+          "focus": 0.69
+         },
+         {
+          "x": 48,
+          "y": 17,
+          "zoom": 1.9,
+          "ambient": 0.88,
+          "lampX": 48,
+          "lampY": 18,
+          "blur": 0.012,
+          "dolly": 0,
+          "focus": 0.7
+         },
+         {
+          "x": 86,
+          "y": 60,
+          "zoom": 1.7,
+          "ambient": 0.88,
+          "glow": 0.5,
+          "lampX": 85,
+          "lampY": 72,
+          "blur": 0.009,
+          "focus": 0.37
+         },
+         {
+          "x": 48,
+          "y": 50,
+          "zoom": 1.3,
+          "ambient": 0.35,
+          "glow": -0.5,
+          "lamp": 0.3,
+          "lampX": 50,
+          "lampY": 55,
+          "blur": 0.006,
+          "shade": 0.5,
+          "focus": 0.72
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 1,
+          "ambient": 1.25,
+          "glow": 0.56,
+          "lamp": 0.4,
+          "blur": 0.0,
+          "air": 1,
+          "shade": 0.38,
+          "focus": 0.0
+         }
+        ]
+       }
       },
       "“What shall I do, Mother?” he asked aloud.",
       "*I have shown you the path*, she answered. *It is you who must now walk it.*",
