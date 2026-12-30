@@ -84,6 +84,12 @@ vec3 air(vec2 s, float depth) {
       p = p * 7. + vec2(sin(uTime * .4 + float(i)) * .5, uTime * .55);
       vec2 cell = floor(p), f = fract(p) - .5, o = (scatter(cell) - .5) * .6;
       sum += step(.45, grain(cell + 2.)) * smoothstep(.09, .02, length(f - o)) * .7 * seen;
+    } else if (uAir == 7) { // a clear night, with stars that hold still and glitter
+      p = p * 5. + float(i) * 7. - vec2(0., uTime * .03);
+      vec2 cell = floor(p), f = abs(fract(p) - .5 - (scatter(cell) - .5) * .7);
+      float size = .4 + .6 * grain(cell + 4.), glint = .55 + .45 * sin(uTime * (1. + grain(cell) * 2.) + cell.x * 9. + cell.y * 5.);
+      float star = smoothstep(.05, .0, length(f)) + .5 * smoothstep(.2, 0., f.x + f.y * 14.) + .5 * smoothstep(.2, 0., f.y + f.x * 14.);
+      sum += step(.45, grain(cell + 6.)) * star * size * glint * vec3(.85, .92, 1.) * seen;
     }
   }
   return sum * uAirAmount;
@@ -120,9 +126,8 @@ void main() {
     paint /= total; gold /= total;
   }
   // Past the edge of the painting: more paper, or its own colors gone dark and soft.
-  vec2 past = max(abs(q - .5) - .5, 0.) * vec2(uAspect, 1.);
-  vec2 inside = smoothstep(vec2(0.), vec2(.05), .5 - abs(q - .5));
-  float edge = uPaper == 1 ? step(length(past), 0.) : (uSpan.x > 1.02 ? inside.x : 1.) * (uSpan.y > 1.02 ? inside.y : 1.);
+  vec2 inside = smoothstep(vec2(0.), vec2(uPaper == 1 ? .025 : .08), .5 - abs(q - .5));
+  float edge = uPaper == 1 ? inside.x * inside.y : (uSpan.x > 1.02 ? inside.x : 1.) * (uSpan.y > 1.02 ? inside.y : 1.);
   // A shot may look past the foot of the painting, to lift what is lowest clear of the words.
   edge *= mix(1., smoothstep(0., .05, q.y), clamp((uSpan.y * .5 - uCenter.y) * 20., 0., 1.));
   if (edge < 1.) {
@@ -135,7 +140,7 @@ void main() {
   float flame = 1. + .05 * sin(uTime * 1.7) + .035 * sin(uTime * 4.1 + 1.3) + .02 * sin(uTime * 7.7);
   vec2 e = vec2(.004, .004 * uAspect);
   vec2 slope = vec2(near(q + vec2(e.x, 0.)) - near(q - vec2(e.x, 0.)), near(q + vec2(0., e.y)) - near(q - vec2(0., e.y)));
-  vec3 face = normalize(vec3(-slope * 5., 1.));
+  vec3 face = normalize(vec3(-slope * 5. * edge, 1.));
   vec3 light = vec3(uAmbient) + lampAt(q, face, flame);
   // Far lightning: one slow swell every so often, strongest on what is farthest away.
   float beat = mod(uTime, 8.3);
@@ -152,7 +157,7 @@ void main() {
   color = vec4(lit, 1.);
 }`;
 
-export const AIRS = ['none', 'rain', 'dust', 'stars', 'ash', 'mist', 'snow'];
+export const AIRS = ['none', 'rain', 'dust', 'stars', 'ash', 'mist', 'snow', 'night'];
 export const HUES = ['gold', 'red', 'blue'];
 /** The color of the lamp, by what kind of light it is. */
 export const LAMPS = { fire: [1, 0.72, 0.42], moon: [0.72, 0.82, 1], pale: [0.95, 0.95, 0.9], blood: [1, 0.45, 0.36], wytch: [0.7, 1, 0.62], violet: [0.8, 0.62, 1] };
