@@ -399,8 +399,7 @@
        },
        "lines": [
         "And from the corner of the room, unnoticed until now, a cloaked figure slowly lowered their hood.",
-        "Hair, dark as night at the roots, shone silver at the ends. Their eyes gleamed, faint and distant — like starlight trapped in ice.",
-        "They smiled."
+        "Hair, dark as night at the roots, shone silver at the ends. Their eyes gleamed, faint and distant — like starlight trapped in ice."
        ],
        "ambience": "stars",
        "camera": "in",
@@ -413,10 +412,23 @@
        "rest": 4
       },
       {
-       "text": "But only just.",
-       "beat": true,
-       "hold": 4,
-       "arrive": "slow"
+       "stage": {
+        "src": "silverroots-and-starlight/eyes.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": "The stranger’s face, very close, half lost in the shadow of a dripping hood. Silver hair falls across a scarred, freckled cheek. In one grey eye, tiny and golden, the five friends are laughing around their table under the lamp. At the corner of the mouth there is the beginning of a smile."
+       },
+       "lines": [
+        "They smiled.",
+        "But only just."
+       ],
+       "camera": "out",
+       "at": [
+        61,
+        15
+       ],
+       "hold": 5,
+       "rest": 4
       }
      ]
     }

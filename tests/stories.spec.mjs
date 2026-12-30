@@ -264,5 +264,7 @@ test('the tavern lamp burns lower as the night goes on, and is out when the hood
   const late = await burn(lines.filter({ hasText: 'They toasted sloppily' }));
   expect(early).toBeGreaterThan(late);
   expect(late).toBeGreaterThan(0);
-  expect(await burn(lines.filter({ hasText: 'But only just.' }))).toBe(0);
+  const last = page.locator('.panorama').last(); // the stranger's eye, with the table in it
+  await expect(last).toContainText('But only just.');
+  expect(await burn(last)).toBe(0);
 });
