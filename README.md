@@ -80,7 +80,7 @@ A `stage` may have a `film`, which gives the painting depth and moves a camera t
 | `driftX`, `driftY`, `dolly` | How far the camera has slid or pushed in, which moves the near against the far. `0.01` is enough to see |
 | `shade` | How dark the corners are |
 
-`js/reader/film.js` directs with GSAP and `js/reader/lens.js` draws with OGL. They are fetched only by a story that has a film. With movement turned off, or without WebGL 2, the painting is shown as it is. `#/story/<id>/film-1` opens a story at its first film. After changing the version of either library, run `npm run build:vendor`.
+`js/reader/film.js` directs with GSAP and `js/reader/lens.js` draws with OGL. They are fetched only by a story that has a film. With movement turned off, or without a graphics card and WebGL 2, the painting is shown as it is. `#/story/<id>/film-1` opens a story at its first film. After changing the version of either library, run `npm run build:vendor`.
 
 Any block may also have an `effect`, which happens once as its line reaches the middle of the window: `dark`, `flood`, `violet`, `blue`, `pulse`, `invert`, `ring`, `clink` or `tremor` (see `js/reader/effects.js`). On a painting it happens as the picture arrives, and `lastEffect` happens at its last line. Use them rarely. `"pebble": true` sets a white pebble beside a paragraph, and `"glint": 1` to `5` sets two points of light in the corner, brighter as the number rises.
 

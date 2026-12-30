@@ -32,3 +32,12 @@ export async function settle(page) {
   }, null, { polling: 150 });
 }
 export { expect };
+
+/** Test machines have no graphics card, and the site draws no films without one. This lets it, in a small window. */
+export async function letFilmsRun(page, width = 420, height = 380) {
+  await page.addInitScript(() => {
+    const get = HTMLCanvasElement.prototype.getContext;
+    HTMLCanvasElement.prototype.getContext = function context(kind, wants, ...rest) { return get.call(this, kind, wants && { ...wants, failIfMajorPerformanceCaveat: false }, ...rest); };
+  });
+  await page.setViewportSize({ width, height });
+}

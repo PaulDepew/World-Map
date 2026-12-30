@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import AxeBuilder from '@axe-core/playwright';
-import { test, expect, open } from './helpers.mjs';
+import { test, expect, open, letFilmsRun } from './helpers.mjs';
 
 const read = (name) => JSON.parse(readFileSync(new URL(`../data/${name}.json`, import.meta.url)));
 const reader = (page) => page.locator('#reader');
@@ -270,10 +270,11 @@ test('the tavern lamp burns lower as the night goes on, and is out when the hood
 });
 
 test('a film moves a camera through the painting and holds each caption while it is read', async ({ page }) => {
-  await page.setViewportSize({ width: 600, height: 460 }); // the tests draw without a graphics card
+  test.slow();
+  await letFilmsRun(page);
   await open(page, '#/story/silverroots-and-starlight/film-18');
   const film = page.locator('.panorama.is-film').last();
-  await expect.poll(() => film.evaluate((node) => Math.abs(node.getBoundingClientRect().top))).toBeLessThan(3); // the address leads straight to it
+  await expect.poll(() => film.evaluate((node) => Math.abs(node.getBoundingClientRect().top)), { timeout: 20000 }).toBeLessThan(3); // the address leads straight to it
   const to = (share) => film.evaluate((node, at) => { const root = document.querySelector('#reader'); const box = node.getBoundingClientRect(); root.scrollBy({ top: box.top + (box.height - root.clientHeight) * at, behavior: 'instant' }); }, share);
   await to(0.35);
   await expect(film.locator('canvas.film')).toHaveCount(1);
@@ -310,7 +311,8 @@ test('a painting is still shown, with its words, where it cannot be filmed', asy
 });
 
 test('a long line is read a phrase at a time, with every word kept and never two captions at once', async ({ page }) => {
-  await page.setViewportSize({ width: 600, height: 460 });
+  test.slow();
+  await letFilmsRun(page);
   await open(page, '#/story/silverroots-and-starlight/film-10');
   const text = await (await page.request.get('/data/stories/silverroots-and-starlight.json')).json();
   const lines = text.parts.flatMap(({ scenes }) => scenes.flatMap(({ blocks }) => blocks.flatMap(({ stage, lines: each }) => (stage ? each : []))));

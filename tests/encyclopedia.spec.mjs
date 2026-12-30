@@ -1,4 +1,4 @@
-import { test, expect, open } from './helpers.mjs';
+import { test, expect, open, letFilmsRun } from './helpers.mjs';
 
 const entry = (page) => page.locator('#entry');
 
@@ -131,7 +131,7 @@ test('a people of many peoples shows each of them', async ({ page }) => {
 });
 
 test('a picture gains depth where movement is welcome, stays a picture where it is not, and tidies up behind itself', async ({ page }) => {
-  await page.setViewportSize({ width: 700, height: 700 });
+  await letFilmsRun(page);
   await open(page, '#/lore/rhemius');
   await expect(entry(page).locator('.figure .film.is-drawn')).toHaveCount(1);
   await expect(entry(page).getByRole('button', { name: /^Look closer/ })).toBeEnabled();

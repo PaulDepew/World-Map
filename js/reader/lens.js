@@ -169,7 +169,8 @@ const image = (src) => new Promise((done, fail) => { const each = new Image(); e
 export function createLens() {
   const canvas = document.createElement('canvas');
   const wants = { alpha: false, depth: false, antialias: false, powerPreference: 'low-power' };
-  if (!canvas.getContext('webgl2', wants)) throw new Error('This browser has no WebGL 2');
+  // Without a graphics card a film would hold up the page, so there the painting stays a picture.
+  if (!canvas.getContext('webgl2', { ...wants, failIfMajorPerformanceCaveat: true })) throw new Error('This browser cannot draw films quickly enough');
   const renderer = new Renderer({ canvas, webgl: 2, dpr: 1, ...wants }); // it is handed the context made above
   const { gl } = renderer;
   const smooth = { generateMipmaps: true, minFilter: gl.LINEAR_MIPMAP_LINEAR, magFilter: gl.LINEAR };
