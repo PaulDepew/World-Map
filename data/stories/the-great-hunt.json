@@ -40,7 +40,186 @@
        ],
        "lit": "sun",
        "hold": 2.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "the-great-hunt/kudaa-leap-depth.webp",
+        "air": "dust",
+        "hue": "red",
+        "cuts": [
+         "The burgundy rider",
+         "Smiling beneath",
+         "and without",
+         "the animal began",
+         "The royal",
+         "and this was",
+         "Besides, he",
+         "Kudaa would never"
+        ],
+        "stir": [
+         [
+          36,
+          38,
+          14,
+          12,
+          6.0,
+          3.6,
+          1.6,
+          2.4
+         ],
+         [
+          60,
+          26,
+          10,
+          8,
+          3.6,
+          3.0,
+          1.7,
+          2.2
+         ],
+         [
+          84,
+          84,
+          12,
+          10,
+          2.4,
+          2.4,
+          1.8,
+          1.6
+         ]
+        ],
+        "shots": [
+         {
+          "x": 17,
+          "y": 84,
+          "zoom": 1.2,
+          "ambient": 0.06,
+          "lamp": 0.8,
+          "lampX": 17,
+          "lampY": 82,
+          "reach": 8,
+          "shake": 0.5,
+          "shade": 0.62,
+          "focus": 0.47
+         },
+         {
+          "x": 76,
+          "y": 36,
+          "zoom": 1.05,
+          "ambient": 0.14,
+          "lamp": 1.1,
+          "lampX": 76,
+          "lampY": 34,
+          "reach": 5,
+          "shake": 0.35,
+          "driftX": -0.014,
+          "focus": 0.82
+         },
+         {
+          "x": 35,
+          "y": 46,
+          "zoom": 0.95,
+          "lampX": 35,
+          "lampY": 44,
+          "driftX": 0.014,
+          "focus": 0.73
+         },
+         {
+          "x": 62,
+          "y": 34,
+          "zoom": 1.25,
+          "ambient": 0.13,
+          "lampX": 62,
+          "lampY": 32,
+          "reach": 6,
+          "shake": 0.15,
+          "glow": 0.09,
+          "driftX": 0,
+          "focus": 0.81
+         },
+         {
+          "x": 76,
+          "y": 32,
+          "zoom": 1.45,
+          "lampX": 76,
+          "lampY": 32,
+          "reach": 7,
+          "focus": 0.84
+         },
+         {
+          "x": 55,
+          "y": 50,
+          "zoom": 0.45,
+          "ambient": 0.15,
+          "lamp": 1.15,
+          "lampX": 58,
+          "lampY": 42,
+          "reach": 3,
+          "shake": 0.6,
+          "driftX": -0.02,
+          "stir": 1.7,
+          "focus": 0.82
+         },
+         {
+          "x": 62,
+          "y": 14,
+          "zoom": 1.05,
+          "ambient": 0.13,
+          "lampX": 62,
+          "lampY": 12,
+          "reach": 5,
+          "shake": 0.1,
+          "driftX": 0,
+          "stir": 1,
+          "focus": 0.27
+         },
+         {
+          "x": 56,
+          "y": 80,
+          "zoom": 1.05,
+          "ambient": 0.12,
+          "lampX": 56,
+          "lampY": 78,
+          "reach": 5,
+          "shake": 0.3,
+          "focus": 0.75
+         },
+         {
+          "x": 76,
+          "y": 33,
+          "zoom": 1.3,
+          "ambient": 0.14,
+          "lampX": 76,
+          "lampY": 32,
+          "reach": 6,
+          "shake": 0,
+          "focus": 0.83
+         },
+         {
+          "x": 77,
+          "y": 33,
+          "zoom": 1.7,
+          "ambient": 0.12,
+          "lamp": 1.15,
+          "reach": 8,
+          "glow": 0.12,
+          "focus": 0.84
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.19,
+          "lamp": 1.15,
+          "lampX": 60,
+          "lampY": 38,
+          "reach": 2,
+          "glow": 0.06,
+          "driftX": -0.012,
+          "shade": 0.45,
+          "focus": 0.83
+         }
+        ]
+       }
       },
       {
        "text": "When he looked again, there was no one behind him.",
@@ -428,7 +607,184 @@
        ],
        "lit": "pale",
        "hold": 3,
-       "rest": 3
+       "rest": 3,
+       "film": {
+        "depth": "the-great-hunt/shade-depth.webp",
+        "air": "mist",
+        "light": "pale",
+        "cuts": [
+         "It was made of",
+         "a creature of",
+         "Its hopeless",
+         "filling him",
+         "It watched",
+         "bobbing slowly",
+         "over and over"
+        ],
+        "stir": [
+         [
+          40,
+          16,
+          30,
+          16,
+          7.2,
+          5.4,
+          1.6,
+          1.7
+         ],
+         [
+          78,
+          30,
+          18,
+          22,
+          7.2,
+          5.4,
+          1.6,
+          2
+         ],
+         [
+          16,
+          48,
+          12,
+          20,
+          6.0,
+          4.8,
+          1.6,
+          1.8
+         ],
+         [
+          52,
+          66,
+          26,
+          14,
+          6.0,
+          4.8,
+          1.6,
+          1.6
+         ]
+        ],
+        "shots": [
+         {
+          "x": 38,
+          "y": 93,
+          "zoom": 0.95,
+          "ambient": 0.05,
+          "lamp": 0.75,
+          "lampX": 38,
+          "lampY": 92,
+          "reach": 8,
+          "shade": 0.68,
+          "focus": 0.07
+         },
+         {
+          "x": 50,
+          "y": 48,
+          "zoom": 0.2,
+          "ambient": 0.1,
+          "lamp": 1,
+          "lampX": 50,
+          "lampY": 35,
+          "reach": 3.4,
+          "focus": 0.73
+         },
+         {
+          "x": 58,
+          "y": 20,
+          "zoom": 0.85,
+          "ambient": 0.12,
+          "lampX": 58,
+          "lampY": 18,
+          "reach": 4.5,
+          "stir": 2,
+          "driftX": 0.012,
+          "focus": 0.63
+         },
+         {
+          "x": 42,
+          "y": 30,
+          "zoom": 0.7,
+          "ambient": 0.1,
+          "lampX": 42,
+          "lampY": 28,
+          "reach": 4,
+          "driftX": 0,
+          "stir": 1.4,
+          "focus": 0.93
+         },
+         {
+          "x": 35,
+          "y": 42,
+          "zoom": 1.25,
+          "ambient": 0.07,
+          "lamp": 0.95,
+          "lampX": 35,
+          "lampY": 42,
+          "reach": 9,
+          "stir": 0.8,
+          "focus": 0.64
+         },
+         {
+          "x": 35,
+          "y": 42,
+          "zoom": 1.65,
+          "ambient": 0.05,
+          "lamp": 0.85,
+          "reach": 11,
+          "dolly": 0.04,
+          "focus": 0.65
+         },
+         {
+          "x": 37,
+          "y": 42,
+          "zoom": 0.8,
+          "ambient": 0.08,
+          "lamp": 0.95,
+          "reach": 6,
+          "dolly": 0,
+          "driftY": 0.012,
+          "focus": 0.64
+         },
+         {
+          "x": 48,
+          "y": 45,
+          "zoom": 0.4,
+          "ambient": 0.11,
+          "lamp": 1,
+          "lampX": 48,
+          "lampY": 40,
+          "reach": 3.5,
+          "stir": 2.6,
+          "driftY": -0.014,
+          "focus": 0.78
+         },
+         {
+          "x": 60,
+          "y": 40,
+          "zoom": 0.75,
+          "ambient": 0.1,
+          "lampX": 60,
+          "lampY": 38,
+          "reach": 4.5,
+          "stir": 3,
+          "driftY": 0.01,
+          "focus": 0.75
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.16,
+          "lamp": 1.1,
+          "lampX": 45,
+          "lampY": 38,
+          "reach": 2,
+          "stir": 1.4,
+          "driftY": 0,
+          "shade": 0.48,
+          "focus": 0.72
+         }
+        ]
+       }
       },
       "It was a shade, a monster of sorrow, born from the grief of those who had passed away with malice or regret in their hearts.",
       "Silvaris forced himself to look away and search for some means of escape. It was then that he understood where he was. The twisted trees that surrounded him had the shapes of Aelves, long and distorted, bent in prayer around a still blue pond. He had followed the beast into an eldergrove. Here the dying came to undergo arbormentis, so that their souls might be freed to join their ancestors among the stars. The priests of Lycius kept the well-traveled groves clear of such monsters. The remote ones were not so well tended.",
@@ -515,7 +871,215 @@
        ],
        "lit": "sun",
        "hold": 2.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "the-great-hunt/star-plate-depth.webp",
+        "air": "dust",
+        "cuts": [
+         "but he had",
+         "Tales of",
+         "It was another",
+         "and struck",
+         "Its body",
+         "He landed",
+         "and a spear",
+         "The shade shrank",
+         "drawing itself"
+        ],
+        "stir": [
+         [
+          62,
+          10,
+          16,
+          8,
+          4.8,
+          3.6,
+          1.7,
+          1.7
+         ],
+         [
+          12,
+          50,
+          12,
+          16,
+          5.4,
+          4.2,
+          1.6,
+          1.6
+         ],
+         [
+          22,
+          22,
+          20,
+          10,
+          3.0,
+          3.0,
+          1.8,
+          3
+         ]
+        ],
+        "shots": [
+         {
+          "x": 40,
+          "y": 92,
+          "zoom": 1.2,
+          "ambient": 0.05,
+          "lamp": 0.8,
+          "lampX": 40,
+          "lampY": 90,
+          "reach": 8,
+          "shade": 0.65,
+          "focus": 0.95
+         },
+         {
+          "x": 53,
+          "y": 30,
+          "zoom": 1.2,
+          "ambient": 0.1,
+          "lamp": 1,
+          "lampX": 53,
+          "lampY": 28,
+          "reach": 7,
+          "focus": 0.52
+         },
+         {
+          "x": 82,
+          "y": 48,
+          "zoom": 0.95,
+          "ambient": 0.13,
+          "lamp": 1.1,
+          "lampX": 82,
+          "lampY": 46,
+          "reach": 5,
+          "glow": 0.87,
+          "focus": 0.87
+         },
+         {
+          "x": 56,
+          "y": 45,
+          "zoom": 0.3,
+          "ambient": 0.13,
+          "lampX": 54,
+          "lampY": 38,
+          "reach": 3,
+          "glow": 0.56,
+          "focus": 0.62
+         },
+         {
+          "x": 53,
+          "y": 30,
+          "zoom": 1.5,
+          "ambient": 0.11,
+          "lampX": 53,
+          "lampY": 28,
+          "reach": 8,
+          "glow": 0.43,
+          "focus": 0.52
+         },
+         {
+          "x": 45,
+          "y": 44,
+          "zoom": 0.7,
+          "ambient": 0.13,
+          "lampX": 45,
+          "lampY": 42,
+          "reach": 4.5,
+          "shake": 0.8,
+          "glow": 0.74,
+          "driftY": 0.012,
+          "focus": 0.65
+         },
+         {
+          "x": 40,
+          "y": 86,
+          "zoom": 1.35,
+          "ambient": 0.12,
+          "lampX": 40,
+          "lampY": 84,
+          "reach": 6,
+          "shake": 1.1,
+          "driftY": 0,
+          "focus": 0.93
+         },
+         {
+          "x": 90,
+          "y": 84,
+          "zoom": 1.2,
+          "ambient": 0.08,
+          "lamp": 0.9,
+          "lampX": 88,
+          "lampY": 82,
+          "reach": 6,
+          "shake": 0.4,
+          "glow": 0.25,
+          "focus": 0.91
+         },
+         {
+          "x": 46,
+          "y": 66,
+          "zoom": 0.8,
+          "ambient": 0.13,
+          "lamp": 1.1,
+          "lampX": 46,
+          "lampY": 60,
+          "reach": 4,
+          "shake": 0,
+          "glow": 0.5,
+          "focus": 0.77
+         },
+         {
+          "x": 18,
+          "y": 26,
+          "zoom": 1.1,
+          "ambient": 0.09,
+          "lamp": 1.1,
+          "lampX": 20,
+          "lampY": 22,
+          "reach": 6,
+          "glow": 1.98,
+          "focus": 0.07
+         },
+         {
+          "x": 24,
+          "y": 30,
+          "zoom": 0.7,
+          "ambient": 0.08,
+          "lamp": 1.1,
+          "lampX": 26,
+          "lampY": 28,
+          "reach": 5,
+          "glow": 1.49,
+          "focus": 0.13
+         },
+         {
+          "x": 12,
+          "y": 64,
+          "zoom": 1.05,
+          "ambient": 0.05,
+          "lamp": 0.8,
+          "lampX": 14,
+          "lampY": 60,
+          "reach": 7,
+          "glow": 0.37,
+          "stir": 2,
+          "focus": 0.44
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.18,
+          "lamp": 1.2,
+          "lampX": 50,
+          "lampY": 40,
+          "reach": 2,
+          "glow": 0.87,
+          "stir": 1,
+          "shade": 0.45,
+          "focus": 0.68
+         }
+        ]
+       }
       },
       "Strong arms closed around Silvaris’s chest from behind.",
       "“Elara, get him away!” Joriel’s voice rang like metal inside his helm. “Thalion, on my mark!”",
@@ -1080,7 +1644,127 @@
        "camera": "up",
        "lit": "fire",
        "hold": 2.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "the-great-hunt/valus-sword-depth.webp",
+        "air": "ash",
+        "light": "violet",
+        "cuts": [
+         "Malicor flowed",
+         "and gathered",
+         "growing into",
+         "He pointed"
+        ],
+        "stir": [
+         [
+          30,
+          58,
+          8,
+          28,
+          2.4,
+          3.6,
+          1.7,
+          2
+         ],
+         [
+          60,
+          74,
+          18,
+          14,
+          3.0,
+          2.4,
+          1.6,
+          1.3
+         ]
+        ],
+        "shots": [
+         {
+          "x": 30,
+          "y": 96,
+          "zoom": 1,
+          "ambient": 0.05,
+          "lamp": 0.8,
+          "lampX": 30,
+          "lampY": 94,
+          "reach": 8,
+          "shade": 0.68,
+          "focus": 0.71
+         },
+         {
+          "x": 62,
+          "y": 11,
+          "zoom": 1.2,
+          "ambient": 0.12,
+          "lamp": 1.1,
+          "lampX": 62,
+          "lampY": 10,
+          "reach": 8,
+          "focus": 0.26
+         },
+         {
+          "x": 62,
+          "y": 30,
+          "zoom": 1,
+          "ambient": 0.12,
+          "lampX": 62,
+          "lampY": 28,
+          "reach": 6,
+          "stir": 1.4,
+          "focus": 0.41
+         },
+         {
+          "x": 28,
+          "y": 14,
+          "zoom": 1.15,
+          "ambient": 0.12,
+          "lampX": 28,
+          "lampY": 13,
+          "reach": 8,
+          "stir": 1.8,
+          "shake": 0.2,
+          "focus": 0.59
+         },
+         {
+          "x": 32,
+          "y": 55,
+          "zoom": 0.6,
+          "ambient": 0.12,
+          "lampX": 30,
+          "lampY": 50,
+          "reach": 3.6,
+          "stir": 2.4,
+          "shake": 0.4,
+          "driftY": 0.012,
+          "focus": 0.67
+         },
+         {
+          "x": 50,
+          "y": 30,
+          "zoom": 0.65,
+          "ambient": 0.13,
+          "lamp": 1.15,
+          "lampX": 55,
+          "lampY": 20,
+          "reach": 3.6,
+          "shake": 0,
+          "driftY": 0,
+          "stir": 1.4,
+          "focus": 0.35
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.17,
+          "lamp": 1.15,
+          "lampX": 48,
+          "lampY": 28,
+          "reach": 1.8,
+          "shade": 0.48,
+          "focus": 0.59
+         }
+        ]
+       }
       },
       "“You know your orders,” he growled.",
       "None of them moved. Their faceless helms stared without thought or feeling. The blade dissolved into smoke.",
@@ -1151,7 +1835,129 @@
        ],
        "lit": "sun",
        "hold": 2.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "the-great-hunt/kudaa-glow-depth.webp",
+        "air": "ash",
+        "cuts": [
+         "Silvaris had",
+         "Glowing lines",
+         "and he shot"
+        ],
+        "stir": [
+         [
+          78,
+          72,
+          18,
+          20,
+          5.4,
+          4.2,
+          1.6,
+          2.6
+         ],
+         [
+          28,
+          78,
+          14,
+          18,
+          4.8,
+          4.2,
+          1.6,
+          2.4
+         ]
+        ],
+        "shots": [
+         {
+          "x": 45,
+          "y": 86,
+          "zoom": 1,
+          "ambient": 0.04,
+          "lamp": 0.6,
+          "lampX": 45,
+          "lampY": 84,
+          "reach": 8,
+          "glow": 0.11,
+          "shake": 0.3,
+          "shade": 0.66,
+          "focus": 0.86
+         },
+         {
+          "x": 66,
+          "y": 20,
+          "zoom": 0.75,
+          "ambient": 0.13,
+          "lamp": 1.1,
+          "lampX": 64,
+          "lampY": 18,
+          "reach": 4.5,
+          "shake": 0.7,
+          "driftX": 0.018,
+          "glow": 0.07,
+          "air": 1.6,
+          "focus": 0.33
+         },
+         {
+          "x": 32,
+          "y": 36,
+          "zoom": 1.2,
+          "ambient": 0.1,
+          "lamp": 1.05,
+          "lampX": 32,
+          "lampY": 35,
+          "reach": 7,
+          "glow": 0.33,
+          "shake": 0.2,
+          "driftX": 0,
+          "focus": 0.86
+         },
+         {
+          "x": 64,
+          "y": 62,
+          "zoom": 0.85,
+          "ambient": 0.08,
+          "lamp": 1,
+          "lampX": 62,
+          "lampY": 60,
+          "reach": 5,
+          "glow": 0.56,
+          "shake": 0.3,
+          "focus": 0.95
+         },
+         {
+          "x": 38,
+          "y": 42,
+          "zoom": 0.45,
+          "ambient": 0.14,
+          "lamp": 1.25,
+          "lampX": 40,
+          "lampY": 40,
+          "reach": 2.6,
+          "glow": 0.63,
+          "shake": 0.8,
+          "driftX": -0.02,
+          "stir": 2,
+          "air": 2.2,
+          "focus": 0.94
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.17,
+          "lamp": 1.2,
+          "lampX": 45,
+          "lampY": 42,
+          "reach": 2,
+          "glow": 0.37,
+          "shake": 0,
+          "driftX": 0,
+          "stir": 1.2,
+          "air": 1,
+          "shade": 0.45,
+          "focus": 0.93
+         }
+        ]
+       }
       },
       "Silvaris looked back. The birdlike creatures were falling farther and farther behind. He let out a breath of relief and allowed Kudaa to slow. The glow began to fade.",
       "Then came a great crashing, and his relief fled as quickly as it had come. One of the monsters in black armor was charging through the forest at an impossible pace, leaving a wake of broken trunks. Massive lupine claws tore at the earth. Its wolfish jaws hung open, flooded with malicor.",
@@ -1273,7 +2079,177 @@
        ],
        "lit": "wytch",
        "hold": 3,
-       "rest": 3.5
+       "rest": 3.5,
+       "film": {
+        "depth": "the-great-hunt/green-depth.webp",
+        "air": "dust",
+        "light": "pale",
+        "cuts": [
+         "and his antlers",
+         "He stepped over",
+         "Where his hooves",
+         "and their petals",
+         "He went slowly",
+         "so as not"
+        ],
+        "stir": [
+         [
+          86,
+          68,
+          8,
+          16,
+          3.6,
+          3.0,
+          1.6,
+          1.2
+         ],
+         [
+          20,
+          40,
+          10,
+          12,
+          3.0,
+          2.4,
+          1.6,
+          1.1
+         ],
+         [
+          60,
+          14,
+          30,
+          12,
+          1.8,
+          2.4,
+          1.6,
+          1.1
+         ],
+         [
+          50,
+          93,
+          40,
+          6,
+          1.2,
+          1.8,
+          1.8,
+          1.4
+         ]
+        ],
+        "shots": [
+         {
+          "x": 28,
+          "y": 52,
+          "zoom": 1.2,
+          "ambient": 0.04,
+          "lamp": 0.6,
+          "lampX": 28,
+          "lampY": 52,
+          "reach": 9,
+          "glow": 1.12,
+          "shade": 0.66,
+          "focus": 0.95
+         },
+         {
+          "x": 20,
+          "y": 26,
+          "zoom": 1,
+          "ambient": 0.14,
+          "lamp": 1.05,
+          "lampX": 19,
+          "lampY": 26,
+          "reach": 5,
+          "glow": 0.62,
+          "focus": 0.95
+         },
+         {
+          "x": 55,
+          "y": 12,
+          "zoom": 0.8,
+          "ambient": 0.16,
+          "lampX": 50,
+          "lampY": 12,
+          "reach": 3.4,
+          "glow": 0.31,
+          "driftY": -0.012,
+          "stir": 1.6,
+          "focus": 0.37
+         },
+         {
+          "x": 15,
+          "y": 82,
+          "zoom": 1.05,
+          "ambient": 0.12,
+          "lampX": 15,
+          "lampY": 80,
+          "reach": 5.5,
+          "driftY": 0,
+          "stir": 1,
+          "focus": 0.65
+         },
+         {
+          "x": 34,
+          "y": 94,
+          "zoom": 1.25,
+          "ambient": 0.13,
+          "lamp": 1.1,
+          "lampX": 33,
+          "lampY": 93,
+          "reach": 6,
+          "glow": 0.62,
+          "focus": 0.71
+         },
+         {
+          "x": 56,
+          "y": 94,
+          "zoom": 1.3,
+          "ambient": 0.05,
+          "lamp": 0.75,
+          "lampX": 56,
+          "lampY": 93,
+          "reach": 7,
+          "glow": -0.19,
+          "focus": 0.66
+         },
+         {
+          "x": 48,
+          "y": 46,
+          "zoom": 0.4,
+          "ambient": 0.14,
+          "lamp": 1.05,
+          "lampX": 45,
+          "lampY": 42,
+          "reach": 3,
+          "glow": 0.56,
+          "driftX": 0.014,
+          "focus": 0.92
+         },
+         {
+          "x": 48,
+          "y": 38,
+          "zoom": 1.3,
+          "ambient": 0.14,
+          "lampX": 47,
+          "lampY": 37,
+          "reach": 7,
+          "glow": 0.31,
+          "driftX": 0,
+          "focus": 0.71
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.2,
+          "lamp": 1.1,
+          "lampX": 40,
+          "lampY": 40,
+          "reach": 1.8,
+          "glow": 0.81,
+          "stir": 1.2,
+          "shade": 0.42,
+          "focus": 0.96
+         }
+        ]
+       }
       },
       "He no longer saw the trees. He saw the aether itself, gathered everywhere like shimmering static, and one bright trail of light that broke through it. He did not know why he was meant to follow it. He knew only that he was.",
       "So it was that Kudaa became the Greenwalker. Calmly and silently he went through the trees, south, toward the city of T’Arhriel."
@@ -1343,7 +2319,184 @@
         0
        ],
        "hold": 4,
-       "rest": 4
+       "rest": 4,
+       "film": {
+        "depth": "the-great-hunt/black-stars-depth.webp",
+        "air": "ash",
+        "hue": "red",
+        "light": "pale",
+        "cuts": [
+         "How far",
+         "You claim",
+         "They were stolen",
+         "a stolen toy",
+         "But I know",
+         "I, the father"
+        ],
+        "stir": [
+         [
+          50,
+          16,
+          46,
+          14,
+          4.8,
+          3.6,
+          1.5,
+          1.5
+         ],
+         [
+          50,
+          54,
+          46,
+          12,
+          4.8,
+          3.0,
+          1.5,
+          1.3
+         ],
+         [
+          84,
+          76,
+          10,
+          8,
+          1.8,
+          1.8,
+          1.8,
+          1.2
+         ]
+        ],
+        "shots": [
+         {
+          "x": 50,
+          "y": 88,
+          "zoom": 1.4,
+          "ambient": 0.3,
+          "storm": 0.3,
+          "blur": 0.006,
+          "shade": 0.6,
+          "focus": 0.15
+         },
+         {
+          "x": 50,
+          "y": 14,
+          "zoom": 1.35,
+          "ambient": 0.42,
+          "storm": 0.8,
+          "glow": 0.74,
+          "blur": 0.006,
+          "shake": 0.3,
+          "focus": 0.52
+         },
+         {
+          "x": 44,
+          "y": 93,
+          "zoom": 1.9,
+          "over": 0.15,
+          "ambient": 0.6,
+          "storm": 0.5,
+          "glow": 0.0,
+          "blur": 0.009,
+          "shake": 0,
+          "focus": 0.16
+         },
+         {
+          "x": 24,
+          "y": 24,
+          "zoom": 1.6,
+          "over": 0,
+          "ambient": 0.46,
+          "storm": 0.8,
+          "glow": 0.5,
+          "blur": 0.006,
+          "driftX": 0.012,
+          "focus": 0.13
+         },
+         {
+          "x": 78,
+          "y": 28,
+          "zoom": 1.6,
+          "ambient": 0.46,
+          "glow": 0.5,
+          "driftX": -0.012,
+          "focus": 0.12
+         },
+         {
+          "x": 54,
+          "y": 92,
+          "zoom": 2.3,
+          "over": 0.15,
+          "ambient": 0.6,
+          "storm": 0.4,
+          "blur": 0.0048,
+          "driftX": 0,
+          "focus": 0.35
+         },
+         {
+          "x": 50,
+          "y": 36,
+          "zoom": 1.7,
+          "over": 0,
+          "ambient": 0.5,
+          "storm": 0.6,
+          "lamp": 0.4,
+          "lampX": 50,
+          "lampY": 36,
+          "reach": 5,
+          "blur": 0.006,
+          "dolly": 0.03,
+          "focus": 0.0
+         },
+         {
+          "x": 50,
+          "y": 37,
+          "zoom": 2.4,
+          "ambient": 0.44,
+          "lamp": 0.6,
+          "reach": 7,
+          "dolly": 0.05,
+          "focus": 0.0
+         },
+         {
+          "x": 50,
+          "y": 37,
+          "zoom": 3.6,
+          "ambient": 0.4,
+          "lamp": 0.8,
+          "reach": 9,
+          "shake": 0.25,
+          "dolly": 0.08,
+          "focus": 0.0
+         },
+         {
+          "x": 50,
+          "y": 37,
+          "zoom": 5,
+          "ambient": 0.34,
+          "lamp": 0.7,
+          "reach": 10,
+          "shake": 0.6,
+          "storm": 0,
+          "dolly": 0.1,
+          "shade": 0.65,
+          "focus": 0.0
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.88,
+          "glow": 0.37,
+          "lamp": 0.3,
+          "reach": 3,
+          "shake": 0,
+          "storm": 0.4,
+          "blur": 0.0,
+          "dolly": 0,
+          "shade": 0.3,
+          "focus": 0.01
+         }
+        ]
+       }
       },
       "Silvaris struggled to raise his head. The orb was growing. Its strange light turned the alabaster walls of T’Arhriel to a dull grey. The winds shifted and began to pull toward it. The chanting grew louder and louder, and even the trees bent toward the center.",
       "Below, the banners were still flying. It was the eve of the Convergence, and the city was full. His mother was there, and his father. Tybus was there, and Selinor. So were the people of silver and brass, who had crossed the sea of stars to honor him.",
