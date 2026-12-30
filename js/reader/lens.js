@@ -123,6 +123,8 @@ void main() {
   vec2 past = max(abs(q - .5) - .5, 0.) * vec2(uAspect, 1.);
   vec2 inside = smoothstep(vec2(0.), vec2(.05), .5 - abs(q - .5));
   float edge = uPaper == 1 ? step(length(past), 0.) : (uSpan.x > 1.02 ? inside.x : 1.) * (uSpan.y > 1.02 ? inside.y : 1.);
+  // A shot may look past the foot of the painting, to lift what is lowest clear of the words.
+  edge *= mix(1., smoothstep(0., .05, q.y), clamp((uSpan.y * .5 - uCenter.y) * 20., 0., 1.));
   if (edge < 1.) {
     vec3 beyond = uPaper == 1 ? vec3(.97, .95, .9) : textureLod(uPaint, .5 + (at - .5) * .8, 6.5).rgb * .38;
     paint = mix(beyond, paint, edge); gold *= edge; depth = mix(.02, depth, edge);
@@ -211,10 +213,10 @@ export function createLens() {
       const closer = 1 + 4 * shot.zoom * (1 - shot.zoom) * Math.max(0, fits - 0.55) * 1.3;
       const zoom = shot.zoom < 1 ? fits ** (1 - shot.zoom) * (1 + 0.05 * shot.zoom) * closer : 1.05 * (1 + (shot.zoom - 1) * Math.min(1, Math.max(0.42, view / aspect)));
       const span = view > aspect ? [1 / zoom, aspect / view / zoom] : [view / aspect / zoom, 1 / zoom];
-      const hold = (point, part) => (part >= 0.98 ? 0.5 : Math.min(1 - part / 2 - 0.01, Math.max(part / 2 + 0.01, point)));
+      const hold = (point, part, over = 0) => (part >= 0.98 ? 0.5 : Math.min(1 - part / 2 - 0.01, Math.max(part * (0.5 - over) + 0.01, point)));
       Object.assign(uniforms.uView, { value: [width * dpr, height * dpr] });
       uniforms.uSpan.value = span;
-      uniforms.uCenter.value = [hold(shot.x / 100, span[0]), hold(1 - shot.y / 100 - span[1] * LOW * Math.min(1, Math.max(0, (shot.zoom - 1) * 4)), span[1])];
+      uniforms.uCenter.value = [hold(shot.x / 100, span[0]), hold(1 - shot.y / 100 - span[1] * LOW * Math.min(1, Math.max(0, (shot.zoom - 1) * 4)), span[1], shot.over)];
       uniforms.uShift.value = [shot.driftX, shot.driftY * aspect];
       uniforms.uLamp.value = [shot.lampX / 100, 1 - shot.lampY / 100];
       uniforms.uAspect.value = aspect;

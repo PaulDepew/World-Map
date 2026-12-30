@@ -99,8 +99,9 @@ export function cutLines(lines, cuts) {
     let left = line;
     while (rest.length && left.indexOf(rest[0], 1) > 0) {
       const at = left.indexOf(rest[0], 1);
-      parts.push(left.slice(0, at).trimEnd());
-      left = left.slice(at);
+      const inside = left.slice(0, at).split('*').length % 2 === 0 ? '*' : ''; // cut in the middle of italics, so both halves have them
+      parts.push(left.slice(0, at).trimEnd() + inside);
+      left = inside + left.slice(at);
       rest = rest.slice(1);
     }
     return [...parts, left];

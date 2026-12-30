@@ -74,13 +74,12 @@ A `stage` may have a `film`, which gives the painting depth and moves a camera t
 | --- | --- |
 | `x`, `y`, `zoom` | What the camera looks at, as percentages, and how close. 1 fills the window, and 0 fits the whole painting in |
 | `focus`, `blur` | How near the sharp part is, from 0 (far) to 1, and how soft the rest is. `0.02` is plenty |
-| `ambient`, `lamp`, `glow` | The light on everything, the light of the lamp, and the light of anything painted in the film's `hue` |
+| `ambient`, `lamp`, `glow` | The light on everything, the light of the lamp, and the light of anything painted in the film's `hue`. A `glow` below 0 puts that light out |
 | `lampX`, `lampY`, `reach` | Where the lamp stands, and how tight its pool of light is. 3 lights a room and 12 is a spotlight |
 | `air`, `storm`, `stir`, `shake` | How much is in the air, how strong the far lightning is, how much the stirred patches move, and how unsteady the camera is |
-
-A `glow` below 0 puts a light out.
 | `driftX`, `driftY`, `dolly` | How far the camera has slid or pushed in, which moves the near against the far. `0.01` is enough to see |
 | `shade` | How dark the corners are |
+| `over` | How far the window goes past the foot of the painting, to lift what is lowest clear of the words. `0.2` is a fifth of the window |
 
 `js/reader/film.js` directs with GSAP and `js/reader/lens.js` draws with OGL. They are fetched only by a story that has a film. With movement turned off, or without a graphics card and WebGL 2, the painting is shown as it is. `#/story/<id>/film-1` opens a story at its first film. After changing the version of either library, run `npm run build:vendor`.
 

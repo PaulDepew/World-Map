@@ -237,7 +237,187 @@
         30
        ],
        "hold": 3,
-       "rest": 2
+       "rest": 2,
+       "film": {
+        "depth": "the-wall/bear-depth.webp",
+        "air": "snow",
+        "light": "moon",
+        "cuts": [
+         "She threw off",
+         "The roar was",
+         "It reeled back",
+         "Soli backed out",
+         "They sputtered"
+        ],
+        "stir": [
+         [
+          9,
+          56,
+          9,
+          14,
+          5.4,
+          3.6,
+          1.8,
+          2.2
+         ],
+         [
+          50,
+          32,
+          8,
+          16,
+          2.4,
+          3.0,
+          1.8,
+          1.6
+         ],
+         [
+          80,
+          30,
+          16,
+          20,
+          2.4,
+          2.4,
+          2.2,
+          1.6
+         ],
+         [
+          42,
+          68,
+          12,
+          14,
+          4.2,
+          4.8,
+          1.6,
+          1.5
+         ]
+        ],
+        "shots": [
+         {
+          "x": 14,
+          "y": 50,
+          "zoom": 2.4,
+          "ambient": 0.1,
+          "glow": 0.19,
+          "lamp": 0.4,
+          "lampX": 13,
+          "lampY": 50,
+          "reach": 9,
+          "blur": 0.018,
+          "shade": 0.6,
+          "air": 0.4,
+          "focus": 0.56
+         },
+         {
+          "x": 14,
+          "y": 50,
+          "zoom": 2.7,
+          "ambient": 0.32,
+          "glow": 1.36,
+          "lamp": 0.9,
+          "lampX": 16,
+          "lampY": 50,
+          "reach": 8,
+          "blur": 0.018,
+          "focus": 0.56
+         },
+         {
+          "x": 67,
+          "y": 15,
+          "zoom": 2.1,
+          "ambient": 0.45,
+          "glow": 0.62,
+          "lampX": 65,
+          "lampY": 14,
+          "lamp": 0.8,
+          "reach": 5,
+          "blur": 0.015,
+          "driftX": 0.01,
+          "focus": 0.69
+         },
+         {
+          "x": 27,
+          "y": 49,
+          "zoom": 1.7,
+          "ambient": 0.5,
+          "glow": 1.24,
+          "lamp": 1.2,
+          "lampX": 30,
+          "lampY": 50,
+          "reach": 4,
+          "blur": 0.0036,
+          "driftX": 0,
+          "air": 1,
+          "focus": 0.0
+         },
+         {
+          "x": 65,
+          "y": 14,
+          "zoom": 2.5,
+          "ambient": 0.62,
+          "glow": 0.87,
+          "lampX": 62,
+          "lampY": 18,
+          "shake": 0.9,
+          "blur": 0.018,
+          "air": 0.3,
+          "focus": 0.61
+         },
+         {
+          "x": 58,
+          "y": 42,
+          "zoom": 1.1,
+          "ambient": 0.62,
+          "glow": 0.99,
+          "lampX": 34,
+          "lampY": 50,
+          "reach": 3,
+          "shake": 0.5,
+          "blur": 0.0,
+          "air": 1,
+          "focus": 0.42
+         },
+         {
+          "x": 24,
+          "y": 56,
+          "zoom": 1.5,
+          "ambient": 0.5,
+          "glow": 0.87,
+          "lamp": 1,
+          "shake": 0.15,
+          "blur": 0.0036,
+          "air": 1.5,
+          "reach": 4,
+          "focus": 0.0
+         },
+         {
+          "x": 30,
+          "y": 60,
+          "zoom": 1.7,
+          "ambient": 0.34,
+          "glow": -0.46,
+          "lamp": 0.15,
+          "shake": 0,
+          "blur": 0.0048,
+          "air": 1.8,
+          "focus": 0.0
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 1,
+          "ambient": 0.66,
+          "glow": 0.62,
+          "lamp": 0.7,
+          "lampX": 32,
+          "lampY": 50,
+          "reach": 3,
+          "blur": 0.0,
+          "air": 1,
+          "shade": 0.35,
+          "focus": 0.0
+         }
+        ]
+       }
       },
       "There was scarcely moonlight enough to keep her from running face first into the trees. She did not look over her shoulder. Branches tore at her cheeks. She ran until her legs folded beneath her, and she fell at the foot of a great pine and pressed herself against its roots.",
       {
@@ -289,7 +469,132 @@
         0
        ],
        "hold": 4,
-       "rest": 3
+       "rest": 3,
+       "film": {
+        "depth": "the-wall/the-wall-depth.webp",
+        "air": "snow",
+        "light": "moon",
+        "cuts": [
+         "It was black",
+         "It was warm, too",
+         "She tilted back",
+         "To the left",
+         "But there"
+        ],
+        "stir": [
+         [
+          62,
+          88,
+          4,
+          5,
+          3.0,
+          1.8,
+          2.6,
+          1.8
+         ]
+        ],
+        "shots": [
+         {
+          "x": 20,
+          "y": 82,
+          "zoom": 1.5,
+          "ambient": 0.4,
+          "lamp": 0.3,
+          "lampX": 20,
+          "lampY": 60,
+          "blur": 0.012,
+          "shade": 0.6,
+          "focus": 0.11
+         },
+         {
+          "x": 62,
+          "y": 84,
+          "zoom": 1.25,
+          "over": 0.12,
+          "ambient": 0.8,
+          "blur": 0.006,
+          "air": 1.2,
+          "focus": 0.14
+         },
+         {
+          "x": 60,
+          "y": 40,
+          "zoom": 1,
+          "over": 0,
+          "ambient": 0.78,
+          "blur": 0.0,
+          "driftY": 0.012,
+          "focus": 0.01
+         },
+         {
+          "x": 64,
+          "y": 86,
+          "zoom": 2.3,
+          "ambient": 0.85,
+          "blur": 0.012,
+          "driftY": 0,
+          "lamp": 0.6,
+          "lampX": 66,
+          "lampY": 83,
+          "reach": 6,
+          "focus": 0.16
+         },
+         {
+          "x": 66,
+          "y": 83,
+          "zoom": 3.2,
+          "ambient": 0.72,
+          "blur": 0.012,
+          "lamp": 1.3,
+          "reach": 9,
+          "lampX": 69,
+          "focus": 0.13
+         },
+         {
+          "x": 60,
+          "y": 14,
+          "zoom": 1.05,
+          "ambient": 0.85,
+          "blur": 0.0,
+          "lamp": 0.4,
+          "lampX": 16,
+          "lampY": 5,
+          "reach": 3,
+          "dolly": 0.03,
+          "focus": 0.1
+         },
+         {
+          "x": 18,
+          "y": 78,
+          "zoom": 1.7,
+          "ambient": 0.85,
+          "blur": 0.009,
+          "dolly": 0,
+          "driftX": 0.012,
+          "focus": 0.04
+         },
+         {
+          "x": 70,
+          "y": 90,
+          "zoom": 1.6,
+          "ambient": 0.8,
+          "blur": 0.009,
+          "driftX": 0,
+          "focus": 0.14
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.95,
+          "lamp": 0.2,
+          "blur": 0.0,
+          "shade": 0.3,
+          "air": 1,
+          "focus": 0.0
+         }
+        ]
+       }
       },
       {
        "text": "It had been abandoned. She fell on it like a dog. In the ashes of the fire she found half of a roasted potato, hard as wood, and ate it, ash and all. Half buried in the frozen dirt was a black traveler’s cloak. She worked it loose and shook the grime from it. It was torn, but it was good waxed wool. She threw it around her shoulders and reveled in what little shelter it gave.",
@@ -361,7 +666,144 @@
         93
        ],
        "hold": 3,
-       "rest": 4
+       "rest": 4,
+       "film": {
+        "depth": "the-wall/frozen-depth.webp",
+        "air": "snow",
+        "light": "moon",
+        "cuts": [
+         "there was a row",
+         "In some places",
+         "She had thought",
+         "But they were",
+         "They had been set"
+        ],
+        "stir": [],
+        "shots": [
+         {
+          "x": 21,
+          "y": 62,
+          "zoom": 2,
+          "ambient": 0.4,
+          "lamp": 0.3,
+          "lampX": 21,
+          "lampY": 62,
+          "blur": 0.012,
+          "shade": 0.6,
+          "focus": 0.58
+         },
+         {
+          "x": 16,
+          "y": 46,
+          "zoom": 1.35,
+          "ambient": 0.68,
+          "blur": 0.009,
+          "driftX": 0.01,
+          "focus": 0.4
+         },
+         {
+          "x": 38,
+          "y": 91,
+          "zoom": 2.3,
+          "ambient": 0.6,
+          "lamp": 0.7,
+          "lampX": 38,
+          "lampY": 90,
+          "reach": 6,
+          "blur": 0.018,
+          "driftX": 0,
+          "over": 0.2,
+          "focus": 0.73
+         },
+         {
+          "x": 62,
+          "y": 91,
+          "zoom": 2.6,
+          "ambient": 0.6,
+          "lampX": 62,
+          "lampY": 90,
+          "blur": 0.018,
+          "focus": 0.73
+         },
+         {
+          "x": 57,
+          "y": 30,
+          "zoom": 2,
+          "over": 0,
+          "ambient": 0.72,
+          "lamp": 0.4,
+          "lampX": 57,
+          "lampY": 28,
+          "blur": 0.012,
+          "focus": 0.34
+         },
+         {
+          "x": 30,
+          "y": 90,
+          "zoom": 1.7,
+          "over": 0.2,
+          "ambient": 0.62,
+          "lamp": 0.8,
+          "lampX": 28,
+          "lampY": 88,
+          "reach": 5,
+          "blur": 0.012,
+          "focus": 0.73
+         },
+         {
+          "x": 48,
+          "y": 92,
+          "zoom": 1.7,
+          "ambient": 0.42,
+          "lamp": 1.1,
+          "lampX": 48,
+          "lampY": 92,
+          "reach": 7,
+          "blur": 0.027,
+          "shade": 0.65,
+          "air": 0.5,
+          "focus": 0.73
+         },
+         {
+          "x": 41,
+          "y": 28,
+          "zoom": 1.7,
+          "over": 0,
+          "ambient": 0.6,
+          "lamp": 0.5,
+          "lampX": 46,
+          "lampY": 28,
+          "reach": 4,
+          "blur": 0.012,
+          "air": 1.3,
+          "shade": 0.5,
+          "focus": 0.25
+         },
+         {
+          "x": 86,
+          "y": 26,
+          "zoom": 2,
+          "ambient": 0.62,
+          "lampX": 86,
+          "lampY": 24,
+          "blur": 0.012,
+          "driftX": 0.01,
+          "focus": 0.42
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 1,
+          "ambient": 0.88,
+          "lamp": 0.3,
+          "blur": 0.0,
+          "driftX": 0,
+          "air": 1,
+          "shade": 0.35,
+          "focus": 0.36
+         }
+        ]
+       }
       },
       {
        "text": "She crawled to the foot of the wall and leaned against it. It was warm. She hated how grateful she was that it was warm.",
@@ -639,7 +1081,204 @@
        ],
        "lit": "sun",
        "hold": 3.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "the-wall/taelos-depth.webp",
+        "air": "ash",
+        "hue": "gold",
+        "cuts": [
+         "There was a man",
+         "He was of",
+         "He was looking",
+         "“for you have",
+         "I am the",
+         "Men call me",
+         "As for where"
+        ],
+        "stir": [
+         [
+          24,
+          38,
+          20,
+          26,
+          7.2,
+          4.8,
+          1.6,
+          2.2
+         ],
+         [
+          20,
+          72,
+          20,
+          20,
+          6.0,
+          4.8,
+          1.6,
+          2
+         ],
+         [
+          86,
+          30,
+          14,
+          26,
+          5.4,
+          4.8,
+          1.7,
+          2.4
+         ],
+         [
+          52,
+          6,
+          22,
+          10,
+          3.6,
+          4.8,
+          1.8,
+          2.6
+         ]
+        ],
+        "shots": [
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.02,
+          "lamp": 0.5,
+          "lampX": 55,
+          "lampY": 30,
+          "reach": 14,
+          "glow": 0.31,
+          "shade": 0.7,
+          "air": 1.4,
+          "focus": 0.35
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0.05,
+          "ambient": 0.05,
+          "lamp": 0.9,
+          "reach": 7,
+          "glow": 0.5,
+          "focus": 0.35
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.12,
+          "lamp": 1.15,
+          "lampX": 52,
+          "lampY": 30,
+          "reach": 3,
+          "glow": 0.56,
+          "focus": 0.35
+         },
+         {
+          "x": 36,
+          "y": 36,
+          "zoom": 0.5,
+          "ambient": 0.16,
+          "lampX": 36,
+          "lampY": 34,
+          "glow": 0.74,
+          "stir": 1.6,
+          "focus": 0.33
+         },
+         {
+          "x": 62,
+          "y": 24,
+          "zoom": 0.7,
+          "ambient": 0.12,
+          "lampX": 62,
+          "lampY": 24,
+          "reach": 5,
+          "glow": 0.31,
+          "stir": 1,
+          "focus": 0.36
+         },
+         {
+          "x": 50,
+          "y": 55,
+          "zoom": 0,
+          "ambient": 0.08,
+          "lamp": 0.95,
+          "lampX": 50,
+          "lampY": 45,
+          "reach": 4,
+          "focus": 0.34
+         },
+         {
+          "x": 64,
+          "y": 32,
+          "zoom": 0.6,
+          "ambient": 0.14,
+          "lamp": 1.15,
+          "lampX": 64,
+          "lampY": 30,
+          "reach": 4.5,
+          "glow": 0.37,
+          "focus": 0.45
+         },
+         {
+          "x": 64,
+          "y": 24,
+          "zoom": 0.95,
+          "reach": 6,
+          "lampY": 24,
+          "focus": 0.35
+         },
+         {
+          "x": 88,
+          "y": 76,
+          "zoom": 0.95,
+          "lampX": 90,
+          "lampY": 76,
+          "reach": 6,
+          "glow": 0.87,
+          "focus": 0.96
+         },
+         {
+          "x": 55,
+          "y": 42,
+          "zoom": 0.3,
+          "ambient": 0.18,
+          "lamp": 1.3,
+          "lampX": 58,
+          "lampY": 30,
+          "reach": 2.6,
+          "glow": 0.74,
+          "stir": 1.7,
+          "focus": 0.47
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.1,
+          "lamp": 0.95,
+          "reach": 5,
+          "glow": 0.37,
+          "stir": 1,
+          "air": 2,
+          "focus": 0.35
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.18,
+          "lamp": 1.2,
+          "lampX": 54,
+          "lampY": 36,
+          "reach": 2.4,
+          "glow": 0.5,
+          "air": 1.2,
+          "shade": 0.45,
+          "focus": 0.35
+         }
+        ]
+       }
       },
       "She squinted up at him. His eyes were filled with every color that she had ever seen, and they melded together into the purest light. There was something familiar in him, but she could not place it.",
       "“I’m sorry,” she said. “I don’t recognize your face. Are you here to help me escape?”",
@@ -667,7 +1306,137 @@
        "camera": "away",
        "lit": "sun",
        "hold": 2.5,
-       "rest": 4
+       "rest": 4,
+       "film": {
+        "depth": "the-wall/taelos-shame-depth.webp",
+        "air": "ash",
+        "cuts": [
+         "She was drifting",
+         "In spite of",
+         "He smiled"
+        ],
+        "stir": [
+         [
+          16,
+          40,
+          12,
+          24,
+          6.0,
+          4.8,
+          1.6,
+          1.5
+         ],
+         [
+          86,
+          30,
+          12,
+          20,
+          5.4,
+          4.8,
+          1.6,
+          1.7
+         ],
+         [
+          46,
+          8,
+          24,
+          10,
+          3.6,
+          3.6,
+          1.8,
+          1.9
+         ]
+        ],
+        "shots": [
+         {
+          "x": 94,
+          "y": 64,
+          "zoom": 0.9,
+          "ambient": 0.06,
+          "lamp": 0.9,
+          "lampX": 94,
+          "lampY": 64,
+          "reach": 9,
+          "glow": 0.62,
+          "shade": 0.6,
+          "focus": 0.37
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0.1,
+          "ambient": 0.14,
+          "lamp": 1.15,
+          "lampX": 45,
+          "lampY": 40,
+          "reach": 3.2,
+          "glow": 0.5,
+          "air": 1.4,
+          "focus": 0.32
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.09,
+          "lamp": 0.9,
+          "reach": 4.5,
+          "air": 2,
+          "driftY": 0.012,
+          "focus": 0.32
+         },
+         {
+          "x": 42,
+          "y": 52,
+          "zoom": 0.4,
+          "ambient": 0.14,
+          "lamp": 1.1,
+          "lampX": 42,
+          "lampY": 46,
+          "reach": 4.5,
+          "driftY": 0,
+          "focus": 0.39
+         },
+         {
+          "x": 40,
+          "y": 48,
+          "zoom": 0.85,
+          "ambient": 0.13,
+          "lampX": 39,
+          "lampY": 47,
+          "reach": 6.5,
+          "glow": 0.31,
+          "air": 1,
+          "focus": 0.43
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.16,
+          "lamp": 1.15,
+          "lampX": 45,
+          "lampY": 42,
+          "reach": 2.6,
+          "glow": 0.5,
+          "focus": 0.32
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.01,
+          "lamp": 0.45,
+          "lampX": 45,
+          "lampY": 48,
+          "reach": 12,
+          "glow": 0.12,
+          "air": 2,
+          "shade": 0.7,
+          "focus": 0.32
+         }
+        ]
+       }
       },
       {
        "text": "“You are stronger than you know, Soli,” he said. “You are a daughter of the sun. Start acting like it.”",
@@ -813,7 +1582,185 @@
        ],
        "hold": 3,
        "rest": 3,
-       "effect": "flood"
+       "effect": "flood",
+       "film": {
+        "depth": "the-wall/awakened-depth.webp",
+        "air": "ash",
+        "light": "pale",
+        "cuts": [
+         "It spread across",
+         "The table cracked",
+         "The chains did",
+         "Somewhere the old",
+         "Tylus was thrown",
+         "and slowly he"
+        ],
+        "stir": [
+         [
+          34,
+          14,
+          14,
+          12,
+          7.2,
+          4.8,
+          1.6,
+          2.2
+         ],
+         [
+          62,
+          10,
+          12,
+          12,
+          6.0,
+          4.8,
+          1.6,
+          2.4
+         ],
+         [
+          30,
+          50,
+          14,
+          16,
+          4.2,
+          3.6,
+          1.6,
+          1.4
+         ],
+         [
+          62,
+          52,
+          14,
+          16,
+          3.6,
+          3.6,
+          1.6,
+          1.4
+         ]
+        ],
+        "shots": [
+         {
+          "x": 50,
+          "y": 13,
+          "zoom": 2.4,
+          "ambient": 0.2,
+          "lamp": 0.5,
+          "lampX": 50,
+          "lampY": 13,
+          "reach": 9,
+          "glow": 0.25,
+          "blur": 0.018,
+          "shade": 0.65,
+          "air": 0.4,
+          "focus": 0.44
+         },
+         {
+          "x": 49,
+          "y": 13,
+          "zoom": 2,
+          "ambient": 0.55,
+          "lamp": 1,
+          "reach": 6,
+          "glow": 0.5,
+          "blur": 0.012,
+          "focus": 0.44
+         },
+         {
+          "x": 53,
+          "y": 30,
+          "zoom": 1.15,
+          "ambient": 0.62,
+          "lamp": 0.8,
+          "lampX": 53,
+          "lampY": 27,
+          "reach": 3.5,
+          "blur": 0.0,
+          "stir": 1.6,
+          "focus": 0.47
+         },
+         {
+          "x": 46,
+          "y": 88,
+          "zoom": 1.5,
+          "ambient": 0.62,
+          "lampX": 47,
+          "lampY": 88,
+          "shake": 0.6,
+          "blur": 0.006,
+          "air": 1.4,
+          "focus": 0.95
+         },
+         {
+          "x": 80,
+          "y": 54,
+          "zoom": 2,
+          "ambient": 0.65,
+          "lampX": 82,
+          "lampY": 55,
+          "shake": 0.1,
+          "reach": 5,
+          "blur": 0.012,
+          "driftX": 0.012,
+          "focus": 0.04
+         },
+         {
+          "x": 14,
+          "y": 75,
+          "zoom": 2.1,
+          "ambient": 0.68,
+          "lampX": 20,
+          "lampY": 74,
+          "blur": 0.012,
+          "driftX": 0,
+          "focus": 0.45
+         },
+         {
+          "x": 88,
+          "y": 75,
+          "zoom": 2,
+          "ambient": 0.62,
+          "lampX": 80,
+          "lampY": 70,
+          "shake": 0.4,
+          "blur": 0.012,
+          "focus": 0.35
+         },
+         {
+          "x": 91,
+          "y": 72,
+          "zoom": 2.7,
+          "ambient": 0.7,
+          "lamp": 1,
+          "shake": 0,
+          "blur": 0.015,
+          "focus": 0.36
+         },
+         {
+          "x": 84,
+          "y": 68,
+          "zoom": 1.6,
+          "ambient": 0.66,
+          "lampX": 60,
+          "lampY": 50,
+          "reach": 3,
+          "blur": 0.009,
+          "focus": 0.36
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.86,
+          "lamp": 0.6,
+          "lampX": 53,
+          "lampY": 27,
+          "reach": 3,
+          "blur": 0.0,
+          "stir": 1,
+          "shade": 0.3,
+          "focus": 0.63
+         }
+        ]
+       }
       },
       "The wyrm shrieked in his fist. It thrashed, trying to get away from that searing light. He did not let it. He held it there, though his glove was burning and his hand was burning inside it, and he watched it wither until there was nothing in his palm but ash.",
       "He had not expected this. He had not expected it at all. Nothing could destroy a black wyrm. He and his father had tried everything there was. Who was this girl, whom he had found half dead outside their wall? She was an exceptional pupil.",
@@ -950,7 +1897,106 @@
         0
        ],
        "hold": 3,
-       "rest": 3.5
+       "rest": 3.5,
+       "film": {
+        "depth": "the-wall/tower-depth.webp",
+        "air": "snow",
+        "light": "wytch",
+        "cuts": [
+         "By the time",
+         "He passed a hand",
+         "Then he knelt"
+        ],
+        "stir": [],
+        "shots": [
+         {
+          "x": 50,
+          "y": 72,
+          "zoom": 1.6,
+          "ambient": 0.45,
+          "lamp": 0.7,
+          "lampX": 51,
+          "lampY": 60,
+          "reach": 5,
+          "blur": 0.012,
+          "shade": 0.6,
+          "focus": 0.31
+         },
+         {
+          "x": 58,
+          "y": 46,
+          "zoom": 1.15,
+          "ambient": 0.7,
+          "lamp": 0.5,
+          "lampX": 51,
+          "lampY": 55,
+          "blur": 0.0,
+          "driftY": 0.012,
+          "focus": 0.11
+         },
+         {
+          "x": 51,
+          "y": 14,
+          "zoom": 1.7,
+          "ambient": 0.7,
+          "lamp": 0.7,
+          "lampX": 51,
+          "lampY": 18,
+          "reach": 5,
+          "blur": 0.006,
+          "driftY": 0,
+          "focus": 0.07
+         },
+         {
+          "x": 51,
+          "y": 20,
+          "zoom": 2.7,
+          "ambient": 0.45,
+          "lamp": 1,
+          "reach": 9,
+          "air": 0.5,
+          "blur": 0.009,
+          "shade": 0.6,
+          "focus": 0.09
+         },
+         {
+          "x": 50,
+          "y": 74,
+          "zoom": 2.1,
+          "ambient": 0.5,
+          "lamp": 0.7,
+          "lampX": 50,
+          "lampY": 70,
+          "reach": 6,
+          "blur": 0.009,
+          "air": 0.6,
+          "focus": 0.33
+         },
+         {
+          "x": 50,
+          "y": 86,
+          "zoom": 1.5,
+          "ambient": 0.62,
+          "lampY": 74,
+          "lamp": 0.9,
+          "reach": 4,
+          "blur": 0.006,
+          "focus": 0.55
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.9,
+          "lamp": 0.5,
+          "lampY": 60,
+          "blur": 0.0,
+          "air": 1,
+          "shade": 0.3,
+          "focus": 0.09
+         }
+        ]
+       }
       },
       "There was a small box beneath it, and in the box were a vial of silvery liquid and a black notebook. He added a few lines to a page that was already crowded. The first page of that notebook held only two entries, in a careful, childish hand, and he had written them when he was nine. *Get him out of me. Get Father out of the school.* The second had since been crossed out and amended. It now read: *Kill Father.*",
       "He unstopped the vial, closed his eyes, and set a fingertip to the center of his forehead. When he drew it away, a thin thread of light came with it. It was the memory of the plan, all of it, and it came out like a nerve. He fed it down into the vial and sealed it. By the time that his father questioned him, there would be nothing in his head to find. He would know only that there was a box under the bed, and that he must not mention it.",
@@ -986,7 +2032,152 @@
        ],
        "hold": 3,
        "rest": 4,
-       "lastEffect": "tremor"
+       "lastEffect": "tremor",
+       "film": {
+        "depth": "the-wall/one-inside-depth.webp",
+        "air": "dust",
+        "light": "violet",
+        "cuts": [
+         "*There is me",
+         "And there is",
+         "All those pretty",
+         "Did you feel",
+         "“I don’t want",
+         "This is my body"
+        ],
+        "stir": [
+         [
+          50,
+          83,
+          12,
+          8,
+          1.2,
+          1.2,
+          1.4,
+          1.2
+         ]
+        ],
+        "shots": [
+         {
+          "x": 50,
+          "y": 51,
+          "zoom": 2.2,
+          "ambient": 0.3,
+          "lamp": 0.4,
+          "lampX": 50,
+          "lampY": 48,
+          "reach": 7,
+          "blur": 0.015,
+          "shade": 0.65,
+          "focus": 0.61
+         },
+         {
+          "x": 50,
+          "y": 42,
+          "zoom": 1.15,
+          "ambient": 0.55,
+          "lamp": 0.6,
+          "lampX": 50,
+          "lampY": 25,
+          "reach": 4,
+          "blur": 0.0,
+          "focus": 0.74
+         },
+         {
+          "x": 50,
+          "y": 19,
+          "zoom": 1.6,
+          "ambient": 0.55,
+          "lamp": 1,
+          "lampX": 50,
+          "lampY": 18,
+          "reach": 5,
+          "blur": 0.012,
+          "driftX": 0.01,
+          "focus": 0.33
+         },
+         {
+          "x": 51,
+          "y": 76,
+          "zoom": 2,
+          "ambient": 0.32,
+          "glow": 0.87,
+          "lamp": 0.3,
+          "lampX": 51,
+          "lampY": 74,
+          "reach": 8,
+          "blur": 0.015,
+          "driftX": 0,
+          "focus": 0.77
+         },
+         {
+          "x": 51,
+          "y": 74,
+          "zoom": 2.6,
+          "ambient": 0.36,
+          "glow": 1.24,
+          "blur": 0.018,
+          "focus": 0.69
+         },
+         {
+          "x": 51,
+          "y": 73,
+          "zoom": 3.3,
+          "ambient": 0.4,
+          "glow": 0.99,
+          "blur": 0.021,
+          "focus": 0.68
+         },
+         {
+          "x": 50,
+          "y": 49,
+          "zoom": 1.9,
+          "ambient": 0.6,
+          "glow": 0.31,
+          "lamp": 0.6,
+          "lampY": 48,
+          "reach": 5,
+          "blur": 0.015,
+          "focus": 0.63
+         },
+         {
+          "x": 31,
+          "y": 60,
+          "zoom": 1.8,
+          "ambient": 0.55,
+          "lampX": 24,
+          "lampY": 58,
+          "blur": 0.012,
+          "focus": 0.58
+         },
+         {
+          "x": 50,
+          "y": 48,
+          "zoom": 2.5,
+          "ambient": 0.7,
+          "lamp": 0.9,
+          "lampX": 50,
+          "lampY": 46,
+          "shake": 0.9,
+          "blur": 0.018,
+          "focus": 0.66
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.82,
+          "glow": 0.56,
+          "lamp": 0.6,
+          "lampY": 30,
+          "reach": 3,
+          "shake": 0,
+          "blur": 0.0,
+          "shade": 0.35,
+          "focus": 0.62
+         }
+        ]
+       }
       },
       "It was not a boy’s voice. It rang through the planes of Tartarus, seized hold of the Father of Lies, and dragged him back to his palace in the City of Glass. Tylus might be cursed to be his avatar. That did not mean that he was his servant.",
       {
