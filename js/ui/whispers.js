@@ -7,6 +7,7 @@ const FULL = 500; // and before they turn as often as they ever will
 const WHERE = ['#entry p:not(.sr)', '#entry .plain li', '#tale p', '#reader .book .column > p'];
 const AVOID = 'a, button, em, .scrap, .folio, .process, .foot, [aria-hidden]';
 const LASTS = 5000; // the same as in css/panel.css
+const GROWS = 1.5;
 
 /**
  * The longer somebody reads, the more often a word on the page turns into its runes for a moment, and then back.
@@ -54,8 +55,16 @@ export function whispers() {
     // Dark words mean a light page, where the glow has to be deeper to be seen.
     const [red, green, blue] = getComputedStyle(held).color.match(/[\d.]+/g).map(Number);
     rune.classList.toggle('is-dark', red * 0.3 + green * 0.59 + blue * 0.11 < 128);
+    let page = held; // whatever color lies under the word goes under its runes as well, so that they can be read over other words
+    while (page.parentElement && /rgba\(.*, 0\)|transparent/.test(getComputedStyle(page).backgroundColor)) page = page.parentElement;
+    rune.style.setProperty('--under', getComputedStyle(page).backgroundColor);
     const wide = rune.offsetWidth;
     if (wide > box.width) rune.style.setProperty('--fit', (box.width / wide).toFixed(3));
+    // Opened out, it may be wider than its word, and must not run off the page.
+    const edge = (held.closest('.leaf, #reader') ?? document.body).getBoundingClientRect();
+    const reach = wide * GROWS / 2 + 12;
+    const middle = box.left + box.width / 2;
+    rune.style.setProperty('--aside', `${Math.round(Math.max(edge.left + reach - middle, 0) + Math.min(edge.right - reach - middle, 0))}px`);
     for (const letter of word.toLowerCase()) known.set(letter, (known.get(letter) ?? 0) + 1);
     setTimeout(() => { const line = held.parentNode; if (!line) return; held.replaceWith(word); line.normalize(); }, LASTS);
     return true;

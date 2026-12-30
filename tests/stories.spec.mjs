@@ -125,7 +125,7 @@ test('a painting fills the window and holds still while its lines pass over it',
     root.scrollTop += node.getBoundingClientRect().top + part * (node.offsetHeight - root.clientHeight);
     const box = node.querySelector('.panorama-view').getBoundingClientRect();
     const image = node.querySelector('img').getBoundingClientRect();
-    return { top: Math.round(box.top), full: Math.abs(box.height - root.clientHeight) < 2, covers: image.height >= box.height - 2 && image.width >= box.width - 2 };
+    return { top: Math.round(box.top), full: Math.abs(box.height - root.clientHeight) < 2, covers: image.height >= box.height - 58 /* the bar */ && image.width >= box.width - 2 };
   }, share);
   for (const share of [0.1, 0.5, 0.9]) expect(await place(share)).toEqual({ top: 0, full: true, covers: true });
   await expect(scene.locator('p')).toHaveCount(3);
@@ -275,8 +275,8 @@ test('a film moves a camera through the painting and holds each caption while it
   await open(page, '#/story/silverroots-and-starlight/film-18');
   const film = page.locator('.panorama.is-film').last();
   await expect.poll(() => film.evaluate((node) => Math.abs(node.getBoundingClientRect().top)), { timeout: 20000 }).toBeLessThan(3); // the address leads straight to it
-  const to = (share) => film.evaluate((node, at) => { const root = document.querySelector('#reader'); const box = node.getBoundingClientRect(); root.scrollBy({ top: box.top + (box.height - root.clientHeight) * at, behavior: 'instant' }); }, share);
-  await to(0.35);
+  const to = (which, from) => film.locator('.cue').nth(which).evaluate((cue, at) => { const root = document.querySelector('#reader'); root.scrollBy({ top: cue.getBoundingClientRect().top - root.clientHeight * at, behavior: 'instant' }); }, from);
+  await to(0, 0.45);
   await expect(film.locator('canvas.film')).toHaveCount(1);
   await expect(film).toHaveClass(/is-filmed/);
   await expect(film.getByRole('img')).toHaveAttribute('alt', /five friends/); // the painting is still there for those who cannot see it
@@ -284,10 +284,10 @@ test('a film moves a camera through the painting and holds each caption while it
   await expect(smiled).toHaveCSS('opacity', '1');
   await expect(only).toHaveCSS('opacity', '0');
   const before = await smiled.boundingBox();
-  await to(0.38);
+  await to(0, 0.38);
   const after = await smiled.boundingBox();
   expect(Math.abs(after.y - before.y)).toBeLessThan(2); // it holds still
-  await to(0.7);
+  await to(1, 0.45);
   await expect(only).toHaveCSS('opacity', '1');
   await expect(smiled).toHaveCSS('opacity', '0');
   // With movement off it is a picture again, with all of its words beneath it.
@@ -308,6 +308,33 @@ test('a painting is still shown, with its words, where it cannot be filmed', asy
   await expect(film).not.toHaveClass(/is-filmed/);
   await expect(film.getByRole('img')).toHaveCSS('opacity', '1');
   await expect(film.locator('.caption').first()).toHaveCSS('opacity', '1');
+});
+
+test('a painting is held whole and still before the page moves on, clear of the bar', async ({ page }) => {
+  test.slow();
+  await open(page);
+  const held = await page.evaluate(async () => {
+    const { reel, STILL } = await import('/js/reader/film.js');
+    const at = ({ state, line }, share) => { line.progress(share); const { _gsap, ...shot } = state; return JSON.stringify(shot, null, _gsap && 0); };
+    const last = reel([{ zoom: 2 }, { zoom: 2.2 }, { zoom: 0 }], [[0.1, 0.4]], { rests: 0.6, parts: 0.9, leaves: { ambient: 0 } });
+    const first = reel([{ zoom: 0 }, { zoom: 2 }, { zoom: 2.4 }], [[0.5, 0.8]], { opens: 0.4 });
+    return { still: at(last, 0.62) === at(last, 0.88), whole: JSON.parse(at(last, 0.7)).zoom, dark: JSON.parse(at(last, 1)).ambient, opens: at(first, 0) === at(first, 0.39), light: STILL.ambient };
+  });
+  expect(held).toEqual({ still: true, whole: 0, dark: 0, opens: true, light: 1 });
+  // Every painting has the room for it: most of a window after its last words, or before its first ones.
+  await letFilmsRun(page);
+  for (const story of ['ballad', 'the-wall']) {
+    await page.goto(`/#/story/${story}`);
+    await page.locator(`#reader .book`).waitFor();
+    const rooms = await page.locator('.panorama.is-film').evaluateAll((all) => all.map((node) => {
+      const box = node.getBoundingClientRect();
+      const cues = [...node.querySelectorAll('.cue')].map((cue) => cue.getBoundingClientRect());
+      const high = document.querySelector('#reader').clientHeight;
+      if (!cues.length) return (box.height - high) / high;
+      return node.matches('.is-whole-first') ? (cues[0].top - box.top) / high : (box.bottom - cues.at(-1).bottom - high) / high;
+    }));
+    for (const room of rooms) expect(room).toBeGreaterThan(0.95);
+  }
 });
 
 test('a long line is read a phrase at a time, with every word kept and never two captions at once', async ({ page }) => {

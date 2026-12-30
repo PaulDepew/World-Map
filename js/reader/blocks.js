@@ -69,7 +69,9 @@ const verse = (lines) => lines.map((line) => [h('span', { class: 'line' }, empha
 function panorama({ stage: art, lines, ambience, camera = 'across', at = [50, 50], paper, lit, rest, film }, look) {
   const aside = lit && art.width < art.height * 1.5; // narrow enough to stand beside its words on a wide screen
   const cues = film && (film.cuts ? cutLines(lines, film.cuts) : lines.map((line) => [line]));
-  const node = h('div', { class: `panorama ${art.width > art.height ? 'is-broad' : 'is-high'}${paper ? ' is-paper' : ''}${lit ? ' is-lit' : ''}${aside ? ' is-aside' : ''}${lines.length ? '' : ' is-silent'}${film ? ' is-film' : ''}${film?.air ? ' has-air' : ''}`, 'data-film': film ? JSON.stringify({ ...film, cuts: undefined, paper: Boolean(paper || lit), depth: ROOT + film.depth }) : null, 'data-camera': camera, 'data-light': lit ?? null },
+  // A film that ends close on something shows the whole painting first, and every other one shows it last.
+  const early = film && film.shots.reduce((zoom, shot) => shot.zoom ?? zoom, 1) > 1;
+  const node = h('div', { class: `panorama ${art.width > art.height ? 'is-broad' : 'is-high'}${paper ? ' is-paper' : ''}${lit ? ' is-lit' : ''}${aside ? ' is-aside' : ''}${lines.length ? '' : ' is-silent'}${film ? ' is-film' : ''}${early ? ' is-whole-first' : ''}${film?.air ? ' has-air' : ''}`, 'data-film': film ? JSON.stringify({ ...film, cuts: undefined, paper: Boolean(paper || lit), depth: ROOT + film.depth }) : null, 'data-camera': camera, 'data-light': lit ?? null },
     h('div', { class: 'panorama-view' }, drawing({ ...art, layout: 'panorama' }, look), ambience && h('canvas', { class: 'weather', 'aria-hidden': 'true', 'data-ambience': ambience })),
     h('div', { class: 'panorama-lines' }, lines.map((line, index) => {
       const words = Array.isArray(line) ? verse(line) : emphasis(line);

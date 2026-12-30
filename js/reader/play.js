@@ -1,4 +1,5 @@
 import { h, svg } from '../core/dom.js';
+import { DARK, HOLD } from './hold.js';
 
 /** Words a minute at each pace. The reader's own habits then nudge it: see `learn`. */
 export const PACES = { slow: 160, normal: 220, fast: 300 };
@@ -89,7 +90,10 @@ export function createPlayer(root, preferences) {
     const first = items[from];
     const room = root.clientHeight - TOP - BOTTOM;
     const pinned = preferences.state.motion && first.closest('.panorama');
-    if (pinned && first.matches('.art')) return { views: 1, top: root.scrollTop + pinned.getBoundingClientRect().top + 2 };
+    const film = pinned && pinned.matches('.is-film');
+    // The painting is looked at once the dark has drawn back from it, and again where it is held whole.
+    if (pinned && first.matches('.art')) return { views: 1, top: root.scrollTop + pinned.getBoundingClientRect().top + (film ? root.clientHeight * (DARK + (pinned.matches('.is-whole-first') ? HOLD / 2 : 0.02)) : 2) };
+    if (film && first.matches('.panorama-end') && !pinned.matches('.is-whole-first')) return { views: 1, top: root.scrollTop + first.getBoundingClientRect().bottom - root.clientHeight * (1 + DARK + HOLD / 2) };
     if (first.matches('.panorama-end')) return { views: 1, top: root.scrollTop + first.getBoundingClientRect().bottom - root.clientHeight - 1 };
     if (pinned && pinned.matches('.is-film')) { // one view for each caption, for as long as its share of the words
       const cues = [...first.querySelectorAll('.cue')];

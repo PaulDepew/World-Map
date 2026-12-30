@@ -151,5 +151,5 @@ test('Play stops once the words have gone, to look at the whole of a painting', 
   await expect(page.locator('.panorama.is-silent .art.is-now')).toHaveCount(1);
   await page.getByRole('button', { name: 'On to the next passage' }).click();
   await expect(page.locator('.panorama.is-silent .panorama-end.is-now')).toHaveCount(1);
-  await expect.poll(() => page.locator('.panorama-end.is-now').evaluate((node) => Math.round(node.getBoundingClientRect().bottom - innerHeight))).toBeLessThan(4);
+  await expect.poll(() => page.locator('.panorama-end.is-now').evaluate((node) => Math.round((100 * (node.getBoundingClientRect().bottom - innerHeight)) / innerHeight))).toBe(79); // in the middle of the hold
 });

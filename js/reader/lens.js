@@ -14,7 +14,7 @@ uniform sampler2D uPaint, uDepth;
 uniform vec2 uView, uSpan, uCenter, uShift, uLamp;
 uniform vec3 uLampColor;
 uniform vec4 uWhere[4], uHow[4];
-uniform float uAspect, uFocus, uBlur, uAmbient, uLight, uReach, uGlow, uDolly, uTime, uShade, uAirAmount, uStorm, uMove;
+uniform float uWhole, uAspect, uFocus, uBlur, uAmbient, uLight, uReach, uGlow, uDolly, uTime, uShade, uAirAmount, uStorm, uMove;
 uniform int uAir, uHue, uPaper;
 in vec2 at; out vec4 color;
 
@@ -127,9 +127,11 @@ void main() {
   }
   // Past the edge of the painting: more paper, or its own colors gone dark and soft.
   vec2 inside = smoothstep(vec2(0.), vec2(uPaper == 1 ? .025 : .08), .5 - abs(q - .5));
-  float edge = uPaper == 1 ? inside.x * inside.y : (uSpan.x > 1.02 ? inside.x : 1.) * (uSpan.y > 1.02 ? inside.y : 1.);
+  float edge = uPaper == 1 ? inside.x * inside.y : (uSpan.x > 1.02 ? inside.x : 1.) * (uWhole > 1.02 ? inside.y : 1.);
   // A shot may look past the foot of the painting, to lift what is lowest clear of the words.
   edge *= mix(1., smoothstep(0., .05, q.y), clamp((uSpan.y * .5 - uCenter.y) * 20., 0., 1.));
+  // Under the bar at the top of the window there may be nothing left to show.
+  if (uPaper == 0 && uWhole <= 1.02) edge *= mix(1., smoothstep(0., .035, 1. - q.y), clamp((uCenter.y + uSpan.y * .5 - 1.) * 20., 0., 1.));
   if (edge < 1.) {
     vec3 beyond = uPaper == 1 ? vec3(.97, .95, .9) : textureLod(uPaint, .5 + (at - .5) * .8, 6.5).rgb * .38;
     paint = mix(beyond, paint, edge); gold *= edge; depth = mix(.02, depth, edge);
@@ -186,7 +188,7 @@ export function createLens() {
   const smooth = { generateMipmaps: true, minFilter: gl.LINEAR_MIPMAP_LINEAR, magFilter: gl.LINEAR };
   const plain = { generateMipmaps: false, minFilter: gl.LINEAR, magFilter: gl.LINEAR };
   const value = (start) => ({ value: start });
-  const uniforms = { uPaint: value(null), uDepth: value(null), uView: value([1, 1]), uSpan: value([1, 1]), uCenter: value([0.5, 0.5]), uShift: value([0, 0]), uLamp: value([0.5, 0.5]), uLampColor: value([1, 0.72, 0.42]), uAspect: value(1), uFocus: value(0.5), uBlur: value(0), uAmbient: value(1), uLight: value(0), uGlow: value(0), uDolly: value(0), uTime: value(0), uShade: value(0), uReach: value(3.5), uAir: value(0), uAirAmount: value(1), uHue: value(0), uPaper: value(0), uStorm: value(0), uMove: value(1), uWhere: value(Array.from({ length: 4 }, () => [0, 0, 0, 0])), uHow: value(Array.from({ length: 4 }, () => [0, 0, 0, 0])) };
+  const uniforms = { uPaint: value(null), uDepth: value(null), uView: value([1, 1]), uSpan: value([1, 1]), uCenter: value([0.5, 0.5]), uShift: value([0, 0]), uLamp: value([0.5, 0.5]), uLampColor: value([1, 0.72, 0.42]), uAspect: value(1), uWhole: value(1), uFocus: value(0.5), uBlur: value(0), uAmbient: value(1), uLight: value(0), uGlow: value(0), uDolly: value(0), uTime: value(0), uShade: value(0), uReach: value(3.5), uAir: value(0), uAirAmount: value(1), uHue: value(0), uPaper: value(0), uStorm: value(0), uMove: value(1), uWhere: value(Array.from({ length: 4 }, () => [0, 0, 0, 0])), uHow: value(Array.from({ length: 4 }, () => [0, 0, 0, 0])) };
   const program = new Program(gl, { vertex: VERTEX, fragment: FRAGMENT, uniforms, depthTest: false, depthWrite: false });
   if (!gl.getProgramParameter(program.program, gl.LINK_STATUS)) throw new Error('The lens could not be made');
   const mesh = new Mesh(gl, { geometry: new Triangle(gl), program });
@@ -200,7 +202,10 @@ export function createLens() {
     async load(paint, depth, plan) {
       const [one, two] = await Promise.all([image(paint), image(depth)]);
       await Promise.all([one.decode(), two.decode()]);
-      return { paint: new Texture(gl, { image: one, ...smooth }), depth: new Texture(gl, { image: two, ...plain }), aspect: one.naturalWidth / one.naturalHeight, ...setting(plan) };
+      const film = { paint: new Texture(gl, { image: one, ...smooth }), depth: new Texture(gl, { image: two, ...plain }) };
+      film.paint.update(); // now, and not in the frame that first shows it, which would make the page stumble
+      film.depth.update();
+      return { ...film, aspect: one.naturalWidth / one.naturalHeight, ...setting(plan) };
     },
     free({ paint, depth }) { gl.deleteTexture(paint.texture); gl.deleteTexture(depth.texture); },
     /** Draw a painting as `shot` describes it. Where the camera would see past the edge of the painting, it stops there. */
@@ -209,7 +214,9 @@ export function createLens() {
       if (!width || !height) return;
       const dpr = Math.min(devicePixelRatio || 1, width < 700 ? 1.5 : 1.75) * fine;
       if (size[0] !== width || size[1] !== height || renderer.dpr !== dpr) { size = [width, height]; renderer.dpr = dpr; renderer.setSize(width, height); }
-      const view = width / height;
+      // The bar covers the top of the window, so the shot is framed in what is left, and only runs on up behind it.
+      const bar = Math.min(shot.bar ?? 0, height / 4);
+      const view = width / (height - bar);
       const { aspect } = film;
       // 1 fills the window with the painting, and 0 fits the whole of it in. On a tall screen a wide painting is
       // already seen close, so the camera goes in less.
@@ -218,10 +225,12 @@ export function createLens() {
       const closer = 1 + 4 * shot.zoom * (1 - shot.zoom) * Math.max(0, fits - 0.55) * 1.3;
       const zoom = shot.zoom < 1 ? fits ** (1 - shot.zoom) * (1 + 0.05 * shot.zoom) * closer : 1.05 * (1 + (shot.zoom - 1) * Math.min(1, Math.max(0.42, view / aspect)));
       const span = view > aspect ? [1 / zoom, aspect / view / zoom] : [view / aspect / zoom, 1 / zoom];
-      const hold = (point, part, over = 0) => (part >= 0.98 ? 0.5 : Math.min(1 - part / 2 - 0.01, Math.max(part * (0.5 - over) + 0.01, point)));
+      const behind = (span[1] * bar) / (height - bar);
+      const hold = (point, part, over = 0, above = 0) => (part >= 0.98 ? 0.5 : Math.max(part * (0.5 - over) + 0.01, Math.min(1 - part / 2 - 0.01 - above, point)));
       Object.assign(uniforms.uView, { value: [width * dpr, height * dpr] });
-      uniforms.uSpan.value = span;
-      uniforms.uCenter.value = [hold(shot.x / 100, span[0]), hold(1 - shot.y / 100 - span[1] * LOW * Math.min(1, Math.max(0, (shot.zoom - 1) * 4)), span[1], shot.over)];
+      uniforms.uSpan.value = [span[0], span[1] + behind];
+      uniforms.uWhole.value = span[1];
+      uniforms.uCenter.value = [hold(shot.x / 100, span[0]), hold(1 - shot.y / 100 - span[1] * LOW * Math.min(1, Math.max(0, (shot.zoom - 1) * 4)), span[1], shot.over, behind) + behind / 2];
       uniforms.uShift.value = [shot.driftX, shot.driftY * aspect];
       uniforms.uLamp.value = [shot.lampX / 100, 1 - shot.lampY / 100];
       uniforms.uAspect.value = aspect;

@@ -81,6 +81,8 @@ A `stage` may have a `film`, which gives the painting depth and moves a camera t
 | `shade` | How dark the corners are |
 | `over` | How far the window goes past the foot of the painting, to lift what is lowest clear of the words. `0.2` is a fifth of the window |
 
+Every painting is held whole for most of a window, so that it can be looked at. That comes after its last line, or before its first one where the last shot is a close one. `js/reader/hold.js` says how long, and `css/reader.css` makes the room. The camera keeps clear of the bar at the top of the window by itself.
+
 `js/reader/film.js` directs with GSAP and `js/reader/lens.js` draws with OGL. They are fetched only by a story that has a film. With movement turned off, or without a graphics card and WebGL 2, the painting is shown as it is. `#/story/<id>/film-1` opens a story at its first film. After changing the version of either library, run `npm run build:vendor`.
 
 Any block may also have an `effect`, which happens once as its line reaches the middle of the window: `dark`, `flood`, `violet`, `blue`, `pulse`, `invert`, `ring`, `clink` or `tremor` (see `js/reader/effects.js`). On a painting it happens as the picture arrives, and `lastEffect` happens at its last line. Use them rarely. `"pebble": true` sets a white pebble beside a paragraph, and `"glint": 1` to `5` sets two points of light in the corner, brighter as the number rises.
