@@ -76,7 +76,9 @@ A `stage` may have a `film`, which gives the painting depth and moves a camera t
 | `focus`, `blur` | How near the sharp part is, from 0 (far) to 1, and how soft the rest is. `0.02` is plenty |
 | `ambient`, `lamp`, `glow` | The light on everything, the light of the lamp, and the light of anything painted in the film's `hue` |
 | `lampX`, `lampY`, `reach` | Where the lamp stands, and how tight its pool of light is. 3 lights a room and 12 is a spotlight |
-| `air`, `storm`, `shake` | How much is in the air, how strong the far lightning is, and how unsteady the camera |
+| `air`, `storm`, `stir`, `shake` | How much is in the air, how strong the far lightning is, how much the stirred patches move, and how unsteady the camera is |
+
+A `glow` below 0 puts a light out.
 | `driftX`, `driftY`, `dolly` | How far the camera has slid or pushed in, which moves the near against the far. `0.01` is enough to see |
 | `shade` | How dark the corners are |
 

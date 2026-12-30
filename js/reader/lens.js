@@ -14,7 +14,7 @@ uniform sampler2D uPaint, uDepth;
 uniform vec2 uView, uSpan, uCenter, uShift, uLamp;
 uniform vec3 uLampColor;
 uniform vec4 uWhere[4], uHow[4];
-uniform float uAspect, uFocus, uBlur, uAmbient, uLight, uReach, uGlow, uDolly, uTime, uShade, uAirAmount, uStorm;
+uniform float uAspect, uFocus, uBlur, uAmbient, uLight, uReach, uGlow, uDolly, uTime, uShade, uAirAmount, uStorm, uMove;
 uniform int uAir, uHue, uPaper;
 in vec2 at; out vec4 color;
 
@@ -41,7 +41,7 @@ vec2 stir(vec2 p) {
     float held = 1. - smoothstep(.35, 1., length(d));
     if (held <= 0.) continue;
     float phase = dot(d, vec2(2.3, 3.1)) * h.z - uTime * h.w;
-    moved += h.xy * held * (sin(phase) + .45 * sin(phase * 1.9 + 1.7));
+    moved += h.xy * uMove * held * (sin(phase) + .45 * sin(phase * 1.9 + 1.7));
   }
   return moved;
 }
@@ -138,7 +138,7 @@ void main() {
   // Far lightning: one slow swell every so often, strongest on what is farthest away.
   float beat = mod(uTime, 8.3);
   light += uStorm * vec3(.8, .9, 1.) * smoothstep(0., .12, beat) * exp(-beat * 2.6) * mix(1.1, .35, depth);
-  vec3 lit = paint * light + gold * uGlow * flame;
+  vec3 lit = max(paint * light + gold * uGlow * flame, 0.); // below nothing, the glow is put out
   if (uAir > 0 && uAirAmount > 0.) lit += air((at - .5) * uView / uView.y, depth) * (.35 + .65 * min(1., uAmbient + uLight * .4));
 
   vec2 rim = (at - .5) * vec2(uView.x / max(uView.x, uView.y), uView.y / max(uView.x, uView.y));
@@ -169,14 +169,17 @@ const image = (src) => new Promise((done, fail) => { const each = new Image(); e
 export function createLens() {
   const canvas = document.createElement('canvas');
   const wants = { alpha: false, depth: false, antialias: false, powerPreference: 'low-power' };
-  // Without a graphics card a film would hold up the page, so there the painting stays a picture.
-  if (!canvas.getContext('webgl2', { ...wants, failIfMajorPerformanceCaveat: true })) throw new Error('This browser cannot draw films quickly enough');
+  const context = canvas.getContext('webgl2', { ...wants, failIfMajorPerformanceCaveat: true });
+  // Without a graphics card a film would hold up the page, so there the painting stays a picture. Not every browser
+  // admits to drawing in software, so it is asked for the name of what draws.
+  const name = context?.getParameter(context.getExtension('WEBGL_debug_renderer_info')?.UNMASKED_RENDERER_WEBGL ?? context.RENDERER) ?? '';
+  if (!context || /swiftshader|llvmpipe|softpipe|software|basic render/i.test(name)) throw new Error('This device cannot draw films quickly enough');
   const renderer = new Renderer({ canvas, webgl: 2, dpr: 1, ...wants }); // it is handed the context made above
   const { gl } = renderer;
   const smooth = { generateMipmaps: true, minFilter: gl.LINEAR_MIPMAP_LINEAR, magFilter: gl.LINEAR };
   const plain = { generateMipmaps: false, minFilter: gl.LINEAR, magFilter: gl.LINEAR };
   const value = (start) => ({ value: start });
-  const uniforms = { uPaint: value(null), uDepth: value(null), uView: value([1, 1]), uSpan: value([1, 1]), uCenter: value([0.5, 0.5]), uShift: value([0, 0]), uLamp: value([0.5, 0.5]), uLampColor: value([1, 0.72, 0.42]), uAspect: value(1), uFocus: value(0.5), uBlur: value(0), uAmbient: value(1), uLight: value(0), uGlow: value(0), uDolly: value(0), uTime: value(0), uShade: value(0), uReach: value(3.5), uAir: value(0), uAirAmount: value(1), uHue: value(0), uPaper: value(0), uStorm: value(0), uWhere: value(Array.from({ length: 4 }, () => [0, 0, 0, 0])), uHow: value(Array.from({ length: 4 }, () => [0, 0, 0, 0])) };
+  const uniforms = { uPaint: value(null), uDepth: value(null), uView: value([1, 1]), uSpan: value([1, 1]), uCenter: value([0.5, 0.5]), uShift: value([0, 0]), uLamp: value([0.5, 0.5]), uLampColor: value([1, 0.72, 0.42]), uAspect: value(1), uFocus: value(0.5), uBlur: value(0), uAmbient: value(1), uLight: value(0), uGlow: value(0), uDolly: value(0), uTime: value(0), uShade: value(0), uReach: value(3.5), uAir: value(0), uAirAmount: value(1), uHue: value(0), uPaper: value(0), uStorm: value(0), uMove: value(1), uWhere: value(Array.from({ length: 4 }, () => [0, 0, 0, 0])), uHow: value(Array.from({ length: 4 }, () => [0, 0, 0, 0])) };
   const program = new Program(gl, { vertex: VERTEX, fragment: FRAGMENT, uniforms, depthTest: false, depthWrite: false });
   if (!gl.getProgramParameter(program.program, gl.LINK_STATUS)) throw new Error('The lens could not be made');
   const mesh = new Mesh(gl, { geometry: new Triangle(gl), program });
@@ -204,7 +207,9 @@ export function createLens() {
       // 1 fills the window with the painting, and 0 fits the whole of it in. On a tall screen a wide painting is
       // already seen close, so the camera goes in less.
       const fits = Math.min(view / aspect, aspect / view);
-      const zoom = shot.zoom < 1 ? fits ** (1 - shot.zoom) * (1 + 0.05 * shot.zoom) : 1.05 * (1 + (shot.zoom - 1) * Math.min(1, Math.max(0.42, view / aspect)));
+      // Where the painting already has the shape of the window, the shots in between have to go closer to be seen at all.
+      const closer = 1 + 4 * shot.zoom * (1 - shot.zoom) * Math.max(0, fits - 0.55) * 1.3;
+      const zoom = shot.zoom < 1 ? fits ** (1 - shot.zoom) * (1 + 0.05 * shot.zoom) * closer : 1.05 * (1 + (shot.zoom - 1) * Math.min(1, Math.max(0.42, view / aspect)));
       const span = view > aspect ? [1 / zoom, aspect / view / zoom] : [view / aspect / zoom, 1 / zoom];
       const hold = (point, part) => (part >= 0.98 ? 0.5 : Math.min(1 - part / 2 - 0.01, Math.max(part / 2 + 0.01, point)));
       Object.assign(uniforms.uView, { value: [width * dpr, height * dpr] });
@@ -222,7 +227,7 @@ export function createLens() {
       uniforms.uLampColor.value = film.light;
       uniforms.uWhere.value = film.where;
       uniforms.uHow.value = film.how;
-      for (const [name, key] of [['uFocus', 'focus'], ['uBlur', 'blur'], ['uAmbient', 'ambient'], ['uLight', 'lamp'], ['uGlow', 'glow'], ['uDolly', 'dolly'], ['uShade', 'shade'], ['uReach', 'reach'], ['uAirAmount', 'air'], ['uStorm', 'storm']]) uniforms[name].value = shot[key];
+      for (const [name, key] of [['uFocus', 'focus'], ['uBlur', 'blur'], ['uAmbient', 'ambient'], ['uLight', 'lamp'], ['uGlow', 'glow'], ['uDolly', 'dolly'], ['uShade', 'shade'], ['uReach', 'reach'], ['uAirAmount', 'air'], ['uStorm', 'storm'], ['uMove', 'stir']]) uniforms[name].value = shot[key];
       renderer.render({ scene: mesh });
     },
     /** Draw less finely, for a device that cannot keep up. Says whether there was anything left to give. */

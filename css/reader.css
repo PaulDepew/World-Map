@@ -250,9 +250,10 @@
 .reader[data-motion="on"] .is-filmed.has-air .weather { display: none; }
 .panorama.is-film .cue, .panorama.is-film .caption { display: inline; }
 .reader[data-motion="on"] .is-film.is-film.is-film .panorama-lines { margin-left: 0; padding-top: 45svh; }
-.reader[data-motion="on"] .is-film.is-film.is-film .panorama-lines p { width: auto; height: auto; margin: 0; padding: 0; background: none; border: 0; box-shadow: none; font-size: 1em; pointer-events: none; }
+.reader[data-motion="on"] .is-film.is-film.is-film .panorama-lines p { width: auto; height: auto; margin: 0 !important; padding: 0; background: none; border: 0; box-shadow: none; font-size: 1em; pointer-events: none; }
 .reader[data-motion="on"] .is-film .cue { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 105svh; padding: 0 16px; }
-.reader[data-motion="on"] .is-film.is-film.is-film .panorama-lines p:last-child { margin-bottom: calc(35svh + 60svh * var(--after, 1)); }
+.reader[data-motion="on"] .is-film.is-film.is-film .panorama-lines p:last-child { margin-bottom: calc(35svh + 60svh * var(--after, 1)) !important; }
+.panorama.is-film.is-film .stanza .line { padding-left: 0; text-indent: 0; }
 .reader[data-motion="on"] .is-film.is-silent .panorama-lines { height: calc(70svh * var(--after, 1)); padding: 0; }
 .reader[data-motion="on"] .is-film .caption { display: block; position: sticky; bottom: max(9svh, 40px); width: fit-content; max-width: min(33em, 100%); text-align: center; padding: .7em 1.2em .8em; background: rgb(9 12 14 / .86); border-left: 3px solid var(--tone); color: #f4f2e6; font-size: 1.14em; line-height: 1.5; text-wrap: balance; pointer-events: auto; }
 .reader[data-motion="off"] .panorama-view { position: static; height: auto; }

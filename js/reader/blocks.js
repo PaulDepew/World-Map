@@ -73,7 +73,7 @@ function panorama({ stage: art, lines, ambience, camera = 'across', at = [50, 50
     h('div', { class: 'panorama-view' }, drawing({ ...art, layout: 'panorama' }, look), ambience && h('canvas', { class: 'weather', 'aria-hidden': 'true', 'data-ambience': ambience })),
     h('div', { class: 'panorama-lines' }, lines.map((line, index) => {
       const words = Array.isArray(line) ? verse(line) : emphasis(line);
-      return h('p', { class: Array.isArray(line) ? 'stanza' : null, 'data-line': '' }, film ? cues[index].map((cut) => [h('span', { class: 'cue' }, h('span', { class: 'caption' }, Array.isArray(cut) ? words : emphasis(cut))), ' ']) : words);
+      return h('p', { class: Array.isArray(line) ? 'stanza' : null, 'data-line': '' }, film ? cues[index].map((cut) => [h('span', { class: 'cue' }, h('span', { class: 'caption' }, Array.isArray(cut) ? verse(cut) : emphasis(cut))), ' ']) : words);
     })),
     // Where the words have gone and the whole painting is seen. Play rests here.
     h('div', { class: 'panorama-end', 'aria-hidden': 'true', 'data-hold': rest ?? null, 'data-arrive': 'slow' }));
@@ -87,9 +87,17 @@ function panorama({ stage: art, lines, ambience, camera = 'across', at = [50, 50
 export function cutLines(lines, cuts) {
   let rest = [...cuts];
   return lines.map((line) => {
+    if (Array.isArray(line)) { // a stanza is cut between its lines
+      const stanzas = [[]];
+      for (const each of line) {
+        if (rest.length && stanzas.at(-1).length && each.startsWith(rest[0])) { stanzas.push([]); rest = rest.slice(1); }
+        stanzas.at(-1).push(each);
+      }
+      return stanzas;
+    }
     const parts = [];
     let left = line;
-    while (rest.length && typeof left === 'string' && left.indexOf(rest[0], 1) > 0) {
+    while (rest.length && left.indexOf(rest[0], 1) > 0) {
       const at = left.indexOf(rest[0], 1);
       parts.push(left.slice(0, at).trimEnd());
       left = left.slice(at);

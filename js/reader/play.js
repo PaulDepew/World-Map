@@ -108,7 +108,8 @@ export function createPlayer(root, preferences) {
     return { views, top: Math.min(Math.max(0, top), root.scrollHeight - root.clientHeight) };
   }
 
-  function glide(top, arrive, then) {
+  /** `take` is how long the way there should last, where it is worth watching. */
+  function glide(top, arrive, then, take = 0) {
     cancelAnimationFrame(frame);
     const from = root.scrollTop;
     nudge = 0;
@@ -116,11 +117,11 @@ export function createPlayer(root, preferences) {
     tall = root.scrollHeight;
     const far = Math.abs(top - from);
     if (!preferences.state.motion || far < 2) { root.scrollTop = top; expected = root.scrollTop; then(); return; }
-    const lasts = (arrive === 'cut' ? 340 : Math.min(2600, 520 + far * 0.95) * (arrive === 'slow' ? 1.5 : 1)) / SPEED;
+    const lasts = Math.max(arrive === 'cut' ? 340 : Math.min(2600, 520 + far * 0.95) * (arrive === 'slow' ? 1.5 : 1), take) / SPEED;
     const began = performance.now();
     const move = (now) => {
       const t = Math.min(1, Math.max(0, (now - began) / lasts));
-      root.scrollTop = nudge + from + (top - from) * (t < 0.5 ? 4 * t ** 3 : 1 - (2 - 2 * t) ** 3 / 2);
+      root.scrollTop = nudge + from + (top - from) * (take ? (1 - Math.cos(Math.PI * t)) / 2 : t < 0.5 ? 4 * t ** 3 : 1 - (2 - 2 * t) ** 3 / 2);
       expected = root.scrollTop;
       if (t < 1) frame = requestAnimationFrame(move); else then();
     };
@@ -150,7 +151,14 @@ export function createPlayer(root, preferences) {
       clock = line.animate([{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }], { duration: stop.length, fill: 'forwards' });
       clock.onfinish = () => { if (stop.view + 1 < stop.views) go(stop.from, stop.view + 1); else { past.push(stop.from); go(stop.to + 1); } };
       if (!playing) clock.pause();
-    });
+    }, tail(items[from]));
+  }
+
+  /** After the words of a film, or where it has none, the camera goes on by itself from shot to shot. */
+  function tail(node) {
+    const film = node.matches('.panorama-end') && preferences.state.motion && node.closest('.is-filmed');
+    const shots = film ? Number(film.style.getPropertyValue('--after')) : 0;
+    return shots > 1 ? shots * 4200 : 0;
   }
 
   /** The first passage in view: where the reader is now. */

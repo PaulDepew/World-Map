@@ -39,5 +39,6 @@ export async function letFilmsRun(page, width = 420, height = 380) {
     const get = HTMLCanvasElement.prototype.getContext;
     HTMLCanvasElement.prototype.getContext = function context(kind, wants, ...rest) { return get.call(this, kind, wants && { ...wants, failIfMajorPerformanceCaveat: false }, ...rest); };
   });
+  await page.addInitScript(() => { const ask = WebGL2RenderingContext.prototype.getParameter; WebGL2RenderingContext.prototype.getParameter = function parameter(what) { return what === 37446 ? 'A graphics card' : ask.call(this, what); }; });
   await page.setViewportSize({ width, height });
 }

@@ -1,7 +1,7 @@
 import { calmMotion } from './dom.js';
 import { recall } from './store.js';
 
-const SHOT = { x: 50, y: 50, zoom: 1, focus: 0.5, blur: 0, ambient: 0.86, lamp: 0.3, lampX: 50, lampY: 20, reach: 2.5, glow: 0.25, dolly: 0, shade: 0.12, air: 0, storm: 0 };
+const SHOT = { x: 50, y: 50, zoom: 1, focus: 0.5, blur: 0, ambient: 0.86, lamp: 0.3, lampX: 50, lampY: 20, reach: 2.5, glow: 0.25, dolly: 0, shade: 0.12, air: 0, storm: 0, stir: 0 };
 
 /**
  * Gives a still picture the depth that the films in the stories have: it leans with the pointer, breathes a little, and

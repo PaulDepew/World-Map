@@ -5,7 +5,7 @@ import { createLens } from './lens.js';
  * Films a painting. The reader's scroll is the reel: each line of the story has one shot, the camera arrives as the
  * line does, and it all but holds still while the line is read. A shot leaves out whatever stays as it was.
  */
-export const STILL = { x: 50, y: 50, zoom: 1, focus: 0.5, blur: 0, ambient: 1, lamp: 0, lampX: 50, lampY: 50, reach: 3.5, glow: 0, dolly: 0, shade: 0.35, driftX: 0, driftY: 0, air: 1, storm: 0, shake: 0 };
+export const STILL = { x: 50, y: 50, zoom: 1, focus: 0.5, blur: 0, ambient: 1, lamp: 0, lampX: 50, lampY: 50, reach: 3.5, glow: 0, dolly: 0, shade: 0.35, driftX: 0, driftY: 0, air: 1, storm: 0, stir: 1, shake: 0 };
 const LENSES = 2; // two paintings can be on the screen at once, as one gives way to the next
 // Where in its stretch of the reel a caption is up, and when the camera has come to rest behind it.
 const UP = [0.08, 0.84];
@@ -67,7 +67,9 @@ export function createFilms(root) {
       return [(box.top - top + words.offsetHeight - rests) / length, (box.bottom - top - rests) / length];
     });
     scene.length = length;
-    const made = reel(scene.shots, cues);
+    // A tall screen shows only a slice of a wide painting, so where a shot means the whole of it, the whole of it fits in.
+    const narrow = root.clientWidth / root.clientHeight < scene.film.aspect * 0.6;
+    const made = reel(narrow ? scene.shots.map((shot) => (shot.zoom === 1 ? { ...shot, zoom: 0 } : shot)) : scene.shots, cues);
     scene.cues = cues;
     scene.state = made.state;
     scene.line?.kill();

@@ -128,7 +128,149 @@
        ],
        "lit": "moon",
        "hold": 2.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "open-eyes/orb-depth.webp",
+        "air": "rain",
+        "hue": "blue",
+        "light": "moon",
+        "cuts": [
+         "Its surface",
+         "and two eyes",
+         "They looked",
+         "The lip",
+         "It opened",
+         "and Indigo"
+        ],
+        "stir": [
+         [
+          52,
+          58,
+          36,
+          34,
+          3.6,
+          3.6,
+          1.7,
+          1.7
+         ],
+         [
+          44,
+          14,
+          24,
+          13,
+          8.4,
+          7.2,
+          1.5,
+          1.9
+         ]
+        ],
+        "shots": [
+         {
+          "x": 45,
+          "y": 12,
+          "zoom": 0.9,
+          "ambient": 0.1,
+          "lamp": 0.9,
+          "lampX": 55,
+          "lampY": 8,
+          "reach": 5,
+          "shade": 0.6,
+          "air": 0.6,
+          "focus": 0.27
+         },
+         {
+          "x": 50,
+          "y": 48,
+          "zoom": 0.25,
+          "ambient": 0.14,
+          "lamp": 1.15,
+          "lampX": 50,
+          "lampY": 35,
+          "reach": 3,
+          "focus": 0.84
+         },
+         {
+          "x": 35,
+          "y": 62,
+          "zoom": 0.95,
+          "ambient": 0.16,
+          "lampX": 35,
+          "lampY": 60,
+          "reach": 5,
+          "stir": 2,
+          "air": 0.3,
+          "focus": 0.91
+         },
+         {
+          "x": 68,
+          "y": 48,
+          "zoom": 0.85,
+          "ambient": 0.16,
+          "lampX": 65,
+          "lampY": 45,
+          "stir": 0.7,
+          "glow": 0.43,
+          "focus": 0.88
+         },
+         {
+          "x": 66,
+          "y": 45,
+          "zoom": 1.25,
+          "ambient": 0.18,
+          "lampX": 66,
+          "lampY": 42,
+          "reach": 6,
+          "glow": 0.68,
+          "focus": 0.86
+         },
+         {
+          "x": 80,
+          "y": 58,
+          "zoom": 1.4,
+          "ambient": 0.18,
+          "lampX": 78,
+          "lampY": 56,
+          "shake": 0.35,
+          "focus": 0.93
+         },
+         {
+          "x": 74,
+          "y": 55,
+          "zoom": 1.05,
+          "shake": 0.7,
+          "stir": 2,
+          "reach": 4.5,
+          "focus": 0.91
+         },
+         {
+          "x": 77,
+          "y": 16,
+          "zoom": 1.2,
+          "ambient": 0.16,
+          "lampX": 77,
+          "lampY": 14,
+          "shake": 0,
+          "stir": 0.7,
+          "glow": 0.25,
+          "focus": 0.12
+         },
+         {
+          "x": 50,
+          "y": 48,
+          "zoom": 0,
+          "ambient": 0.2,
+          "lamp": 1.2,
+          "lampX": 60,
+          "lampY": 40,
+          "reach": 2.4,
+          "air": 0.7,
+          "stir": 1,
+          "glow": 0.43,
+          "shade": 0.45,
+          "focus": 0.84
+         }
+        ]
+       }
       },
       "The creature caught it, smiled, and chewed eagerly. When it had finished, it looked at him with great dissatisfaction. A small appendage grew out of its side and pointed to its mouth.",
       "Indigo chuckled and shook his head. “No, Hestin, you will spoil your dinner. Now make yourself useful, and help me find a way past this barrier.”",
@@ -251,7 +393,139 @@
        ],
        "lit": "violet",
        "hold": 2.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "open-eyes/jar-covered-depth.webp",
+        "light": "violet",
+        "cuts": [
+         "Etan had not",
+         "He noticed",
+         "because it",
+         "The two men",
+         "Very slowly",
+         "whatever was"
+        ],
+        "stir": [
+         [
+          62,
+          48,
+          24,
+          34,
+          5.4,
+          3.0,
+          1.8,
+          2.4
+         ],
+         [
+          74,
+          74,
+          10,
+          14,
+          3.0,
+          2.4,
+          1.8,
+          1.2
+         ]
+        ],
+        "shots": [
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0.1,
+          "ambient": 0.05,
+          "lamp": 0.7,
+          "lampX": 61,
+          "lampY": 10,
+          "reach": 8,
+          "stir": 0,
+          "shade": 0.65,
+          "focus": 0.74
+         },
+         {
+          "x": 55,
+          "y": 45,
+          "zoom": 0.35,
+          "ambient": 0.1,
+          "lamp": 1.1,
+          "lampX": 55,
+          "lampY": 25,
+          "reach": 4,
+          "focus": 0.75
+         },
+         {
+          "x": 58,
+          "y": 40,
+          "zoom": 0.5,
+          "lamp": 0.9,
+          "focus": 0.71
+         },
+         {
+          "x": 60,
+          "y": 46,
+          "zoom": 0.95,
+          "lamp": 1.15,
+          "lampX": 60,
+          "lampY": 40,
+          "reach": 5,
+          "focus": 0.72
+         },
+         {
+          "x": 62,
+          "y": 50,
+          "zoom": 1.15,
+          "stir": 1.6,
+          "shake": 0.5,
+          "lampY": 50,
+          "focus": 0.74
+         },
+         {
+          "x": 55,
+          "y": 45,
+          "zoom": 0.35,
+          "stir": 0,
+          "shake": 0,
+          "lamp": 0.8,
+          "lampX": 40,
+          "lampY": 30,
+          "reach": 4,
+          "focus": 0.75
+         },
+         {
+          "x": 66,
+          "y": 72,
+          "zoom": 1.2,
+          "ambient": 0.08,
+          "lamp": 1,
+          "lampX": 72,
+          "lampY": 72,
+          "reach": 8,
+          "stir": 0.35,
+          "focus": 0.52
+         },
+         {
+          "x": 73,
+          "y": 76,
+          "zoom": 1.6,
+          "lamp": 1.2,
+          "stir": 0.8,
+          "reach": 10,
+          "focus": 0.46
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.06,
+          "lamp": 0.95,
+          "lampX": 70,
+          "lampY": 70,
+          "reach": 5,
+          "stir": 0.4,
+          "shade": 0.6,
+          "focus": 0.74
+         }
+        ]
+       }
       },
       {
        "text": "It was facing the stairs.",
@@ -423,7 +697,118 @@
        ],
        "lit": "moon",
        "hold": 2.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "open-eyes/vase-depth.webp",
+        "hue": "blue",
+        "light": "moon",
+        "cuts": [
+         "On his brother",
+         "It was",
+         "As he drew",
+         "as if it"
+        ],
+        "stir": [
+         [
+          50,
+          74,
+          36,
+          16,
+          4.2,
+          3.0,
+          1.8,
+          1.6
+         ],
+         [
+          52,
+          20,
+          26,
+          18,
+          8.4,
+          5.4,
+          1.6,
+          1.8
+         ]
+        ],
+        "shots": [
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.05,
+          "lamp": 0.6,
+          "lampX": 50,
+          "lampY": 40,
+          "reach": 6,
+          "stir": 0,
+          "shade": 0.6,
+          "focus": 0.83
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.08,
+          "lamp": 0.95,
+          "reach": 4,
+          "focus": 0.83
+         },
+         {
+          "x": 50,
+          "y": 60,
+          "zoom": 0.2,
+          "ambient": 0.12,
+          "lamp": 1.15,
+          "lampX": 50,
+          "lampY": 70,
+          "reach": 3,
+          "stir": 0.5,
+          "focus": 0.87
+         },
+         {
+          "x": 50,
+          "y": 74,
+          "zoom": 0.5,
+          "stir": 2,
+          "lampY": 75,
+          "reach": 4,
+          "focus": 0.98
+         },
+         {
+          "x": 52,
+          "y": 24,
+          "zoom": 0.45,
+          "lampX": 55,
+          "lampY": 20,
+          "stir": 1.4,
+          "focus": 0.02
+         },
+         {
+          "x": 62,
+          "y": 72,
+          "zoom": 0.6,
+          "lampX": 62,
+          "lampY": 72,
+          "stir": 0.6,
+          "glow": 0.62,
+          "focus": 0.97
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.14,
+          "lamp": 1.2,
+          "lampX": 52,
+          "lampY": 50,
+          "reach": 2.4,
+          "stir": 1,
+          "glow": 0.37,
+          "shade": 0.45,
+          "focus": 0.83
+         }
+        ]
+       }
       },
       "Curious and desperate, he leaned over it and looked in.",
       {
@@ -508,7 +893,161 @@
        ],
        "lit": "moon",
        "hold": 2.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "open-eyes/etan-box-depth.webp",
+        "light": "moon",
+        "cuts": [
+         "Wispy",
+         "He looked down",
+         "It took",
+         "He was sitting",
+         "In the top",
+         "and a thin"
+        ],
+        "stir": [
+         [
+          64,
+          62,
+          32,
+          22,
+          9.6,
+          5.4,
+          1.8,
+          1.2
+         ],
+         [
+          56,
+          4,
+          24,
+          5,
+          15.6,
+          1.8,
+          1.6,
+          1.8
+         ],
+         [
+          34,
+          28,
+          20,
+          8,
+          7.2,
+          3.0,
+          1.8,
+          1.5
+         ],
+         [
+          14,
+          72,
+          5,
+          4,
+          4.8,
+          1.8,
+          1.6,
+          3.4
+         ]
+        ],
+        "shots": [
+         {
+          "x": 16,
+          "y": 80,
+          "zoom": 0.6,
+          "ambient": 0.06,
+          "lamp": 1.1,
+          "lampX": 13,
+          "lampY": 71,
+          "reach": 12,
+          "shade": 0.6,
+          "focus": 0.85
+         },
+         {
+          "x": 38,
+          "y": 34,
+          "zoom": 0.72,
+          "ambient": 0.16,
+          "lamp": 1,
+          "lampX": 40,
+          "lampY": 30,
+          "reach": 7,
+          "focus": 0.24
+         },
+         {
+          "x": 66,
+          "y": 38,
+          "zoom": 0.82,
+          "ambient": 0.18,
+          "lampX": 68,
+          "lampY": 36,
+          "stir": 1.6,
+          "focus": 0.1
+         },
+         {
+          "x": 48,
+          "y": 72,
+          "zoom": 0.6,
+          "ambient": 0.16,
+          "lampX": 48,
+          "lampY": 70,
+          "reach": 5,
+          "stir": 1.2,
+          "focus": 0.27
+         },
+         {
+          "x": 50,
+          "y": 45,
+          "zoom": 0.25,
+          "ambient": 0.12,
+          "lamp": 0.9,
+          "lampY": 45,
+          "reach": 3.5,
+          "focus": 0.15
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.16,
+          "lamp": 1.1,
+          "lampX": 50,
+          "lampY": 40,
+          "reach": 2,
+          "focus": 0.17
+         },
+         {
+          "x": 54,
+          "y": 12,
+          "zoom": 0.8,
+          "ambient": 0.2,
+          "lampX": 53,
+          "lampY": 16,
+          "reach": 4,
+          "stir": 1.4,
+          "focus": 0.29
+         },
+         {
+          "x": 58,
+          "y": 6,
+          "zoom": 0.72,
+          "lampX": 54,
+          "lampY": 14,
+          "stir": 2,
+          "focus": 0.12
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.2,
+          "lamp": 1.05,
+          "lampX": 45,
+          "lampY": 40,
+          "reach": 1.6,
+          "stir": 1.2,
+          "shade": 0.45,
+          "focus": 0.17
+         }
+        ]
+       }
       },
       {
        "text": "It was him. It was he who was escaping.",
@@ -652,7 +1191,106 @@
        ],
        "lit": "fire",
        "hold": 3.5,
-       "rest": 3
+       "rest": 3,
+       "film": {
+        "depth": "open-eyes/basten-table-depth.webp",
+        "air": "dust",
+        "cuts": [
+         "writing in",
+         "There were",
+         "and the food"
+        ],
+        "stir": [
+         [
+          75,
+          14,
+          8,
+          8,
+          1.8,
+          3.6,
+          1.8,
+          3
+         ]
+        ],
+        "shots": [
+         {
+          "x": 15,
+          "y": 84,
+          "zoom": 1.6,
+          "ambient": 0.06,
+          "lamp": 0.9,
+          "lampX": 16,
+          "lampY": 80,
+          "reach": 9,
+          "shade": 0.6,
+          "focus": 0.74
+         },
+         {
+          "x": 50,
+          "y": 32,
+          "zoom": 1.12,
+          "ambient": 0.1,
+          "lamp": 1.1,
+          "lampX": 56,
+          "lampY": 22,
+          "reach": 5,
+          "focus": 0.12
+         },
+         {
+          "x": 43,
+          "y": 50,
+          "zoom": 1.9,
+          "ambient": 0.12,
+          "lampX": 45,
+          "lampY": 46,
+          "reach": 8,
+          "focus": 0.19
+         },
+         {
+          "x": 50,
+          "y": 72,
+          "zoom": 1.25,
+          "ambient": 0.12,
+          "lampX": 50,
+          "lampY": 66,
+          "reach": 4,
+          "focus": 0.51
+         },
+         {
+          "x": 82,
+          "y": 84,
+          "zoom": 1.8,
+          "ambient": 0.1,
+          "lampX": 84,
+          "lampY": 82,
+          "reach": 9,
+          "focus": 0.73
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 1,
+          "ambient": 0.14,
+          "lamp": 1.15,
+          "lampX": 60,
+          "lampY": 25,
+          "reach": 3,
+          "focus": 0.13
+         },
+         {
+          "x": 49,
+          "y": 17,
+          "zoom": 2.1,
+          "ambient": 0.08,
+          "lamp": 1.1,
+          "lampX": 54,
+          "lampY": 18,
+          "reach": 9,
+          "shade": 0.55,
+          "focus": 0.15
+         }
+        ]
+       }
       },
       "“Approximately one hundred and seventy-two hours and twenty-four minutes,” said Basten. “That is nearly fifty hours quicker than your brother. But I see that the creature has been hiding some tricks from me.”",
       "He looked up and regarded his sons with a cold, calculating stare.",
@@ -777,7 +1415,111 @@
         20
        ],
        "hold": 3.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "open-eyes/basten-shadow-depth.webp",
+        "light": "moon",
+        "cuts": [
+         "“Maybe"
+        ],
+        "stir": [
+         [
+          86,
+          20,
+          15,
+          20,
+          8.4,
+          4.8,
+          1.5,
+          1.3
+         ],
+         [
+          60,
+          8,
+          14,
+          9,
+          5.4,
+          3.0,
+          1.8,
+          1.2
+         ],
+         [
+          13,
+          44,
+          8,
+          4,
+          2.4,
+          3.0,
+          1.8,
+          2.6
+         ]
+        ],
+        "shots": [
+         {
+          "x": 15,
+          "y": 12,
+          "zoom": 1.8,
+          "ambient": 0.5,
+          "lamp": 0.7,
+          "lampX": 15,
+          "lampY": 8,
+          "reach": 5,
+          "blur": 0.012,
+          "shade": 0.55,
+          "stir": 0,
+          "focus": 0.03
+         },
+         {
+          "x": 43,
+          "y": 13,
+          "zoom": 2.3,
+          "ambient": 0.6,
+          "blur": 0.018,
+          "lampX": 25,
+          "lampY": 8,
+          "focus": 0.47
+         },
+         {
+          "x": 41,
+          "y": 11,
+          "zoom": 2.9,
+          "ambient": 0.58,
+          "blur": 0.021,
+          "lampX": 30,
+          "reach": 6,
+          "focus": 0.46
+         },
+         {
+          "x": 72,
+          "y": 18,
+          "zoom": 1.45,
+          "ambient": 0.42,
+          "blur": 0.006,
+          "lamp": 0.9,
+          "lampX": 70,
+          "lampY": 14,
+          "stir": 1.8,
+          "shake": 0.18,
+          "reach": 4,
+          "focus": 0.11
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.66,
+          "blur": 0.0,
+          "lamp": 0.7,
+          "lampX": 30,
+          "lampY": 15,
+          "reach": 2.5,
+          "stir": 1.2,
+          "shake": 0,
+          "shade": 0.4,
+          "focus": 0.63
+         }
+        ]
+       }
       },
       {
        "text": "Etan ran.",
@@ -843,7 +1585,130 @@
         55
        ],
        "hold": 5,
-       "rest": 3
+       "rest": 3,
+       "film": {
+        "depth": "open-eyes/garden-depth.webp",
+        "air": "dust",
+        "light": "pale",
+        "cuts": [
+         "and four",
+         "a long way"
+        ],
+        "stir": [
+         [
+          24,
+          24,
+          8,
+          18,
+          2.4,
+          1.8,
+          1.8,
+          1.1
+         ],
+         [
+          92,
+          14,
+          9,
+          14,
+          3.0,
+          2.4,
+          1.8,
+          1.2
+         ],
+         [
+          78,
+          80,
+          14,
+          9,
+          2.4,
+          1.8,
+          1.9,
+          1.2
+         ],
+         [
+          45,
+          26,
+          6,
+          10,
+          2.4,
+          1.8,
+          1.8,
+          1.2
+         ]
+        ],
+        "shots": [
+         {
+          "x": 27,
+          "y": 74,
+          "zoom": 1.8,
+          "ambient": 0.6,
+          "blur": 0.027,
+          "lamp": 0.4,
+          "lampX": 60,
+          "lampY": 30,
+          "shade": 0.5,
+          "air": 0.4,
+          "focus": 0.61
+         },
+         {
+          "x": 52,
+          "y": 38,
+          "zoom": 1.3,
+          "ambient": 0.86,
+          "blur": 0.018,
+          "lamp": 0.5,
+          "focus": 0.09
+         },
+         {
+          "x": 57,
+          "y": 54,
+          "zoom": 1.8,
+          "ambient": 0.9,
+          "blur": 0.012,
+          "focus": 0.12
+         },
+         {
+          "x": 44,
+          "y": 56,
+          "zoom": 1.05,
+          "ambient": 0.86,
+          "blur": 0.012,
+          "focus": 0.12
+         },
+         {
+          "x": 35,
+          "y": 18,
+          "zoom": 2.2,
+          "ambient": 0.9,
+          "blur": 0.012,
+          "lampX": 40,
+          "lampY": 8,
+          "driftX": 0.01,
+          "focus": 0.09
+         },
+         {
+          "x": 81,
+          "y": 28,
+          "zoom": 2.3,
+          "ambient": 0.9,
+          "blur": 0.012,
+          "lampX": 80,
+          "lampY": 15,
+          "driftX": 0,
+          "focus": 0.07
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 1,
+          "ambient": 0.9,
+          "blur": 0.0,
+          "air": 1,
+          "shade": 0.3,
+          "focus": 0.2
+         }
+        ]
+       }
       }
      ]
     },
@@ -908,7 +1773,153 @@
         0
        ],
        "hold": 5,
-       "rest": 3
+       "rest": 3,
+       "film": {
+        "depth": "open-eyes/candle-depth.webp",
+        "air": "rain",
+        "light": "moon",
+        "cuts": [
+         "He did not breathe.",
+         "He did not blink.",
+         "A shadow",
+         "Then the light",
+         "and there was"
+        ],
+        "stir": [
+         [
+          19,
+          72,
+          9,
+          10,
+          6.0,
+          3.0,
+          1.7,
+          1.3
+         ],
+         [
+          24,
+          50,
+          14,
+          12,
+          2.4,
+          1.8,
+          1.8,
+          1
+         ],
+         [
+          50,
+          96,
+          30,
+          4,
+          3.6,
+          1.2,
+          5,
+          2
+         ]
+        ],
+        "shots": [
+         {
+          "x": 22,
+          "y": 80,
+          "zoom": 1.7,
+          "ambient": 0.55,
+          "blur": 0.012,
+          "lamp": 0.5,
+          "lampX": 21,
+          "lampY": 22,
+          "shade": 0.5,
+          "focus": 0.58
+         },
+         {
+          "x": 56,
+          "y": 18,
+          "zoom": 1.35,
+          "ambient": 0.6,
+          "glow": 0.74,
+          "blur": 0.009,
+          "lampX": 56,
+          "lampY": 12,
+          "reach": 5,
+          "focus": 0.12
+         },
+         {
+          "x": 56,
+          "y": 12,
+          "zoom": 2.8,
+          "ambient": 0.55,
+          "glow": 0.99,
+          "blur": 0.018,
+          "air": 0.5,
+          "reach": 9,
+          "focus": 0.12
+         },
+         {
+          "x": 20,
+          "y": 74,
+          "zoom": 2.2,
+          "ambient": 0.62,
+          "blur": 0.018,
+          "glow": 0.5,
+          "lampX": 21,
+          "lampY": 60,
+          "reach": 5,
+          "focus": 0.54
+         },
+         {
+          "x": 20,
+          "y": 73,
+          "zoom": 2.7,
+          "ambient": 0.6,
+          "air": 0.35,
+          "focus": 0.53
+         },
+         {
+          "x": 56,
+          "y": 12,
+          "zoom": 3,
+          "ambient": 0.5,
+          "glow": 0.43,
+          "lampX": 56,
+          "lampY": 12,
+          "lamp": 0.4,
+          "reach": 9,
+          "focus": 0.12
+         },
+         {
+          "x": 56,
+          "y": 12,
+          "zoom": 3.1,
+          "ambient": 0.42,
+          "glow": -0.81,
+          "lamp": 0,
+          "focus": 0.12
+         },
+         {
+          "x": 56,
+          "y": 16,
+          "zoom": 1.7,
+          "ambient": 0.6,
+          "glow": -0.93,
+          "blur": 0.009,
+          "air": 1,
+          "focus": 0.12
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.74,
+          "glow": -1.18,
+          "blur": 0.0,
+          "lamp": 0.4,
+          "lampX": 21,
+          "lampY": 22,
+          "reach": 3.5,
+          "shade": 0.35,
+          "focus": 0.16
+         }
+        ]
+       }
       },
       "He watched for a very long time. It did not come again.",
       {
