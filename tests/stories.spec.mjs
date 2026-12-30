@@ -268,3 +268,43 @@ test('the tavern lamp burns lower as the night goes on, and is out when the hood
   await expect(last).toContainText('But only just.');
   expect(await burn(last)).toBe(0);
 });
+
+test('a film moves a camera through the painting and holds each caption while it is read', async ({ page }) => {
+  await page.setViewportSize({ width: 600, height: 460 }); // the tests draw without a graphics card
+  await open(page, '#/story/silverroots-and-starlight/film-1');
+  const film = page.locator('.panorama.is-film');
+  await expect.poll(() => film.evaluate((node) => Math.abs(node.getBoundingClientRect().top))).toBeLessThan(3); // the address leads straight to it
+  const to = (share) => film.evaluate((node, at) => { const root = document.querySelector('#reader'); const box = node.getBoundingClientRect(); root.scrollBy({ top: box.top + (box.height - root.clientHeight) * at, behavior: 'instant' }); }, share);
+  await to(0.35);
+  await expect(film.locator('canvas.film')).toHaveCount(1);
+  await expect(film).toHaveClass(/is-filmed/);
+  await expect(film.getByRole('img')).toHaveAttribute('alt', /five friends/); // the painting is still there for those who cannot see it
+  const [smiled, only] = [film.locator('.caption').nth(0), film.locator('.caption').nth(1)];
+  await expect(smiled).toHaveCSS('opacity', '1');
+  await expect(only).toHaveCSS('opacity', '0');
+  const before = await smiled.boundingBox();
+  await to(0.38);
+  const after = await smiled.boundingBox();
+  expect(Math.abs(after.y - before.y)).toBeLessThan(2); // it holds still
+  await to(0.7);
+  await expect(only).toHaveCSS('opacity', '1');
+  await expect(smiled).toHaveCSS('opacity', '0');
+  // With movement off it is a picture again, with all of its words beneath it.
+  await page.evaluate(() => document.querySelector('#reader').scrollBy(0, -40)); // brings back the bar
+  await page.getByRole('button', { name: 'Reading settings' }).click();
+  await page.getByRole('checkbox', { name: /Movement/ }).uncheck();
+  await expect(film.locator('canvas.film')).toHaveCount(0);
+  await expect(smiled).toHaveCSS('opacity', '1');
+  await expect(only).toHaveCSS('opacity', '1');
+});
+
+test('a painting is still shown, with its words, where it cannot be filmed', async ({ page }) => {
+  await page.addInitScript(() => { const get = HTMLCanvasElement.prototype.getContext; HTMLCanvasElement.prototype.getContext = function context(kind, ...rest) { return kind.startsWith('webgl') ? null : get.call(this, kind, ...rest); }; });
+  await open(page, '#/story/silverroots-and-starlight');
+  const film = page.locator('.panorama.is-film');
+  await film.evaluate((node) => { const root = document.querySelector('#reader'); const box = node.getBoundingClientRect(); root.scrollBy({ top: box.top + (box.height - root.clientHeight) * 0.35, behavior: 'instant' }); });
+  await page.waitForTimeout(800);
+  await expect(film).not.toHaveClass(/is-filmed/);
+  await expect(film.getByRole('img')).toHaveCSS('opacity', '1');
+  await expect(film.locator('.caption').first()).toHaveCSS('opacity', '1');
+});

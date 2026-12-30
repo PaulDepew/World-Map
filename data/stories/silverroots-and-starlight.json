@@ -427,6 +427,61 @@
         61,
         15
        ],
+       "film": {
+        "depth": "silverroots-and-starlight/eyes-depth.webp",
+        "lamp": [
+         82,
+         22
+        ],
+        "shots": [
+         {
+          "x": 61,
+          "y": 16,
+          "zoom": 3.1,
+          "focus": 1,
+          "blur": 0.075,
+          "ambient": 0.04,
+          "glow": 5,
+          "lamp": 0,
+          "shade": 0.5
+         },
+         {
+          "x": 60,
+          "y": 17,
+          "zoom": 2.35,
+          "focus": 0.62,
+          "blur": 0.018,
+          "ambient": 0.62,
+          "glow": 0.7,
+          "lamp": 0.9,
+          "driftX": 0.012
+         },
+         {
+          "x": 49,
+          "y": 70,
+          "zoom": 2.05,
+          "focus": 0.6,
+          "blur": 0.03,
+          "ambient": 0.72,
+          "lamp": 0.7,
+          "driftX": -0.012,
+          "dolly": -0.03
+         },
+         {
+          "x": 55,
+          "y": 48,
+          "zoom": 1,
+          "focus": 0.6,
+          "blur": 0,
+          "ambient": 0.86,
+          "lamp": 0.45,
+          "glow": 0.55,
+          "driftX": 0,
+          "dolly": 0.05,
+          "shade": 0.42
+         }
+        ]
+       },
        "hold": 5,
        "rest": 4
       }

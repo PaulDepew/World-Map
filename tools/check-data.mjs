@@ -54,6 +54,7 @@ for (const quiz of atlas.quizzes) {
 const moods = ['mist', 'shadow', 'stars', 'void', 'light', 'dread', 'gilded', 'frozen', 'blind', 'tavern'];
 const effects = ['dark', 'flood', 'violet', 'blue', 'pulse', 'invert', 'ring', 'clink', 'tremor'];
 const cameras = ['across', 'back', 'in', 'out', 'down', 'up', 'away'];
+const shotParts = ['x', 'y', 'zoom', 'focus', 'blur', 'ambient', 'lamp', 'glow', 'dolly', 'shade', 'driftX', 'driftY'];
 const lights = ['sun', 'moon', 'fire', 'wytch', 'violet', 'pale', 'heaven'];
 const marks = ['coin', 'crown', 'eye', 'leaf', 'moon', 'mug', 'paw', 'pebble', 'rabbit', 'raven', 'star'];
 const weathers = Object.keys(KINDS);
@@ -67,6 +68,13 @@ stories.forEach((story, at) => {
   const blocks = [...text.parts.flatMap(({ scenes }) => scenes.flatMap((scene) => scene.blocks)), ...text.coda];
   const art = [story.cover.art, ...blocks.flatMap((block) => [block.art, block.stage, ...(block.glimpses ?? []), ...(block.coin ?? [])]), ...text.sketchbook].filter(Boolean);
   const used = new Set();
+  for (const { stage, lines, film } of blocks) {
+    if (!film) continue;
+    expect(existsSync(`${root}assets/stories/${film.depth}`), `${where}: the film of ${stage.src} has no depth map`);
+    expect(film.shots?.length === lines.length + 2, `${where}: the film of ${stage.src} needs a shot to open on, one for each line and one to end on`);
+    expect(film.shots.every((shot) => Object.entries(shot).every(([name, value]) => shotParts.includes(name) && Number.isFinite(value))), `${where}: the film of ${stage.src} has a shot that js/reader/film.js does not know`);
+    used.add(film.depth);
+  }
   for (const { src, width, height, alt } of art) {
     expect(existsSync(`${root}assets/stories/${src}`), `${where}: missing picture ${src}`);
     expect(!used.has(src), `${where}: picture ${src} is used twice`);

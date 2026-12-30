@@ -62,7 +62,7 @@ export function createPlayer(root, preferences) {
     if (first.matches('.is-half')) return { from, to: items[from + 1]?.matches('.is-half') ? from + 1 : from, hold: 2300 + extra(first) };
     if (first.matches('.coin-table')) return { from, to: from, hold: 2200 };
     if (first.matches('.art') && getComputedStyle(first).float === 'none') return { from, to: from, hold: (first.matches('.is-panorama') ? 3000 : first.matches('.is-bust, .is-left, .is-right') ? 1500 : 2300) + extra(first) };
-    if (isAlone(first)) return { from, to: from, hold: Math.max(1200, read(first) + (first.matches('.beat, .voice') ? 1900 : first.matches('.shout') ? 900 : 500)) + extra(first) };
+    if (isAlone(first)) return { from, to: from, hold: Math.max(1200, read(first) + (first.matches('.beat, .voice') ? 1900 : first.matches('.shout') ? 900 : first.closest('.is-film') ? 2200 : 500)) + extra(first) };
 
     // Short paragraphs are read together, and a drawing beside the text belongs to it.
     let to = from;
@@ -91,6 +91,10 @@ export function createPlayer(root, preferences) {
     const pinned = preferences.state.motion && first.closest('.panorama');
     if (pinned && first.matches('.art')) return { views: 1, top: root.scrollTop + pinned.getBoundingClientRect().top + 2 };
     if (first.matches('.panorama-end')) return { views: 1, top: root.scrollTop + first.getBoundingClientRect().bottom - root.clientHeight - 1 };
+    if (pinned && pinned.matches('.is-film')) { // a caption holds its place, so any point while it is up will do
+      const box = first.getBoundingClientRect();
+      return { views: 1, top: root.scrollTop + box.top - root.clientHeight * 0.3 + (box.height - root.clientHeight) / 2 };
+    }
     const boxes = items.slice(from, to + 1).map((each) => each.getBoundingClientRect());
     const high = Math.min(...boxes.map(({ top }) => top));
     const height = Math.max(...boxes.map(({ bottom }) => bottom)) - high;

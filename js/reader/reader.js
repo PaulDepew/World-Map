@@ -23,6 +23,18 @@ export function createReader(atlas, kit) {
   const { writer, heading, minutes } = kit;
   let open = null; // { id, lines, starts, stop }
 
+  /** Films start only where there is one and movement is on. If they cannot, the paintings stay as they are. */
+  async function film() {
+    const story = open;
+    if (!story || story.films || !preferences.state.motion || !root.querySelector('.is-film')) return;
+    story.films = { stop() {} };
+    try {
+      const { createFilms } = await import('./film.js');
+      if (open !== story || !preferences.state.motion) { story.films = null; return; }
+      story.films = createFilms(root);
+    } catch (error) { console.warn(error); }
+  }
+
   // A drawing, looked at closely.
   const look = (art) => lookAt(picture(art, { loading: 'eager' }), { cutout: art.layout !== 'photo' && art.layout !== 'painting', name: 'Drawing' });
 
@@ -130,6 +142,15 @@ export function createReader(atlas, kit) {
     target.focus({ preventScroll: true });
   }
 
+  /** Go to a filmed painting, as it fills the window. Says whether there is one. */
+  function screen(number) {
+    const scene = root.querySelectorAll('.is-film')[number - 1];
+    if (!scene) return false;
+    jump(scene);
+    root.scrollTop += scene.getBoundingClientRect().top;
+    return true;
+  }
+
   /** Follow the scroll: how far along, which part, and where to pick up next time. */
   function follow(story, { where, node }) {
     const { lines, starts } = open;
@@ -207,6 +228,7 @@ export function createReader(atlas, kit) {
   /** Show a story. `current` says whether the reader still wants it once its text has arrived. */
   async function show(route, current) {
     if (open?.id === route.id) {
+      if (route.film && screen(route.film)) return true;
       if (route.part) jump(open.starts[route.part - 1]); else { root.scrollTop = 0; $('#story-title').focus({ preventScroll: true }); }
       return true;
     }
@@ -239,12 +261,14 @@ export function createReader(atlas, kit) {
     root.scrollTop = 0;
     const weather = [air(root.querySelector('.air')), createAmbience(face.canvas, story.cover.ambience, preferences.state.motion), ...[...root.querySelectorAll('.panorama .weather')].map((canvas) => createAmbience(canvas, canvas.dataset.ambience, preferences.state.motion))];
     const watchers = [reveal(), effects.watch()];
-    open = { id: story.id, weather, lines: [...root.querySelectorAll('.book [data-line]')], starts: [...root.querySelectorAll('.part-title')], stop() { for (const each of weather) each.stop(); for (const each of watchers) each.disconnect(); } };
+    open = { id: story.id, weather, lines: [...root.querySelectorAll('.book [data-line]')], starts: [...root.querySelectorAll('.part-title')], stop() { this.films?.stop(); for (const each of weather) each.stop(); for (const each of watchers) each.disconnect(); } };
+    film();
     follow(story, top);
+    if (route.film && screen(route.film)) return true;
     if (route.part) jump(open.starts[route.part - 1]); else $('#story-title').focus({ preventScroll: true });
     return true;
   }
-  preferences.onChange(({ motion }) => { for (const each of open?.weather ?? []) each.setMoving(motion); });
+  preferences.onChange(({ motion }) => { for (const each of open?.weather ?? []) each.setMoving(motion); if (motion) film(); else if (open?.films) { open.films.stop(); open.films = null; } });
 
   return { show, hide };
 }

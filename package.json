@@ -7,6 +7,7 @@
   "scripts": {
     "start": "node tools/serve.mjs",
     "index": "node tools/index-stories.mjs",
+    "build:vendor": "node tools/build-vendor.mjs",
     "build:sigils": "node tools/build-sigils.mjs",
     "lint": "eslint .",
     "check": "node tools/check-data.mjs",
@@ -18,8 +19,11 @@
     "@eslint/js": "^10.0.1",
     "@iconify-json/game-icons": "^1.2.0",
     "@playwright/test": "^1.50.0",
+    "esbuild": "^0.28.2",
     "eslint": "^10.17.0",
-    "globals": "^17.15.1"
+    "globals": "^17.15.1",
+    "gsap": "^3.15.1",
+    "ogl": "^1.0.11"
   },
   "engines": {
     "node": ">=20"

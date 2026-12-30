@@ -63,13 +63,17 @@ const verse = (lines) => lines.map((line) => [h('span', { class: 'line' }, empha
  * A painting that fills the window and holds still while its lines of the story pass over it. The stylesheet
  * moves the camera with the scroll: `camera` is the way it goes, and `at` is the point it goes to or comes from.
  * `lit` stands a cut-out drawing in a pool of light in the dark, and says what kind of light it is.
+ * `film` gives it depth and a shot for each line, and js/reader/film.js then moves a real camera through it.
  * With movement turned off, it is a picture with its text underneath. It may have no lines, and only be looked at.
  */
-function panorama({ stage: art, lines, ambience, camera = 'across', at = [50, 50], paper, lit, rest }, look) {
+function panorama({ stage: art, lines, ambience, camera = 'across', at = [50, 50], paper, lit, rest, film }, look) {
   const aside = lit && art.width < art.height * 1.5; // narrow enough to stand beside its words on a wide screen
-  const node = h('div', { class: `panorama ${art.width > art.height ? 'is-broad' : 'is-high'}${paper ? ' is-paper' : ''}${lit ? ' is-lit' : ''}${aside ? ' is-aside' : ''}${lines.length ? '' : ' is-silent'}`, 'data-camera': camera, 'data-light': lit ?? null },
+  const node = h('div', { class: `panorama ${art.width > art.height ? 'is-broad' : 'is-high'}${paper ? ' is-paper' : ''}${lit ? ' is-lit' : ''}${aside ? ' is-aside' : ''}${lines.length ? '' : ' is-silent'}${film ? ' is-film' : ''}`, 'data-film': film ? JSON.stringify({ ...film, depth: ROOT + film.depth }) : null, 'data-camera': camera, 'data-light': lit ?? null },
     h('div', { class: 'panorama-view' }, drawing({ ...art, layout: 'panorama' }, look), ambience && h('canvas', { class: 'weather', 'aria-hidden': 'true', 'data-ambience': ambience })),
-    h('div', { class: 'panorama-lines' }, lines.map((line) => (Array.isArray(line) ? h('p', { class: 'stanza', 'data-line': '' }, verse(line)) : h('p', { 'data-line': '' }, emphasis(line))))),
+    h('div', { class: 'panorama-lines' }, lines.map((line) => {
+      const words = Array.isArray(line) ? verse(line) : emphasis(line);
+      return h('p', { class: Array.isArray(line) ? 'stanza' : null, 'data-line': '' }, film ? h('span', { class: 'caption' }, words) : words);
+    })),
     // Where the words have gone and the whole painting is seen. Play rests here.
     h('div', { class: 'panorama-end', 'aria-hidden': 'true', 'data-hold': rest ?? null, 'data-arrive': 'slow' }));
   node.style.setProperty('--x', `${at[0]}%`);

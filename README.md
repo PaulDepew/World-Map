@@ -66,6 +66,20 @@ A block is one of these:
 | `{ "pebbles": 11 }` | A row of white pebbles |
 | `{ "sign", "label" }` | A painted sign, with a label for screen readers |
 
+### Film a painting
+
+A `stage` may have a `film`, which gives the painting depth and moves a camera through it. It needs a `depth` map (a grey picture, white where things are near) and a list of `shots`: one to open on, one for each line, and one to end on. The camera arrives as a line does and all but holds still while it is read. A shot leaves out whatever stays as it was.
+
+| In a shot | Means |
+| --- | --- |
+| `x`, `y`, `zoom` | What the camera looks at, as percentages, and how close. 1 is the whole painting |
+| `focus`, `blur` | How near the sharp part is, from 0 (far) to 1, and how soft the rest is. `0.02` is plenty |
+| `ambient`, `lamp`, `glow` | The light on everything, the light of the lamp, and the light of anything painted in gold. The film's own `lamp` says where the lamp stands |
+| `driftX`, `driftY`, `dolly` | How far the camera has slid or pushed in, which moves the near against the far. `0.01` is enough to see |
+| `shade` | How dark the corners are |
+
+`js/reader/film.js` directs with GSAP and `js/reader/lens.js` draws with OGL. They are fetched only by a story that has a film. With movement turned off, or without WebGL 2, the painting is shown as it is. `#/story/<id>/film-1` opens a story at its first film. After changing the version of either library, run `npm run build:vendor`.
+
 Any block may also have an `effect`, which happens once as its line reaches the middle of the window: `dark`, `flood`, `violet`, `blue`, `pulse`, `invert`, `ring`, `clink` or `tremor` (see `js/reader/effects.js`). On a painting it happens as the picture arrives, and `lastEffect` happens at its last line. Use them rarely. `"pebble": true` sets a white pebble beside a paragraph, and `"glint": 1` to `5` sets two points of light in the corner, brighter as the number rises.
 
 Any block may also carry timing for Play, which turns the pages by itself (see `js/reader/play.js`). `"hold": 3` rests there for three seconds longer than the words need, and `"arrive"` is `slow` or `cut`. On a painting, `hold` is the time it has to itself and `rest` is how long the whole of it is seen once its words have gone. Everything in Play is divided by `SPEED` in `js/reader/play.js`, so one number makes all of it faster or slower. Play works without any of this, and it is offered on every story that has drawings.

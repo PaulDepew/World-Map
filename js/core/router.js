@@ -5,6 +5,7 @@
  *   #/place/caervaryn/lore/oathbound   an entry with a page of the encyclopedia unfolded beside it
  *   #/encyclopedia/faiths              a category
  *   #/story/the-wall/3                 a story, opened at its third part
+ *   #/story/the-wall/film-2            a story, opened at its second film
  */
 const VIEWS = new Set(['place', 'region', 'house', 'lore', 'story', 'index', 'encyclopedia', 'stories', 'chronicle', 'houses', 'kingdom', 'about']);
 const ASIDES = ['tale', 'lore'];
@@ -13,7 +14,7 @@ export function parseRoute(hash = location.hash) {
   const parts = hash.replace(/^#\/?/, '').split('/').filter(Boolean).map((part) => {
     try { return decodeURIComponent(part); } catch { return ''; }
   });
-  const route = { view: null, id: null, part: null, aside: null };
+  const route = { view: null, id: null, part: null, film: null, aside: null };
   if (parts[0] === 'tale') parts.unshift('chronicle');
   if (!VIEWS.has(parts[0])) return route;
   route.view = parts[0];
@@ -21,6 +22,7 @@ export function parseRoute(hash = location.hash) {
   if (at > 0) route.aside = { kind: parts[at], id: parts[at + 1] ?? null };
   if (at !== 1) route.id = parts[1] ?? null;
   if (route.view === 'story' && /^\d{1,2}$/.test(parts[2] ?? '')) route.part = Number(parts[2]);
+  if (route.view === 'story' && /^film-\d{1,2}$/.test(parts[2] ?? '')) route.film = Number(parts[2].slice(5));
   return route;
 }
 
