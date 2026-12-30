@@ -133,6 +133,7 @@ a.button { display: inline-grid; place-items: center; }
 .figure figcaption { margin-top: 7px; color: var(--muted); font: italic 400 1rem/1.35 var(--quote); }
 .figure.is-portrait { max-width: 360px; margin-inline: auto; } .figure.is-portrait img { max-height: none; aspect-ratio: 2 / 3; object-fit: cover; border: 1px solid var(--yellow-dim); }
 .figure.is-portrait figcaption { max-width: 360px; }
+.figure.is-tall { max-width: 330px; margin-inline: auto; } .figure.is-tall img { max-height: none; border: 1px solid var(--yellow-dim); }
 .figure.is-photo { clear: both; width: 190px; margin: 34px 14px 12px auto; padding: 7px 7px 3px; background: #dcd7c9; box-shadow: 0 4px 14px rgb(0 0 0 / .5); rotate: 2.6deg; } .figure.is-photo img { filter: sepia(.3) contrast(.94); }
 .figure.is-photo figcaption { margin: 4px 2px 5px; color: #4a4335; font-size: .875rem; line-height: 1.25; }
 

@@ -2822,6 +2822,13 @@
   "body": [
    "All life is bound to the Hirdtree, the vast ancient wyrd whose roots and branches stretch unseen across the world, surfacing where Aether gathers in strength. Its shamans — some wise, some seemingly mad, all touched by ancient knowledge — guide the clans through visions, trials, and omens, and even the Church’s Wyrd Purge turned back at their word."
   ],
+  "image": "powers/hirdtree.webp",
+  "thumb": "powers/hirdtree-face.webp",
+  "card": "powers/hirdtree-card.webp",
+  "alt": "A colossal twisted tree with worlds caught among its branches. One is blue and bright with cloud. One is cracked, and roots have been wound around it to hold it together.",
+  "caption": "As the shamans draw it. They will not say which of these is ours.",
+  "depth": "powers/hirdtree-depth.webp",
+  "shape": "tall",
   "stats": [
    [
     "Standing in the kingdom",
@@ -3065,6 +3072,13 @@
   "body": [
    "The oldest of the arch-wyrds, older than memory and slower than it. Old Mosshead sleeps in the bones of the earth and wakes only for things that matter on the scale of mountains. His faithful stack small stone Kokkemi — rock effigies, each a little Grandpa Boulder — in ancient places, at old crossroads, and on the graves of forgotten things, so that he knows someone still remembers."
   ],
+  "image": "powers/koke-gashira.webp",
+  "thumb": "powers/koke-gashira-face.webp",
+  "card": "powers/koke-gashira-card.webp",
+  "alt": "A mountain of a man made of mossy boulders sits smiling with a bird’s nest in his cupped hands. Four seasons lie on his shoulders and knees, a red shrine stands on his leg, and small stacked stones line the stream.",
+  "caption": "He has been sitting still since before there was anyone to notice.",
+  "depth": "powers/koke-gashira-depth.webp",
+  "shape": "portrait",
   "stats": [
    [
     "Standing in the kingdom",
@@ -3114,6 +3128,13 @@
   "body": [
    "Lord of every creature that runs, hunts, and roars. Ingonyame rules by strength and holds that strength is a duty: the king eats first, but the king also stands between the pride and every danger. Beasts are said to bow their heads to anyone he favors."
   ],
+  "image": "powers/ingonyame.webp",
+  "thumb": "powers/ingonyame-face.webp",
+  "card": "powers/ingonyame-card.webp",
+  "alt": "A giant lion-headed king with a mane of golden, running beasts strides forward with his sword raised, trailing broken chains. The peoples of the plains watch him go by.",
+  "caption": "The chain is broken. He wears it anyway.",
+  "depth": "powers/ingonyame-depth.webp",
+  "shape": "portrait",
   "stats": [
    [
     "Standing in the kingdom",
@@ -3171,6 +3192,13 @@
   "body": [
    "When Hvitabjorn wakes, winter comes; when he sleeps, the land sleeps with him. He is the cold that kills the careless and the season that teaches the prepared to live. Northern folk honor him at the first snowfall and give thanks at the thaw for every soul he let pass through his winter."
   ],
+  "image": "powers/hvitabjorn.webp",
+  "thumb": "powers/hvitabjorn-face.webp",
+  "card": "powers/hvitabjorn-card.webp",
+  "alt": "A colossal white bear made of driven snow roars over a hunched traveler with one small cooking fire. Inside its ribs of blue ice are a longship, a tower, a herd and a row of people.",
+  "caption": "Everything that his winters have kept.",
+  "depth": "powers/hvitabjorn-depth.webp",
+  "shape": "tall",
   "stats": [
    [
     "Standing in the kingdom",
@@ -3201,15 +3229,6 @@
     ]
    }
   ],
-  "image": "scenes/hvitabjorn.webp",
-  "thumb": "scenes/hvitabjorn-face.webp",
-  "card": "scenes/hvitabjorn-card.webp",
-  "alt": "A girl crouches in the mouth of a snowy cave and drives a storm of colored sparks into the face of a rearing bear.",
-  "caption": "Only a cave bear, woken early. The northern folk would still call her lucky.",
-  "source": {
-   "story": "the-wall",
-   "part": 2
-  },
   "see": [
    "kryos",
    "hirdmen"
@@ -3221,8 +3240,7 @@
     "why": "It was asleep. It would like to know who lit the fire.",
     "image": "scenes/read/the-wall-bear.webp"
    }
-  ],
-  "depth": "scenes/hvitabjorn-depth.webp"
+  ]
  },
  {
   "id": "kooshroo",
@@ -3234,6 +3252,12 @@
   "body": [
    "Every wind is Kooshroo’s breath, and every bird is his messenger. Sailors whistle to him for a breeze, farmers watch his flocks for the weather, and travelers read omens in the way birds fly. He is restless and quick to change, as the wind is."
   ],
+  "image": "powers/kooshroo.webp",
+  "thumb": "powers/kooshroo-face.webp",
+  "card": "powers/kooshroo-card.webp",
+  "alt": "A vast eagle spreads wings made of hundreds of birds, golden in the sun on one side and dark with storm on the other. Lightning crowns its head. The shadow on the plain below is not the shadow of a bird.",
+  "caption": "Fair weather on one wing, and foul on the other.",
+  "depth": "powers/kooshroo-depth.webp",
   "stats": [
    [
     "Standing in the kingdom",
@@ -3264,16 +3288,6 @@
     ]
    }
   ],
-  "image": "scenes/kooshroo.webp",
-  "thumb": "scenes/kooshroo-face.webp",
-  "card": "scenes/kooshroo-card.webp",
-  "alt": "An old man in a coat of feathers and colored scraps laughs with his arms spread wide, and birds perch all along them.",
-  "caption": "The birds carry messages for their king as well.",
-  "source": {
-   "story": "lucky-and-blues",
-   "part": 3
-  },
-  "shape": "portrait",
   "see": [
    "crowfeather",
    "aer",
@@ -3286,8 +3300,7 @@
     "why": "The King of the Birds, remembered by a friend.",
     "image": "scenes/read/lucky-and-blues-king.webp"
    }
-  ],
-  "depth": "scenes/kooshroo-depth.webp"
+  ]
  },
  {
   "id": "kudaa",
@@ -3299,6 +3312,12 @@
   "body": [
    "Wherever Kudaa walks, flowers and green growth rise beneath his hooves. He is seen rarely, always at a distance, and remembered for a lifetime. Burned land that blooms overnight is said to be his trail, and those who harm his woods find them hostile ever after."
   ],
+  "image": "powers/kudaa.webp",
+  "thumb": "powers/kudaa-face.webp",
+  "card": "powers/kudaa-card.webp",
+  "alt": "A great pale green stag with a smiling wooden mask for a face and living branches for antlers walks through flowers. Something golden shines in its chest, and an Aelf sleeps on its back.",
+  "caption": "The Greenwalker, going slowly, so as not to wake someone.",
+  "depth": "powers/kudaa-depth.webp",
   "stats": [
    [
     "Standing in the kingdom",
@@ -3333,14 +3352,6 @@
    "silvaris",
    "gaea"
   ],
-  "image": "scenes/kudaa.webp",
-  "thumb": "scenes/kudaa-face.webp",
-  "card": "scenes/kudaa-card.webp",
-  "alt": "A great red stag streaked with white stands with his head high beneath enormous antlers.",
-  "caption": "Kudaa, who lets no one ride him but one.",
-  "source": {
-   "story": "the-great-hunt"
-  },
   "read": [
    {
     "story": "the-great-hunt",
@@ -3355,7 +3366,10 @@
     "image": "scenes/read/the-great-hunt-kudaa-bow.webp"
    }
   ],
-  "depth": "scenes/kudaa-depth.webp"
+  "source": {
+   "story": "the-great-hunt",
+   "part": 4
+  }
  },
  {
   "id": "heriodod",
@@ -3367,6 +3381,13 @@
   "body": [
    "Heriodod collects the dead and helps them decay, returning them to the earth and the Aether. His coming is sad — but it is also a relief and a calm, for it means the dead are going home, not lingering. Mourners take comfort in fungus blooming over a grave: Heriodod has come, and the dead are at peace."
   ],
+  "image": "powers/heriodod.webp",
+  "thumb": "powers/heriodod-face.webp",
+  "card": "powers/heriodod-card.webp",
+  "alt": "A towering figure of bark and rags under a huge red-capped mushroom. A fawn sleeps in the hollow of his chest, and seedlings come up in every footprint behind him. A farmer has taken off his hat.",
+  "caption": "Where he has walked, something comes up.",
+  "depth": "powers/heriodod-depth.webp",
+  "shape": "portrait",
   "stats": [
    [
     "Standing in the kingdom",
@@ -3412,6 +3433,18 @@
   "body": [
    "Raythe is the monster that keeps the other monsters in line. He is vengeance, and he is frightening — but he is also a protector against the unknown, and the things that wait beyond the firelight are said to fear him more than any blade. The wronged invoke him for justice; travelers ask him to watch their camp."
   ],
+  "image": "powers/raythe.webp",
+  "thumb": "powers/raythe-face.webp",
+  "card": "powers/raythe-card.webp",
+  "alt": "A monstrous black wolf in a white mask stands among ruined arches with swords in its back. Gold runs from its eyes into the two bowls of a great scale. Two small figures wait between its legs, and there is a yellow bow on its paw.",
+  "caption": "Judgment, and a bow. Nobody has asked about the bow.",
+  "depth": "powers/raythe-depth.webp",
+  "photo": {
+   "image": "portraits/raythe.webp",
+   "alt": "A page of drawings of a small, fluffy black wolf in a white mask with red markings. It sits, sleeps, laughs, hides behind someone’s hair and is startled by a spoon.",
+   "caption": "A page of drawings. Nobody can say who made them, or why they made him so small."
+  },
+  "shape": "portrait",
   "stats": [
    [
     "Standing in the kingdom",
@@ -3442,11 +3475,6 @@
     ]
    }
   ],
-  "image": "portraits/raythe.webp",
-  "thumb": "portraits/raythe-face.webp",
-  "card": "portraits/raythe-card.webp",
-  "alt": "A page of drawings of a small, fluffy black wolf in a white mask with red markings. It sits, sleeps, laughs, hides behind someone’s hair and is startled by a spoon.",
-  "caption": "A page of drawings. Nobody can say who made them, or why they made him so small.",
   "see": [
    "shades"
   ]
@@ -3461,6 +3489,12 @@
   "body": [
    "The Whims run together as a pack, each dog an aspect of the good. People invoke the one they need — Courage before a fight, Luck before a wager, Ingenuity before a problem — and a good deed is said to have “the pack at its heels.” A stray dog that follows you home is a Whim come calling."
   ],
+  "image": "powers/eight-whims.webp",
+  "thumb": "powers/eight-whims-face.webp",
+  "card": "powers/eight-whims-card.webp",
+  "alt": "Seven dogs of every size and color race across the night sky in bright neckerchiefs. Below them the eighth, a great wolf made of stars, bends its head to a ragged child.",
+  "caption": "The pack goes by. One of them always stops.",
+  "depth": "powers/eight-whims-depth.webp",
   "stats": [
    [
     "Standing in the kingdom",
@@ -3510,6 +3544,13 @@
   "body": [
    "The Stoneshaper coils in the deep places beneath the mountains, and stone moves at its will. Miners and stonecutters ask its leave before they break rock, and jade is called its scale. To the Dova, the Great Wyrm is an evil god — a devourer from below, never to be prayed to and never named carelessly. It shares the title “King Under the Mountain” with Koke Gashira, and which of them truly holds it is an argument as old as either."
   ],
+  "image": "powers/hisui.webp",
+  "thumb": "powers/hisui-face.webp",
+  "card": "powers/hisui-card.webp",
+  "alt": "An immense serpent of green jade lies coiled in caverns beneath a mountain town. Cities and armies are carved in its scales, and three miners with a lantern stand no taller than its eye.",
+  "caption": "The town above has never asked what the mountain is resting on.",
+  "depth": "powers/hisui-depth.webp",
+  "shape": "portrait",
   "stats": [
    [
     "Standing in the kingdom",
@@ -3563,6 +3604,13 @@
   "body": [
    "A trickster spirit in a mask, and the leader of the Moonless. Otsukimi steals names, stars, and secrets, and walks through the veil between things where others cannot follow. No one has seen what lies behind the mask — or, if they have, they no longer remember their own name. Because the Moonless follow it, Kingdom law counts its worship among the forbidden."
   ],
+  "image": "powers/otsukimi.webp",
+  "thumb": "powers/otsukimi-face.webp",
+  "card": "powers/otsukimi-card.webp",
+  "alt": "A masked fox spirit in trailing black robes holds up the moon in one hand. Strings of paper name tags hang from her arm, and stars shine in her violet tails.",
+  "caption": "Every tag has a name on it, and somebody who misses it.",
+  "depth": "powers/otsukimi-depth.webp",
+  "shape": "portrait",
   "stats": [
    [
     "Standing in the kingdom",
@@ -3621,6 +3669,13 @@
   "body": [
    "The roundest of the arch-wyrds, and by far the silliest. Manmaru drifts across the sky on a cloud with a pipe in his mouth, and wherever he settles, bounty follows: the rice stands thick, the ponds fill with fish, and poor soil gives twice. His stories come from the Empire of Dawn, where he is the fool of every tale and somehow always the best fed. His faithful hold that a full belly and a good laugh are both holy. When a field does well for no reason anyone can name, farmers say the Fat One sat down in it."
   ],
+  "image": "powers/manmaru.webp",
+  "thumb": "powers/manmaru-face.webp",
+  "card": "powers/manmaru-card.webp",
+  "alt": "An enormous laughing frog in a harvest hat floats over a village on a cloud, smoking a pipe. There are rice terraces on his belly, and food drifts down on little parasols to a cheering crowd.",
+  "caption": "The Fat One, about to sit down.",
+  "depth": "powers/manmaru-depth.webp",
+  "shape": "portrait",
   "stats": [
    [
     "Standing in the kingdom",
@@ -4077,6 +4132,63 @@
   ],
   "sections": [
    {
+    "title": "The Twelve",
+    "body": [
+     "As the eastern painters show them. The painters agree on very little else."
+    ],
+    "family": [
+     {
+      "id": "dymmale",
+      "text": "Light."
+     },
+     {
+      "id": "vesuvian",
+      "text": "Fire."
+     },
+     {
+      "id": "kyronax",
+      "text": "Ice."
+     },
+     {
+      "id": "noxaris",
+      "text": "Darkness."
+     },
+     {
+      "id": "hydranor",
+      "text": "Water."
+     },
+     {
+      "id": "adamantis",
+      "text": "Crystal."
+     },
+     {
+      "id": "aeriodon",
+      "text": "Wind."
+     },
+     {
+      "id": "tempesthor",
+      "text": "Storm."
+     },
+     {
+      "id": "essalron",
+      "text": "Matter."
+     },
+     {
+      "id": "gaearis",
+      "text": "Growth."
+     },
+     {
+      "id": "interithor",
+      "text": "Decay."
+     },
+     {
+      "id": "nonkar",
+      "text": "The void."
+     }
+    ],
+    "even": true
+   },
+   {
     "title": "Observance",
     "body": [
      "Choose a Sage as your teacher and keep their precepts; learn the tales and tell them true; honor your Sage’s rivals as well as your Sage; and never sing a fragment of a Song you do not understand."
@@ -4114,6 +4226,13 @@
    "The self-proclaimed king among dragons: regal, idealistic, and obedient to a duty only he could see. He wore golden armor that glowed like a rising sun, and above his brow floated a circlet called the Weight of Duty, which could focus sunlight into a killing beam or a wall no blade could pass. Only the strong-willed could look on him at all. The tales are full of Sages who would not bow to him, and his is the one Sage’s story with a certain ending: he fell to the Knight in the first Dragon War.",
    "Soldiers on both sides wept when his great light went out. No one has ever found the place where the body came to rest."
   ],
+  "image": "powers/dymmale.webp",
+  "thumb": "powers/dymmale-face.webp",
+  "card": "powers/dymmale-card.webp",
+  "alt": "A tall golden-haired king in gold armor stands on a palace stair with rays of light behind him and a golden dragon coiled around the sun. The court bows, and shields its eyes.",
+  "caption": "The Golden Dawn, receiving. Few in the court ever saw his face.",
+  "depth": "powers/dymmale-depth.webp",
+  "shape": "portrait",
   "color": "#f6dfa8",
   "stats": [
    [
@@ -4157,6 +4276,13 @@
   "body": [
    "Not a brute but a showman — loud, charismatic, and forever performing, whether or not anyone is watching. He wore a red coat studded with embers that popped like fireworks and smoked the Ember Pipe, whose smoke took the shapes of fantastic beasts. To him fire was change, and destruction the beginning of renewal. More than one tale ends with Vesuvian losing a fight he had already won because he stopped to savor it. Performers and anyone forced to start over keep his shrines."
   ],
+  "image": "powers/vesuvian.webp",
+  "thumb": "powers/vesuvian-face.webp",
+  "card": "powers/vesuvian-card.webp",
+  "alt": "A grinning showman with a mane of fire strikes a pose on a stage in a blazing red robe. Castles and horses pour from his pipe as smoke, the theater is burning, and the crowd is delighted.",
+  "caption": "The third act. The buckets were not part of the show.",
+  "depth": "powers/vesuvian-depth.webp",
+  "shape": "portrait",
   "color": "#e2624f",
   "stats": [
    [
@@ -4191,6 +4317,13 @@
   "body": [
    "Cold, calculating, and ruthless, the self-appointed guardian of a perfect and unchanging world. Frost fell from his blue cloak wherever he walked, and his touch could freeze the blood in a man’s veins. With the Frost Scythe, the tales say, he could cut through time itself, once he had frozen it. Those who would preserve something exactly as it is — a law, a body, a memory — pray to Kyronax."
   ],
+  "image": "powers/kyronax.webp",
+  "thumb": "powers/kyronax-face.webp",
+  "card": "powers/kyronax-card.webp",
+  "alt": "A tall pale figure in robes of frost leans on a scythe of ice and holds up a single petal. Around him a garden party has stopped, with a cat in mid-leap and a cup in mid-fall.",
+  "caption": "He only wanted to look at the petal.",
+  "depth": "powers/kyronax-depth.webp",
+  "shape": "portrait",
   "color": "#dfe9f5",
   "stats": [
    [
@@ -4224,6 +4357,13 @@
   "body": [
    "The trickster of the Twelve: an easygoing wanderer in worn travel clothes and a wide-brimmed hat, never looking like much. He flipped the Tarnished Coin idly between his fingers, and with it bent luck — a blow that missed, a foot that slipped — or slipped into the shadows and was gone. Half the tales of the Twelve are of Noxaris humbling Dymmale, and common folk love him for it. Gamblers, thieves, and the powerless keep his coin-shrines."
   ],
+  "image": "powers/noxaris.webp",
+  "thumb": "powers/noxaris-face.webp",
+  "card": "powers/noxaris-card.webp",
+  "alt": "A smiling wanderer in a wide straw hat and a striped cloak leans on a bridge at dusk, tossing a coin. His shadow is a dragon, and a man behind him has just stepped in something.",
+  "caption": "Heads. It is generally heads.",
+  "depth": "powers/noxaris-depth.webp",
+  "shape": "portrait",
   "color": "#a793d3",
   "stats": [
    [
@@ -4258,6 +4398,13 @@
   "body": [
    "Serene and diplomatic, a robed sage whose garments shimmered like a still sea and whose eyes held every passing feeling. He blew the Conch of Echoes to calm a raging heart or drown a foe in their own despair, and he spoke with the creatures of the deep. He was the peacemaker of the Twelve, and the tales never quite forgive him for refusing to choose a side. Mediators and healers of the heart honor him."
   ],
+  "image": "powers/hydranor.webp",
+  "thumb": "powers/hydranor-face.webp",
+  "card": "powers/hydranor-card.webp",
+  "alt": "A serene sage sits upon still water with a shell between his hands, and an army waits on either shore. His reflection in the lake is a dragon.",
+  "caption": "Two armies, and one man who would not choose.",
+  "depth": "powers/hydranor-depth.webp",
+  "shape": "portrait",
   "color": "#4fa3cc",
   "stats": [
    [
@@ -4292,6 +4439,13 @@
   "body": [
    "A bald monk in plain dark robes, his skin a dull crystal that glints with diamond when he moves. Noble, stern, and unyielding, he held that tradition and discipline are the roots of all stability. Each of his meditation beads could become a crystal golem or an unbreakable wall, and no word or feeling could move his will. The monasteries follow his model most closely, and his tales are of standing still while the world breaks against him."
   ],
+  "image": "powers/adamantis.webp",
+  "thumb": "powers/adamantis-face.webp",
+  "card": "powers/adamantis-card.webp",
+  "alt": "A bald monk in black robes sits in a garden of raked sand with his beads in his hands. Broken swords lie all around him, and a battering ram has split against his back. Two golems of violet crystal kneel behind him.",
+  "caption": "They stopped after the battering ram.",
+  "depth": "powers/adamantis-depth.webp",
+  "shape": "portrait",
   "color": "#e07fae",
   "stats": [
    [
@@ -4325,6 +4479,13 @@
   "body": [
    "A carefree minstrel in bright garments that flutter even in still air, forever on the road and forever abandoning his responsibilities. With the Wind-Scribe Quill he wrote commands upon the air itself, summoning gales or erasing storms with a stroke. His wind played pranks of its own accord — a hat knocked loose, a whisper carried to the wrong ear. Travelers, musicians, and runaways whistle to Aeriodon."
   ],
+  "image": "powers/aeriodon.webp",
+  "thumb": "powers/aeriodon-face.webp",
+  "card": "powers/aeriodon-card.webp",
+  "alt": "A laughing minstrel in fluttering blue and red robes balances on a palace wall on one bare foot and writes on the wind with a feather. Below him a whole court chases its hats.",
+  "caption": "The wind would like it known that it was not his idea.",
+  "depth": "powers/aeriodon-depth.webp",
+  "shape": "portrait",
   "color": "#a8e4e8",
   "stats": [
    [
@@ -4359,6 +4520,13 @@
   "body": [
    "A slender warrior with silver hair that crackles with static, wrapped in ancient storm-lit armor. He lived for battle and respected nothing but strength — yet in the tales he is never wild. With the Stormbringer Gloves he guided each bolt like a surgeon’s knife and struck only when the blow would matter most. Martial schools keep his precept: the calm before the storm is the storm."
   ],
+  "image": "powers/tempesthor.webp",
+  "thumb": "powers/tempesthor-face.webp",
+  "card": "powers/tempesthor-card.webp",
+  "alt": "A slender silver-haired warrior in dark armor stands in the rain in the middle of a battle with one finger raised. A single thread of lightning falls on the tip of one banner pole.",
+  "caption": "One finger, one bolt and one banner. The rest of them went home.",
+  "depth": "powers/tempesthor-depth.webp",
+  "shape": "portrait",
   "color": "#6f9bd1",
   "stats": [
    [
@@ -4392,6 +4560,13 @@
   "body": [
    "A whimsical artisan in a patchwork robe of shifting materials — bright cloth one moment, solid rock the next. To him the world was an unfinished canvas, and nothing should ever stay as it is. From the Alchemist’s Palette he mixed weapons, armor, and strange creatures that lasted only a little while. The tales delight in his experiments going wrong. Artisans, alchemists, and inventors honor him, and his feud with Adamantis is told in every workshop."
   ],
+  "image": "powers/essalron.webp",
+  "thumb": "powers/essalron-face.webp",
+  "card": "powers/essalron-card.webp",
+  "alt": "A wild-haired artisan in a patchwork robe kneels at a low table and paints on the air. The crane he is painting has begun to fly away, and a general stands behind him, still waiting.",
+  "caption": "He was asked for a siege engine.",
+  "depth": "powers/essalron-depth.webp",
+  "shape": "portrait",
   "color": "#e39a5c",
   "stats": [
    [
@@ -4426,6 +4601,13 @@
   "body": [
    "Wrapped in living vines and flowers that bloom and wilt around her, ivy for hair and eyes like dew on leaves. She is nurturing and patient, and fierce beyond reason in defense of living things. Her Seed Scepter could heal an ally or bind an enemy in roots, and she shifted between the two without warning. Farmers, herbalists, and midwives keep her shrines, and the tales warn never to mistake her gentleness for softness."
   ],
+  "image": "powers/gaearis.webp",
+  "thumb": "powers/gaearis-face.webp",
+  "card": "powers/gaearis-card.webp",
+  "alt": "A dark-skinned woman with flowers in her hair sits with a sleeping child in her lap. Her green skirts have become a hillside with a stream, and roots pull a siege engine to pieces behind her.",
+  "caption": "Fierce beyond reason. The child slept through it.",
+  "depth": "powers/gaearis-depth.webp",
+  "shape": "portrait",
   "color": "#b98a72",
   "stats": [
    [
@@ -4447,7 +4629,8 @@
   "see": [
    "dragon-sages",
    "gaea",
-   "interithor"
+   "interithor",
+   "kudaa"
   ]
  },
  {
@@ -4460,6 +4643,13 @@
   "body": [
    "His flesh slowly decaying, fungi and withered vines growing from him, eyes glowing a faint green — and about him the wisdom of one who has watched civilizations rot away. He taught that all things must end for new life to thrive. With the Gnarlwood he hastened decay, and it is said he could take the bodies and memories of others into himself. In the tales he pauses mid-battle to contemplate death and rises with the answer. The old, the dying, and seekers of hard truths come to his shrines."
   ],
+  "image": "powers/interithor.webp",
+  "thumb": "powers/interithor-face.webp",
+  "card": "powers/interithor-card.webp",
+  "alt": "A withered old scholar in a rotting purple robe sits bowed in an overgrown ruin with mushrooms growing from his brow. He is touching the ground, where something green has come up.",
+  "caption": "Everyone who built this place is gone. He is asking after the moss.",
+  "depth": "powers/interithor-depth.webp",
+  "shape": "portrait",
   "color": "#4db8b0",
   "stats": [
    [
@@ -4480,7 +4670,8 @@
   ],
   "see": [
    "dragon-sages",
-   "interitus"
+   "interitus",
+   "heriodod"
   ]
  },
  {
@@ -4493,6 +4684,13 @@
   "body": [
    "The outcast of the Twelve, who sought the end of all things and the return of the world to the void. Yet Nonkar is no snarling shadow in the tales: their robe is a swirling emptiness lit by faint starlight, and they are enchanting rather than menacing, drawing others in with gentle whispers. The Orb of Entropy swallowed light and sound and could burst with stored force. Their shrines are few, and their tales are told as warnings — or, by a quiet few, as comfort."
   ],
+  "image": "powers/nonkar.webp",
+  "thumb": "powers/nonkar-face.webp",
+  "card": "powers/nonkar-card.webp",
+  "alt": "A beautiful figure with floor-length hair, robed in emptiness and starlight, holds out a black sphere. A great bell beside them makes no sound, a tower fades away behind them, and three scholars sit listening.",
+  "caption": "They came to argue. That was some time ago.",
+  "depth": "powers/nonkar-depth.webp",
+  "shape": "portrait",
   "color": "#8a97e6",
   "stats": [
    [
@@ -4650,6 +4848,23 @@
   ],
   "sections": [
    {
+    "title": "The Powers They Know",
+    "body": [
+     "Few peoples keep only one faith. These are the powers most often greeted here."
+    ],
+    "family": [
+     {
+      "id": "ingonyame-wyrd",
+      "text": "The first king of the free Abantu took his name."
+     },
+     {
+      "id": "raythe",
+      "text": "Something in the dark that is on your side."
+     }
+    ],
+    "even": true
+   },
+   {
     "title": "Gifts of the people",
     "items": [
      {
@@ -4696,6 +4911,23 @@
   ],
   "sections": [
    {
+    "title": "The Powers They Know",
+    "body": [
+     "Few peoples keep only one faith. These are the powers most often greeted here."
+    ],
+    "family": [
+     {
+      "id": "cyrene",
+      "text": "The Dragon Empress, who is only waiting."
+     },
+     {
+      "id": "manmaru",
+      "text": "The fool of every tale, and the best fed."
+     }
+    ],
+    "even": true
+   },
+   {
     "title": "Gifts of the people",
     "items": [
      {
@@ -4717,7 +4949,10 @@
    "abantu",
    "dragon-throne",
    "rank-and-silk",
-   "imperial-sorcery"
+   "imperial-sorcery",
+   "dragon-sages",
+   "cyrene",
+   "empire-faith"
   ],
   "quiz": "people",
   "card": "peoples/empire-abantu-card.webp"
@@ -4904,6 +5139,19 @@
   "alt": "A painted study of one of the Vanwa.",
   "sections": [
    {
+    "title": "The Powers They Know",
+    "body": [
+     "Few peoples keep only one faith. This is the power most often named here."
+    ],
+    "family": [
+     {
+      "id": "kudaa",
+      "text": "The Greenwalker crosses the same woods they do."
+     }
+    ],
+    "even": true
+   },
+   {
     "title": "Gifts of the people",
     "items": [
      {
@@ -5061,6 +5309,23 @@
   "alt": "A painted study of one of the Bannermen.",
   "sections": [
    {
+    "title": "The Powers They Know",
+    "body": [
+     "Few peoples keep only one faith. These are the powers most often greeted here."
+    ],
+    "family": [
+     {
+      "id": "eight-whims",
+      "text": "No stray leaves a Bannerman camp hungry."
+     },
+     {
+      "id": "manmaru",
+      "text": "He sits down where the cooking is good."
+     }
+    ],
+    "even": true
+   },
+   {
     "title": "Gifts of the people",
     "items": [
      {
@@ -5107,6 +5372,23 @@
   "alt": "A painted study of one of the Riverkin.",
   "sections": [
    {
+    "title": "The Powers They Know",
+    "body": [
+     "Few peoples keep only one faith. These are the powers most often greeted here."
+    ],
+    "family": [
+     {
+      "id": "otsukimi",
+      "text": "Spoken of quietly, and only on the water."
+     },
+     {
+      "id": "manmaru",
+      "text": "A frog, a river and a joke. Naturally."
+     }
+    ],
+    "even": true
+   },
+   {
     "title": "Gifts of the people",
     "items": [
      {
@@ -5149,6 +5431,23 @@
   "color": "#c08a63",
   "alt": "A painted study of one of the Rockeaters.",
   "sections": [
+   {
+    "title": "The Powers They Know",
+    "body": [
+     "Few peoples keep only one faith. These are the powers most often greeted here."
+    ],
+    "family": [
+     {
+      "id": "hisui-no-mikami",
+      "text": "Asked for leave before the first stone is broken."
+     },
+     {
+      "id": "koke-gashira",
+      "text": "Old Mosshead, who does not like to be rushed."
+     }
+    ],
+    "even": true
+   },
    {
     "title": "Gifts of the people",
     "items": [
@@ -5245,6 +5544,19 @@
       "text": "Ilesse of the Rose; Veth, Sworn-to-Still-Water; Kaelu Oathkeeper; Sorai (Hollowborn, devotion struck)."
      }
     ]
+   },
+   {
+    "title": "The Powers They Know",
+    "body": [
+     "Few peoples keep only one faith. This is the power most often named here."
+    ],
+    "family": [
+     {
+      "id": "hisui-no-mikami",
+      "text": "The Great Wyrm. They would rather this were not here."
+     }
+    ],
+    "even": true
    },
    {
     "title": "Gifts of the people",
@@ -5538,6 +5850,23 @@
       "text": "the Twice-Buried, Oathcarrier, Who-Walked-Back, the Mother’s Thorn (defiant), Oblivion’s-Ear (feared)."
      }
     ]
+   },
+   {
+    "title": "The Powers They Know",
+    "body": [
+     "Few peoples keep only one faith. These are the powers most often greeted here."
+    ],
+    "family": [
+     {
+      "id": "raythe",
+      "text": "A monster who keeps the other monsters in line."
+     },
+     {
+      "id": "heriodod",
+      "text": "He is not afraid of them, either."
+     }
+    ],
+    "even": true
    },
    {
     "title": "Gifts of the people",
@@ -5945,6 +6274,23 @@
     ]
    },
    {
+    "title": "The Powers They Know",
+    "body": [
+     "Few peoples keep only one faith. These are the powers most often greeted here."
+    ],
+    "family": [
+     {
+      "id": "hirdtree",
+      "text": "Their city was founded beneath one of its trees."
+     },
+     {
+      "id": "kooshroo",
+      "text": "They live in his weather."
+     }
+    ],
+    "even": true
+   },
+   {
     "title": "Gifts of the people",
     "items": [
      {
@@ -6144,6 +6490,19 @@
       "text": "Dry-Creek, Two-Rivers, Latch, Coyote, Miles-Out, Old Flint."
      }
     ]
+   },
+   {
+    "title": "The Powers They Know",
+    "body": [
+     "Few peoples keep only one faith. This is the power most often named here."
+    ],
+    "family": [
+     {
+      "id": "raythe",
+      "text": "Asked to watch the camp, and left a portion."
+     }
+    ],
+    "even": true
    },
    {
     "title": "Gifts of the people",
@@ -6434,6 +6793,23 @@
     ]
    },
    {
+    "title": "The Powers They Know",
+    "body": [
+     "Few peoples keep only one faith. These are the powers most often greeted here."
+    ],
+    "family": [
+     {
+      "id": "hirdtree",
+      "text": "The faith of the clans, and the root of it."
+     },
+     {
+      "id": "hvitabjorn",
+      "text": "Greeted at the first snow."
+     }
+    ],
+    "even": true
+   },
+   {
     "title": "Gifts of the people",
     "items": [
      {
@@ -6614,6 +6990,23 @@
       "text": "Keeper-of-the-Flood-Ballad, Who-Carried-the-King’s-Apology, First-Verse-Finder."
      }
     ]
+   },
+   {
+    "title": "The Powers They Know",
+    "body": [
+     "Few peoples keep only one faith. These are the powers most often greeted here."
+    ],
+    "family": [
+     {
+      "id": "kooshroo",
+      "text": "Whistle, and he may send a wind."
+     },
+     {
+      "id": "aeriodon",
+      "text": "Their storytellers know all of his tales, and add to them."
+     }
+    ],
+    "even": true
    },
    {
     "title": "Gifts of the people",
@@ -7344,7 +7737,8 @@
   "see": [
    "imperial-emblems",
    "rank-and-silk",
-   "divine-order"
+   "divine-order",
+   "cyrene"
   ]
  },
  {
@@ -7496,7 +7890,8 @@
    "dragon-sages",
    "manmaru",
    "kokkemi",
-   "wyrds"
+   "wyrds",
+   "cyrene"
   ]
  },
  {
@@ -8928,6 +9323,13 @@
    "The child who showed mercy to Thalara became the Dragon Empress. She called forth the twelve Dragon Sages, shaped the Abantu and ruled the first great empire of the world. The west remembers her as the Dragon Tyrant.",
    "She vanished after the fall of Dymmale, and the dragons with her. The Church teaches that the Paragons defeated her. The Divine Order teaches that she is waiting."
   ],
+  "image": "powers/cyrene.webp",
+  "thumb": "powers/cyrene-face.webp",
+  "card": "powers/cyrene-card.webp",
+  "alt": "The young Empress sits in red and gold with a green gem in her hand. Her skirts fall in twelve colors, twelve dragons ride the clouds about her, and the whole court kneels in rows.",
+  "caption": "Twelve colors, and twelve dragons. The west would sooner you did not count.",
+  "depth": "powers/cyrene-depth.webp",
+  "shape": "tall",
   "alias": [
    "The Dragon Empress",
    "The Dragon Tyrant"
@@ -8943,7 +9345,8 @@
    "dragon-sages",
    "divine-order",
    "the-hajra",
-   "empire-of-dawn-history"
+   "empire-of-dawn-history",
+   "the-knight"
   ]
  },
  {
@@ -9045,15 +9448,70 @@
    "Wyrd"
   ],
   "see": [
-   "koke-gashira",
-   "ingonyame-wyrd",
-   "kudaa",
-   "raythe",
    "kokkemi",
    "muses",
    "glasswalkers",
-   "hirdtree",
-   "folk-offerings"
+   "folk-offerings",
+   "dragon-sages"
+  ],
+  "sections": [
+   {
+    "title": "The Arch-Wyrds",
+    "body": [
+     "Eleven answer to the name, and the great Tree of the north, which was never asked."
+    ],
+    "family": [
+     {
+      "id": "koke-gashira",
+      "text": "Age and stone."
+     },
+     {
+      "id": "ingonyame-wyrd",
+      "text": "Beasts and kings."
+     },
+     {
+      "id": "hvitabjorn",
+      "text": "Winter."
+     },
+     {
+      "id": "kooshroo",
+      "text": "Birds and winds."
+     },
+     {
+      "id": "kudaa",
+      "text": "Green growth."
+     },
+     {
+      "id": "heriodod",
+      "text": "Decay and rest."
+     },
+     {
+      "id": "raythe",
+      "text": "Judgment."
+     },
+     {
+      "id": "eight-whims",
+      "text": "The good in people."
+     },
+     {
+      "id": "hisui-no-mikami",
+      "text": "The deep."
+     },
+     {
+      "id": "otsukimi",
+      "text": "Stolen names."
+     },
+     {
+      "id": "manmaru",
+      "text": "Harvest and folly."
+     },
+     {
+      "id": "hirdtree",
+      "text": "The roots of it all."
+     }
+    ],
+    "even": true
+   }
   ]
  },
  {
