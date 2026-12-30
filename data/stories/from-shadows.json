@@ -234,7 +234,180 @@
        "camera": "up",
        "lit": "fire",
        "hold": 2.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "from-shadows/wolf-rises-depth.webp",
+        "air": "mist",
+        "hue": "red",
+        "cuts": [
+         "His jacket",
+         "and the shape",
+         "its red eyes",
+         "It was not",
+         "Willing or",
+         "insignificant pieces",
+         "moved about by"
+        ],
+        "stir": [
+         [
+          24,
+          12,
+          18,
+          10,
+          5.4,
+          5.4,
+          1.6,
+          1.8
+         ],
+         [
+          76,
+          14,
+          18,
+          12,
+          7.2,
+          4.8,
+          1.6,
+          2.2
+         ],
+         [
+          30,
+          72,
+          26,
+          14,
+          6.0,
+          4.8,
+          1.6,
+          1.9
+         ],
+         [
+          80,
+          66,
+          14,
+          16,
+          6.0,
+          4.8,
+          1.7,
+          2.1
+         ]
+        ],
+        "shots": [
+         {
+          "x": 50,
+          "y": 92,
+          "zoom": 1,
+          "ambient": 0.05,
+          "lamp": 0.7,
+          "lampX": 50,
+          "lampY": 90,
+          "reach": 8,
+          "stir": 0.6,
+          "shade": 0.65,
+          "focus": 0.17
+         },
+         {
+          "x": 52,
+          "y": 17,
+          "zoom": 1.15,
+          "ambient": 0.13,
+          "lamp": 1.1,
+          "lampX": 52,
+          "lampY": 16,
+          "reach": 6,
+          "focus": 0.34
+         },
+         {
+          "x": 50,
+          "y": 34,
+          "zoom": 0.75,
+          "ambient": 0.14,
+          "lampX": 50,
+          "lampY": 30,
+          "reach": 3.5,
+          "stir": 1.8,
+          "air": 1.4,
+          "focus": 0.43
+         },
+         {
+          "x": 32,
+          "y": 11,
+          "zoom": 0.95,
+          "ambient": 0.13,
+          "lampX": 28,
+          "lampY": 10,
+          "reach": 5,
+          "glow": 0.5,
+          "focus": 0.27
+         },
+         {
+          "x": 26,
+          "y": 7,
+          "zoom": 1.4,
+          "ambient": 0.1,
+          "lamp": 0.95,
+          "lampX": 24,
+          "lampY": 7,
+          "reach": 8,
+          "glow": 1.49,
+          "stir": 1,
+          "focus": 0.33
+         },
+         {
+          "x": 50,
+          "y": 18,
+          "zoom": 1.25,
+          "ambient": 0.12,
+          "lamp": 1.05,
+          "lampX": 50,
+          "lampY": 17,
+          "reach": 7,
+          "glow": 0.5,
+          "focus": 0.31
+         },
+         {
+          "x": 84,
+          "y": 45,
+          "zoom": 1.05,
+          "lampX": 82,
+          "lampY": 43,
+          "reach": 6,
+          "focus": 0.47
+         },
+         {
+          "x": 24,
+          "y": 42,
+          "zoom": 1.05,
+          "lampX": 24,
+          "lampY": 42,
+          "focus": 0.69
+         },
+         {
+          "x": 44,
+          "y": 88,
+          "zoom": 0.95,
+          "ambient": 0.08,
+          "lampX": 44,
+          "lampY": 86,
+          "reach": 6,
+          "stir": 1.6,
+          "focus": 0.16
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.18,
+          "lamp": 1.2,
+          "lampX": 48,
+          "lampY": 25,
+          "reach": 2,
+          "glow": 0.87,
+          "stir": 1.2,
+          "air": 1,
+          "shade": 0.45,
+          "focus": 0.54
+         }
+        ]
+       }
       },
       "He had believed that once with his whole heart. He had killed a great many pawns. It had begun to trouble him that there were always more.",
       "The form in his grip shifted. In desperation the mage had let slip the magic that held the disguise, and there was a man there now, clawing uselessly at the arm that held him. The hardened shadow wore his fingers to bloody stumps. Isen waited until the struggle had gone out of the body. Then he snapped its neck, for good measure, and dropped it to the floor.",
@@ -330,7 +503,135 @@
        "lit": "pale",
        "hold": 2.5,
        "rest": 2.5,
-       "effect": "tremor"
+       "film": {
+        "depth": "from-shadows/wolf-depth.webp",
+        "air": "mist",
+        "hue": "red",
+        "light": "pale",
+        "cuts": [
+         "She saw",
+         "Before she could",
+         "and snapped"
+        ],
+        "stir": [
+         [
+          78,
+          16,
+          20,
+          18,
+          7.2,
+          5.4,
+          1.6,
+          2.2
+         ],
+         [
+          66,
+          62,
+          20,
+          16,
+          5.4,
+          4.8,
+          1.6,
+          2
+         ],
+         [
+          40,
+          12,
+          22,
+          10,
+          3.6,
+          4.8,
+          1.7,
+          2
+         ]
+        ],
+        "shots": [
+         {
+          "x": 27,
+          "y": 30,
+          "zoom": 1.05,
+          "ambient": 0.012,
+          "lamp": 0.15,
+          "lampX": 24,
+          "lampY": 30,
+          "reach": 10,
+          "glow": 1.86,
+          "stir": 0.6,
+          "shade": 0.7,
+          "focus": 0.56
+         },
+         {
+          "x": 25,
+          "y": 40,
+          "zoom": 0.85,
+          "ambient": 0.06,
+          "lamp": 0.9,
+          "lampX": 25,
+          "lampY": 42,
+          "reach": 7,
+          "glow": 1.49,
+          "shake": 1,
+          "stir": 1.6,
+          "focus": 0.53
+         },
+         {
+          "x": 66,
+          "y": 42,
+          "zoom": 0.75,
+          "ambient": 0.09,
+          "lamp": 0.95,
+          "lampX": 66,
+          "lampY": 40,
+          "reach": 4,
+          "glow": 0.87,
+          "shake": 0.2,
+          "stir": 2,
+          "focus": 0.36
+         },
+         {
+          "x": 28,
+          "y": 44,
+          "zoom": 1.25,
+          "ambient": 0.13,
+          "lamp": 1.15,
+          "lampX": 27,
+          "lampY": 44,
+          "reach": 5.5,
+          "glow": 1.12,
+          "shake": 0.7,
+          "dolly": 0.03,
+          "focus": 0.48
+         },
+         {
+          "x": 27,
+          "y": 38,
+          "zoom": 1.6,
+          "ambient": 0.14,
+          "lamp": 1.2,
+          "lampY": 40,
+          "reach": 7,
+          "shake": 1.1,
+          "dolly": 0.05,
+          "focus": 0.56
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.17,
+          "lamp": 1.15,
+          "lampX": 35,
+          "lampY": 40,
+          "reach": 2.2,
+          "glow": 0.87,
+          "shake": 0,
+          "dolly": 0,
+          "stir": 1.2,
+          "shade": 0.45,
+          "focus": 0.58
+         }
+        ]
+       }
       },
       "Blood sprayed from the wound, but the thing was beyond pain now. It raised its other hand to the king. Before the energies could gather, Isen’s jaws closed around its throat. He tore the head clean from the body, and then the blood rage took him, and he ripped the rest to shreds.",
       "Minerva tried to channel healing into her melting skin. She had never been adept at it. She had always preferred more practical arts, such as looking like other people, or winning the confidence of her enemies, or moving unseen wherever she pleased. What little energy she could gather was enough to stop the burning. She felt the skin tighten like leather. She took away her hand, and on that side there was only blackness.",
@@ -403,7 +704,197 @@
         30
        ],
        "hold": 4,
-       "rest": 3
+       "rest": 3,
+       "film": {
+        "depth": "from-shadows/cleanup-depth.webp",
+        "air": "dust",
+        "light": "pale",
+        "cuts": [
+         "twelve figures",
+         "They knew their",
+         "and they carried",
+         "They set in place",
+         "They laid out",
+         "Then they brought",
+         "and seated them",
+         "and tilted their",
+         "The last of the",
+         "It had no eyes",
+         "When they were"
+        ],
+        "stir": [],
+        "shots": [
+         {
+          "x": 50,
+          "y": 42,
+          "zoom": 1.6,
+          "ambient": 0.32,
+          "lamp": 0.3,
+          "lampX": 50,
+          "lampY": 20,
+          "reach": 4,
+          "blur": 0.006,
+          "shade": 0.6,
+          "focus": 0.0
+         },
+         {
+          "x": 30,
+          "y": 40,
+          "zoom": 1.5,
+          "ambient": 0.52,
+          "blur": 0.009,
+          "driftX": 0.01,
+          "focus": 0.14
+         },
+         {
+          "x": 16,
+          "y": 50,
+          "zoom": 2.4,
+          "ambient": 0.56,
+          "lamp": 0.5,
+          "lampX": 15,
+          "lampY": 48,
+          "reach": 6,
+          "blur": 0.012,
+          "driftX": 0,
+          "focus": 0.64
+         },
+         {
+          "x": 24,
+          "y": 76,
+          "zoom": 2,
+          "ambient": 0.6,
+          "lampX": 25,
+          "lampY": 70,
+          "blur": 0.009,
+          "driftX": 0.012,
+          "focus": 0.49
+         },
+         {
+          "x": 33,
+          "y": 74,
+          "zoom": 2,
+          "ambient": 0.55,
+          "lampX": 36,
+          "lampY": 78,
+          "blur": 0.012,
+          "focus": 0.61
+         },
+         {
+          "x": 62,
+          "y": 49,
+          "zoom": 2.5,
+          "ambient": 0.62,
+          "lampX": 62,
+          "lampY": 46,
+          "blur": 0.012,
+          "driftX": -0.01,
+          "focus": 0.15
+         },
+         {
+          "x": 89,
+          "y": 60,
+          "zoom": 2.1,
+          "ambient": 0.6,
+          "lampX": 88,
+          "lampY": 54,
+          "blur": 0.012,
+          "driftX": 0,
+          "focus": 0.56
+         },
+         {
+          "x": 20,
+          "y": 44,
+          "zoom": 2.3,
+          "ambient": 0.6,
+          "lampX": 20,
+          "lampY": 42,
+          "blur": 0.012,
+          "focus": 0.33
+         },
+         {
+          "x": 94,
+          "y": 44,
+          "zoom": 2.6,
+          "ambient": 0.6,
+          "lampX": 92,
+          "lampY": 42,
+          "blur": 0.012,
+          "focus": 0.33
+         },
+         {
+          "x": 5,
+          "y": 44,
+          "zoom": 2.9,
+          "ambient": 0.58,
+          "lampX": 5,
+          "lampY": 42,
+          "blur": 0.012,
+          "focus": 0.47
+         },
+         {
+          "x": 37,
+          "y": 41,
+          "zoom": 3.2,
+          "ambient": 0.55,
+          "lamp": 0.8,
+          "lampX": 37,
+          "lampY": 40,
+          "reach": 8,
+          "blur": 0.012,
+          "focus": 0.07
+         },
+         {
+          "x": 84,
+          "y": 16,
+          "zoom": 1.6,
+          "ambient": 0.5,
+          "lamp": 0.6,
+          "lampX": 85,
+          "lampY": 10,
+          "reach": 5,
+          "blur": 0.009,
+          "focus": 0.21
+         },
+         {
+          "x": 83,
+          "y": 8,
+          "zoom": 3.2,
+          "ambient": 0.42,
+          "lamp": 0.9,
+          "lampX": 83,
+          "lampY": 6,
+          "reach": 9,
+          "blur": 0.012,
+          "dolly": 0.03,
+          "focus": 0.21
+         },
+         {
+          "x": 85,
+          "y": 12,
+          "zoom": 2.2,
+          "ambient": 0.22,
+          "lamp": 0.4,
+          "reach": 7,
+          "dolly": 0,
+          "shade": 0.65,
+          "focus": 0.25
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 1,
+          "ambient": 0.84,
+          "lamp": 0.4,
+          "lampX": 50,
+          "lampY": 15,
+          "reach": 2.5,
+          "blur": 0.0,
+          "shade": 0.35,
+          "focus": 0.0
+         }
+        ]
+       }
       }
      ]
     },
@@ -597,7 +1088,128 @@
        ],
        "paper": true,
        "hold": 3,
-       "rest": 4
+       "rest": 4,
+       "film": {
+        "depth": "from-shadows/vivi-byrch-depth.webp",
+        "air": "mist",
+        "hue": "blue",
+        "light": "moon",
+        "cuts": [
+         "bought passage",
+         "He was remembered",
+         "and for his"
+        ],
+        "stir": [
+         [
+          15,
+          10,
+          14,
+          9,
+          4.2,
+          3.6,
+          1.7,
+          1.4
+         ],
+         [
+          62,
+          86,
+          16,
+          8,
+          3.6,
+          3.6,
+          1.7,
+          1.5
+         ]
+        ],
+        "shots": [
+         {
+          "x": 25,
+          "y": 88,
+          "zoom": 1,
+          "ambient": 0.06,
+          "lamp": 0.7,
+          "lampX": 25,
+          "lampY": 85,
+          "reach": 7,
+          "shade": 0.6,
+          "focus": 0.47
+         },
+         {
+          "x": 35,
+          "y": 20,
+          "zoom": 0.95,
+          "ambient": 0.13,
+          "lamp": 1.1,
+          "lampX": 35,
+          "lampY": 18,
+          "reach": 4,
+          "focus": 0.35
+         },
+         {
+          "x": 80,
+          "y": 28,
+          "zoom": 1,
+          "ambient": 0.15,
+          "lampX": 80,
+          "lampY": 24,
+          "reach": 4,
+          "air": 1.6,
+          "driftX": 0.012,
+          "focus": 0.04
+         },
+         {
+          "x": 30,
+          "y": 10,
+          "zoom": 1.3,
+          "ambient": 0.13,
+          "lampX": 30,
+          "lampY": 8,
+          "reach": 5.5,
+          "glow": 0.31,
+          "air": 0.8,
+          "driftX": 0,
+          "focus": 0.33
+         },
+         {
+          "x": 76,
+          "y": 77,
+          "zoom": 1.9,
+          "ambient": 0.1,
+          "lamp": 1.1,
+          "lampX": 76,
+          "lampY": 77,
+          "reach": 8,
+          "glow": 1.24,
+          "air": 0.3,
+          "focus": 0.81
+         },
+         {
+          "x": 82,
+          "y": 82,
+          "zoom": 1.15,
+          "ambient": 0.13,
+          "lampX": 80,
+          "lampY": 78,
+          "reach": 4.5,
+          "glow": 0.62,
+          "focus": 0.87
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.18,
+          "lamp": 1.15,
+          "lampX": 50,
+          "lampY": 40,
+          "reach": 1.8,
+          "glow": 0.37,
+          "air": 1,
+          "shade": 0.45,
+          "focus": 0.39
+         }
+        ]
+       }
       }
      ]
     }
@@ -828,7 +1440,142 @@
         25
        ],
        "hold": 3,
-       "rest": 5
+       "rest": 5,
+       "film": {
+        "depth": "from-shadows/meeting-depth.webp",
+        "air": "dust",
+        "cuts": [
+         "He leaned back"
+        ],
+        "stir": [
+         [
+          62,
+          30,
+          12,
+          3,
+          0.9,
+          1.2,
+          4,
+          1.6
+         ],
+         [
+          78,
+          28,
+          3,
+          5,
+          3.0,
+          1.8,
+          2,
+          2
+         ],
+         [
+          23,
+          82,
+          14,
+          8,
+          3.6,
+          3.0,
+          1.7,
+          1.5
+         ]
+        ],
+        "shots": [
+         {
+          "x": 56,
+          "y": 24,
+          "zoom": 2.3,
+          "ambient": 0.36,
+          "glow": 0.99,
+          "lamp": 0.4,
+          "lampX": 6,
+          "lampY": 8,
+          "reach": 4,
+          "blur": 0.012,
+          "shade": 0.6,
+          "focus": 0.0
+         },
+         {
+          "x": 84,
+          "y": 22,
+          "zoom": 2.3,
+          "ambient": 0.6,
+          "glow": 0.37,
+          "lamp": 0.6,
+          "lampX": 84,
+          "lampY": 20,
+          "reach": 5,
+          "blur": 0.012,
+          "focus": 0.18
+         },
+         {
+          "x": 48,
+          "y": 29,
+          "zoom": 1.9,
+          "ambient": 0.58,
+          "glow": 0.74,
+          "lamp": 0.7,
+          "lampX": 50,
+          "lampY": 26,
+          "blur": 0.0072,
+          "driftX": 0.012,
+          "focus": 0.03
+         },
+         {
+          "x": 13,
+          "y": 38,
+          "zoom": 2.1,
+          "ambient": 0.6,
+          "glow": 0.19,
+          "lamp": 0.9,
+          "lampX": 10,
+          "lampY": 12,
+          "reach": 4,
+          "blur": 0.012,
+          "driftX": 0,
+          "focus": 0.21
+         },
+         {
+          "x": 12,
+          "y": 23,
+          "zoom": 3,
+          "ambient": 0.56,
+          "lamp": 1,
+          "lampX": 9,
+          "lampY": 16,
+          "reach": 6,
+          "blur": 0.018,
+          "focus": 0.18
+         },
+         {
+          "x": 65,
+          "y": 8,
+          "zoom": 3,
+          "ambient": 0.4,
+          "glow": 0.62,
+          "lamp": 0.3,
+          "lampX": 65,
+          "lampY": 8,
+          "reach": 6,
+          "blur": 0.009,
+          "shade": 0.55,
+          "focus": 0.03
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 1,
+          "ambient": 0.82,
+          "glow": 0.56,
+          "lamp": 0.8,
+          "lampX": 8,
+          "lampY": 12,
+          "reach": 3.5,
+          "blur": 0.0,
+          "shade": 0.35,
+          "focus": 0.12
+         }
+        ]
+       }
       }
      ]
     }
