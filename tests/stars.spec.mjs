@@ -75,14 +75,46 @@ test('torn pages turn up in the entries that they belong to', async ({ page }) =
   await expect(page.getByRole('complementary', { name: 'A torn page' })).toContainText('A pit does not need a lock.');
 });
 
-test('a sealed folio shows runes that say nothing', async ({ page }) => {
+test('the runes on a folio can be worked out from the words that stand above it', async ({ page }) => {
   await open(page, '#/lore/sealed-folios');
-  await page.getByRole('button', { name: 'The Scribe' }).click();
-  const runes = page.locator('.cipher p');
-  await expect(runes.first()).toHaveCSS('font-family', /Aeterno Runes/);
-  const once = await runes.allTextContents();
-  await page.getByRole('button', { name: 'The Loom' }).click();
-  await page.getByRole('button', { name: 'The Scribe' }).click();
-  expect(await runes.allTextContents()).not.toEqual(once);
+  const { stars } = await page.evaluate(async () => (await fetch('data/stars.json')).json());
+  const key = new Map();
+  for (const { name, says, seal: lock } of stars) {
+    if (!lock) continue;
+    await page.locator('.star-list').getByRole('button', { name }).click();
+    const runes = Array.from((await page.locator('.cipher-says').textContent()).replaceAll(' ', ''));
+    const letters = Array.from(says.normalize('NFD').toLowerCase().replace(/[^a-z]/g, ''));
+    expect(runes.length).toBe(letters.length);
+    letters.forEach((letter, at) => { expect(key.get(runes[at]) ?? letter, `${name} uses a rune for two letters`).toBe(letter); key.set(runes[at], letter); });
+  }
+  expect(new Set(key.values()).size).toBe(key.size);
+  for (const { name, runes } of stars) for (const rune of (runes ?? '').replaceAll(' ', '')) expect(key.has(rune), `a rune in the name of ${name} is never shown in its words`).toBe(true);
   expect(await page.evaluate(() => document.fonts.check('16px "Aeterno Runes"'))).toBe(true);
+});
+
+test('every star on the chart answers for itself', async ({ page }) => {
+  await open(page, '#/lore/sealed-folios');
+  await page.locator('.sky').evaluate((sky) => sky.scrollIntoView());
+  const wrong = await page.evaluate(async () => {
+    const { stars } = await (await fetch('data/stars.json')).json();
+    const at = document.querySelector('.sky').getScreenCTM();
+    return stars.flatMap(({ name, points }) => points.filter(([x, y]) => document.elementFromPoint(at.a * x + at.e, at.d * y + at.f)?.closest('.constellation')?.textContent !== name).map((point) => `${name} ${point}`));
+  });
+  expect(wrong).toEqual([]);
+});
+
+test('a word turns into runes and back once the site has been used for a while, and never for those who want no movement', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('aeterno.uses', '480'));
+  await open(page, '#/lore/collegium-arcanum');
+  const text = await page.locator('#entry').innerText();
+  for (let count = 0; count < 4; count += 1) await page.keyboard.press('Shift');
+  await expect(page.locator('.whisper').first()).toBeAttached({ timeout: 9000 });
+  await expect(page.locator('.whisper')).toHaveCount(0, { timeout: 9000 });
+  expect(await page.locator('#entry').innerText()).toBe(text);
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.reload();
+  await page.waitForSelector('#entry h2');
+  for (let count = 0; count < 4; count += 1) await page.keyboard.press('Shift');
+  await page.waitForTimeout(6000);
+  await expect(page.locator('.whisper')).toHaveCount(0);
 });

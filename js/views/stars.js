@@ -1,6 +1,7 @@
 import { h, svg } from '../core/dom.js';
 import { look } from '../core/look.js';
 import { openFolio, tryName } from '../core/seal.js';
+import { runeNumbers, toRunes } from '../core/runes.js';
 import { recall, remember } from '../core/store.js';
 import { decipher, runePage, sigilOf, unlock } from './sigil.js';
 
@@ -25,7 +26,7 @@ export async function starChart(place) {
     const [xs, ys] = [all.map(([x]) => x), all.map(([, y]) => y)];
     const [left, top] = [Math.min(...xs) - 20, Math.min(...ys) - 18];
     const group = svg('g', { class: `constellation is-${star.state.toLowerCase().replace(/ /g, '-')}` },
-      svg('rect', { x: left, y: top, width: Math.max(...xs) + 20 - left, height: Math.max(...ys) - top + 20 }),
+      ...(star.points.length ? [svg('rect', { x: left, y: top, width: Math.max(...xs) + 20 - left, height: Math.max(...ys) - top + 20 })] : []),
       ...(star.points.length ? [] : star.lines.map((line) => svg('polyline', { points: points(line), class: 'river' }))),
       ...star.lines.map((line) => svg('polyline', { points: points(line) })),
       ...star.points.flatMap(([cx, cy, size, color = 'white'], at) => [
@@ -36,7 +37,8 @@ export async function starChart(place) {
     group.append(label);
     group.addEventListener('click', () => choose(star, true));
     groups.set(star.id, group);
-    sky.append(group);
+    // A star answers wherever its own box is. The road has no box, and lies under all of them.
+    if (star.points.length) sky.append(group); else sky.querySelector('.dust').after(group);
   }
 
   const buttons = new Map(stars.map((star) => [star.id, h('button', { type: 'button', class: 'chip', 'aria-pressed': 'false', onclick: () => choose(star, true) }, star.name)]));
@@ -95,7 +97,7 @@ export async function starChart(place) {
     } }, h('label', { for: 'star-word' }, 'Its true name'), input, button, answer);
     const lock = h('div', { class: 'lock' }, sigilOf(star), form);
     folio.classList.add('is-sealed');
-    folio.replaceChildren(h('p', { class: 'sr' }, 'This folio is written in runes that nobody can read. It opens to a true name.'), runePage(), lock);
+    folio.replaceChildren(...runePage(star, stars.indexOf(star), lock));
   }
 
   function choose(star, byHand) {
@@ -105,7 +107,7 @@ export async function starChart(place) {
     const folio = h('div', { class: 'folio' });
     card.replaceChildren(h('h3', { id: 'star-name' }, star.name), h('p', { class: 'kindline' }, `${star.state}.`), h('p', {}, star.says), folio);
     const key = opened()[star.id];
-    if (!star.seal) folio.append(h('p', {}, 'The folio under this star is not on the shelf. Somebody has left a note in its place, and all that it says is “Back soon”.'));
+    if (!star.seal) folio.append(h('p', {}, 'The folio under this star is not on the shelf. Somebody has left a note in its place, and all that it says is “Back soon”.'), h('p', { class: 'cipher-name', 'aria-hidden': 'true' }, toRunes('Back soon')), h('p', { class: 'sr' }, `The note is in runes. As numbers it reads ${runeNumbers(toRunes('Back soon'))}.`));
     else if (typeof key === 'string') reveal(star, key, folio, shown).catch((error) => { console.warn(error); sealed(star, folio, shown); });
     else sealed(star, folio, shown);
     if (byHand) { card.scrollIntoView({ block: 'start' }); card.focus({ preventScroll: true }); }

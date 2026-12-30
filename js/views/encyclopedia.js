@@ -2,6 +2,7 @@ import { h } from '../core/dom.js';
 import { enliven } from '../core/living.js';
 import { look } from '../core/look.js';
 import { routeTo } from '../core/router.js';
+import { runeNumbers, toRunes } from '../core/runes.js';
 
 /** The encyclopedia, its entries and the Grand Design. */
 export function encyclopediaViews(atlas, { rule, star, heading, iconOf, quizCard, quizCards, writer, marks, draftNote, share, crumbs, otherNames, filter, itemLink, portraitLink }) {
@@ -80,8 +81,10 @@ export function encyclopediaViews(atlas, { rule, star, heading, iconOf, quizCard
   };
 
   /** A page torn out of somebody's notes, with what other hands have written beside it. */
-  const scrap = ({ text, from, margin }) => h('aside', { class: 'scrap', 'aria-label': 'A torn page' },
-    h('p', {}, text), h('p', { class: 'scrap-from' }, from), margin?.map((note) => h('p', { class: 'scrap-margin' }, h('span', { class: 'sr' }, 'In the margin: '), note)));
+  const scrap = ({ text, from, margin, alphabet }) => h('aside', { class: 'scrap', 'aria-label': 'A torn page' },
+    h('p', {}, text),
+    alphabet && h('ul', { class: 'copybook' }, Array.from(alphabet, (letter) => h('li', {}, h('span', { 'aria-hidden': 'true' }, toRunes(letter)), h('span', { class: 'sr' }, `Rune ${runeNumbers(toRunes(letter))} is `), h('b', {}, letter)))),
+    h('p', { class: 'scrap-from' }, from), margin?.map((note) => h('p', { class: 'scrap-margin' }, h('span', { class: 'sr' }, 'In the margin: '), note)));
 
   /** The old stars are fetched only for the page that shows them. */
   const chart = () => {

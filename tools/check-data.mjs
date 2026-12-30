@@ -50,6 +50,7 @@ for (const star of chart.stars) {
   const where = `stars/${star.id}`;
   expect(star.name && star.state && star.says && Array.isArray(star.lines) && Array.isArray(star.points), `${where}: name, state, says, lines and points are all needed`);
   expect(!(star.lines.length || star.points.length) || star.label, `${where}: a star on the chart needs a place for its label`);
+  expect(!star.seal || /^[\ue000-\ue019 ]+$/.test(star.runes ?? ''), `${where}: its name is not in runes`);
   expect(!star.seal || (star.seal.slots.length === 8 && star.seal.rounds >= 600000 && existsSync(`${root}assets/sealed/${star.id}.bin`)), `${where}: its folio is not sealed properly. Run npm run seal`);
 }
 for (const file of readdirSync(`${root}assets/sealed`)) expect(chart.stars.some(({ id, seal }) => seal && `${id}.bin` === file), `assets/sealed/${file} belongs to no star`);

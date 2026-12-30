@@ -380,6 +380,11 @@
      "Extra standard languages"
     ]
    ]
+  },
+  "scrap": {
+   "text": "Every child on the island began with the same line.",
+   "alphabet": "abcdefgh",
+   "from": "The top of a copybook page. The rest has been torn away."
   }
  },
  {
@@ -1836,7 +1841,7 @@
   "body": [
    "Every people in Aeterno has drawn pictures in the sky. Only the Aelves will tell you that theirs are not pictures. They call them the old stars, and they set them apart from all the others, which they call the dust.",
    "Each of the old stars has a title, and anybody may use it. Each is said to have a true name as well. The Aelves will not speak one or write one down, and a scholar who asks is given tea and shown the door. Those who claim to have made a Star Pact go quiet at the same question.",
-   "Not all of them are burning. Some have gone out within the memory of the Elenel, which is long, and the charts still mark where they were. The chart below is a copy of a copy. Whoever made it filed a folio under almost every star. The folios are all here. Collectors call them the Sealed Folios. Every page is written in runes, and nobody has ever found two pages that agree on what a rune means."
+   "Not all of them are burning. Some have gone out within the memory of the Elenel, which is long, and the charts still mark where they were. The chart below is a copy of a copy. Whoever made it filed a folio under almost every star. The folios are all here. Collectors call them the Sealed Folios. Every page is written in runes, and the seals will open only to a name. Nobody at the Collegium has ever admitted to reading one."
   ],
   "match": [
    "the old stars",
@@ -1851,7 +1856,14 @@
   "chart": true,
   "draft": [
    "body"
-  ]
+  ],
+  "scrap": {
+   "text": "I have counted the words that stand over the seal, and then the words under the name. It is the same number. I have counted them in every folio.",
+   "from": "From a letter that a librarian of Aurikaar did not finish.",
+   "margin": [
+    "Then we have had the key in front of us the whole time."
+   ]
+  }
  },
  {
   "id": "hollow-pacts",
@@ -5748,7 +5760,11 @@
    "Exion"
   ],
   "quiz": "people",
-  "card": "peoples/exions-card.webp"
+  "card": "peoples/exions-card.webp",
+  "scrap": {
+   "text": "Each rune is one letter, and it is always the same letter. That is all. We spent two hundred years looking for something cleverer.",
+   "from": "An Exion archivist, in answer to a student."
+  }
  },
  {
   "id": "gill",
@@ -8354,7 +8370,14 @@
    "malicor",
    "ebongarde-school",
    "twilight-council"
-  ]
+  ],
+  "scrap": {
+   "text": "Three of us have seen it now. You have been reading for an hour, and one word turns over and shows you its other side, and then it turns back. It is not your eyes. Write down which word it was.",
+   "from": "Pinned up in the reading room at Dimans.",
+   "margin": [
+    "Which word? Nobody ever writes down which word!"
+   ]
+  }
  },
  {
   "id": "twilight-council",

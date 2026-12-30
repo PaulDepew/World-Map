@@ -95,9 +95,11 @@ Drawings go in `assets/stories/<story id>`, cut out on pure white, as WebP. The 
 
 The folios are written in a folder **outside this repository**, because everything in here is public, including its history. After changing them, run `npm run seal -- <that folder>`. It encrypts everything again and then fails if any of the names can be read in the repository. Never commit that folder, and never write a true name in a file, a test or a commit message.
 
+Each name also stands at the head of its page in runes, and every rune is one letter (`js/core/runes.js`). Hints are left on torn pages, and `js/ui/whispers.js` turns a word on the page into runes now and then, more often the longer the site is used. So the names are meant to be worked out, and anybody who reads this code can do it at once.
+
 A name is a short password. The lock is slow to try, which stops casual guessing, but it will not stop somebody who already has a list of names. Leave out anything that must not get out at all.
 
-An entry may also carry a torn page: `"scrap": { "text", "from", "margin": [] }`.
+An entry may also carry a torn page: `"scrap": { "text", "from", "margin": [], "alphabet": "abc" }`.
 
 ## How it is organized
 
@@ -129,7 +131,7 @@ The tests cover hovering, zooming, panning, search, keyboard use, phones, WCAG 2
 
 ## Security
 
-The page loads nothing from other sites. A Content Security Policy blocks inline and outside scripts, and lore is always inserted as text, never as HTML. There are no cookies and no tracking. The reader's settings and the place where each story was left are kept in the browser's own storage, and are never sent anywhere.
+The page loads nothing from other sites. A Content Security Policy blocks inline and outside scripts, and lore is always inserted as text, never as HTML. There are no cookies and no tracking. The reader's settings, the place where each story was left, the folios that have been opened and a count of clicks and scrolls are kept in the browser's own storage, and are never sent anywhere.
 
 ## Credits
 

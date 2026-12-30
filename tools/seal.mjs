@@ -8,6 +8,7 @@ import { execFileSync } from 'node:child_process';
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { ROUNDS, keyFor, plain } from '../js/core/seal.js';
+import { toRunes } from '../js/core/runes.js';
 
 const SLOTS = 8; // the same number for every folio, so that it says nothing about the names
 const base64 = (bytes) => Buffer.from(bytes).toString('base64');
@@ -50,6 +51,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     const { seal: made, bytes } = await seal(folio.page, pictures, folio.keys);
     writeFileSync(`${root}assets/sealed/${star.id}.bin`, bytes);
     star.seal = made;
+    star.runes = toRunes(folio.page.name); // the name can be read here, by anybody who has worked out the runes
   }
   writeFileSync(`${root}data/stars.json`, `${JSON.stringify(chart)}\n`);
   // Nothing readable in the repository may say a name. Names that the stories already use are listed in folios.json as "open".

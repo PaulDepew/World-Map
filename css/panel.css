@@ -188,16 +188,17 @@ a.button { display: inline-grid; place-items: center; }
 .constellation text { fill: #c3cfd6; font: 400 21px/1 var(--display); opacity: .72; transition: opacity .5s, fill .5s; }
 .constellation:is(.is-gone-out, .is-fallen) .halo { opacity: .1; animation: none; } .constellation:is(.is-gone-out, .is-fallen) .core { opacity: .5; } .constellation:is(.is-gone-out, .is-fallen) polyline { opacity: .2; stroke-dasharray: 2 8; }
 .constellation.is-burning-low .halo { opacity: .38; animation-name: ebb; } @keyframes ebb { 50% { opacity: .2; } }
-.constellation.is-no-stars polyline { stroke: #02040a; stroke-width: 20; stroke-linejoin: round; opacity: .5; filter: blur(7px); } .constellation.is-no-stars .river { stroke: #86a9d6; stroke-width: 96; opacity: .11; filter: blur(20px); }
+.constellation.is-no-stars polyline { pointer-events: stroke; stroke: #02040a; stroke-width: 20; stroke-linejoin: round; opacity: .5; filter: blur(7px); } .constellation.is-no-stars .river { pointer-events: none; stroke: #86a9d6; stroke-width: 96; opacity: .11; filter: blur(20px); }
 .constellation:is(:hover, .is-chosen):not(.is-no-stars) polyline { stroke: #ffeeb0; opacity: .8; } .constellation:is(:hover, .is-chosen) text { fill: var(--yellow); opacity: 1; } .constellation.is-no-stars:is(:hover, .is-chosen) .river { opacity: .26; }
 .star-list { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 0; padding: 0; list-style: none; }
 .star-list .chip { border-color: var(--control); color: var(--text); } .star-list .chip:hover, .star-list .chip[aria-pressed="true"] { background: var(--yellow); border-color: var(--yellow); color: var(--ink); }
 .star-list .chip.is-open::after { content: "open"; margin-left: 7px; font: italic 400 .9375rem/1 var(--quote); } .star-list .chip.is-open { grid-auto-flow: column; border-color: var(--yellow-dim); }
 .star-card { scroll-margin-top: 60px; } .star-card:focus, .folio-name:focus { outline: none; }
 .folio { margin-top: 16px; padding: 18px 20px 14px; background: #0c1120; border: solid #7fa3b8; border-width: 1px 0; }
-.folio.is-sealed { position: relative; height: 640px; overflow: hidden; }
-.cipher { color: #8fb4c9; font: 400 1.0625rem/1.75 var(--runes); opacity: .62; user-select: none; mask-image: radial-gradient(circle at 50% 50%, transparent 175px, #000 262px), linear-gradient(#000 80%, transparent); mask-composite: intersect; }
-.cipher .cipher-name { color: var(--yellow); font-size: 2rem; line-height: 1.2; } .cipher-rows { margin: 14px 0; padding: 10px 14px; border: solid var(--yellow-dim); border-width: 2px 0; } .cipher-rows p { margin: 0; }
+.folio.is-sealed { position: relative; overflow: hidden; }
+.cipher-name, .cipher-says, .cipher { font-family: var(--runes); user-select: none; }
+.leaf .cipher-name { margin: 0 0 6px; color: var(--yellow); font-size: 2.25rem; line-height: 1.25; letter-spacing: .06em; } .cipher-says { color: #b9d6e6; font-size: 1.125rem; line-height: 1.75; }
+.seal-bed { position: relative; height: 470px; margin-top: 4px; } .cipher { height: 100%; overflow: hidden; color: #8fb4c9; font-size: 1.0625rem; line-height: 1.75; opacity: .6; mask-image: radial-gradient(circle, transparent 175px, #000 262px), linear-gradient(#000 80%, transparent); mask-composite: intersect; }
 .lock { position: absolute; inset: 50% auto auto 50%; width: min(440px, calc(100% - 8px)); aspect-ratio: 1; translate: -50% -50%; --glow: #7fd0ff; }
 .sigil { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 0 7px color-mix(in srgb, var(--glow) 55%, transparent)); }
 .sigil :is(circle, polyline, path) { fill: none; stroke: var(--glow); stroke-width: 1.4; transition: stroke .3s; } .sigil defs path { stroke: none; }
@@ -225,6 +226,11 @@ a.button { display: inline-grid; place-items: center; }
 .scrap { clear: both; max-width: 430px; margin: 38px 0 12px auto; padding: 20px 26px 16px 22px; background: #d9cfae; color: #2b2418; rotate: .7deg; box-shadow: 0 5px 16px rgb(0 0 0 / .45); clip-path: polygon(0 3%, 7% 0, 16% 2%, 27% 0, 41% 2%, 55% 0, 68% 2%, 83% 0, 100% 3%, 99% 24%, 100% 47%, 98% 71%, 100% 96%, 88% 99%, 74% 97%, 61% 100%, 45% 97%, 31% 100%, 15% 98%, 0 100%, 1.500% 73%, 0 48%, 1.500% 22%); }
 .leaf .scrap p { margin: 0; font: italic 400 1.1875rem/1.4 var(--quote); } .leaf .scrap .scrap-from { margin-top: 8px; color: #54472f; font: 400 .9375rem/1.3 var(--body); }
 .leaf .scrap .scrap-margin { margin-top: 9px; padding-left: 14px; border-left: 2px solid #7a2416; color: #7a2416; font-size: 1.0625rem; }
+
+.copybook { display: flex; flex-wrap: wrap; gap: 4px 13px; margin: 9px 0 2px; padding: 0; list-style: none; text-align: center; } .copybook span:first-child { display: block; font: 400 1.5rem/1.2 var(--runes); } .copybook b { font: italic 400 1.125rem/1.1 var(--quote); }
+/* A word that shows its runes for a moment. The time is the same as in js/ui/whispers.js. */
+.whisper { position: relative; white-space: nowrap; } .whisper-word { animation: whisper-out 5s ease-in-out both; } .whisper-rune { position: absolute; left: 50%; bottom: 0; translate: -50% 0; transform: scaleX(var(--fit, 1)); font-family: var(--runes); font-size: .86em; font-style: normal; line-height: 1.5; letter-spacing: 0; pointer-events: none; animation: whisper-in 5s ease-in-out both; }
+@keyframes whisper-out { 0%, 100% { opacity: 1; filter: none; } 26%, 74% { opacity: 0; filter: blur(3px); } } @keyframes whisper-in { 0%, 12%, 88%, 100% { opacity: 0; filter: blur(3px); } 32%, 68% { opacity: 1; filter: none; } }
 
 /* Quizzes: a picture above the words, or beside them where there is room */
 .quizzes { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
@@ -278,7 +284,7 @@ a.button { display: inline-grid; place-items: center; }
   .panel.has-tale .leaf-entry { display: none; }
   .back { display: block; flex: none; max-width: 75%; min-height: 40px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 }
-@media (max-width: 860px) { .folio.is-sealed { height: 560px; } .lock { top: 215px; } .cipher { mask-image: radial-gradient(circle at 50% 215px, transparent 125px, #000 205px), linear-gradient(#000 80%, transparent); } .constellation text { display: none; } .constellation:not(.is-no-stars) polyline { stroke-width: 2.8; } .halo { scale: 1.35; transform-box: fill-box; transform-origin: center; } .core { stroke: #eef4ff; stroke-width: 2; } .dust circle { stroke: #a9bcd4; stroke-width: .8; } }
+@media (max-width: 860px) { .seal-bed { height: 380px; } .lock { width: min(440px, calc(100% + 34px)); } .speak { gap: 3px; } .speak input { height: 36px; } .speak label { font-size: .9375rem; } .cipher { mask-image: radial-gradient(circle, transparent 125px, #000 205px), linear-gradient(#000 80%, transparent); } .constellation text { display: none; } .constellation:not(.is-no-stars) polyline { stroke-width: 2.8; } .halo { scale: 1.35; transform-box: fill-box; transform-origin: center; } .core { stroke: #eef4ff; stroke-width: 2; } .dust circle { stroke: #a9bcd4; stroke-width: .8; } }
 @media (max-width: 400px) { .group > ul { grid-template-columns: 1fr; } }
 @media print {
   body { display: block; height: auto; overflow: visible; background: #fff; }

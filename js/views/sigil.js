@@ -1,32 +1,31 @@
 import { calmMotion, h, svg } from '../core/dom.js';
+import { runeNumbers, toRunes } from '../core/runes.js';
 
-const LETTERS = 'abcdefghijklmnopqrstuvwxyz';
-const pick = (list) => list[Math.floor(Math.random() * list.length)];
-const word = () => Array.from({ length: 2 + Math.floor(Math.random() * 8) }, () => pick(LETTERS)).join('');
-const words = (count) => Array.from({ length: count }, word).join(' ');
 const wait = (time) => new Promise((done) => { setTimeout(done, time); });
 const turned = (count, draw) => Array.from({ length: count }, (_, at) => { const node = draw(at); node.setAttribute('transform', `rotate(${(360 / count) * at})`); return node; });
 
-/** A page of runes. They are thrown at random and say nothing, so there is nothing here to work out. */
-export function runePage() {
-  const page = h('div', { class: 'cipher', 'aria-hidden': 'true' },
-    h('p', { class: 'cipher-name' }, words(1)), h('p', {}, words(3)),
-    h('div', { class: 'cipher-rows' }, h('p', {}, words(7)), h('p', {}, words(9))),
-    [34, 46, 40, 44, 36].map((count) => h('p', {}, words(count))));
-  if (calmMotion()) return page;
-  const lines = [...page.querySelectorAll('p')];
-  const stir = setInterval(() => {
-    if (!page.isConnected) { clearInterval(stir); return; }
-    if (document.hidden) return;
-    for (let count = 0; count < 3; count += 1) {
-      const line = pick(lines);
-      const said = line.textContent.split(' ');
-      const at = Math.floor(Math.random() * said.length);
-      said[at] = Array.from(said[at], () => pick(LETTERS)).join(''); // the same length, so that the page keeps its shape
-      line.textContent = said.join(' ');
-    }
-  }, 140);
-  return page;
+// Written on every sealed page, in runes. They are true, and they are a reward for anybody who can read them.
+const VERSES = [
+  'A name is a door, and a door will open from either side.',
+  'We did not hide them to keep you out. We hid them so that they would not hear you.',
+  'If you can read this then you have been patient, and the stars are fond of patient people.',
+  'Do not say a name that you are not ready to have answered.',
+  'There were more of them once, and there will be more of them again.',
+  'What is written here was written by somebody who is still looking over your shoulder.',
+  'Speak the name at the head of the page, and the seal will know you.',
+  'Some of them are sleeping, and some of them are only pretending.',
+];
+
+/** A sealed page: the name at its head, then the same words that stand above the seal, and then the verses. All of it is in runes. */
+export function runePage(star, at, lock) {
+  const says = toRunes(star.says);
+  const verses = VERSES.map((_, line) => toRunes(VERSES[(line + at * 3) % VERSES.length]));
+  return [
+    h('p', { class: 'sr' }, `This folio is written in runes, and each rune is one letter. As numbers, the name at its head is ${runeNumbers(star.runes)}, and the words under it are ${runeNumbers(says)}.`),
+    h('p', { class: 'cipher-name', 'aria-hidden': 'true' }, star.runes),
+    h('p', { class: 'cipher-says', 'aria-hidden': 'true' }, says),
+    h('div', { class: 'seal-bed' }, h('div', { class: 'cipher', 'aria-hidden': 'true' }, h('p', {}, verses.slice(0, 4).join(' ')), h('p', {}, verses.slice(4).join(' ')), h('p', {}, verses.slice(0, 5).join(' '))), lock),
+  ];
 }
 
 /** The seal itself: turning rings of runes around the star that it belongs to, with four bolts shot home. */
@@ -34,7 +33,7 @@ export function sigilOf({ id, lines, points }) {
   const circle = (r, extra) => svg('circle', { r, ...extra });
   const path = `ring-${id}`;
   const script = svg('text', {}, svg('textPath', { href: `#${path}`, textLength: 1060 }));
-  script.firstChild.textContent = words(13);
+  script.firstChild.textContent = toRunes('say the name at the head of the page and the seal will know you');
   const web = Array.from({ length: 13 }, (_, at) => { const turn = (at * 5 * Math.PI) / 6 - Math.PI / 2; return `${(Math.cos(turn) * 148).toFixed(1)},${(Math.sin(turn) * 148).toFixed(1)}`; }).join(' ');
   const all = [...points, ...lines.flat()];
   const xs = all.map(([x]) => x);

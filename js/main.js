@@ -4,6 +4,7 @@ import { createCard } from './map/card.js';
 import { createMap } from './map/map.js';
 import { createPanel } from './ui/panel.js';
 import { createSearch } from './ui/search.js';
+import { whispers } from './ui/whispers.js';
 import { createKit } from './views/kit.js';
 import { createViews } from './views/index.js';
 import { parseRoute, routeTo, sameAside } from './core/router.js';
@@ -31,6 +32,7 @@ function start(atlas) {
   let loading = null;
   const live = $('#live');
   createSearch(atlas);
+  whispers();
   let last = parseRoute('');
 
   async function read(route) {
