@@ -230,7 +230,15 @@ a.button { display: inline-grid; place-items: center; }
 .copybook { display: flex; flex-wrap: wrap; gap: 4px 13px; margin: 9px 0 2px; padding: 0; list-style: none; text-align: center; } .copybook span:first-child { display: block; font: 400 1.5rem/1.2 var(--runes); } .copybook b { font: italic 400 1.125rem/1.1 var(--quote); }
 /* A word that shows its runes for a moment. The time is the same as in js/ui/whispers.js. */
 .whisper { position: relative; white-space: nowrap; } .whisper-word { animation: whisper-out 5s ease-in-out both; } .whisper-rune { position: absolute; left: 50%; bottom: 0; translate: -50% 0; transform: scaleX(var(--fit, 1)); font-family: var(--runes); font-size: .86em; font-style: normal; line-height: 1.5; letter-spacing: 0; pointer-events: none; animation: whisper-in 5s ease-in-out both; }
-@keyframes whisper-out { 0%, 100% { opacity: 1; filter: none; } 26%, 74% { opacity: 0; filter: blur(3px); } } @keyframes whisper-in { 0%, 12%, 88%, 100% { opacity: 0; filter: blur(3px); } 32%, 68% { opacity: 1; filter: none; } }
+.whisper-rune { --arcane: #a9e6ff; --arcane-glow: #38b6ff; color: var(--arcane); transform-origin: 50% 65%; } .whisper-rune.is-dark { --arcane: #0b3f86; --arcane-glow: #4aa3ff; }
+@keyframes whisper-out { 0%, 100% { opacity: 1; filter: none; } 20%, 80% { opacity: 0; filter: blur(3px); } }
+@keyframes whisper-in {
+  0%, 6%, 95%, 100% { opacity: 0; transform: scaleX(var(--fit, 1)) scale(.92); text-shadow: 0 0 0 transparent; -webkit-text-stroke: 0 var(--arcane); }
+  24% { opacity: 1; transform: scaleX(var(--fit, 1)) scale(1.24); text-shadow: 0 0 6px var(--arcane-glow), 0 0 16px var(--arcane-glow), 0 0 30px var(--arcane-glow); -webkit-text-stroke: .9px var(--arcane); }
+  44% { transform: scaleX(var(--fit, 1)) scale(1.12); text-shadow: 0 0 4px var(--arcane-glow), 0 0 11px var(--arcane-glow); -webkit-text-stroke: .4px var(--arcane); }
+  60% { opacity: 1; transform: scaleX(var(--fit, 1)) scale(1.15); text-shadow: 0 0 6px var(--arcane-glow), 0 0 18px var(--arcane-glow); -webkit-text-stroke: .5px var(--arcane); }
+  80% { opacity: 1; transform: scaleX(var(--fit, 1)) scale(1); text-shadow: 0 0 5px var(--arcane-glow); -webkit-text-stroke: 0 var(--arcane); }
+}
 
 /* Quizzes: a picture above the words, or beside them where there is room */
 .quizzes { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }

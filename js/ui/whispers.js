@@ -51,6 +51,9 @@ export function whispers() {
     const held = h('span', { class: 'whisper' }, h('span', { class: 'whisper-word' }, word), rune);
     range.deleteContents();
     range.insertNode(held);
+    // Dark words mean a light page, where the glow has to be deeper to be seen.
+    const [red, green, blue] = getComputedStyle(held).color.match(/[\d.]+/g).map(Number);
+    rune.classList.toggle('is-dark', red * 0.3 + green * 0.59 + blue * 0.11 < 128);
     const wide = rune.offsetWidth;
     if (wide > box.width) rune.style.setProperty('--fit', (box.width / wide).toFixed(3));
     for (const letter of word.toLowerCase()) known.set(letter, (known.get(letter) ?? 0) + 1);
