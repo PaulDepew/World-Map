@@ -269,7 +269,172 @@
         12
        ],
        "hold": 4,
-       "rest": 2
+       "rest": 2,
+       "film": {
+        "depth": "the-dark-lord-of-destruction/fishing-depth.webp",
+        "air": "dust",
+        "cuts": [
+         "But Rupert still",
+         "when his father",
+         "and told him the",
+         "He had been so quiet",
+         "as if he were",
+         "If he had some"
+        ],
+        "stir": [
+         [
+          84,
+          78,
+          16,
+          12,
+          1.8,
+          1.2,
+          4.5,
+          1.5
+         ],
+         [
+          69,
+          72,
+          6,
+          16,
+          3.0,
+          2.4,
+          1.8,
+          1.3
+         ],
+         [
+          36,
+          6,
+          14,
+          9,
+          2.4,
+          2.4,
+          1.8,
+          1.2
+         ],
+         [
+          20,
+          29,
+          8,
+          8,
+          1.8,
+          1.8,
+          2,
+          1.4
+         ]
+        ],
+        "shots": [
+         {
+          "x": 26,
+          "y": 92,
+          "zoom": 2.4,
+          "ambient": 0.3,
+          "glow": 0.87,
+          "lamp": 0.9,
+          "lampX": 26,
+          "lampY": 92,
+          "reach": 8,
+          "blur": 0.018,
+          "shade": 0.6,
+          "focus": 0.78
+         },
+         {
+          "x": 86,
+          "y": 70,
+          "zoom": 1.9,
+          "ambient": 0.5,
+          "glow": 0.87,
+          "lamp": 0.3,
+          "lampX": 86,
+          "lampY": 74,
+          "reach": 4,
+          "blur": 0.009,
+          "focus": 0.01
+         },
+         {
+          "x": 72,
+          "y": 46,
+          "zoom": 1.35,
+          "ambient": 0.66,
+          "glow": 0.62,
+          "blur": 0.006,
+          "driftX": 0.012,
+          "focus": 0.0
+         },
+         {
+          "x": 33,
+          "y": 57,
+          "zoom": 2.1,
+          "ambient": 0.66,
+          "glow": 0.25,
+          "lamp": 0.5,
+          "lampX": 33,
+          "lampY": 50,
+          "blur": 0.015,
+          "driftX": 0,
+          "focus": 0.5
+         },
+         {
+          "x": 74,
+          "y": 9,
+          "zoom": 2,
+          "ambient": 0.62,
+          "glow": 1.12,
+          "lampX": 79,
+          "lampY": 5,
+          "reach": 5,
+          "blur": 0.012,
+          "focus": 0.55
+         },
+         {
+          "x": 31,
+          "y": 13,
+          "zoom": 2.3,
+          "ambient": 0.68,
+          "glow": 0.19,
+          "lampX": 33,
+          "lampY": 12,
+          "blur": 0.015,
+          "driftX": -0.01,
+          "focus": 0.5
+         },
+         {
+          "x": 27,
+          "y": 26,
+          "zoom": 1.7,
+          "ambient": 0.7,
+          "lampX": 28,
+          "lampY": 26,
+          "blur": 0.009,
+          "driftX": 0,
+          "focus": 0.49
+         },
+         {
+          "x": 25,
+          "y": 33,
+          "zoom": 2.6,
+          "ambient": 0.68,
+          "lamp": 0.7,
+          "lampY": 32,
+          "blur": 0.018,
+          "focus": 0.62
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 1,
+          "ambient": 0.86,
+          "glow": 0.62,
+          "lamp": 0.5,
+          "lampX": 60,
+          "lampY": 40,
+          "reach": 3,
+          "blur": 0.0,
+          "shade": 0.35,
+          "focus": 0.55
+         }
+        ]
+       }
       },
       "Rupert narrowed his eyes and studied the room beyond the window. The kitchen looked empty, though he could hear someone banging pans in the back. If he was quick, and he only took one…",
       "He stretched out both of his hands. It was nearly beyond his reach, and he had to lift himself off the ground to get to it. His fingers closed around the warm, soft loaf.",
@@ -311,7 +476,174 @@
         10
        ],
        "hold": 3.5,
-       "rest": 1
+       "rest": 1,
+       "film": {
+        "depth": "the-dark-lord-of-destruction/mercenaries-depth.webp",
+        "air": "mist",
+        "light": "pale",
+        "cuts": [
+         "He wore mismatched",
+         "Rupert looked again",
+         "There were a great",
+         "and they were moving",
+         "From the direction",
+         "and Mistress",
+         "Rupert did not",
+         "He crawled"
+        ],
+        "stir": [
+         [
+          80,
+          8,
+          20,
+          12,
+          2.4,
+          2.4,
+          1.6,
+          1.1
+         ],
+         [
+          6,
+          86,
+          10,
+          14,
+          2.4,
+          2.4,
+          1.6,
+          1.1
+         ],
+         [
+          82,
+          58,
+          12,
+          8,
+          1.8,
+          1.8,
+          1.9,
+          1.3
+         ]
+        ],
+        "shots": [
+         {
+          "x": 20,
+          "y": 86,
+          "zoom": 1.8,
+          "ambient": 0.34,
+          "lamp": 0.3,
+          "lampX": 20,
+          "lampY": 80,
+          "blur": 0.018,
+          "shade": 0.6,
+          "focus": 0.2
+         },
+         {
+          "x": 18,
+          "y": 14,
+          "zoom": 1.7,
+          "ambient": 0.6,
+          "blur": 0.009,
+          "dolly": 0.02,
+          "focus": 0.13
+         },
+         {
+          "x": 24,
+          "y": 36,
+          "zoom": 2.3,
+          "ambient": 0.62,
+          "blur": 0.012,
+          "dolly": 0,
+          "focus": 0.14
+         },
+         {
+          "x": 43,
+          "y": 24,
+          "zoom": 1.9,
+          "ambient": 0.62,
+          "blur": 0.012,
+          "focus": 0.11
+         },
+         {
+          "x": 68,
+          "y": 42,
+          "zoom": 1.8,
+          "ambient": 0.66,
+          "blur": 0.009,
+          "driftX": 0.014,
+          "focus": 0.04
+         },
+         {
+          "x": 45,
+          "y": 72,
+          "zoom": 1.4,
+          "ambient": 0.55,
+          "blur": 0.009,
+          "driftX": 0,
+          "air": 1.5,
+          "focus": 0.11
+         },
+         {
+          "x": 84,
+          "y": 66,
+          "zoom": 1.6,
+          "ambient": 0.55,
+          "blur": 0.012,
+          "air": 1,
+          "focus": 0.65
+         },
+         {
+          "x": 12,
+          "y": 28,
+          "zoom": 1.6,
+          "ambient": 0.6,
+          "blur": 0.018,
+          "focus": 0.01
+         },
+         {
+          "x": 80,
+          "y": 62,
+          "zoom": 2,
+          "ambient": 0.5,
+          "blur": 0.018,
+          "driftX": 0.01,
+          "focus": 0.61
+         },
+         {
+          "x": 80,
+          "y": 68,
+          "zoom": 2.6,
+          "ambient": 0.46,
+          "blur": 0.021,
+          "lamp": 0.4,
+          "lampX": 76,
+          "lampY": 70,
+          "reach": 6,
+          "shade": 0.5,
+          "focus": 0.64
+         },
+         {
+          "x": 83,
+          "y": 82,
+          "zoom": 2.1,
+          "ambient": 0.3,
+          "lamp": 0.3,
+          "blur": 0.027,
+          "shake": 0,
+          "shade": 0.65,
+          "driftX": 0,
+          "focus": 0.75
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 1,
+          "ambient": 0.8,
+          "lamp": 0.2,
+          "blur": 0.0,
+          "shade": 0.38,
+          "focus": 0.12
+         }
+        ]
+       }
       },
       {
        "art": {
@@ -409,7 +741,99 @@
         30
        ],
        "hold": 3,
-       "rest": 1
+       "rest": 1,
+       "film": {
+        "depth": "the-dark-lord-of-destruction/council-depth.webp",
+        "air": "dust",
+        "light": "wytch",
+        "cuts": [
+         "a young and ambitious",
+         "The Council had"
+        ],
+        "stir": [
+         [
+          36,
+          30,
+          10,
+          14,
+          1.8,
+          1.8,
+          1.6,
+          1
+         ]
+        ],
+        "shots": [
+         {
+          "x": 84,
+          "y": 84,
+          "zoom": 2.6,
+          "ambient": 0.25,
+          "lamp": 0.8,
+          "lampX": 83,
+          "lampY": 90,
+          "reach": 9,
+          "blur": 0.015,
+          "shade": 0.65,
+          "focus": 0.83
+         },
+         {
+          "x": 84,
+          "y": 86,
+          "zoom": 2.1,
+          "over": 0.17,
+          "ambient": 0.5,
+          "lamp": 0.8,
+          "reach": 6,
+          "blur": 0.012,
+          "focus": 0.84
+         },
+         {
+          "x": 80,
+          "y": 72,
+          "zoom": 1.35,
+          "ambient": 0.62,
+          "blur": 0.006,
+          "driftX": 0.012,
+          "focus": 0.84
+         },
+         {
+          "x": 30,
+          "y": 18,
+          "zoom": 1.6,
+          "over": 0,
+          "ambient": 0.7,
+          "lamp": 0.2,
+          "lampX": 60,
+          "lampY": 60,
+          "blur": 0.012,
+          "driftX": 0,
+          "dolly": 0.03,
+          "focus": 0.35
+         },
+         {
+          "x": 88,
+          "y": 20,
+          "zoom": 2.1,
+          "ambient": 0.72,
+          "blur": 0.012,
+          "dolly": 0,
+          "focus": 0.24
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 1,
+          "ambient": 0.84,
+          "lamp": 0.6,
+          "lampX": 83,
+          "lampY": 88,
+          "reach": 5,
+          "blur": 0.0,
+          "shade": 0.35,
+          "focus": 0.49
+         }
+        ]
+       }
       },
       "They had called it a crime. He had studied malicor, and the black arts, and the Dread itself, and he would do it again tomorrow. How was a thing ever to be understood if no one had the courage to look at it? True knowledge lay in the dark, and someone had to go in after it. The Council were content to lock their doors, and forbid the very words, and call their ignorance wisdom. And when one mage among them dared to discover something, they had put him in chains for it, and then they had put him in *this*.",
       {
@@ -460,7 +884,151 @@
        "lit": "violet",
        "hold": 2.5,
        "rest": 2.5,
-       "effect": "violet"
+       "effect": "violet",
+       "film": {
+        "depth": "the-dark-lord-of-destruction/tyb-float-depth.webp",
+        "air": "ash",
+        "light": "violet",
+        "cuts": [
+         "Tyberius stopped",
+         "His eyes glowed",
+         "Slowly he rose",
+         "and a slight"
+        ],
+        "stir": [
+         [
+          14,
+          30,
+          14,
+          24,
+          6.0,
+          4.8,
+          1.6,
+          2.4
+         ],
+         [
+          88,
+          34,
+          12,
+          30,
+          6.0,
+          4.8,
+          1.6,
+          2.6
+         ],
+         [
+          14,
+          62,
+          14,
+          16,
+          4.8,
+          4.2,
+          1.6,
+          2
+         ],
+         [
+          84,
+          66,
+          14,
+          14,
+          4.8,
+          4.2,
+          1.6,
+          2.2
+         ]
+        ],
+        "shots": [
+         {
+          "x": 50,
+          "y": 80,
+          "zoom": 0.8,
+          "ambient": 0.05,
+          "lamp": 0.7,
+          "lampX": 50,
+          "lampY": 82,
+          "reach": 9,
+          "stir": 0.2,
+          "shade": 0.65,
+          "focus": 0.73
+         },
+         {
+          "x": 50,
+          "y": 82,
+          "zoom": 0.75,
+          "ambient": 0.12,
+          "lamp": 1,
+          "reach": 5,
+          "focus": 0.71
+         },
+         {
+          "x": 52,
+          "y": 36,
+          "zoom": 0.6,
+          "ambient": 0.13,
+          "lamp": 1.05,
+          "lampX": 52,
+          "lampY": 34,
+          "reach": 4.5,
+          "stir": 0.7,
+          "air": 1.5,
+          "focus": 0.86
+         },
+         {
+          "x": 53,
+          "y": 28,
+          "zoom": 1.35,
+          "ambient": 0.08,
+          "lamp": 1.1,
+          "lampX": 53,
+          "lampY": 27,
+          "reach": 11,
+          "shake": 0.2,
+          "focus": 0.88
+         },
+         {
+          "x": 50,
+          "y": 58,
+          "zoom": 0.35,
+          "ambient": 0.14,
+          "lamp": 1.15,
+          "lampX": 50,
+          "lampY": 70,
+          "reach": 3,
+          "shake": 0.35,
+          "stir": 1.5,
+          "driftY": 0.014,
+          "focus": 0.95
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.15,
+          "lampY": 50,
+          "reach": 2.6,
+          "shake": 0.1,
+          "driftY": 0,
+          "driftX": 0.014,
+          "air": 2,
+          "focus": 0.91
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.18,
+          "lamp": 1.2,
+          "lampY": 40,
+          "reach": 2.2,
+          "shake": 0,
+          "stir": 1,
+          "driftX": 0,
+          "air": 1.2,
+          "shade": 0.45,
+          "focus": 0.91
+         }
+        ]
+       }
       },
       "At the first house, he kicked in the door with his powerful hind legs, very nearly knocking it from its hinges. It had been a bakery. He floated past shelves of moldy bread, caked with ash, to the back room, and there he found the baker, half mummified and covered in ash and dried blood like the loaves.",
       "He was hovering over the body to inspect it when a sudden pain pierced his eyes. A trickle of blood ran down his furry cheeks. His flight failed him, and he landed hard on the floorboards. He had not realized that his reserves were so low. It was good that he had come upon this village when he did.",
@@ -516,7 +1084,149 @@
         45
        ],
        "hold": 4,
-       "rest": 2
+       "rest": 2,
+       "film": {
+        "depth": "the-dark-lord-of-destruction/house-depth.webp",
+        "air": "ash",
+        "cuts": [
+         "He watched the",
+         "Nothing moved",
+         "He put out"
+        ],
+        "stir": [
+         [
+          34,
+          58,
+          7,
+          7,
+          1.8,
+          1.8,
+          1.8,
+          1.3
+         ],
+         [
+          82,
+          46,
+          10,
+          20,
+          1.8,
+          1.8,
+          1.8,
+          1
+         ],
+         [
+          54,
+          18,
+          8,
+          8,
+          1.2,
+          1.8,
+          2,
+          1.2
+         ]
+        ],
+        "shots": [
+         {
+          "x": 12,
+          "y": 30,
+          "zoom": 1.7,
+          "ambient": 0.42,
+          "glow": 0.31,
+          "lamp": 0.2,
+          "lampX": 36,
+          "lampY": 42,
+          "blur": 0.012,
+          "shade": 0.6,
+          "focus": 0.15
+         },
+         {
+          "x": 37,
+          "y": 38,
+          "zoom": 2.6,
+          "ambient": 0.32,
+          "glow": 1.24,
+          "lamp": 1.2,
+          "lampX": 37,
+          "lampY": 41,
+          "reach": 9,
+          "blur": 0.012,
+          "focus": 0.21
+         },
+         {
+          "x": 26,
+          "y": 64,
+          "zoom": 1.7,
+          "ambient": 0.55,
+          "glow": 0.5,
+          "lamp": 0.7,
+          "lampX": 36,
+          "lampY": 52,
+          "reach": 4,
+          "blur": 0.012,
+          "focus": 0.59
+         },
+         {
+          "x": 64,
+          "y": 40,
+          "zoom": 1.35,
+          "ambient": 0.46,
+          "glow": 0.25,
+          "lamp": 0.5,
+          "lampX": 52,
+          "lampY": 42,
+          "reach": 5,
+          "blur": 0.006,
+          "air": 0.3,
+          "driftX": 0.01,
+          "focus": 0.19
+         },
+         {
+          "x": 34,
+          "y": 68,
+          "zoom": 2.4,
+          "ambient": 0.6,
+          "glow": 0.31,
+          "lamp": 0.8,
+          "lampX": 40,
+          "lampY": 64,
+          "reach": 6,
+          "blur": 0.015,
+          "driftX": 0,
+          "focus": 0.51
+         },
+         {
+          "x": 58,
+          "y": 36,
+          "zoom": 1.8,
+          "ambient": 0.3,
+          "lamp": 1,
+          "lampX": 48,
+          "lampY": 44,
+          "reach": 6,
+          "glow": 0.5,
+          "blur": 0.009,
+          "shade": 0.6,
+          "dolly": 0.04,
+          "focus": 0.21
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.86,
+          "glow": 0.62,
+          "lamp": 0.6,
+          "lampX": 37,
+          "lampY": 41,
+          "reach": 5,
+          "blur": 0.0,
+          "dolly": 0,
+          "air": 1,
+          "shade": 0.3,
+          "focus": 0.29
+         }
+        ]
+       }
       },
       "The door swung lazily inward. He saw a hovel, badly torn up. But a candle was burning on a little table, beside a plate of moldy, half-eaten food. Someone had been here recently. He crept inside. There was a ransacked kitchen, and a small cradle, and an inner room, crudely partitioned and closed off with a board. In the far corner there was a straw pallet, and on it was a blanket, and the blanket was very obviously moving.",
       "Tyberius spent a drop of the crystal’s power, and a patch of the dirty straw began to smolder. He spent a second and blew a gentle breeze upon it, and flames leapt up. They crept toward the thing beneath the blanket. It shifted away from them. It shifted again, but it did not leave the pallet. At last it ran out of straw, and the filthy blanket caught fire, and a young boy burst out from under it with a yell and dove behind the cradle.",
@@ -548,7 +1258,203 @@
         25
        ],
        "hold": 5,
-       "rest": 2
+       "rest": 2,
+       "film": {
+        "depth": "the-dark-lord-of-destruction/crystal-depth.webp",
+        "air": "dust",
+        "hue": "red",
+        "light": "blood",
+        "cuts": [
+         "Its purple hue",
+         "He raised it",
+         "or at what",
+         "The image was",
+         "As he gazed",
+         "It had bright",
+         "and the mage was"
+        ],
+        "stir": [
+         [
+          42,
+          36,
+          8,
+          14,
+          4.8,
+          3.6,
+          1.6,
+          1.5
+         ],
+         [
+          78,
+          46,
+          8,
+          16,
+          4.8,
+          3.6,
+          1.6,
+          1.7
+         ],
+         [
+          63,
+          16,
+          12,
+          8,
+          3.0,
+          2.4,
+          1.8,
+          1.6
+         ],
+         [
+          60,
+          50,
+          12,
+          12,
+          2.4,
+          2.4,
+          1.6,
+          1.2
+         ]
+        ],
+        "shots": [
+         {
+          "x": 52,
+          "y": 84,
+          "zoom": 1.6,
+          "ambient": 0.3,
+          "glow": -0.62,
+          "lamp": 0.1,
+          "lampX": 50,
+          "lampY": 80,
+          "reach": 6,
+          "stir": 0,
+          "blur": 0.012,
+          "shade": 0.65,
+          "focus": 0.6
+         },
+         {
+          "x": 56,
+          "y": 72,
+          "zoom": 1.25,
+          "ambient": 0.66,
+          "glow": -0.62,
+          "blur": 0.006,
+          "focus": 0.52
+         },
+         {
+          "x": 60,
+          "y": 66,
+          "zoom": 1.7,
+          "ambient": 0.42,
+          "glow": 0.74,
+          "lamp": 0.6,
+          "lampX": 62,
+          "lampY": 60,
+          "blur": 0.009,
+          "stir": 0.4,
+          "focus": 0.53
+         },
+         {
+          "x": 20,
+          "y": 17,
+          "zoom": 2,
+          "ambient": 0.7,
+          "glow": 0.19,
+          "lamp": 0.1,
+          "blur": 0.012,
+          "driftX": 0.01,
+          "focus": 0.08
+         },
+         {
+          "x": 28,
+          "y": 22,
+          "zoom": 1.5,
+          "ambient": 0.6,
+          "glow": 0.25,
+          "blur": 0.009,
+          "driftX": 0,
+          "focus": 0.08
+         },
+         {
+          "x": 63,
+          "y": 42,
+          "zoom": 1.35,
+          "ambient": 0.42,
+          "glow": 0.62,
+          "lamp": 0.8,
+          "lampX": 63,
+          "lampY": 45,
+          "reach": 4,
+          "blur": 0.0,
+          "stir": 1.8,
+          "focus": 0.5
+         },
+         {
+          "x": 64,
+          "y": 20,
+          "zoom": 2.1,
+          "ambient": 0.42,
+          "glow": 0.68,
+          "lampY": 22,
+          "reach": 6,
+          "blur": 0.009,
+          "stir": 1.4,
+          "dolly": 0.03,
+          "focus": 0.61
+         },
+         {
+          "x": 66,
+          "y": 20,
+          "zoom": 3.4,
+          "ambient": 0.4,
+          "glow": 0.81,
+          "lamp": 0.9,
+          "reach": 8,
+          "blur": 0.009,
+          "stir": 0.8,
+          "dolly": 0.06,
+          "focus": 0.61
+         },
+         {
+          "x": 66,
+          "y": 20,
+          "zoom": 4,
+          "ambient": 0.4,
+          "glow": 0.68,
+          "shake": 0.25,
+          "dolly": 0.08,
+          "focus": 0.61
+         },
+         {
+          "x": 60,
+          "y": 86,
+          "zoom": 1.7,
+          "ambient": 0.2,
+          "glow": -0.25,
+          "lamp": 0.1,
+          "blur": 0.012,
+          "shake": 0,
+          "stir": 0,
+          "dolly": 0,
+          "shade": 0.7,
+          "focus": 0.49
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.86,
+          "glow": 0.43,
+          "lamp": 0.5,
+          "lampX": 64,
+          "lampY": 35,
+          "reach": 4,
+          "stir": 1,
+          "blur": 0.0,
+          "shade": 0.3,
+          "focus": 0.51
+         }
+        ]
+       }
       }
      ]
     },
@@ -674,7 +1580,125 @@
        "lit": "violet",
        "hold": 2.5,
        "rest": 2.5,
-       "effect": "violet"
+       "effect": "violet",
+       "film": {
+        "depth": "the-dark-lord-of-destruction/tyb-cast-depth.webp",
+        "air": "ash",
+        "light": "violet",
+        "cuts": [
+         "They struck the boy",
+         "Tyberius tried",
+         "Again the spell"
+        ],
+        "stir": [
+         [
+          78,
+          18,
+          18,
+          14,
+          6.0,
+          5.4,
+          1.7,
+          3.2
+         ],
+         [
+          82,
+          42,
+          16,
+          12,
+          6.0,
+          5.4,
+          1.7,
+          3.4
+         ],
+         [
+          12,
+          62,
+          12,
+          24,
+          5.4,
+          4.2,
+          1.6,
+          2
+         ]
+        ],
+        "shots": [
+         {
+          "x": 60,
+          "y": 34,
+          "zoom": 0.8,
+          "ambient": 0.05,
+          "lamp": 0.7,
+          "lampX": 58,
+          "lampY": 34,
+          "reach": 10,
+          "stir": 0.5,
+          "shade": 0.65,
+          "focus": 0.16
+         },
+         {
+          "x": 58,
+          "y": 34,
+          "zoom": 0.7,
+          "ambient": 0.14,
+          "lamp": 1.15,
+          "lampX": 62,
+          "lampY": 34,
+          "reach": 4,
+          "shake": 0.7,
+          "stir": 1.6,
+          "focus": 0.19
+         },
+         {
+          "x": 82,
+          "y": 30,
+          "zoom": 0.95,
+          "ambient": 0.13,
+          "lampX": 82,
+          "lampY": 30,
+          "reach": 5,
+          "shake": 0.3,
+          "focus": 0.24
+         },
+         {
+          "x": 38,
+          "y": 34,
+          "zoom": 1.05,
+          "ambient": 0.14,
+          "lampX": 44,
+          "lampY": 34,
+          "reach": 5,
+          "shake": 0.8,
+          "focus": 0.59
+         },
+         {
+          "x": 84,
+          "y": 30,
+          "zoom": 0.6,
+          "ambient": 0.05,
+          "lamp": 0.7,
+          "lampX": 66,
+          "lampY": 36,
+          "reach": 9,
+          "shake": 0,
+          "stir": 0.6,
+          "focus": 0.25
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.18,
+          "lamp": 1.2,
+          "lampX": 62,
+          "lampY": 36,
+          "reach": 2.2,
+          "stir": 1.2,
+          "shade": 0.45,
+          "focus": 0.86
+         }
+        ]
+       }
       },
       "“You’re a funny bunny.”",
       "Tyberius sat there in confusion while the child chortled. How could his spells not work on this… *child?* He turned the word over in his mind. He had never encountered such a thing, and it had piqued his curiosity.",
@@ -830,7 +1854,205 @@
         30
        ],
        "hold": 3,
-       "rest": 4
+       "rest": 4,
+       "film": {
+        "depth": "the-dark-lord-of-destruction/flight-depth.webp",
+        "air": "mist",
+        "light": "pale",
+        "cuts": [
+         "and it took all",
+         "He had a quest.",
+         "He had a quest for",
+         "He had seen",
+         "and he had not",
+         "Those men would",
+         "He would make"
+        ],
+        "stir": [
+         [
+          14,
+          34,
+          16,
+          24,
+          4.8,
+          3.6,
+          1.6,
+          1.6
+         ],
+         [
+          58,
+          32,
+          12,
+          8,
+          4.8,
+          3.6,
+          1.8,
+          3
+         ],
+         [
+          38,
+          50,
+          9,
+          9,
+          5.4,
+          4.8,
+          1.7,
+          3.2
+         ],
+         [
+          86,
+          84,
+          14,
+          12,
+          1.8,
+          1.2,
+          4.5,
+          1.6
+         ]
+        ],
+        "shots": [
+         {
+          "x": 18,
+          "y": 84,
+          "zoom": 1.6,
+          "ambient": 0.35,
+          "lamp": 0.2,
+          "lampX": 20,
+          "lampY": 80,
+          "shake": 0.4,
+          "blur": 0.012,
+          "shade": 0.55,
+          "focus": 0.45
+         },
+         {
+          "x": 56,
+          "y": 58,
+          "zoom": 1.3,
+          "ambient": 0.72,
+          "shake": 0.5,
+          "blur": 0.006,
+          "driftX": -0.02,
+          "glow": 0.19,
+          "focus": 0.8
+         },
+         {
+          "x": 50,
+          "y": 28,
+          "zoom": 1.9,
+          "ambient": 0.74,
+          "shake": 0.6,
+          "blur": 0.012,
+          "driftX": 0.014,
+          "focus": 0.75
+         },
+         {
+          "x": 56,
+          "y": 18,
+          "zoom": 2.7,
+          "ambient": 0.75,
+          "shake": 1,
+          "blur": 0.015,
+          "focus": 0.75
+         },
+         {
+          "x": 67,
+          "y": 42,
+          "zoom": 2.3,
+          "ambient": 0.7,
+          "shake": 0.2,
+          "glow": 0.31,
+          "blur": 0.015,
+          "driftX": 0,
+          "focus": 0.81
+         },
+         {
+          "x": 67,
+          "y": 40,
+          "zoom": 2.9,
+          "ambient": 0.66,
+          "glow": 0.5,
+          "shake": 0.1,
+          "blur": 0.018,
+          "focus": 0.8
+         },
+         {
+          "x": 82,
+          "y": 42,
+          "zoom": 1.5,
+          "ambient": 0.6,
+          "glow": 0.74,
+          "lamp": 0.5,
+          "lampX": 86,
+          "lampY": 45,
+          "reach": 3.5,
+          "blur": 0.009,
+          "focus": 0.77
+         },
+         {
+          "x": 67,
+          "y": 39,
+          "zoom": 3.4,
+          "ambient": 0.6,
+          "glow": 0.56,
+          "shake": 0,
+          "blur": 0.018,
+          "lampX": 70,
+          "focus": 0.8
+         },
+         {
+          "x": 40,
+          "y": 40,
+          "zoom": 1.15,
+          "ambient": 0.48,
+          "glow": 0.31,
+          "blur": 0.006,
+          "focus": 0.8
+         },
+         {
+          "x": 15,
+          "y": 22,
+          "zoom": 1.6,
+          "ambient": 0.42,
+          "glow": 0.12,
+          "lamp": 0.2,
+          "lampX": 15,
+          "lampY": 18,
+          "blur": 0.012,
+          "dolly": 0.03,
+          "shade": 0.55,
+          "focus": 0.45
+         },
+         {
+          "x": 16,
+          "y": 14,
+          "zoom": 2.8,
+          "ambient": 0.46,
+          "lamp": 0.3,
+          "reach": 6,
+          "blur": 0.012,
+          "dolly": 0.06,
+          "stir": 1.6,
+          "focus": 0.47
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 1,
+          "ambient": 0.84,
+          "glow": 0.43,
+          "lamp": 0.2,
+          "lampX": 85,
+          "lampY": 45,
+          "reach": 3,
+          "blur": 0.0,
+          "dolly": 0,
+          "stir": 1,
+          "shake": 0.1,
+          "shade": 0.35,
+          "focus": 0.81
+         }
+        ]
+       }
       }
      ]
     }
