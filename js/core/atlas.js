@@ -96,6 +96,7 @@ export class Atlas {
     };
     const texts = (value, field) => {
       if (typeof value === 'string') return SILENT.has(field) ? [] : [value];
+      if (field === 'scrap') return []; // a torn page links to nothing
       if (field === 'stats') return value.map(([, text]) => text); // the terms are labels
       if (Array.isArray(value)) return value.flatMap((each) => texts(each, field));
       return value && typeof value === 'object' ? Object.entries(value).flatMap(([name, each]) => texts(each, name)) : [];

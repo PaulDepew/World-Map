@@ -45,6 +45,15 @@ for (const entry of lore) {
   expect(new Set(entry.see).size === (entry.see?.length ?? 0), `${where}: names the same entry twice in "see"`);
   expect(!entry.quiz || known.quiz.has(entry.quiz), `${where}: no quiz "${entry.quiz}"`);
 }
+const chart = read('stars');
+for (const star of chart.stars) {
+  const where = `stars/${star.id}`;
+  expect(star.name && star.state && star.says && Array.isArray(star.lines) && Array.isArray(star.points), `${where}: name, state, says, lines and points are all needed`);
+  expect(!(star.lines.length || star.points.length) || star.label, `${where}: a star on the chart needs a place for its label`);
+  expect(!star.seal || (star.seal.slots.length === 8 && star.seal.rounds >= 600000 && existsSync(`${root}assets/sealed/${star.id}.bin`)), `${where}: its folio is not sealed properly. Run npm run seal`);
+}
+for (const file of readdirSync(`${root}assets/sealed`)) expect(chart.stars.some(({ id, seal }) => seal && `${id}.bin` === file), `assets/sealed/${file} belongs to no star`);
+for (const { id, scrap } of lore) expect(!scrap || (scrap.text && scrap.from), `lore/${id}: a torn page needs its text, and where it is from`);
 for (const quiz of atlas.quizzes) {
   const where = `quizzes/${quiz.id}`;
   expect(/^https:\/\//.test(quiz.href), `${where}: href must start with https://`);

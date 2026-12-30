@@ -89,6 +89,16 @@ Any block may also carry timing for Play, which turns the pages by itself (see `
 
 Drawings go in `assets/stories/<story id>`, cut out on pure white, as WebP. The white takes the color of the page. Every drawing needs alt text and can be used only once, and `npm run check` makes sure of both. A story's `cover` in `stories.json` has a `tone` color, an `ambience` (see `js/reader/ambience.js`), a `mark` that travels along the top as the story is read (see `js/reader/marks.js`), and either `art` or a `sigil`.
 
+## The Sealed Folios
+
+`#/lore/sealed-folios` shows a chart from `data/stars.json`. A star with a `seal` has a folio beneath it, with its words and pictures encrypted in `assets/sealed`. A reader opens one by typing its true name. The browser does this by itself, and nothing that is typed is sent anywhere.
+
+The folios are written in a folder **outside this repository**, because everything in here is public, including its history. After changing them, run `npm run seal -- <that folder>`. It encrypts everything again and then fails if any of the names can be read in the repository. Never commit that folder, and never write a true name in a file, a test or a commit message.
+
+A name is a short password. The lock is slow to try, which stops casual guessing, but it will not stop somebody who already has a list of names. Leave out anything that must not get out at all.
+
+An entry may also carry a torn page: `"scrap": { "text", "from", "margin": [] }`.
+
 ## How it is organized
 
 | Folder | Holds |

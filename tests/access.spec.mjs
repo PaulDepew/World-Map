@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { test, expect, open } from './helpers.mjs';
 
-for (const route of ['', '#/index', '#/houses', '#/kingdom', '#/chronicle', '#/about', '#/region/grassbelly', '#/encyclopedia', '#/encyclopedia/faiths', '#/lore/aether', '#/lore/pridelands-abantu', '#/lore/reverent-mother', '#/place/caervaryn/lore/anointing', '#/place/palace-of-dawn/lore/rank-and-silk', '#/stories', '#/story/the-weight-of-duty', '#/story/ballad', '#/story/ballad/2', '#/story/open-eyes/4', '#/story/the-dark-lord-of-destruction/2', '#/story/lucky-and-blues/3', '#/story/the-great-hunt/3', '#/place/dimans', '#/place/caervaryn/tale/war-of-petals']) {
+for (const route of ['', '#/index', '#/houses', '#/kingdom', '#/chronicle', '#/about', '#/region/grassbelly', '#/encyclopedia', '#/encyclopedia/faiths', '#/lore/aether', '#/lore/sealed-folios', '#/lore/lady-of-luck', '#/lore/pridelands-abantu', '#/lore/reverent-mother', '#/place/caervaryn/lore/anointing', '#/place/palace-of-dawn/lore/rank-and-silk', '#/stories', '#/story/the-weight-of-duty', '#/story/ballad', '#/story/ballad/2', '#/story/open-eyes/4', '#/story/the-dark-lord-of-destruction/2', '#/story/lucky-and-blues/3', '#/story/the-great-hunt/3', '#/place/dimans', '#/place/caervaryn/tale/war-of-petals']) {
   test(`meets WCAG 2.2 AA: ${route || 'home'}`, async ({ page }) => {
     await open(page, route);
     await page.waitForTimeout(400);

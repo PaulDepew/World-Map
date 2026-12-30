@@ -10,6 +10,7 @@
     "build:vendor": "node tools/build-vendor.mjs",
     "build:sigils": "node tools/build-sigils.mjs",
     "lint": "eslint .",
+    "seal": "node tools/seal.mjs",
     "check": "node tools/check-data.mjs",
     "test:browser": "playwright test",
     "test": "npm run lint && npm run check && npm run test:browser"

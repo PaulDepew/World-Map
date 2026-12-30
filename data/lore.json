@@ -7,7 +7,7 @@
   "kind": "Age of the world",
   "lead": "Before history there was Elysium, and light that thought worlds into being.",
   "body": [
-   "Before history, there was Elysium, home of the Aetherborn: beings of living light who shaped the first laws of existence. They built cities that orbited suns and thought worlds into being. But perfection fractured. The Aetherborn divided between order and freedom, light and shadow, and began a war that scarred the heavens.",
+   "Before history, there was Elysium, home of the Aetherkin: beings of living light who shaped the first laws of existence. They built cities that orbited suns and thought worlds into being. But perfection fractured. The Aetherkin divided between order and freedom, light and shadow, and began a war that scarred the heavens.",
    "When the conflict ended, the radiant goddess Thalara fell to a new world, Aeterno, carrying the spark of life itself. Her descent birthed mountains, seas and storms. The ruins of Elysium now hang among the stars, whispering to those who still dream of creation."
   ],
   "sections": [
@@ -22,8 +22,16 @@
   ],
   "see": [
    "elysium",
-   "thalara"
-  ]
+   "thalara",
+   "sealed-folios"
+  ],
+  "scrap": {
+   "text": "The oldest copies say “the father and his son”. The newer copies say “the father”. I have found nobody who will tell me when it was changed, and two who asked me to stop looking.",
+   "from": "A copyist’s note, folded small.",
+   "margin": [
+    "And the daughter?"
+   ]
+  }
  },
  {
   "id": "age-of-dragons",
@@ -162,7 +170,7 @@
   "kind": "Realm of light",
   "lead": "The first home of light, and the garden that the faithful hope to reach.",
   "body": [
-   "The oldest stories make Elysium the home of the Aetherborn, whose cities orbited suns before there was a world. Its ruins are said to hang among the stars.",
+   "The oldest stories make Elysium the home of the Aetherkin, whose cities orbited suns before there was a world. Its ruins are said to hang among the stars.",
    "To the faithful of the Reverent Mother it is also the place of rest. A soul covered by the black shroud, with two silver coins to pay its way, crosses under the Watcher’s protection into Elysium or into Tartarus."
   ],
   "see": [
@@ -178,7 +186,15 @@
    "story": "the-weight-of-duty",
    "part": 2
   },
-  "depth": "scenes/elysium-depth.webp"
+  "depth": "scenes/elysium-depth.webp",
+  "scrap": {
+   "text": "The peddler swore that he had slept there. There was no garden. There were broken towers, he said, and two great buildings with their lamps still lit, and villages in the shadow of them where people stop talking when a wing goes over.",
+   "from": "Overheard in Meren, and written on the back of a bill.",
+   "margin": [
+    "Then it was not Elysium.",
+    "That is what I told him. He said, “That is what they told me.”"
+   ]
+  }
  },
  {
   "id": "tartarus",
@@ -194,7 +210,15 @@
   "see": [
    "dread-father",
    "elysium"
-  ]
+  ],
+  "scrap": {
+   "text": "A pit does not need a lock. Somebody built this, and the hinges are on the outside.",
+   "from": "A mason’s letter. It was never sent.",
+   "margin": [
+    "The Reverent Mother built it, to hold the Dread Father.",
+    "It was already locked when she came."
+   ]
+  }
  },
  {
   "id": "the-shadows",
@@ -221,7 +245,11 @@
   "source": {
    "story": "lucky-and-blues"
   },
-  "depth": "scenes/the-shadows-depth.webp"
+  "depth": "scenes/the-shadows-depth.webp",
+  "scrap": {
+   "text": "Everyone asks where the dark goes. I asked who she was, and my lamp went out.",
+   "from": "Scratched into the lid of a peddler’s chest."
+  }
  },
  {
   "id": "the-hajra",
@@ -1761,7 +1789,8 @@
    "hollow-pacts",
    "aether",
    "joriel",
-   "empire-of-stars"
+   "empire-of-stars",
+   "sealed-folios"
   ],
   "image": "scenes/star-pacts.webp",
   "thumb": "scenes/star-pacts-face.webp",
@@ -1787,7 +1816,42 @@
     "image": "scenes/read/the-great-hunt-kudaa-glow.webp"
    }
   ],
-  "depth": "scenes/star-pacts-depth.webp"
+  "depth": "scenes/star-pacts-depth.webp",
+  "scrap": {
+   "text": "I asked it what it was. It asked me whether I had ever been a child. Then it asked whether I still was.",
+   "from": "A loose leaf in the hand of Archmage Veylen. It was left out of the printed Codex.",
+   "margin": [
+    "Older than the wyrds, then.",
+    "Stars do not ask questions. The man needed sleep."
+   ]
+  }
+ },
+ {
+  "id": "sealed-folios",
+  "name": "The Sealed Folios",
+  "cat": "aether",
+  "group": "Older powers",
+  "kind": "The old stars, and what is filed under them",
+  "lead": "The Aelves do not say that the stars are far away. They say that the stars are out.",
+  "body": [
+   "Every people in Aeterno has drawn pictures in the sky. Only the Aelves will tell you that theirs are not pictures. They call them the old stars, and they set them apart from all the others, which they call the dust.",
+   "Each of the old stars has a title, and anybody may use it. Each is said to have a true name as well. The Aelves will not speak one or write one down, and a scholar who asks is given tea and shown the door. Those who claim to have made a Star Pact go quiet at the same question.",
+   "Not all of them are burning. Some have gone out within the memory of the Elenel, which is long, and the charts still mark where they were. The chart below is a copy of a copy. Whoever made it filed a folio under almost every star. The folios are all here. Collectors call them the Sealed Folios. Every page is written in runes, and nobody has ever found two pages that agree on what a rune means."
+  ],
+  "match": [
+   "the old stars",
+   "the Sealed Folios"
+  ],
+  "see": [
+   "star-pacts",
+   "lady-of-luck",
+   "aelves",
+   "empire-of-stars"
+  ],
+  "chart": true,
+  "draft": [
+   "body"
+  ]
  },
  {
   "id": "hollow-pacts",
@@ -2870,7 +2934,11 @@
    "Hirdtrees",
    "Hirdtree"
   ],
-  "quiz": "faith"
+  "quiz": "faith",
+  "scrap": {
+   "text": "She says that the Tree is not old. She says that it remembers having hands.",
+   "from": "From the field notes of a scholar of Dimans. The rest of the book is about moss."
+  }
  },
  {
   "id": "unity-accord-faith",
@@ -5047,7 +5115,8 @@
    "empire-of-stars",
    "solaris-celestia",
    "the-hajra",
-   "star-pacts"
+   "star-pacts",
+   "sealed-folios"
   ],
   "thumb": "peoples/elenel-face.webp",
   "quiz": "people",
@@ -5103,7 +5172,8 @@
   "see": [
    "aelves",
    "vanwa",
-   "silvaris"
+   "silvaris",
+   "sealed-folios"
   ],
   "quiz": "people",
   "card": "peoples/elenel-card.webp",
@@ -8165,7 +8235,9 @@
    "silvaris",
    "the-hajra",
    "broadfeet",
-   "velkin"
+   "velkin",
+   "sealed-folios",
+   "lady-of-luck"
   ],
   "image": "scenes/empire-of-stars.webp",
   "thumb": "scenes/empire-of-stars-face.webp",
@@ -8176,7 +8248,14 @@
    "story": "the-great-hunt"
   },
   "shape": "portrait",
-  "depth": "scenes/empire-of-stars-depth.webp"
+  "depth": "scenes/empire-of-stars-depth.webp",
+  "scrap": {
+   "text": "Item: prayers to the Scales are to cease. It has not risen in our lifetime, nor in our grandmothers’. Item: the lamps beneath it are to be kept lit.",
+   "from": "An order to the temples of T’Arhriel. The seal has been scraped off.",
+   "margin": [
+    "Lit for whom?"
+   ]
+  }
  },
  {
   "id": "collegium-arcanum",
@@ -9248,6 +9327,51 @@
   "depth": "portraits/crowfeather-depth.webp"
  },
  {
+  "id": "lady-of-luck",
+  "name": "The Lady of Luck",
+  "cat": "figures",
+  "group": "Travelers and troublemakers",
+  "kind": "A name that gamblers use",
+  "lead": "She has no temple, and she has never seemed to want one.",
+  "body": [
+   "The Aelves put her in the sky as a pair of green stars, and prayed to her in the days of their empire. She has outlasted the empire. A gambler will still touch a coin to his lips and hold it up to them, and so will a sailor, and so will a soldier on the night before.",
+   "Nobody preaches in her name, and the Church has never troubled to forbid her. No two people agree on what she looks like. They do all say that she laughs."
+  ],
+  "match": [
+   "the lady of luck",
+   "the Lady of Luck",
+   "a lady of luck"
+  ],
+  "see": [
+   "sealed-folios",
+   "empire-of-stars"
+  ],
+  "draft": [
+   "body"
+  ],
+  "read": [
+   {
+    "story": "the-great-hunt",
+    "part": 1,
+    "why": "A young prince looks up and finds her eyes among the leaves.",
+    "image": "scenes/read/the-great-hunt-silvaris-grin.webp"
+   },
+   {
+    "story": "lucky-and-blues",
+    "part": 2,
+    "why": "A drunk, a coin in the air, and a room that holds its breath.",
+    "image": "scenes/read/lucky-and-blues-lucky-steel.webp"
+   }
+  ],
+  "scrap": {
+   "text": "On the oldest chart in the Collegium the green stars are marked with a woman’s name. It begins with an M, and after that somebody has set a wet cup on it.",
+   "from": "Notes toward a catalog, never finished.",
+   "margin": [
+    "A clerk’s error. I know a woman of that name, and she has never won at cards in her life."
+   ]
+  }
+ },
+ {
   "id": "gentleman-in-white",
   "name": "The Gentleman in White",
   "cat": "figures",
@@ -9512,7 +9636,15 @@
     ],
     "even": true
    }
-  ]
+  ],
+  "scrap": {
+   "text": "What is a wyrd? It is what was left over when a king put down his crown, and nobody came back for the pieces.",
+   "from": "Said by a wytch of the Wildmoors, to a priest who had asked her something else.",
+   "margin": [
+    "Heresy. Burn this.",
+    "Copied out first. Then burned."
+   ]
+  }
  },
  {
   "id": "kokkemi",

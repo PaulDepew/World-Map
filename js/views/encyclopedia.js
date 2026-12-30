@@ -79,6 +79,17 @@ export function encyclopediaViews(atlas, { rule, star, heading, iconOf, quizCard
       h('small', {}, [parts.length > 1 && parts[part - 1], spoiler && 'contains revelations'].filter(Boolean).join(', '))));
   };
 
+  /** A page torn out of somebody's notes, with what other hands have written beside it. */
+  const scrap = ({ text, from, margin }) => h('aside', { class: 'scrap', 'aria-label': 'A torn page' },
+    h('p', {}, text), h('p', { class: 'scrap-from' }, from), margin?.map((note) => h('p', { class: 'scrap-margin' }, h('span', { class: 'sr' }, 'In the margin: '), note)));
+
+  /** The old stars are fetched only for the page that shows them. */
+  const chart = () => {
+    const place = h('div', { class: 'stars' }, h('p', { role: 'status' }, 'Unrolling the chart…'));
+    import('./stars.js').then(({ starChart }) => starChart(place)).catch((error) => { console.warn(error); place.replaceChildren(h('p', { role: 'status' }, 'The chart could not be fetched. Check your connection and reload the page.')); });
+    return place;
+  };
+
   function loreBody(item, route, w) {
     const section = ({ title, body, items, list, verse, numbered, family, even }) => [heading(title), w.paragraphs(body),
       family && h('ul', { class: `family${even ? ' is-even' : ''}` }, family.map(({ id, text }) => h('li', {}, portraitLink(w.href('lore', id), atlas.lore.get(id), text)))),
@@ -100,11 +111,13 @@ export function encyclopediaViews(atlas, { rule, star, heading, iconOf, quizCard
       h('div', { class: 'body' }, item.draft && star(), w.paragraphs(item.body)),
       item.table && w.table(item.table),
       item.sections?.map(section),
+      item.chart && chart(),
       item.quiz && h('div', { class: 'quiz-slot' }, quizCard(atlas.quiz(item.quiz))),
       read.length > 0 && [heading('Stories to Read'), h('ul', { class: 'links' }, read.map(suggestion))],
       onMap.length > 0 && [heading('On the Map'), h('div', { class: 'pairs' }, h('ul', { class: 'links' }, onMap.map((id) => w.card(atlas.place.has(id) && pick('place').includes(id) ? 'place' : 'region', id))))],
       see.length > 0 && [heading('See Also'), h('div', { class: 'pairs' }, w.cards('lore', see, (entry) => entry.kind))],
       item.photo && figure(item.photo, ' is-photo'),
+      item.scrap && scrap(item.scrap),
       stories.length > 0 && [heading(read.length > 0 ? 'Also Named In' : 'In the Stories'), h('ul', { class: 'inline' }, stories.map((id) => h('li', {}, w.name('story', atlas.story.get(id)))))],
       w.mentioned('lore', item.id, [...marks('lore', see), ...marks('story', [...suggested, ...stories]), ...marks('place', onMap), ...marks('region', onMap)]),
       draftNote(item),
@@ -118,7 +131,7 @@ export function encyclopediaViews(atlas, { rule, star, heading, iconOf, quizCard
     const head = h('h2', {}, item.name);
     if (item.color) head.style.setProperty('--swatch', item.color);
     if (item.color) head.className = 'has-swatch';
-    return { title: item.name, nodes: [
+    return { title: item.name, wide: item.chart, nodes: [
       crumbs(['Encyclopedia', '#/encyclopedia'], [category.name, routeTo({ view: 'encyclopedia', id: category.id })]),
       head, h('p', { class: 'kindline' }, item.kind), rule(),
       loreBody(item, route, w),

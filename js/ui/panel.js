@@ -84,7 +84,7 @@ export function createPanel(views) {
           if (link.getAttribute('href') === open) link.setAttribute('aria-current', 'true'); else link.removeAttribute('aria-current');
         }
       } else {
-        panel.dataset.width = WIDTHS[route.view] ?? '';
+        panel.dataset.width = page.wide ? 'wide' : WIDTHS[route.view] ?? '';
         fill(entry, [topBar(page.title, closeButton('Close entry', () => { location.hash = routeTo(); })), page.nodes]);
       }
       if (!sameSide) {
