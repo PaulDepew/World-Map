@@ -28,7 +28,7 @@ export function settlementSize(population) {
 
 const TYPES = ['place', 'region', 'house', 'tale', 'lore', 'story'];
 // Fields that hold ids, file names and the like, and not writing.
-const SILENT = new Set(['id', 'name', 'alias', 'match', 'image', 'alt', 'thumb', 'card', 'caption', 'photo', 'color', 'quiz', 'sigil', 'cat', 'group', 'see', 'lore', 'tales', 'stories', 'house', 'seat', 'realm', 'region', 'kind', 'draft', 'lead', 'title', 'era', 'latin', 'rank', 'element', 'sage', 'story', 'why', 'shape']);
+const SILENT = new Set(['id', 'name', 'alias', 'match', 'image', 'alt', 'thumb', 'card', 'caption', 'photo', 'color', 'quiz', 'sigil', 'cat', 'group', 'see', 'lore', 'tales', 'stories', 'house', 'seat', 'realm', 'region', 'kind', 'draft', 'lead', 'title', 'era', 'latin', 'rank', 'element', 'sage', 'story', 'why', 'shape', 'depth']);
 
 const byId = (list) => new Map(list.map((item) => [item.id, item]));
 const fold = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '').toLowerCase();

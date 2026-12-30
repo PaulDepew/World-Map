@@ -5,25 +5,35 @@ import { createLens } from './lens.js';
  * Films a painting. The reader's scroll is the reel: each line of the story has one shot, the camera arrives as the
  * line does, and it all but holds still while the line is read. A shot leaves out whatever stays as it was.
  */
-const STILL = { x: 50, y: 50, zoom: 1, focus: 0.5, blur: 0, ambient: 1, lamp: 0, glow: 0, dolly: 0, shade: 0.35, driftX: 0, driftY: 0 };
+export const STILL = { x: 50, y: 50, zoom: 1, focus: 0.5, blur: 0, ambient: 1, lamp: 0, lampX: 50, lampY: 50, reach: 3.5, glow: 0, dolly: 0, shade: 0.35, driftX: 0, driftY: 0, air: 1, storm: 0, shake: 0 };
 const LENSES = 2; // two paintings can be on the screen at once, as one gives way to the next
+// Where in its stretch of the reel a caption is up, and when the camera has come to rest behind it.
+const UP = [0.08, 0.84];
+const RESTS = [0.16, 0.8];
 
-/** Shots spread along the reel, from the places of the lines on it. Everything is a share of the whole, from 0 to 1. */
+/**
+ * Lays the shots along the reel: one to open on, one for each caption, and one or more for the end. A painting with no
+ * words shares its shots out evenly. `cues` are the stretches of the captions. Everything is a share of the whole, 0 to 1.
+ */
 export function reel(shots, cues) {
   const whole = shots.reduce((list, shot) => [...list, { ...(list.at(-1) ?? STILL), ...shot }], []);
   const state = { ...whole[0] };
-  const line = gsap.timeline({ paused: true, defaults: { ease: 'power2.inOut' } });
+  const line = gsap.timeline({ paused: true, defaults: { ease: 'sine.inOut' } });
+  const within = ([from, to], share) => from + (to - from) * share;
+  const after = cues.length ? within(cues.at(-1), RESTS[1]) : 0;
+  const last = whole.length - 1 - cues.length; // how many shots come after the words
   let at = 0;
   whole.slice(1).forEach((shot, index) => {
     const cue = cues[index];
-    const arrives = cue ? cue[0] + (cue[1] - cue[0]) * 0.12 : 0.97;
+    const arrives = cue ? within(cue, RESTS[0]) : after + ((index + 1 - cues.length) / last) * (0.97 - after);
     line.to(state, { ...shot, duration: Math.max(0.001, arrives - at) }, at);
-    if (!cue) return;
-    // While the words are up, the camera only leans toward what comes next.
+    at = arrives;
     const next = whole[index + 2];
+    if (!cue || !next) return;
+    // While the words are up, the camera only leans toward what comes next.
     const lean = Object.fromEntries(Object.keys(shot).map((key) => [key, shot[key] + (next[key] - shot[key]) * 0.05]));
-    line.to(state, { ...lean, ease: 'none', duration: cue[1] - arrives }, arrives);
-    at = cue[1];
+    at = within(cue, RESTS[1]);
+    line.to(state, { ...lean, ease: 'none', duration: at - arrives }, arrives);
   });
   line.to({}, { duration: 0.0001 }, 1);
   return { state, line };
@@ -43,6 +53,14 @@ export function createFilms(root) {
     const { node, captions } = scene;
     const top = node.getBoundingClientRect().top;
     const length = node.offsetHeight - root.clientHeight;
+    for (const { words } of captions) { // a box no wider than its longest line
+      words.style.width = '';
+      const range = document.createRange();
+      range.selectNodeContents(words);
+      const lines = [...range.getClientRects()];
+      const style = getComputedStyle(words);
+      if (new Set(lines.map(({ top: line }) => Math.round(line))).size > 1) words.style.width = `${Math.ceil(Math.max(...lines.map(({ right }) => right)) - Math.min(...lines.map(({ left }) => left)) + parseFloat(style.paddingLeft) + parseFloat(style.paddingRight) + 5)}px`;
+    }
     const cues = captions.map(({ line, words }) => {
       const box = line.getBoundingClientRect();
       const rests = root.clientHeight - parseFloat(getComputedStyle(words).bottom);
@@ -64,7 +82,7 @@ export function createFilms(root) {
     lens.busy = true;
     scene.waiting = true;
     try {
-      const film = await lens.load(scene.paint, scene.depth);
+      const film = await lens.load(scene.paint, scene.depth, scene.plan);
       if (ended || !scene.near) { lens.free(film); lens.busy = false; return; }
       Object.assign(scene, { lens, film, shown: false });
       scene.view.append(lens.canvas);
@@ -104,16 +122,23 @@ export function createFilms(root) {
       if (Math.abs(scene.node.offsetHeight - height - scene.length) > 2) measure(scene); // the text has changed size
       const goal = Math.min(1, Math.max(0, -top / scene.length));
       // The camera has some weight: it follows the scroll and is never jerked by it.
-      scene.at = scene.shown ? scene.at + (goal - scene.at) * (1 - Math.exp(-gsap.ticker.deltaRatio(60) * 0.11)) : goal;
+      scene.at = scene.shown ? scene.at + (goal - scene.at) * (1 - Math.exp(-gsap.ticker.deltaRatio(60) * 0.085)) : goal;
       scene.captions.forEach(({ words }, index) => {
-        const up = goal > scene.cues[index][0] + (scene.cues[index][1] - scene.cues[index][0]) * 0.07 && goal < scene.cues[index][1] - 0.022;
+        const [from, to] = scene.cues[index];
+        const up = goal > from + (to - from) * UP[0] && goal < from + (to - from) * UP[1];
         if (words.classList.contains('is-up') !== up) words.classList.toggle('is-up', up); // the stylesheet fades it, so that words never wait for the painting
       });
       if (bottom < 0 || top > height) continue;
       scene.line.progress(scene.at);
       const { state } = scene;
-      const breath = { driftX: state.driftX + Math.sin(time * 0.31) * 0.004 - hand.x * 0.022, driftY: state.driftY + Math.sin(time * 0.23 + 1) * 0.003 + hand.y * 0.014 };
-      scene.lens.draw(scene.film, { ...state, ...breath }, scene.lamp, time);
+      const shake = state.shake * (Math.sin(time * 23) + Math.sin(time * 31 + 2)) * 0.35;
+      scene.lens.draw(scene.film, {
+        ...state,
+        x: state.x + shake,
+        y: state.y + shake * 0.6,
+        driftX: state.driftX + Math.sin(time * 0.31) * 0.004 - hand.x * 0.022,
+        driftY: state.driftY + Math.sin(time * 0.23 + 1) * 0.003 + hand.y * 0.014,
+      }, time);
       if (!scene.shown) { scene.shown = true; scene.node.classList.add('is-filmed'); gsap.fromTo(scene.lens.canvas, { opacity: 0 }, { opacity: 1, duration: 0.6 }); }
     }
   }
@@ -127,10 +152,9 @@ export function createFilms(root) {
   }, { root, rootMargin: '60% 0px' });
 
   for (const node of root.querySelectorAll('.panorama.is-film')) {
-    const { depth, shots, lamp } = JSON.parse(node.dataset.film);
-    const image = node.querySelector('.is-panorama img');
-    const captions = [...node.querySelectorAll('.panorama-lines p')].map((line) => ({ line, words: line.querySelector('.caption') }));
-    scenes.push({ node, shots, depth, lamp: lamp ?? [50, 50], paint: image.src, view: node.querySelector('.panorama-view'), captions, at: 0, near: false });
+    const { depth, shots, ...plan } = JSON.parse(node.dataset.film);
+    const captions = [...node.querySelectorAll('.cue')].map((line) => ({ line, words: line.firstElementChild }));
+    scenes.push({ node, shots, depth, plan, paint: node.querySelector('.is-panorama img').src, view: node.querySelector('.panorama-view'), captions, at: 0, near: false });
     watcher.observe(node);
   }
   addEventListener('pointermove', lean, { passive: true });
@@ -147,7 +171,7 @@ export function createFilms(root) {
     for (const scene of scenes) {
       giveBack(scene);
       scene.line?.kill();
-      for (const { words } of scene.captions) words.classList.remove('is-up');
+      for (const { words } of scene.captions) { words.classList.remove('is-up'); words.style.width = ''; }
     }
     for (const lens of lenses) lens.end();
   }

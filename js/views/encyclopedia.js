@@ -1,4 +1,5 @@
 import { h } from '../core/dom.js';
+import { enliven } from '../core/living.js';
 import { look } from '../core/look.js';
 import { routeTo } from '../core/router.js';
 
@@ -62,8 +63,9 @@ export function encyclopediaViews(atlas, { rule, star, heading, iconOf, quizCard
   /** A picture that opens larger when it is selected. */
   function figure(art, shape) {
     const image = (props) => h('img', { src: `assets/lore/${art.image}`, alt: art.alt, ...props });
-    return h('figure', { class: `figure${shape}` },
-      h('button', { type: 'button', class: 'figure-open', onclick: () => look(image()) }, h('span', { class: 'sr' }, 'Look closer: '), image({ loading: 'lazy' })),
+    const open = h('button', { type: 'button', class: 'figure-open', onclick: () => look(image()) }, h('span', { class: 'sr' }, 'Look closer: '), image({ loading: 'lazy' }));
+    if (art.depth) requestAnimationFrame(() => enliven(open, `assets/lore/${art.image}`, `assets/lore/${art.depth}`)); // once it is on the page
+    return h('figure', { class: `figure${shape}` }, open,
       (art.caption || art.source) && h('figcaption', {}, art.caption, art.source && [' From ', h('a', { href: partOf(art.source) }, atlas.story.get(art.source.story).title), '.']));
   }
   const partOf = ({ story, part }) => routeTo({ view: 'story', id: story, part: part > 1 ? part : undefined });

@@ -100,7 +100,7 @@ test('every picture in the encyclopedia loads and has words for those who cannot
   await open(page);
   const broken = await page.evaluate(async () => {
     const entries = await (await fetch('data/lore.json')).json();
-    const files = entries.flatMap((item) => [item.image, item.thumb, item.card, item.photo?.image, ...(item.read ?? []).map(({ image }) => image)].filter(Boolean).map((file) => [file, item.id]));
+    const files = entries.flatMap((item) => [item.image, item.depth, item.thumb, item.card, item.photo?.image, ...(item.read ?? []).map(({ image }) => image)].filter(Boolean).map((file) => [file, item.id]));
     const out = [];
     await Promise.all(files.map(async ([file, id]) => { const image = new Image(); image.src = `assets/lore/${file}`; try { await image.decode(); } catch { out.push(`${id}: ${file}`); } }));
     return [...out, ...entries.filter(({ image, alt }) => image && !alt).map(({ id }) => `${id}: no words`)];
@@ -128,4 +128,18 @@ test('a people of many peoples shows each of them', async ({ page }) => {
   await entry(page).locator('.family .is-portrait').filter({ hasText: 'Sunwalkers' }).click();
   await expect(page).toHaveTitle('Sunwalkers | Aeterno');
   await expect(entry(page).locator('.is-tale')).toHaveCount(2);
+});
+
+test('a picture gains depth where movement is welcome, stays a picture where it is not, and tidies up behind itself', async ({ page }) => {
+  await page.setViewportSize({ width: 700, height: 700 });
+  await open(page, '#/lore/rhemius');
+  await expect(entry(page).locator('.figure .film.is-drawn')).toHaveCount(1);
+  await expect(entry(page).getByRole('button', { name: /^Look closer/ })).toBeEnabled();
+  await open(page, '#/lore/thalara');
+  await expect(page.locator('.film')).toHaveCount(0);
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await open(page, '#/lore/aeryn');
+  await expect(entry(page).locator('.figure img')).toBeVisible();
+  await page.waitForTimeout(500);
+  await expect(page.locator('.film')).toHaveCount(0);
 });

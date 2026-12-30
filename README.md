@@ -36,7 +36,7 @@ All the writing is in `data/`. Edit the files on GitHub or in any text editor.
 - **Fill in a place that is in process.** Add a `body`, which is a list of paragraphs. The entry and its map marker change by themselves.
 - **Every other field is optional.** `lead`, `pop`, `people`, `trades`, `govern`, `leader`, `defenses`, `faith`, `fame`, `role` and `hooks` appear when they are present.
 - **Add to the encyclopedia.** An entry in `lore.json` needs an `id`, `name`, `cat` (a category from `atlas.json`), `group`, `kind`, `lead` and `body`. It may also have `sections`, `stats`, `quote`, `table`, `see` and an `image` from `assets/lore` with its `alt` text and a `caption`. A portrait also has a `thumb` for lists and a `card` for galleries, and a group with more than one card shows as a gallery. `shape` is `portrait` or `diagram` where the picture needs one. A section with a `family` list, as on the Church's page, sets portraits in the Church's own order, or in even rows with `even`.
-- **Suggest a story.** An entry's `read` list names up to three stories, each with its `story` id, the `part` to open, an `image` and a `why` in one line that gives nothing away. A picture taken from a story names it in `source`, and the caption links there. The story lists the entry in return. Pictures from the stories are in `assets/lore/scenes`
+- **Suggest a story.** An entry's `read` list names up to three stories, each with its `story` id, the `part` to open, an `image` and a `why` in one line that gives nothing away. A picture taken from a story names it in `source`, and the caption links there. The story lists the entry in return. Pictures from the stories are in `assets/lore/scenes`. A picture with a `depth` map leans with the pointer and catches the light, drawn by the same lens as the films (`js/core/living.js`)
 - **Links make themselves.** Write plain text. The first mention of any known name on a page becomes a link, and the page it leads to lists it under “Mentioned in”. If an entry goes by other names, list the exact phrases in its `match`. To stop a name from linking, add `"nolink": true`.
 - **Feature a page on a city.** Put its `id` in the city's `lore` list. For a short history, use the `tales` list.
 - **Link a quiz.** The quizzes are listed under `quizzes` in `atlas.json`. Each shows on the Encyclopedia page, on its category, in search, and on every entry in `lore.json` that names its `id` in a `quiz` field.
@@ -68,13 +68,15 @@ A block is one of these:
 
 ### Film a painting
 
-A `stage` may have a `film`, which gives the painting depth and moves a camera through it. It needs a `depth` map (a grey picture, white where things are near) and a list of `shots`: one to open on, one for each line, and one to end on. The camera arrives as a line does and all but holds still while it is read. A shot leaves out whatever stays as it was.
+A `stage` may have a `film`, which gives the painting depth and moves a camera through it. It needs a `depth` map (a grey picture, white where things are near) and a list of `shots`: one to open on, one for each caption, and one or more to end on. Each line is a caption. Long lines are cut into several by `cuts`, a list of the phrases that begin a new one. Beside them, `air` puts something between the near and the far (`rain`, `dust`, `stars`, `ash`, `mist` or `snow`), `light` is the kind of lamp (`fire`, `moon`, `pale`, `blood`, `wytch` or `violet`), `hue` is the color that glows (`gold`, `red` or `blue`), and `stir` keeps up to four soft patches moving, such as hair or water: where each is, how wide and high, how far it sways across and up, and how tight and fast its waves are. The camera arrives as a line does and all but holds still while it is read. A shot leaves out whatever stays as it was.
 
 | In a shot | Means |
 | --- | --- |
-| `x`, `y`, `zoom` | What the camera looks at, as percentages, and how close. 1 is the whole painting |
+| `x`, `y`, `zoom` | What the camera looks at, as percentages, and how close. 1 fills the window, and 0 fits the whole painting in |
 | `focus`, `blur` | How near the sharp part is, from 0 (far) to 1, and how soft the rest is. `0.02` is plenty |
-| `ambient`, `lamp`, `glow` | The light on everything, the light of the lamp, and the light of anything painted in gold. The film's own `lamp` says where the lamp stands |
+| `ambient`, `lamp`, `glow` | The light on everything, the light of the lamp, and the light of anything painted in the film's `hue` |
+| `lampX`, `lampY`, `reach` | Where the lamp stands, and how tight its pool of light is. 3 lights a room and 12 is a spotlight |
+| `air`, `storm`, `shake` | How much is in the air, how strong the far lightning is, and how unsteady the camera |
 | `driftX`, `driftY`, `dolly` | How far the camera has slid or pushed in, which moves the near against the far. `0.01` is enough to see |
 | `shade` | How dark the corners are |
 

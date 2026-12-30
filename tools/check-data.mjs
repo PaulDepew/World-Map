@@ -1,6 +1,7 @@
 // Checks the data files for broken links and missing fields: npm run check
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { cutLines } from '../js/reader/blocks.js';
 import { KINDS } from '../js/reader/ambience.js';
 import { indexStories } from './index-stories.mjs';
 
@@ -31,7 +32,7 @@ for (const entry of lore) {
   const where = `lore/${entry.id}`;
   expect(known.category.has(entry.cat), `${where}: no category "${entry.cat}"`);
   expect(entry.name && entry.kind && entry.group && entry.lead && entry.body?.length, `${where}: name, kind, group, lead and body are all needed`);
-  for (const file of [entry.image, entry.thumb, entry.card, entry.photo?.image]) expect(!file || existsSync(`${root}assets/lore/${file}`), `${where}: missing picture ${file}`);
+  for (const file of [entry.image, entry.depth, entry.thumb, entry.card, entry.photo?.image]) expect(!file || existsSync(`${root}assets/lore/${file}`), `${where}: missing picture ${file}`);
   expect((!entry.image || entry.alt) && (!entry.photo || entry.photo.alt), `${where}: a picture needs alt text`);
   for (const { id } of (entry.sections ?? []).flatMap(({ family = [] }) => family)) expect(known.lore.has(id) && lore.find((item) => item.id === id).card, `${where}: "${id}" needs an entry with a card to stand in a family`);
   expect(!entry.shape || ['portrait', 'diagram'].includes(entry.shape), `${where}: no picture shape "${entry.shape}"`);
@@ -54,7 +55,8 @@ for (const quiz of atlas.quizzes) {
 const moods = ['mist', 'shadow', 'stars', 'void', 'light', 'dread', 'gilded', 'frozen', 'blind', 'tavern'];
 const effects = ['dark', 'flood', 'violet', 'blue', 'pulse', 'invert', 'ring', 'clink', 'tremor'];
 const cameras = ['across', 'back', 'in', 'out', 'down', 'up', 'away'];
-const shotParts = ['x', 'y', 'zoom', 'focus', 'blur', 'ambient', 'lamp', 'glow', 'dolly', 'shade', 'driftX', 'driftY'];
+const shotParts = ['x', 'y', 'zoom', 'focus', 'blur', 'ambient', 'lamp', 'lampX', 'lampY', 'reach', 'glow', 'dolly', 'shade', 'driftX', 'driftY', 'air', 'storm', 'shake'];
+const airs = ['rain', 'dust', 'stars', 'ash', 'mist', 'snow'];
 const lights = ['sun', 'moon', 'fire', 'wytch', 'violet', 'pale', 'heaven'];
 const marks = ['coin', 'crown', 'eye', 'leaf', 'moon', 'mug', 'paw', 'pebble', 'rabbit', 'raven', 'star'];
 const weathers = Object.keys(KINDS);
@@ -71,8 +73,12 @@ stories.forEach((story, at) => {
   for (const { stage, lines, film } of blocks) {
     if (!film) continue;
     expect(existsSync(`${root}assets/stories/${film.depth}`), `${where}: the film of ${stage.src} has no depth map`);
-    expect(film.shots?.length === lines.length + 2, `${where}: the film of ${stage.src} needs a shot to open on, one for each line and one to end on`);
-    expect(film.shots.every((shot) => Object.entries(shot).every(([name, value]) => shotParts.includes(name) && Number.isFinite(value))), `${where}: the film of ${stage.src} has a shot that js/reader/film.js does not know`);
+    const captions = cutLines(lines, film.cuts ?? []).flat();
+    expect(captions.length === lines.length + (film.cuts?.length ?? 0), `${where}: the film of ${stage.src} cuts its lines at words that are not there, or not in that order`);
+    expect(film.shots?.length >= captions.length + 2, `${where}: the film of ${stage.src} needs a shot to open on, one for each of its ${captions.length} captions and one to end on`);
+    expect(film.shots.every((shot) => Object.entries(shot).every(([name, value]) => shotParts.includes(name) && Number.isFinite(value))), `${where}: the film of ${stage.src} has a shot with a part that js/reader/film.js does not know`);
+    expect([undefined, ...airs].includes(film.air) && [undefined, 'gold', 'red', 'blue'].includes(film.hue) && [undefined, 'fire', 'moon', 'pale', 'blood', 'wytch', 'violet'].includes(film.light), `${where}: the film of ${stage.src} has air, a hue or a light that js/reader/lens.js does not know`);
+    expect((film.stir ?? []).length <= 4 && (film.stir ?? []).every((patch) => patch.length >= 6 && patch.length <= 8), `${where}: the film of ${stage.src} may stir up to four patches, of six to eight numbers`);
     used.add(film.depth);
   }
   for (const { src, width, height, alt } of art) {

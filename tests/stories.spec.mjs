@@ -271,8 +271,8 @@ test('the tavern lamp burns lower as the night goes on, and is out when the hood
 
 test('a film moves a camera through the painting and holds each caption while it is read', async ({ page }) => {
   await page.setViewportSize({ width: 600, height: 460 }); // the tests draw without a graphics card
-  await open(page, '#/story/silverroots-and-starlight/film-1');
-  const film = page.locator('.panorama.is-film');
+  await open(page, '#/story/silverroots-and-starlight/film-18');
+  const film = page.locator('.panorama.is-film').last();
   await expect.poll(() => film.evaluate((node) => Math.abs(node.getBoundingClientRect().top))).toBeLessThan(3); // the address leads straight to it
   const to = (share) => film.evaluate((node, at) => { const root = document.querySelector('#reader'); const box = node.getBoundingClientRect(); root.scrollBy({ top: box.top + (box.height - root.clientHeight) * at, behavior: 'instant' }); }, share);
   await to(0.35);
@@ -301,10 +301,28 @@ test('a film moves a camera through the painting and holds each caption while it
 test('a painting is still shown, with its words, where it cannot be filmed', async ({ page }) => {
   await page.addInitScript(() => { const get = HTMLCanvasElement.prototype.getContext; HTMLCanvasElement.prototype.getContext = function context(kind, ...rest) { return kind.startsWith('webgl') ? null : get.call(this, kind, ...rest); }; });
   await open(page, '#/story/silverroots-and-starlight');
-  const film = page.locator('.panorama.is-film');
+  const film = page.locator('.panorama.is-film').last();
   await film.evaluate((node) => { const root = document.querySelector('#reader'); const box = node.getBoundingClientRect(); root.scrollBy({ top: box.top + (box.height - root.clientHeight) * 0.35, behavior: 'instant' }); });
   await page.waitForTimeout(800);
   await expect(film).not.toHaveClass(/is-filmed/);
   await expect(film.getByRole('img')).toHaveCSS('opacity', '1');
   await expect(film.locator('.caption').first()).toHaveCSS('opacity', '1');
+});
+
+test('a long line is read a phrase at a time, with every word kept and never two captions at once', async ({ page }) => {
+  await page.setViewportSize({ width: 600, height: 460 });
+  await open(page, '#/story/silverroots-and-starlight/film-10');
+  const text = await (await page.request.get('/data/stories/silverroots-and-starlight.json')).json();
+  const lines = text.parts.flatMap(({ scenes }) => scenes.flatMap(({ blocks }) => blocks.flatMap(({ stage, lines: each }) => (stage ? each : []))));
+  const shown = await page.locator('.is-film .panorama-lines p').evaluateAll((all) => all.map((line) => line.textContent.trim()));
+  expect(shown).toEqual(lines.map((line) => line.replace(/\*/g, '')));
+  const film = page.locator('.panorama.is-film').nth(9);
+  await expect(film).toHaveClass(/is-filmed/);
+  const cues = film.locator('.cue');
+  await expect(cues).toHaveCount(6);
+  for (const at of [0, 3, 5]) {
+    await cues.nth(at).evaluate((cue) => { const root = document.querySelector('#reader'); const box = cue.getBoundingClientRect(); root.scrollBy({ top: box.top - root.clientHeight * 0.45, behavior: 'instant' }); });
+    await expect(film.locator('.caption.is-up')).toHaveCount(1);
+    await expect(cues.nth(at).locator('.caption')).toHaveCSS('opacity', '1');
+  }
 });

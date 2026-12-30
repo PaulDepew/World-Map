@@ -68,17 +68,35 @@ const verse = (lines) => lines.map((line) => [h('span', { class: 'line' }, empha
  */
 function panorama({ stage: art, lines, ambience, camera = 'across', at = [50, 50], paper, lit, rest, film }, look) {
   const aside = lit && art.width < art.height * 1.5; // narrow enough to stand beside its words on a wide screen
-  const node = h('div', { class: `panorama ${art.width > art.height ? 'is-broad' : 'is-high'}${paper ? ' is-paper' : ''}${lit ? ' is-lit' : ''}${aside ? ' is-aside' : ''}${lines.length ? '' : ' is-silent'}${film ? ' is-film' : ''}`, 'data-film': film ? JSON.stringify({ ...film, depth: ROOT + film.depth }) : null, 'data-camera': camera, 'data-light': lit ?? null },
+  const cues = film && (film.cuts ? cutLines(lines, film.cuts) : lines.map((line) => [line]));
+  const node = h('div', { class: `panorama ${art.width > art.height ? 'is-broad' : 'is-high'}${paper ? ' is-paper' : ''}${lit ? ' is-lit' : ''}${aside ? ' is-aside' : ''}${lines.length ? '' : ' is-silent'}${film ? ' is-film' : ''}${film?.air ? ' has-air' : ''}`, 'data-film': film ? JSON.stringify({ ...film, cuts: undefined, paper: Boolean(paper || lit), depth: ROOT + film.depth }) : null, 'data-camera': camera, 'data-light': lit ?? null },
     h('div', { class: 'panorama-view' }, drawing({ ...art, layout: 'panorama' }, look), ambience && h('canvas', { class: 'weather', 'aria-hidden': 'true', 'data-ambience': ambience })),
-    h('div', { class: 'panorama-lines' }, lines.map((line) => {
+    h('div', { class: 'panorama-lines' }, lines.map((line, index) => {
       const words = Array.isArray(line) ? verse(line) : emphasis(line);
-      return h('p', { class: Array.isArray(line) ? 'stanza' : null, 'data-line': '' }, film ? h('span', { class: 'caption' }, words) : words);
+      return h('p', { class: Array.isArray(line) ? 'stanza' : null, 'data-line': '' }, film ? cues[index].map((cut) => [h('span', { class: 'cue' }, h('span', { class: 'caption' }, Array.isArray(cut) ? words : emphasis(cut))), ' ']) : words);
     })),
     // Where the words have gone and the whole painting is seen. Play rests here.
     h('div', { class: 'panorama-end', 'aria-hidden': 'true', 'data-hold': rest ?? null, 'data-arrive': 'slow' }));
+  if (film) node.style.setProperty('--after', film.shots.length - 1 - cues.flat().length); // how many shots come after the words
   node.style.setProperty('--x', `${at[0]}%`);
   node.style.setProperty('--y', `${at[1]}%`);
   return node;
+}
+
+/** Long lines are read a phrase at a time. Each phrase in `cuts` begins a new caption, and no word is changed. */
+export function cutLines(lines, cuts) {
+  let rest = [...cuts];
+  return lines.map((line) => {
+    const parts = [];
+    let left = line;
+    while (rest.length && typeof left === 'string' && left.indexOf(rest[0], 1) > 0) {
+      const at = left.indexOf(rest[0], 1);
+      parts.push(left.slice(0, at).trimEnd());
+      left = left.slice(at);
+      rest = rest.slice(1);
+    }
+    return [...parts, left];
+  });
 }
 
 /** Pebbles in a row, one for each person who came to a wall and was not let in. */

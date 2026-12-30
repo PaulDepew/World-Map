@@ -62,7 +62,7 @@ export function createPlayer(root, preferences) {
     if (first.matches('.is-half')) return { from, to: items[from + 1]?.matches('.is-half') ? from + 1 : from, hold: 2300 + extra(first) };
     if (first.matches('.coin-table')) return { from, to: from, hold: 2200 };
     if (first.matches('.art') && getComputedStyle(first).float === 'none') return { from, to: from, hold: (first.matches('.is-panorama') ? 3000 : first.matches('.is-bust, .is-left, .is-right') ? 1500 : 2300) + extra(first) };
-    if (isAlone(first)) return { from, to: from, hold: Math.max(1200, read(first) + (first.matches('.beat, .voice') ? 1900 : first.matches('.shout') ? 900 : first.closest('.is-film') ? 2200 : 500)) + extra(first) };
+    if (isAlone(first)) return { from, to: from, hold: Math.max(1200, read(first) + (first.matches('.beat, .voice') ? 1900 : first.matches('.shout') ? 900 : first.closest('.is-film') ? 1500 * first.querySelectorAll('.cue').length : 500)) + extra(first) };
 
     // Short paragraphs are read together, and a drawing beside the text belongs to it.
     let to = from;
@@ -91,9 +91,13 @@ export function createPlayer(root, preferences) {
     const pinned = preferences.state.motion && first.closest('.panorama');
     if (pinned && first.matches('.art')) return { views: 1, top: root.scrollTop + pinned.getBoundingClientRect().top + 2 };
     if (first.matches('.panorama-end')) return { views: 1, top: root.scrollTop + first.getBoundingClientRect().bottom - root.clientHeight - 1 };
-    if (pinned && pinned.matches('.is-film')) { // a caption holds its place, so any point while it is up will do
-      const box = first.getBoundingClientRect();
-      return { views: 1, top: root.scrollTop + box.top - root.clientHeight * 0.3 + (box.height - root.clientHeight) / 2 };
+    if (pinned && pinned.matches('.is-film')) { // one view for each caption, for as long as its share of the words
+      const cues = [...first.querySelectorAll('.cue')];
+      const cue = cues[Math.min(view, cues.length - 1)];
+      const box = cue.getBoundingClientRect();
+      const words = cue.firstElementChild;
+      const rests = root.clientHeight - parseFloat(getComputedStyle(words).bottom);
+      return { views: cues.length, share: (wordsIn(cue) + 3) / (wordsIn(first) + 3 * cues.length), top: root.scrollTop + box.top + words.offsetHeight - rests + (box.height - words.offsetHeight) * 0.5 };
     }
     const boxes = items.slice(from, to + 1).map((each) => each.getBoundingClientRect());
     const high = Math.min(...boxes.map(({ top }) => top));
@@ -136,13 +140,14 @@ export function createPlayer(root, preferences) {
     stop.hold /= SPEED;
     // Pictures further on are fetched now, so that they are there when the page arrives.
     for (const each of items.slice(from, stop.to + 7)) for (const image of each.querySelectorAll('img[loading="lazy"]')) image.loading = 'eager';
-    const { views, top } = place(stop);
+    const { views, top, share = 1 / views } = place(stop);
     stop.views = views;
+    stop.length = stop.hold * share;
     stop.view = Math.min(view, views - 1);
     strayed = false;
     light(items.slice(stop.from, stop.to + 1));
     glide(views === 1 ? top : place(stop).top, items[from].dataset.arrive, () => {
-      clock = line.animate([{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }], { duration: stop.hold / stop.views, fill: 'forwards' });
+      clock = line.animate([{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }], { duration: stop.length, fill: 'forwards' });
       clock.onfinish = () => { if (stop.view + 1 < stop.views) go(stop.from, stop.view + 1); else { past.push(stop.from); go(stop.to + 1); } };
       if (!playing) clock.pause();
     });
@@ -189,7 +194,7 @@ export function createPlayer(root, preferences) {
 
   function next() {
     if (!stop || strayed) { past = []; go(Math.min(here() + 1, items.length - 1)); return; }
-    if (playing && clock && Number(clock.currentTime) < 0.55 * (stop.hold / stop.views)) learn(1.06);
+    if (playing && clock && Number(clock.currentTime) < 0.55 * stop.length) learn(1.06);
     if (stop.view + 1 < stop.views) { go(stop.from, stop.view + 1); return; }
     past.push(stop.from);
     go(stop.to + 1);

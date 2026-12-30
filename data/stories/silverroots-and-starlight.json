@@ -23,7 +23,100 @@
         0
        ],
        "hold": 4,
-       "rest": 3
+       "rest": 3,
+       "film": {
+        "depth": "silverroots-and-starlight/bar-depth.webp",
+        "air": "rain",
+        "light": "moon",
+        "stir": [
+         [
+          42,
+          54,
+          9,
+          12,
+          3.0,
+          1.2,
+          1.5,
+          1.3
+         ],
+         [
+          45,
+          92,
+          34,
+          8,
+          1.8,
+          0.9,
+          5,
+          2.2
+         ],
+         [
+          27,
+          75,
+          9,
+          9,
+          1.8,
+          0.6,
+          1.6,
+          1.4
+         ]
+        ],
+        "shots": [
+         {
+          "x": 34,
+          "y": 92,
+          "zoom": 1.5,
+          "blur": 0.012,
+          "ambient": 0.5,
+          "glow": 0.81,
+          "lamp": 0.5,
+          "lampX": 29,
+          "lampY": 14,
+          "shade": 0.5,
+          "driftX": -0.012,
+          "focus": 0.41
+         },
+         {
+          "x": 28,
+          "y": 74,
+          "zoom": 1.55,
+          "ambient": 0.62,
+          "glow": 0.43,
+          "driftX": 0.006,
+          "focus": 0.29
+         },
+         {
+          "x": 72,
+          "y": 46,
+          "zoom": 1.45,
+          "ambient": 0.6,
+          "glow": 0.68,
+          "blur": 0.006,
+          "focus": 0.16
+         },
+         {
+          "x": 62,
+          "y": 12,
+          "zoom": 1.5,
+          "blur": 0.012,
+          "ambient": 0.75,
+          "glow": 0.31,
+          "storm": 0.5,
+          "driftX": 0.01,
+          "focus": 0.0
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "blur": 0.0,
+          "ambient": 0.82,
+          "glow": 0.37,
+          "storm": 0,
+          "shade": 0.3,
+          "focus": 0.1
+         }
+        ]
+       }
       },
       {
        "stage": {
@@ -42,7 +135,86 @@
         0
        ],
        "hold": 3,
-       "rest": 3
+       "rest": 3,
+       "film": {
+        "depth": "silverroots-and-starlight/drinking-depth.webp",
+        "air": "dust",
+        "cuts": [
+         "that groaned"
+        ],
+        "stir": [
+         [
+          19,
+          9,
+          10,
+          9,
+          1.2,
+          0.6,
+          1,
+          1.1
+         ]
+        ],
+        "shots": [
+         {
+          "x": 20,
+          "y": 12,
+          "zoom": 1.75,
+          "blur": 0.012,
+          "ambient": 0.28,
+          "lamp": 1.3,
+          "lampX": 20,
+          "lampY": 12,
+          "reach": 2,
+          "glow": 0.56,
+          "shade": 0.5,
+          "focus": 0.22
+         },
+         {
+          "x": 24,
+          "y": 46,
+          "zoom": 1.45,
+          "ambient": 0.55,
+          "lamp": 1.2,
+          "lampY": 22,
+          "glow": 0.31,
+          "driftX": 0.01,
+          "focus": 0.18
+         },
+         {
+          "x": 26,
+          "y": 82,
+          "zoom": 1.8,
+          "ambient": 0.6,
+          "lampY": 60,
+          "lampX": 30,
+          "shake": 0.25,
+          "blur": 0.009,
+          "focus": 0.49
+         },
+         {
+          "x": 50,
+          "y": 38,
+          "zoom": 1.05,
+          "blur": 0.0,
+          "ambient": 0.7,
+          "lampX": 20,
+          "lampY": 14,
+          "shake": 0,
+          "glow": 0.37,
+          "driftX": -0.008,
+          "focus": 0.15
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.75,
+          "lamp": 1,
+          "shade": 0.3,
+          "focus": 0.19
+         }
+        ]
+       }
       },
       {
        "stage": {
@@ -61,7 +233,85 @@
         47
        ],
        "hold": 2.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "silverroots-and-starlight/baby-depth.webp",
+        "air": "dust",
+        "cuts": [
+         "They don’t",
+         "They come out"
+        ],
+        "stir": [
+         [
+          17,
+          37,
+          12,
+          8,
+          3.0,
+          3.0,
+          1.6,
+          3
+         ]
+        ],
+        "shots": [
+         {
+          "x": 33,
+          "y": 24,
+          "zoom": 1.5,
+          "blur": 0.009,
+          "ambient": 0.62,
+          "lamp": 1,
+          "lampX": 17,
+          "lampY": 38,
+          "shade": 0.45,
+          "focus": 0.11
+         },
+         {
+          "x": 38,
+          "y": 28,
+          "zoom": 1.25,
+          "ambient": 0.7,
+          "driftX": 0.008,
+          "focus": 0.09
+         },
+         {
+          "x": 43,
+          "y": 47,
+          "zoom": 2.3,
+          "blur": 0.018,
+          "ambient": 0.78,
+          "dolly": 0.02,
+          "focus": 0.21
+         },
+         {
+          "x": 33,
+          "y": 45,
+          "zoom": 2.35,
+          "ambient": 0.6,
+          "glow": 0.93,
+          "lampX": 33,
+          "lampY": 43,
+          "reach": 8,
+          "blur": 0.021,
+          "driftX": 0.012,
+          "focus": 0.17
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "blur": 0.0,
+          "ambient": 0.82,
+          "glow": 0.31,
+          "lampX": 17,
+          "lampY": 38,
+          "reach": 3.5,
+          "lamp": 0.6,
+          "shade": 0.3,
+          "focus": 0.15
+         }
+        ]
+       }
       },
       {
        "stage": {
@@ -79,7 +329,121 @@
         20
        ],
        "hold": 2.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "silverroots-and-starlight/kid-depth.webp",
+        "light": "pale",
+        "cuts": [
+         "Said the lad",
+         "but it turned",
+         "Full silver",
+         "Know what"
+        ],
+        "stir": [
+         [
+          54,
+          9,
+          17,
+          13,
+          6.0,
+          3.6,
+          2.2,
+          2.6
+         ],
+         [
+          17,
+          79,
+          9,
+          9,
+          1.8,
+          2.4,
+          2,
+          3
+         ],
+         [
+          50,
+          60,
+          28,
+          20,
+          1.2,
+          0.6,
+          1.2,
+          0.9
+         ]
+        ],
+        "shots": [
+         {
+          "x": 84,
+          "y": 76,
+          "zoom": 1.8,
+          "blur": 0.009,
+          "ambient": 0.75,
+          "driftX": 0.008,
+          "focus": 0.42
+         },
+         {
+          "x": 25,
+          "y": 24,
+          "zoom": 1.9,
+          "blur": 0.012,
+          "ambient": 0.85,
+          "focus": 0.44
+         },
+         {
+          "x": 50,
+          "y": 22,
+          "zoom": 2.1,
+          "ambient": 0.6,
+          "lamp": 0.4,
+          "lampX": 50,
+          "lampY": 22,
+          "reach": 6,
+          "focus": 0.42
+         },
+         {
+          "x": 53,
+          "y": 8,
+          "zoom": 2.1,
+          "ambient": 0.62,
+          "lamp": 0.9,
+          "lampX": 54,
+          "lampY": 10,
+          "driftY": 0.008,
+          "focus": 0.43
+         },
+         {
+          "x": 52,
+          "y": 18,
+          "zoom": 1.4,
+          "ambient": 0.6,
+          "lamp": 1.3,
+          "reach": 4,
+          "dolly": 0.03,
+          "focus": 0.41
+         },
+         {
+          "x": 78,
+          "y": 30,
+          "zoom": 2.1,
+          "blur": 0.018,
+          "ambient": 0.92,
+          "lamp": 0.2,
+          "dolly": 0,
+          "driftX": -0.01,
+          "focus": 0.22
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "blur": 0.0,
+          "ambient": 0.95,
+          "lamp": 0.3,
+          "shade": 0.25,
+          "focus": 0.49
+         }
+        ]
+       }
       },
       {
        "stage": {
@@ -100,7 +464,163 @@
         0
        ],
        "hold": 2.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "silverroots-and-starlight/stare-depth.webp",
+        "air": "rain",
+        "hue": "blue",
+        "light": "moon",
+        "cuts": [
+         "Sparkle",
+         "Look into",
+         "Or who you are",
+         "Or where",
+         "your sins"
+        ],
+        "stir": [
+         [
+          50,
+          6,
+          46,
+          14,
+          1.8,
+          1.2,
+          1.5,
+          0.9
+         ],
+         [
+          52,
+          66,
+          22,
+          9,
+          2.4,
+          2.4,
+          2,
+          1.6
+         ],
+         [
+          88,
+          57,
+          14,
+          10,
+          3.0,
+          2.4,
+          2,
+          1.7
+         ],
+         [
+          64,
+          90,
+          12,
+          14,
+          1.8,
+          0.6,
+          5,
+          2.2
+         ]
+        ],
+        "shots": [
+         {
+          "x": 50,
+          "y": 4,
+          "zoom": 1.5,
+          "ambient": 0.5,
+          "shade": 0.5,
+          "focus": 0.48
+         },
+         {
+          "x": 50,
+          "y": 7,
+          "zoom": 1.35,
+          "ambient": 0.62,
+          "lamp": 0.5,
+          "lampX": 50,
+          "lampY": 4,
+          "focus": 0.46
+         },
+         {
+          "x": 50,
+          "y": 14,
+          "zoom": 1.75,
+          "ambient": 0.55,
+          "glow": 0.99,
+          "lampY": 14,
+          "focus": 0.41
+         },
+         {
+          "x": 37,
+          "y": 14,
+          "zoom": 3,
+          "ambient": 0.42,
+          "glow": 1.36,
+          "blur": 0.012,
+          "dolly": 0.05,
+          "focus": 0.42
+         },
+         {
+          "x": 37,
+          "y": 14,
+          "zoom": 3.3,
+          "blur": 0.042,
+          "ambient": 0.3,
+          "glow": 1.86,
+          "focus": 0.1
+         },
+         {
+          "x": 26,
+          "y": 60,
+          "zoom": 1.7,
+          "blur": 0.012,
+          "ambient": 0.85,
+          "glow": 0.0,
+          "dolly": 0,
+          "lamp": 0.5,
+          "lampX": 23,
+          "lampY": 35,
+          "focus": 0.41
+         },
+         {
+          "x": 26,
+          "y": 56,
+          "zoom": 2.7,
+          "blur": 0.018,
+          "ambient": 0.95,
+          "driftX": 0.008,
+          "focus": 0.4
+         },
+         {
+          "x": 50,
+          "y": 13,
+          "zoom": 1.3,
+          "blur": 0.0,
+          "ambient": 0.55,
+          "glow": 1.24,
+          "lampX": 50,
+          "lampY": 14,
+          "focus": 0.42
+         },
+         {
+          "x": 66,
+          "y": 68,
+          "zoom": 1.6,
+          "ambient": 0.85,
+          "glow": 0.5,
+          "lampX": 66,
+          "lampY": 80,
+          "driftX": -0.012,
+          "focus": 0.2
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.88,
+          "glow": 0.56,
+          "shade": 0.3,
+          "focus": 0.01
+         }
+        ]
+       }
       },
       {
        "text": "They wheezed into their mugs, half from laughter, half from age. Ale splashed like a storm tide across the table.",
@@ -132,9 +652,151 @@
         50,
         0
        ],
-       "effect": "tremor",
        "hold": 3,
-       "rest": 3
+       "rest": 3,
+       "film": {
+        "depth": "silverroots-and-starlight/artorius-depth.webp",
+        "air": "stars",
+        "light": "moon",
+        "cuts": [
+         "Walked into",
+         "with nothin’",
+         "and sheer",
+         "Swung once",
+         "Sneezed"
+        ],
+        "stir": [
+         [
+          14,
+          22,
+          24,
+          26,
+          4.2,
+          2.4,
+          1.5,
+          0.5
+         ],
+         [
+          85,
+          22,
+          24,
+          26,
+          -4.2,
+          2.4,
+          1.5,
+          0.5
+         ],
+         [
+          80,
+          68,
+          22,
+          16,
+          6.6,
+          3.0,
+          2,
+          1.8
+         ]
+        ],
+        "shots": [
+         {
+          "x": 83,
+          "y": 14,
+          "zoom": 1.5,
+          "blur": 0.012,
+          "ambient": 0.3,
+          "storm": 1.4,
+          "shade": 0.55,
+          "air": 0,
+          "driftX": 0.012,
+          "focus": 0.23
+         },
+         {
+          "x": 50,
+          "y": 20,
+          "zoom": 1,
+          "blur": 0.0,
+          "ambient": 0.5,
+          "storm": 1.2,
+          "air": 0.35,
+          "lamp": 0.6,
+          "lampX": 50,
+          "lampY": 22,
+          "dolly": 0.05,
+          "focus": 0.0
+         },
+         {
+          "x": 50,
+          "y": 58,
+          "zoom": 1.05,
+          "ambient": 0.55,
+          "storm": 1,
+          "dolly": -0.03,
+          "air": 0.3,
+          "focus": 0.58
+         },
+         {
+          "x": 27,
+          "y": 84,
+          "zoom": 2.1,
+          "blur": 0.012,
+          "ambient": 0.7,
+          "storm": 0.4,
+          "lampX": 28,
+          "lampY": 80,
+          "air": 0,
+          "focus": 0.65
+         },
+         {
+          "x": 50,
+          "y": 51,
+          "zoom": 2.7,
+          "blur": 0.018,
+          "ambient": 0.78,
+          "storm": 0.2,
+          "lampX": 60,
+          "lampY": 45,
+          "focus": 0.55
+         },
+         {
+          "x": 50,
+          "y": 12,
+          "zoom": 1.3,
+          "blur": 0.0,
+          "ambient": 0.62,
+          "air": 1.6,
+          "storm": 0.4,
+          "shake": 0.25,
+          "lampX": 50,
+          "lampY": 10,
+          "lamp": 1,
+          "focus": 0.0
+         },
+         {
+          "x": 90,
+          "y": 55,
+          "zoom": 1.9,
+          "blur": 0.012,
+          "ambient": 0.8,
+          "air": 0.2,
+          "shake": 0,
+          "lampX": 92,
+          "lampY": 58,
+          "lamp": 0.5,
+          "focus": 0.16
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "blur": 0.0,
+          "ambient": 0.88,
+          "air": 0.7,
+          "storm": 0.3,
+          "shade": 0.3,
+          "focus": 0.5
+         }
+        ]
+       }
       },
       {
        "stage": {
@@ -151,7 +813,91 @@
         40
        ],
        "hold": 2.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "silverroots-and-starlight/owls-depth.webp",
+        "air": "dust",
+        "light": "moon",
+        "cuts": [
+         "and taught",
+         "— if you"
+        ],
+        "stir": [
+         [
+          73,
+          38,
+          9,
+          16,
+          1.8,
+          1.2,
+          1,
+          0.9
+         ]
+        ],
+        "shots": [
+         {
+          "x": 69,
+          "y": 28,
+          "zoom": 2.3,
+          "blur": 0.012,
+          "ambient": 0.6,
+          "lamp": 0.8,
+          "lampX": 87,
+          "lampY": 14,
+          "glow": 0.37,
+          "focus": 0.44
+         },
+         {
+          "x": 68,
+          "y": 42,
+          "zoom": 1.6,
+          "ambient": 0.72,
+          "focus": 0.41
+         },
+         {
+          "x": 28,
+          "y": 48,
+          "zoom": 1.35,
+          "blur": 0.006,
+          "ambient": 0.75,
+          "lampX": 40,
+          "driftX": 0.014,
+          "focus": 0.36
+         },
+         {
+          "x": 90,
+          "y": 42,
+          "zoom": 2.3,
+          "blur": 0.015,
+          "ambient": 0.82,
+          "lampX": 87,
+          "driftX": -0.01,
+          "focus": 0.17
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 1,
+          "blur": 0.0,
+          "ambient": 0.86,
+          "driftX": 0,
+          "focus": 0.32
+         },
+         {
+          "x": 35,
+          "y": 84,
+          "zoom": 3,
+          "blur": 0.018,
+          "ambient": 0.72,
+          "lamp": 0.9,
+          "lampX": 36,
+          "lampY": 78,
+          "reach": 9,
+          "shade": 0.5,
+          "focus": 0.47
+         }
+        ]
+       }
       },
       {
        "stage": {
@@ -168,9 +914,126 @@
         50,
         30
        ],
-       "effect": "tremor",
        "hold": 2,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "silverroots-and-starlight/griffon-depth.webp",
+        "light": "pale",
+        "cuts": [
+         "And I once",
+         "Drunk.",
+         "Thought it"
+        ],
+        "stir": [
+         [
+          80,
+          24,
+          20,
+          24,
+          5.4,
+          8.4,
+          1,
+          2.6
+         ],
+         [
+          32,
+          16,
+          14,
+          20,
+          5.4,
+          7.2,
+          1,
+          2.6
+         ],
+         [
+          96,
+          50,
+          7,
+          12,
+          8.4,
+          3.6,
+          1.4,
+          2.2
+         ],
+         [
+          29,
+          25,
+          8,
+          9,
+          3.0,
+          2.4,
+          2,
+          3
+         ]
+        ],
+        "shots": [
+         {
+          "x": 11,
+          "y": 38,
+          "zoom": 2.2,
+          "blur": 0.012,
+          "ambient": 0.85,
+          "focus": 0.22
+         },
+         {
+          "x": 11,
+          "y": 36,
+          "zoom": 2.5,
+          "ambient": 0.9,
+          "focus": 0.22
+         },
+         {
+          "x": 43,
+          "y": 28,
+          "zoom": 1.45,
+          "blur": 0.006,
+          "ambient": 0.9,
+          "shake": 0.55,
+          "dolly": 0.03,
+          "focus": 0.58
+         },
+         {
+          "x": 33,
+          "y": 23,
+          "zoom": 2.4,
+          "shake": 0.4,
+          "blur": 0.015,
+          "dolly": 0,
+          "focus": 0.59
+         },
+         {
+          "x": 52,
+          "y": 17,
+          "zoom": 2.6,
+          "shake": 0.7,
+          "ambient": 0.85,
+          "glow": 0.31,
+          "blur": 0.018,
+          "focus": 0.67
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 1,
+          "shake": 0.15,
+          "blur": 0.0,
+          "ambient": 0.95,
+          "glow": 0.12,
+          "shade": 0.25,
+          "focus": 0.69
+         },
+         {
+          "x": 11,
+          "y": 36,
+          "zoom": 2.6,
+          "shake": 0,
+          "blur": 0.018,
+          "ambient": 0.9,
+          "shade": 0.45,
+          "focus": 0.22
+         }
+        ]
+       }
       },
       {
        "stage": {
@@ -189,7 +1052,142 @@
         0
        ],
        "hold": 3,
-       "rest": 3
+       "rest": 3,
+       "film": {
+        "depth": "silverroots-and-starlight/rhondys-depth.webp",
+        "air": "ash",
+        "light": "moon",
+        "cuts": [
+         "Rhondys —",
+         "Won a war",
+         "Didn’t smile",
+         "Banished"
+        ],
+        "stir": [
+         [
+          12,
+          55,
+          16,
+          26,
+          4.2,
+          3.0,
+          1.6,
+          1.2
+         ],
+         [
+          60,
+          48,
+          42,
+          5,
+          3.0,
+          2.4,
+          3,
+          2
+         ],
+         [
+          76,
+          15,
+          22,
+          6,
+          1.8,
+          1.2,
+          4,
+          1.6
+         ],
+         [
+          32,
+          14,
+          14,
+          16,
+          3.0,
+          1.2,
+          1.4,
+          1
+         ]
+        ],
+        "shots": [
+         {
+          "x": 36,
+          "y": 34,
+          "zoom": 2.8,
+          "blur": 0.024,
+          "ambient": 0.35,
+          "lamp": 0.9,
+          "lampX": 36,
+          "lampY": 34,
+          "reach": 12,
+          "shade": 0.55,
+          "air": 0.4,
+          "focus": 0.52
+         },
+         {
+          "x": 36,
+          "y": 34,
+          "zoom": 2.4,
+          "ambient": 0.45,
+          "reach": 7,
+          "focus": 0.52
+         },
+         {
+          "x": 33,
+          "y": 33,
+          "zoom": 1.35,
+          "blur": 0.006,
+          "ambient": 0.6,
+          "reach": 3.5,
+          "lamp": 0.6,
+          "lampY": 26,
+          "focus": 0.51
+         },
+         {
+          "x": 74,
+          "y": 58,
+          "zoom": 1.45,
+          "blur": 0.009,
+          "ambient": 0.78,
+          "air": 1.2,
+          "driftX": 0.012,
+          "lampX": 70,
+          "lampY": 45,
+          "focus": 0.09
+         },
+         {
+          "x": 33,
+          "y": 28,
+          "zoom": 3,
+          "blur": 0.024,
+          "ambient": 0.7,
+          "air": 0.3,
+          "lampX": 45,
+          "lampY": 24,
+          "driftX": 0,
+          "focus": 0.52
+         },
+         {
+          "x": 60,
+          "y": 13,
+          "zoom": 1.15,
+          "blur": 0.009,
+          "ambient": 0.72,
+          "lamp": 1,
+          "lampX": 77,
+          "lampY": 14,
+          "driftX": -0.012,
+          "focus": 0.0
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "blur": 0.0,
+          "ambient": 0.85,
+          "air": 0.8,
+          "lamp": 0.5,
+          "shade": 0.3,
+          "focus": 0.04
+         }
+        ]
+       }
       },
       {
        "stage": {
@@ -208,7 +1206,157 @@
         73
        ],
        "hold": 3,
-       "rest": 3
+       "rest": 3,
+       "film": {
+        "depth": "silverroots-and-starlight/rhemius-depth.webp",
+        "air": "rain",
+        "hue": "red",
+        "light": "moon",
+        "cuts": [
+         "Went to",
+         "Spoke to wind,",
+         "slept on",
+         "But he left",
+         "Still out there."
+        ],
+        "stir": [
+         [
+          14,
+          55,
+          20,
+          22,
+          9.6,
+          4.2,
+          2,
+          3.4
+         ],
+         [
+          24,
+          13,
+          16,
+          8,
+          7.2,
+          3.6,
+          2.2,
+          3.6
+         ],
+         [
+          84,
+          74,
+          18,
+          18,
+          4.2,
+          5.4,
+          2,
+          1.7
+         ],
+         [
+          80,
+          18,
+          22,
+          18,
+          3.6,
+          1.8,
+          1.3,
+          0.5
+         ]
+        ],
+        "shots": [
+         {
+          "x": 84,
+          "y": 50,
+          "zoom": 1.6,
+          "blur": 0.009,
+          "ambient": 0.34,
+          "storm": 1.5,
+          "shade": 0.55,
+          "focus": 0.04
+         },
+         {
+          "x": 40,
+          "y": 15,
+          "zoom": 2.1,
+          "blur": 0.015,
+          "ambient": 0.55,
+          "storm": 0.7,
+          "lamp": 0.5,
+          "lampX": 60,
+          "lampY": 10,
+          "focus": 0.5
+         },
+         {
+          "x": 45,
+          "y": 22,
+          "zoom": 1.15,
+          "blur": 0.0,
+          "ambient": 0.55,
+          "storm": 1.6,
+          "shake": 0.25,
+          "dolly": 0.05,
+          "focus": 0.0
+         },
+         {
+          "x": 78,
+          "y": 14,
+          "zoom": 1.5,
+          "blur": 0.012,
+          "ambient": 0.68,
+          "storm": 0.8,
+          "shake": 0,
+          "dolly": 0,
+          "driftX": 0.014,
+          "focus": 0.0
+         },
+         {
+          "x": 34,
+          "y": 90,
+          "zoom": 1.75,
+          "blur": 0.012,
+          "ambient": 0.72,
+          "storm": 0.3,
+          "lamp": 0.9,
+          "lampX": 34,
+          "lampY": 84,
+          "driftX": 0,
+          "focus": 0.87
+         },
+         {
+          "x": 54,
+          "y": 74,
+          "zoom": 2.7,
+          "blur": 0.027,
+          "ambient": 0.42,
+          "glow": 1.05,
+          "storm": 0.2,
+          "lampX": 54,
+          "lampY": 70,
+          "reach": 9,
+          "focus": 0.35
+         },
+         {
+          "x": 54,
+          "y": 71,
+          "zoom": 1.7,
+          "blur": 0.012,
+          "ambient": 0.55,
+          "glow": 0.87,
+          "storm": 0.6,
+          "reach": 4,
+          "focus": 0.01
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "blur": 0.0,
+          "ambient": 0.82,
+          "glow": 0.28,
+          "storm": 0.6,
+          "shade": 0.3,
+          "focus": 0.44
+         }
+        ]
+       }
       },
       {
        "stage": {
@@ -228,7 +1376,178 @@
         0
        ],
        "hold": 3,
-       "rest": 3
+       "rest": 3,
+       "film": {
+        "depth": "silverroots-and-starlight/aeryn-depth.webp",
+        "air": "dust",
+        "hue": "red",
+        "cuts": [
+         "Or maybe",
+         "Walked like",
+         "Eyes like",
+         "Spoke ten",
+         "One pissed",
+         "just by passin’"
+        ],
+        "stir": [
+         [
+          20,
+          68,
+          20,
+          15,
+          5.4,
+          2.4,
+          1.6,
+          2.2
+         ],
+         [
+          56,
+          70,
+          9,
+          14,
+          4.2,
+          1.8,
+          1.6,
+          2.2
+         ],
+         [
+          7,
+          17,
+          8,
+          8,
+          2.4,
+          3.0,
+          2,
+          3.2
+         ],
+         [
+          38,
+          9,
+          9,
+          6,
+          3.0,
+          1.2,
+          2,
+          1.4
+         ]
+        ],
+        "shots": [
+         {
+          "x": 42,
+          "y": 93,
+          "zoom": 1.6,
+          "blur": 0.012,
+          "ambient": 0.5,
+          "lamp": 0.9,
+          "lampX": 20,
+          "lampY": 80,
+          "shade": 0.5,
+          "driftX": 0.012,
+          "focus": 0.92
+         },
+         {
+          "x": 56,
+          "y": 22,
+          "zoom": 2.7,
+          "blur": 0.027,
+          "ambient": 0.5,
+          "glow": 1.12,
+          "lampX": 50,
+          "lampY": 18,
+          "reach": 6,
+          "focus": 0.52
+         },
+         {
+          "x": 33,
+          "y": 22,
+          "zoom": 1.9,
+          "ambient": 0.68,
+          "blur": 0.015,
+          "glow": 0.37,
+          "lampX": 6,
+          "lampY": 18,
+          "reach": 3.5,
+          "focus": 0.52
+         },
+         {
+          "x": 44,
+          "y": 58,
+          "zoom": 1.1,
+          "blur": 0.006,
+          "ambient": 0.72,
+          "glow": 0.43,
+          "dolly": 0.05,
+          "focus": 0.76
+         },
+         {
+          "x": 49,
+          "y": 11,
+          "zoom": 3,
+          "blur": 0.027,
+          "ambient": 0.55,
+          "lamp": 1.3,
+          "lampX": 40,
+          "lampY": 12,
+          "reach": 7,
+          "dolly": 0,
+          "focus": 0.49
+         },
+         {
+          "x": 84,
+          "y": 58,
+          "zoom": 1.55,
+          "blur": 0.012,
+          "ambient": 0.8,
+          "lamp": 0.7,
+          "lampX": 72,
+          "lampY": 45,
+          "reach": 3.5,
+          "driftX": -0.01,
+          "focus": 0.27
+         },
+         {
+          "x": 83,
+          "y": 55,
+          "zoom": 2.5,
+          "ambient": 0.88,
+          "blur": 0.018,
+          "focus": 0.24
+         },
+         {
+          "x": 92,
+          "y": 26,
+          "zoom": 2.2,
+          "blur": 0.018,
+          "ambient": 0.85,
+          "lampX": 78,
+          "lampY": 30,
+          "focus": 0.17
+         },
+         {
+          "x": 56,
+          "y": 18,
+          "zoom": 1.05,
+          "blur": 0.0,
+          "ambient": 0.72,
+          "lampX": 58,
+          "lampY": 6,
+          "lamp": 1,
+          "driftX": 0,
+          "dolly": 0.05,
+          "focus": 0.38
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.84,
+          "glow": 0.25,
+          "shade": 0.3,
+          "dolly": 0,
+          "focus": 0.69
+         }
+        ]
+       }
       },
       {
        "stage": {
@@ -247,7 +1566,137 @@
         0
        ],
        "hold": 3,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "silverroots-and-starlight/veyra-depth.webp",
+        "air": "stars",
+        "light": "moon",
+        "cuts": [
+         "Came back",
+         "three proposals,",
+         "and a horse",
+         "Horse runs"
+        ],
+        "stir": [
+         [
+          16,
+          33,
+          20,
+          16,
+          6.0,
+          3.0,
+          1.7,
+          1.7
+         ],
+         [
+          13,
+          62,
+          13,
+          14,
+          4.8,
+          3.0,
+          1.8,
+          1.6
+         ],
+         [
+          74,
+          26,
+          12,
+          10,
+          4.2,
+          2.4,
+          2,
+          1.8
+         ],
+         [
+          50,
+          86,
+          50,
+          14,
+          3.6,
+          1.2,
+          5,
+          1.7
+         ]
+        ],
+        "shots": [
+         {
+          "x": 30,
+          "y": 8,
+          "zoom": 1.35,
+          "blur": 0.009,
+          "ambient": 0.5,
+          "shade": 0.5,
+          "air": 1.3,
+          "focus": 0.0
+         },
+         {
+          "x": 50,
+          "y": 20,
+          "zoom": 1.05,
+          "blur": 0.0,
+          "ambient": 0.74,
+          "glow": 0.31,
+          "air": 0.8,
+          "dolly": 0.05,
+          "focus": 0.44
+         },
+         {
+          "x": 37,
+          "y": 38,
+          "zoom": 2.5,
+          "blur": 0.021,
+          "ambient": 0.8,
+          "air": 0.2,
+          "lamp": 0.6,
+          "lampX": 37,
+          "lampY": 34,
+          "dolly": 0,
+          "focus": 0.52
+         },
+         {
+          "x": 54,
+          "y": 28,
+          "zoom": 3,
+          "blur": 0.024,
+          "ambient": 0.78,
+          "lampX": 54,
+          "lampY": 26,
+          "focus": 0.44
+         },
+         {
+          "x": 76,
+          "y": 33,
+          "zoom": 1.55,
+          "blur": 0.012,
+          "ambient": 0.42,
+          "glow": 1.49,
+          "lamp": 0,
+          "air": 0.6,
+          "focus": 0.51
+         },
+         {
+          "x": 56,
+          "y": 80,
+          "zoom": 1.2,
+          "blur": 0.0,
+          "ambient": 0.62,
+          "glow": 0.93,
+          "driftX": 0.01,
+          "focus": 0.52
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.82,
+          "glow": 0.5,
+          "air": 1,
+          "shade": 0.3,
+          "focus": 0.51
+         }
+        ]
+       }
       },
       {
        "stage": {
@@ -264,7 +1713,87 @@
         24
        ],
        "hold": 3.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "silverroots-and-starlight/horse-depth.webp",
+        "air": "dust",
+        "light": "pale",
+        "stir": [
+         [
+          46,
+          14,
+          9,
+          12,
+          3.0,
+          1.8,
+          1.8,
+          1.4
+         ],
+         [
+          31,
+          58,
+          5,
+          18,
+          3.0,
+          1.8,
+          1.4,
+          1.4
+         ]
+        ],
+        "shots": [
+         {
+          "x": 10,
+          "y": 72,
+          "zoom": 2,
+          "blur": 0.015,
+          "ambient": 0.78,
+          "lamp": 0.6,
+          "lampX": 20,
+          "lampY": 30,
+          "focus": 0.52
+         },
+         {
+          "x": 86,
+          "y": 66,
+          "zoom": 1.9,
+          "ambient": 0.82,
+          "blur": 0.018,
+          "focus": 0.28
+         },
+         {
+          "x": 61,
+          "y": 72,
+          "zoom": 2.4,
+          "blur": 0.018,
+          "ambient": 0.72,
+          "glow": 0.56,
+          "lampX": 60,
+          "lampY": 60,
+          "focus": 0.32
+         },
+         {
+          "x": 57,
+          "y": 23,
+          "zoom": 2.4,
+          "blur": 0.018,
+          "ambient": 0.7,
+          "glow": 0.68,
+          "lampX": 50,
+          "lampY": 10,
+          "focus": 0.29
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 1,
+          "blur": 0.0,
+          "ambient": 0.9,
+          "glow": 0.28,
+          "shade": 0.25,
+          "focus": 0.19
+         }
+        ]
+       }
       },
       {
        "text": "That drew another round of laughter — louder this time, but with just enough silence after to let the awe creep back in.",
@@ -314,7 +1843,89 @@
        ],
        "lit": "fire",
        "hold": 2.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "silverroots-and-starlight/henn-speaks-depth.webp",
+        "air": "dust",
+        "cuts": [
+         "they’re born",
+         "And the gods"
+        ],
+        "stir": [
+         [
+          20,
+          58,
+          10,
+          14,
+          3.0,
+          1.8,
+          1.8,
+          1.2
+         ]
+        ],
+        "shots": [
+         {
+          "x": 38,
+          "y": 14,
+          "zoom": 0.75,
+          "ambient": 0.08,
+          "lamp": 1.1,
+          "lampX": 31,
+          "lampY": 14,
+          "reach": 9,
+          "glow": 0.5,
+          "shade": 0.6,
+          "focus": 0.63
+         },
+         {
+          "x": 70,
+          "y": 34,
+          "zoom": 0.95,
+          "ambient": 0.14,
+          "lamp": 1.25,
+          "lampX": 62,
+          "lampY": 28,
+          "reach": 5,
+          "glow": 0.31,
+          "focus": 0.61
+         },
+         {
+          "x": 50,
+          "y": 48,
+          "zoom": 0.7,
+          "ambient": 0.14,
+          "lampX": 52,
+          "lampY": 44,
+          "reach": 4.5,
+          "focus": 0.62
+         },
+         {
+          "x": 82,
+          "y": 42,
+          "zoom": 1.1,
+          "ambient": 0.12,
+          "lamp": 1.35,
+          "lampX": 80,
+          "lampY": 38,
+          "reach": 7,
+          "driftX": 0.01,
+          "focus": 0.54
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.2,
+          "lamp": 1.2,
+          "lampX": 46,
+          "lampY": 34,
+          "reach": 2.6,
+          "shade": 0.45,
+          "driftX": 0,
+          "focus": 0.6
+         }
+        ]
+       }
       },
       {
        "stage": {
@@ -336,7 +1947,148 @@
        ],
        "lastEffect": "flood",
        "hold": 4,
-       "rest": 4
+       "rest": 4,
+       "film": {
+        "depth": "silverroots-and-starlight/falling-depth.webp",
+        "air": "stars",
+        "light": "moon",
+        "cuts": [
+         "Like thunder",
+         "brilliant,",
+         "and too fast"
+        ],
+        "stir": [
+         [
+          30,
+          20,
+          34,
+          24,
+          6.0,
+          4.8,
+          1.6,
+          1.5
+         ],
+         [
+          42,
+          38,
+          14,
+          14,
+          4.8,
+          5.4,
+          2,
+          2
+         ],
+         [
+          78,
+          16,
+          18,
+          16,
+          2.4,
+          1.8,
+          1.4,
+          0.9
+         ]
+        ],
+        "shots": [
+         {
+          "x": 88,
+          "y": 83,
+          "zoom": 1.8,
+          "blur": 0.012,
+          "ambient": 0.45,
+          "glow": 0.93,
+          "shade": 0.55,
+          "air": 0.5,
+          "focus": 0.8
+         },
+         {
+          "x": 42,
+          "y": 50,
+          "zoom": 1.25,
+          "blur": 0.006,
+          "ambient": 0.6,
+          "lamp": 0.9,
+          "lampX": 39,
+          "lampY": 56,
+          "glow": 0.37,
+          "focus": 0.56
+         },
+         {
+          "x": 28,
+          "y": 16,
+          "zoom": 1.25,
+          "ambient": 0.62,
+          "storm": 1.4,
+          "lampX": 30,
+          "lampY": 16,
+          "driftY": -0.01,
+          "focus": 0.8
+         },
+         {
+          "x": 39,
+          "y": 53,
+          "zoom": 2.6,
+          "blur": 0.021,
+          "ambient": 0.62,
+          "storm": 0,
+          "lamp": 1.3,
+          "lampX": 38,
+          "lampY": 59,
+          "reach": 6,
+          "driftY": 0,
+          "focus": 0.55
+         },
+         {
+          "x": 45,
+          "y": 22,
+          "zoom": 1.1,
+          "blur": 0.0,
+          "ambient": 0.55,
+          "air": 1.6,
+          "reach": 3.5,
+          "dolly": 0.05,
+          "focus": 0.71
+         },
+         {
+          "x": 80,
+          "y": 20,
+          "zoom": 1.8,
+          "blur": 0.012,
+          "ambient": 0.66,
+          "air": 1.2,
+          "lampX": 70,
+          "lampY": 14,
+          "dolly": 0,
+          "focus": 0.75
+         },
+         {
+          "x": 48,
+          "y": 66,
+          "zoom": 1.15,
+          "blur": 0.0,
+          "ambient": 0.6,
+          "air": 2,
+          "shake": 0.2,
+          "lampX": 38,
+          "lampY": 60,
+          "lamp": 1.4,
+          "glow": 0.62,
+          "focus": 0.0
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "ambient": 0.8,
+          "air": 1,
+          "shake": 0,
+          "lamp": 0.8,
+          "shade": 0.3,
+          "glow": 0.5,
+          "focus": 0.49
+         }
+        ]
+       }
       },
       {
        "text": "Another drink. Slower this time.",
@@ -371,7 +2123,123 @@
        ],
        "lit": "fire",
        "hold": 2.5,
-       "rest": 2.5
+       "rest": 2.5,
+       "film": {
+        "depth": "silverroots-and-starlight/wishes-depth.webp",
+        "air": "dust",
+        "cuts": [
+         "Called it",
+         "Maybe kiss",
+         "Or twelve."
+        ],
+        "stir": [
+         [
+          42,
+          43,
+          4,
+          8,
+          3.6,
+          4.8,
+          2,
+          4.5
+         ],
+         [
+          56,
+          6,
+          12,
+          6,
+          4.8,
+          2.4,
+          1.6,
+          1.1
+         ]
+        ],
+        "shots": [
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 1,
+          "ambient": 0.05,
+          "lamp": 0.25,
+          "lampX": 50,
+          "lampY": 50,
+          "reach": 2,
+          "shade": 0.6,
+          "focus": 0.41
+         },
+         {
+          "x": 16,
+          "y": 34,
+          "zoom": 1.7,
+          "ambient": 0.07,
+          "lamp": 1.35,
+          "lampX": 15,
+          "lampY": 42,
+          "reach": 11,
+          "glow": 0.43,
+          "focus": 0.52
+         },
+         {
+          "x": 48,
+          "y": 35,
+          "zoom": 1.6,
+          "lampX": 48,
+          "lampY": 40,
+          "focus": 0.39
+         },
+         {
+          "x": 48,
+          "y": 88,
+          "zoom": 2.8,
+          "lampX": 48,
+          "lampY": 84,
+          "glow": 0.81,
+          "reach": 14,
+          "focus": 0.96
+         },
+         {
+          "x": 80,
+          "y": 53,
+          "zoom": 1.75,
+          "lampX": 80,
+          "lampY": 56,
+          "glow": 0.37,
+          "reach": 11,
+          "focus": 0.56
+         },
+         {
+          "x": 86,
+          "y": 40,
+          "zoom": 2.4,
+          "lampX": 86,
+          "lampY": 40,
+          "reach": 16,
+          "focus": 0.27
+         },
+         {
+          "x": 84,
+          "y": 20,
+          "zoom": 2,
+          "lampX": 84,
+          "lampY": 20,
+          "reach": 16,
+          "focus": 0.24
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 1,
+          "ambient": 0.35,
+          "lamp": 0.95,
+          "lampX": 50,
+          "lampY": 45,
+          "reach": 1.6,
+          "glow": 0.25,
+          "shade": 0.4,
+          "focus": 0.41
+         }
+        ]
+       }
       },
       {
        "text": "They toasted sloppily, boots soaked in foam and pride.",
@@ -409,7 +2277,132 @@
        ],
        "effect": "dark",
        "hold": 4,
-       "rest": 4
+       "rest": 4,
+       "film": {
+        "depth": "silverroots-and-starlight/traveller-depth.webp",
+        "air": "dust",
+        "light": "pale",
+        "cuts": [
+         "a cloaked figure",
+         "Their eyes",
+         "like starlight"
+        ],
+        "stir": [
+         [
+          4,
+          75,
+          5,
+          7,
+          1.8,
+          4.2,
+          2,
+          3
+         ],
+         [
+          78,
+          8,
+          12,
+          10,
+          4.8,
+          3.0,
+          1.8,
+          0.9
+         ],
+         [
+          33,
+          56,
+          10,
+          18,
+          1.8,
+          1.2,
+          1.2,
+          0.7
+         ]
+        ],
+        "shots": [
+         {
+          "x": 88,
+          "y": 24,
+          "zoom": 2.1,
+          "blur": 0.018,
+          "ambient": 0.45,
+          "lamp": 0.7,
+          "lampX": 92,
+          "lampY": 12,
+          "shade": 0.55,
+          "focus": 0.0
+         },
+         {
+          "x": 30,
+          "y": 84,
+          "zoom": 1.5,
+          "blur": 0.021,
+          "ambient": 0.42,
+          "lamp": 1.1,
+          "lampX": 4,
+          "lampY": 74,
+          "reach": 3,
+          "focus": 0.31
+         },
+         {
+          "x": 46,
+          "y": 20,
+          "zoom": 1.15,
+          "blur": 0.012,
+          "ambient": 0.55,
+          "lamp": 0.7,
+          "lampX": 30,
+          "lampY": 20,
+          "focus": 0.25
+         },
+         {
+          "x": 40,
+          "y": 38,
+          "zoom": 1.5,
+          "ambient": 0.66,
+          "lamp": 0.8,
+          "lampX": 48,
+          "lampY": 14,
+          "driftX": 0.012,
+          "focus": 0.19
+         },
+         {
+          "x": 51,
+          "y": 29,
+          "zoom": 2.5,
+          "blur": 0.024,
+          "ambient": 0.68,
+          "lampX": 52,
+          "lampY": 26,
+          "reach": 5,
+          "driftX": 0,
+          "focus": 0.25
+         },
+         {
+          "x": 51,
+          "y": 28,
+          "zoom": 3.1,
+          "ambient": 0.55,
+          "lamp": 1.2,
+          "reach": 9,
+          "blur": 0.03,
+          "focus": 0.25
+         },
+         {
+          "x": 50,
+          "y": 50,
+          "zoom": 0,
+          "blur": 0.0,
+          "ambient": 0.6,
+          "lamp": 0.6,
+          "lampX": 4,
+          "lampY": 76,
+          "reach": 2,
+          "shade": 0.45,
+          "focus": 0.16
+         }
+        ]
+       }
       },
       {
        "stage": {
@@ -429,12 +2422,10 @@
        ],
        "film": {
         "depth": "silverroots-and-starlight/eyes-depth.webp",
-        "lamp": [
-         82,
-         22
-        ],
         "shots": [
          {
+          "lampX": 82,
+          "lampY": 22,
           "x": 61,
           "y": 16,
           "zoom": 3.1,
