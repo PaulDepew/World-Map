@@ -109,11 +109,11 @@ An entry may also carry a torn page: `"scrap": { "text", "from", "margin": [], "
 | --- | --- |
 | `js/core` | Data, links between pages, addresses, saved settings, building elements, the picture viewer |
 | `js/map` | The map and its hover card |
-| `js/ui` | The sidebar and search |
+| `js/ui` | The sidebar, search, and the words that turn into runes |
 | `js/views` | The sidebar's pages, one file for each kind |
 | `js/reader` | The story reader, fetched only when a story is opened |
 | `css` | `base`, `map`, `panel` and `reader`, matching the folders above |
-| `tools` | Local server, data checks, story index and sigil builder |
+| `tools` | Local server, data checks, story index, and the builders of the sigils, the runes and the sealed folios |
 
 ## Sigils
 
