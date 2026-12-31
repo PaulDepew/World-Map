@@ -3,6 +3,7 @@ import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { cutLines } from '../js/reader/blocks.js';
 import { KINDS } from '../js/reader/ambience.js';
+import { KINDS as quick, WAYS } from '../js/reader/moments.js';
 import { indexStories } from './index-stories.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -99,6 +100,14 @@ stories.forEach((story, at) => {
   }
   if (existsSync(`${root}assets/stories/${story.id}`)) for (const file of readdirSync(`${root}assets/stories/${story.id}`)) expect(used.has(`${story.id}/${file}`), `${where}: picture ${file} is never used`);
   for (const block of blocks) for (const { on } of block.glimpses ?? []) expect(block.text.includes(on), `${where}: no "${on}" in the paragraph that hides a sketch there`), expect(!on.includes('*'), `${where}: "${on}" may not include emphasis`);
+  for (const { moment, src } of blocks.flatMap(({ glimpses, stage, moment }) => [...(glimpses ?? []), ...(moment ? [{ moment, src: stage?.src }] : [])])) {
+    if (!moment) continue;
+    const { kind, say, times, ways } = moment;
+    expect(quick.includes(kind) && say && say.length <= 28 && Object.keys(moment).every((name) => ['kind', 'say', 'times', 'ways', 'then'].includes(name)), `${where}: the moment of ${src} needs a kind that js/reader/moments.js knows, and up to 28 letters to say`);
+    expect(kind === 'swipe' ? ways?.length > 0 && ways.length <= 4 && ways.every((way) => way in WAYS) : !ways, `${where}: the moment of ${src} needs one to four ways (up, right, down or left), and only a swipe has them`);
+    expect(times === undefined || (kind === 'time' && times >= 2 && times <= 4), `${where}: the moment of ${src} may only have two to four times, and only where the rings meet`);
+  }
+  for (const { stage, moment } of blocks) if (moment) expect(stage && effects.includes(moment.then), `${where}: a moment on a block belongs to a painting, and needs an effect in "then"`);
   for (const { stage, lines } of blocks) if (stage) expect(Array.isArray(lines) && lines.flat().every((line) => line && typeof line === 'string'), `${where}: the scene ${stage.src} needs a list of its lines, which may be empty`);
   for (const { stage, camera, at, ambience, lit, effect, lastEffect } of blocks) {
     expect([effect, lastEffect].every((name) => !name || effects.includes(name)), `${where}: unknown effect "${effect ?? lastEffect}"`);

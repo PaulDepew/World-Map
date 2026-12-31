@@ -7,6 +7,7 @@ export const PACES = { slow: 160, normal: 220, fast: 300 };
 export const SPEED = 1.5;
 const TOP = 76; // room kept clear above a passage, and below it for the controls
 const BOTTOM = 116;
+const RING = 104; // and for a quick moment, where it has to stand under the words
 
 const icon = (d) => svg('svg', { viewBox: '0 0 20 20', 'aria-hidden': 'true' }, svg('path', { d }));
 /** An arrow that goes back round to where it began. Drawn as a line, unlike the others. */
@@ -21,9 +22,10 @@ const extra = (node) => Number(node.dataset.hold ?? 0) * 1000;
 
 /**
  * Play turns the pages. It glides to a passage, holds still for as long as that passage takes to read, and glides on.
+ * Quick moments (see js/reader/moments.js) are told where it arrives, and it never waits for them.
  * It starts only when asked, stops for any touch of the page, and hands the scroll back the moment the reader takes it.
  */
-export function createPlayer(root, preferences) {
+export function createPlayer(root, preferences, moments) {
   let items = []; // everything it can stop at, in the order of the page
   let stop = null; // { from, to, view, views, hold }: the passage on show
   let past = []; // where earlier stops began, for going back
@@ -92,7 +94,7 @@ export function createPlayer(root, preferences) {
   /** Where the page has to be for a stop, and how many views it takes if it is taller than the window. */
   function place({ from, to, view = 0 }) {
     const first = items[from];
-    const room = root.clientHeight - TOP - BOTTOM;
+    const room = root.clientHeight - TOP - BOTTOM - (root.clientWidth < 1180 && root.clientHeight > 600 && moments.needsRoom(items.slice(from, to + 1)) ? RING : 0);
     const pinned = preferences.state.motion && first.closest('.panorama');
     const film = pinned && pinned.matches('.is-film');
     // The painting is looked at once the dark has drawn back from it, and again where it is held whole.
@@ -160,6 +162,7 @@ export function createPlayer(root, preferences) {
       clock = line.animate([{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }], { duration: stop.length, fill: 'forwards' });
       clock.onfinish = () => { if (stop.view + 1 < stop.views) go(stop.from, stop.view + 1); else { past.push(stop.from); go(stop.to + 1); } };
       if (!playing) clock.pause();
+      if (stop.view === 0) moments.arrive(items.slice(stop.from, stop.to + 1));
     }, tail(items[from]));
   }
 
@@ -198,6 +201,7 @@ export function createPlayer(root, preferences) {
   function pause() {
     if (!playing) return;
     playing = false;
+    moments.freeze(true);
     cancelAnimationFrame(frame);
     clock?.pause();
     letSleep();
@@ -207,6 +211,7 @@ export function createPlayer(root, preferences) {
   function resume() {
     if (!on || playing) return;
     playing = true;
+    moments.freeze(false);
     show();
     stayAwake();
     if (strayed || !stop) { past = []; go(here()); } else if (clock) clock.play(); else go(stop.from, stop.view);
@@ -239,6 +244,8 @@ export function createPlayer(root, preferences) {
 
   function leap(to) {
     cancelAnimationFrame(frame);
+    moments.away();
+    moments.freeze(false);
     past = [];
     strayed = false;
     playing = true;
@@ -257,6 +264,7 @@ export function createPlayer(root, preferences) {
     past = [];
     strayed = false;
     playing = true;
+    moments.freeze(false);
     show();
     stayAwake();
     main.focus({ preventScroll: true });
@@ -266,6 +274,7 @@ export function createPlayer(root, preferences) {
   function turnOff(refocus) {
     if (!on) return;
     pause();
+    moments.away();
     clock?.cancel();
     clock = null;
     stop = null;
@@ -286,10 +295,10 @@ export function createPlayer(root, preferences) {
   }
 
   /** The reader has moved the page by hand. */
-  function stray() { if (on) { strayed = true; clock?.cancel(); clock = null; pause(); } }
+  function stray() { if (on) { strayed = true; moments.away(); clock?.cancel(); clock = null; pause(); } }
 
   root.addEventListener('wheel', ({ ctrlKey }) => { if (!ctrlKey) stray(); }, { passive: true });
-  root.addEventListener('touchmove', ({ target }) => { if (!node.contains(target)) stray(); }, { passive: true });
+  root.addEventListener('touchmove', ({ target }) => { if (!node.contains(target) && !moments.owns(target)) stray(); }, { passive: true });
   root.addEventListener('scroll', () => {
     const off = root.scrollTop - expected;
     if (!on || Math.abs(off) <= 3) return;
@@ -299,7 +308,7 @@ export function createPlayer(root, preferences) {
     expected = root.scrollTop;
     nudge += off;
   }, { passive: true });
-  root.addEventListener('click', ({ target }) => { if (!node.contains(target) && !target.closest('.play-switch')) pause(); });
+  root.addEventListener('click', ({ target }) => { if (!node.contains(target) && !moments.owns(target) && !target.closest('.play-switch')) pause(); });
   addEventListener('resize', () => { if (on && stop) { const { from } = stop; if (playing) go(from); else { stop = null; strayed = true; } } });
   document.addEventListener('visibilitychange', () => { if (document.hidden) pause(); });
   document.addEventListener('keydown', (event) => {

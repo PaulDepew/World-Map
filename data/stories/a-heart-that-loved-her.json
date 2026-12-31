@@ -97,7 +97,11 @@
          "src": "a-heart-that-loved-her/fox-claw.webp",
          "width": 367,
          "height": 253,
-         "alt": "A white-furred hand with long claws and gold bangles."
+         "alt": "A white-furred hand with long claws and gold bangles.",
+         "moment": {
+          "kind": "hold",
+          "say": "Hold it steady"
+         }
         }
        ]
       },
@@ -162,7 +166,15 @@
          "src": "a-heart-that-loved-her/rain-mask.webp",
          "width": 291,
          "height": 414,
-         "alt": "The iron mask, hammered and plain, with narrow slits for eyes."
+         "alt": "The iron mask, hammered and plain, with narrow slits for eyes.",
+         "moment": {
+          "kind": "swipe",
+          "say": "Trace the scores",
+          "ways": [
+           "down",
+           "down"
+          ]
+         }
         }
        ]
       },
@@ -198,7 +210,11 @@
          "src": "a-heart-that-loved-her/bolt.webp",
          "width": 612,
          "height": 69,
-         "alt": "A steel bolt with a barbed head."
+         "alt": "A steel bolt with a barbed head.",
+         "moment": {
+          "kind": "time",
+          "say": "Squeeze the trigger"
+         }
         }
        ]
       },
@@ -245,7 +261,17 @@
          "src": "a-heart-that-loved-her/drift-lines.webp",
          "width": 290,
          "height": 849,
-         "alt": "A bare forearm marked with four straight lines."
+         "alt": "A bare forearm marked with four straight lines.",
+         "moment": {
+          "kind": "swipe",
+          "say": "Count the lines",
+          "ways": [
+           "down",
+           "down",
+           "down",
+           "down"
+          ]
+         }
         }
        ]
       },
@@ -661,6 +687,11 @@
           "focus": 0.56
          }
         ]
+       },
+       "moment": {
+        "kind": "hold",
+        "say": "Hold your breath",
+        "then": "blue"
        }
       },
       "A flash of yellow! He fired.",
@@ -839,6 +870,14 @@
           "focus": 0.95
          }
         ]
+       },
+       "moment": {
+        "kind": "swipe",
+        "say": "Leap",
+        "then": "pulse",
+        "ways": [
+         "up"
+        ]
        }
       },
       "He was hanging in midair with a rope in one hand and a rifle in the other. There were a hundred things in his coat that might have saved him, and he could not reach any of them. He could let go, but he would not fall quickly enough. He saw her jaws open. He looked into those narrow yellow eyes and saw the mindless, driving hunger there, and he knew it. It was the same face that he wore beneath his mask. They were the same, the two of them.",
@@ -911,7 +950,11 @@
          "src": "a-heart-that-loved-her/bell.webp",
          "width": 246,
          "height": 502,
-         "alt": "A tarnished bell sewn to the end of a ragged hood."
+         "alt": "A tarnished bell sewn to the end of a ragged hood.",
+         "moment": {
+          "kind": "still",
+          "say": "Do not make a sound"
+         }
         }
        ]
       },
@@ -1216,7 +1259,11 @@
          "src": "a-heart-that-loved-her/fish.webp",
          "width": 420,
          "height": 158,
-         "alt": "A salted fish."
+         "alt": "A salted fish.",
+         "moment": {
+          "kind": "press",
+          "say": "Snatch it!"
+         }
         }
        ]
       },
@@ -1470,14 +1517,26 @@
          "src": "a-heart-that-loved-her/silver-hand.webp",
          "width": 205,
          "height": 361,
-         "alt": "Silver’s long, clawed hand."
+         "alt": "Silver’s long, clawed hand.",
+         "moment": {
+          "kind": "swipe",
+          "say": "Cut the shadows",
+          "ways": [
+           "down"
+          ]
+         }
         },
         {
          "on": "tall wooden sandals",
          "src": "a-heart-that-loved-her/silver-shoes.webp",
          "width": 221,
          "height": 185,
-         "alt": "Tall wooden sandals beneath a snow-patterned hem."
+         "alt": "Tall wooden sandals beneath a snow-patterned hem.",
+         "moment": {
+          "kind": "time",
+          "say": "Walk in step",
+          "times": 2
+         }
         }
        ]
       },
@@ -1501,7 +1560,11 @@
          "src": "a-heart-that-loved-her/cat-eye.webp",
          "width": 238,
          "height": 211,
-         "alt": "A green cat’s eye."
+         "alt": "A green cat’s eye.",
+         "moment": {
+          "kind": "mash",
+          "say": "Open your eyes"
+         }
         }
        ]
       },
@@ -1603,6 +1666,11 @@
           "focus": 0.37
          }
         ]
+       },
+       "moment": {
+        "kind": "still",
+        "say": "Do not blink",
+        "then": "pulse"
        }
       },
       "*Return, sister*, said Sayuri. *Find your way.*"

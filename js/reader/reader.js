@@ -6,6 +6,7 @@ import { createAmbience } from './ambience.js';
 import { block, drawing, picture } from './blocks.js';
 import { createEffects } from './effects.js';
 import { eyes, mark as sign } from './marks.js';
+import { createMoments } from './moments.js';
 import { againIcon, createPlayer, playIcon } from './play.js';
 import { createPreferences } from './preferences.js';
 
@@ -18,8 +19,9 @@ const icon = (...paths) => svg('svg', { viewBox: '0 0 20 20', 'aria-hidden': 'tr
 export function createReader(atlas, kit) {
   const root = $('#reader');
   const preferences = createPreferences(root);
-  const player = createPlayer(root, preferences);
   const effects = createEffects(root, preferences);
+  const moments = createMoments(root, preferences, effects);
+  const player = createPlayer(root, preferences, moments);
   const { writer, heading, minutes } = kit;
   let open = null; // { id, lines, starts, stop }
 
@@ -273,7 +275,7 @@ export function createReader(atlas, kit) {
     const top = bar(story);
     root.style.setProperty('--tone', story.cover.tone);
     root.classList.remove('is-reading', 'is-blind', 'is-lamplit');
-    root.replaceChildren(top.node, face.node, h('article', { class: 'book', 'aria-labelledby': 'story-title' }, ...pages(text).flat(Infinity).filter(Boolean)), afterword(story, text), h('canvas', { class: 'air', 'aria-hidden': 'true' }), h('div', { class: 'lantern', 'aria-hidden': 'true' }), h('div', { class: 'lamp', 'aria-hidden': 'true' }), effects.node, player.node);
+    root.replaceChildren(top.node, face.node, h('article', { class: 'book', 'aria-labelledby': 'story-title' }, ...pages(text).flat(Infinity).filter(Boolean)), afterword(story, text), h('canvas', { class: 'air', 'aria-hidden': 'true' }), h('div', { class: 'lantern', 'aria-hidden': 'true' }), h('div', { class: 'lamp', 'aria-hidden': 'true' }), effects.node, moments.node, player.node);
     document.body.dataset.reading = '';
     root.hidden = false;
     root.scrollTop = 0;

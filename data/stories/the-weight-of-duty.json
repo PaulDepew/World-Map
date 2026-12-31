@@ -17,7 +17,12 @@
          "src": "the-weight-of-duty/crowns.webp",
          "width": 371,
          "height": 260,
-         "alt": "Three crowns, the seal of the High Kingdom."
+         "alt": "Three crowns, the seal of the High Kingdom.",
+         "moment": {
+          "kind": "time",
+          "say": "Count the crowns",
+          "times": 3
+         }
         }
        ]
       },
@@ -99,7 +104,11 @@
          "src": "the-weight-of-duty/tycho-hat.webp",
          "width": 435,
          "height": 456,
-         "alt": "A felt hat, turned in two old hands."
+         "alt": "A felt hat, turned in two old hands.",
+         "moment": {
+          "kind": "press",
+          "say": "Pick him out"
+         }
         }
        ]
       },
@@ -1352,7 +1361,11 @@
          "src": "the-weight-of-duty/hilt-study.webp",
          "width": 83,
          "height": 307,
-         "alt": "The hilt, gold and black."
+         "alt": "The hilt, gold and black.",
+         "moment": {
+          "kind": "mash",
+          "say": "Take the weight"
+         }
         }
        ]
       },
@@ -1515,6 +1528,14 @@
           "shade": 0.45,
           "focus": 0.53
          }
+        ]
+       },
+       "moment": {
+        "kind": "swipe",
+        "say": "Step back",
+        "then": "pulse",
+        "ways": [
+         "down"
         ]
        }
       },
@@ -1780,7 +1801,11 @@
          "src": "the-weight-of-duty/pyrha-near.webp",
          "width": 474,
          "height": 537,
-         "alt": "The red-haired woman, close, smiling."
+         "alt": "The red-haired woman, close, smiling.",
+         "moment": {
+          "kind": "still",
+          "say": "Do not answer her"
+         }
         }
        ]
       },
@@ -1969,6 +1994,11 @@
           "focus": 0.68
          }
         ]
+       },
+       "moment": {
+        "kind": "hold",
+        "say": "Raise the light",
+        "then": "flood"
        }
       },
       "“Be at peace, daughter. I am sorry for the torment that they have put you through.”",
@@ -2165,6 +2195,11 @@
           "focus": 0.0
          }
         ]
+       },
+       "moment": {
+        "kind": "still",
+        "say": "Stay out of sight",
+        "then": "dark"
        }
       },
       "“What shall I do, Mother?” he asked aloud.",
@@ -2199,7 +2234,11 @@
          "src": "the-weight-of-duty/saint-blind.webp",
          "width": 386,
          "height": 450,
-         "alt": "Jaspers’s scarred, sightless face."
+         "alt": "Jaspers’s scarred, sightless face.",
+         "moment": {
+          "kind": "hold",
+          "say": "Do not look away"
+         }
         }
        ]
       },

@@ -19,10 +19,14 @@ export function drawing(art, look, extra) {
   return figure;
 }
 
+/** The quick moments of a passage, for Play to find when it arrives there: see js/reader/moments.js. */
+export const MOMENTS = new WeakMap();
+
 /** Words in the text that hide a small sketch. The sketch opens under the paragraph, or in the margin where there is one. */
 function withGlimpses({ text, glimpses }, look) {
   let rest = [text];
   const sketches = [];
+  const due = [];
   for (const art of glimpses) {
     const id = `sketch-${art.src.replace(/\W+/g, '-')}`;
     const sketch = h('div', { class: 'sketch', id, hidden: true }, drawing({ ...art, layout: 'sketch' }, look));
@@ -32,13 +36,16 @@ function withGlimpses({ text, glimpses }, look) {
       sketch.hidden = !open;
     } }, art.on);
     sketches.push(sketch);
+    if (art.moment) due.push({ moment: art.moment, art, words: button });
     rest = rest.flatMap((part) => {
       if (typeof part !== 'string' || !part.includes(art.on)) return [part];
       const at = part.indexOf(art.on);
       return [part.slice(0, at), button, part.slice(at + art.on.length)];
     });
   }
-  return h('div', { class: 'with-sketch' }, h('p', { 'data-line': '' }, rest.map((part) => (typeof part === 'string' ? emphasis(part) : part))), sketches);
+  const line = h('p', { 'data-line': '' }, rest.map((part) => (typeof part === 'string' ? emphasis(part) : part)));
+  MOMENTS.set(line, due);
+  return h('div', { class: 'with-sketch' }, line, sketches);
 }
 
 /** Lucky's coin. It can be flipped, and it lands on either face. */
@@ -65,8 +72,9 @@ const verse = (lines) => lines.map((line) => [h('span', { class: 'line' }, empha
  * `lit` stands a cut-out drawing in a pool of light in the dark, and says what kind of light it is.
  * `film` gives it depth and a shot for each line, and js/reader/film.js then moves a real camera through it.
  * With movement turned off, it is a picture with its text underneath. It may have no lines, and only be looked at.
+ * With a `moment`, Play asks for something quick there, and the painting comes alive (js/reader/moments.js).
  */
-function panorama({ stage: art, lines, ambience, camera = 'across', at = [50, 50], paper, lit, rest, film }, look) {
+function panorama({ stage: art, lines, moment, ambience, camera = 'across', at = [50, 50], paper, lit, rest, film }, look) {
   const aside = lit && art.width < art.height * 1.5; // narrow enough to stand beside its words on a wide screen
   const cues = film && (film.cuts ? cutLines(lines, film.cuts) : lines.map((line) => [line]));
   // A film that ends close on something shows the whole painting first, and every other one shows it last.
@@ -79,6 +87,7 @@ function panorama({ stage: art, lines, ambience, camera = 'across', at = [50, 50
     })),
     // Where the words have gone and the whole painting is seen. Play rests here.
     h('div', { class: 'panorama-end', 'aria-hidden': 'true', 'data-hold': rest ?? null, 'data-arrive': 'slow' }));
+  if (moment) MOMENTS.set(node.querySelector('.art'), [{ moment, painting: node }]);
   if (film) node.style.setProperty('--after', film.shots.length - 1 - cues.flat().length); // how many shots come after the words
   node.style.setProperty('--x', `${at[0]}%`);
   node.style.setProperty('--y', `${at[1]}%`);

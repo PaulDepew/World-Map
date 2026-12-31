@@ -28,7 +28,11 @@
          "src": "from-shadows/prince-laughs.webp",
          "width": 402,
          "height": 507,
-         "alt": "The Prince of Meren, laughing."
+         "alt": "The Prince of Meren, laughing.",
+         "moment": {
+          "kind": "press",
+          "say": "Catch him laughing"
+         }
         }
        ]
       },
@@ -631,6 +635,14 @@
           "focus": 0.58
          }
         ]
+       },
+       "moment": {
+        "kind": "swipe",
+        "say": "Get clear",
+        "then": "tremor",
+        "ways": [
+         "left"
+        ]
        }
       },
       "Blood sprayed from the wound, but the thing was beyond pain now. It raised its other hand to the king. Before the energies could gather, Isen’s jaws closed around its throat. He tore the head clean from the body, and then the blood rage took him, and he ripped the rest to shreds.",
@@ -894,6 +906,11 @@
           "focus": 0.0
          }
         ]
+       },
+       "moment": {
+        "kind": "still",
+        "say": "Do not be noticed",
+        "then": "dark"
        }
       }
      ]
@@ -1209,6 +1226,11 @@
           "focus": 0.39
          }
         ]
+       },
+       "moment": {
+        "kind": "press",
+        "say": "Look at the eyes",
+        "then": "blue"
        }
       }
      ]

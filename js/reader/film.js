@@ -47,6 +47,10 @@ export function reel(shots, cues, { opens = 0, rests = 0.97, parts = 1, leaves =
   return { state, line };
 }
 
+/** How a film answers a quick moment that was won: at its height, this is added to the shot. */
+const SURGE = { ambient: 0.18, glow: 1.3, lamp: 0.5, dolly: 0.035, shake: 0.9, stir: 2.2, air: 1.4, storm: 0.5 };
+const SURGES = 2.6; // for how many seconds
+
 export function createFilms(root) {
   const lenses = [];
   const scenes = [];
@@ -154,9 +158,13 @@ export function createFilms(root) {
       if (bottom < 0 || top > height) continue;
       scene.line.progress(scene.at);
       const { state } = scene;
-      const shake = state.shake * (Math.sin(time * 23) + Math.sin(time * 31 + 2)) * 0.35;
+      const since = time - scene.surged;
+      const force = since >= 0 && since < SURGES ? Math.min(1, since / 0.3) * (1 - since / SURGES) ** 2 : 0;
+      const extra = Object.fromEntries(Object.entries(SURGE).map(([name, most]) => [name, state[name] + most * force]));
+      const shake = extra.shake * (Math.sin(time * 23) + Math.sin(time * 31 + 2)) * 0.35;
       scene.lens.draw(scene.film, {
         ...state,
+        ...extra,
         bar,
         x: state.x + shake,
         y: state.y + shake * 0.6,
@@ -166,6 +174,8 @@ export function createFilms(root) {
       if (!scene.shown) { scene.shown = true; scene.node.classList.add('is-filmed'); gsap.fromTo(scene.lens.canvas, { opacity: 0 }, { opacity: 1, duration: 0.6 }); }
     }
   }
+
+  function surge({ currentTarget }) { scenes.find(({ node }) => node === currentTarget).surged = gsap.ticker.time; }
 
   const watcher = new IntersectionObserver((entries) => {
     for (const { target, isIntersecting } of entries) {
@@ -178,7 +188,8 @@ export function createFilms(root) {
   for (const node of root.querySelectorAll('.panorama.is-film')) {
     const { depth, shots, ...plan } = JSON.parse(node.dataset.film);
     const captions = [...node.querySelectorAll('.cue')].map((line) => ({ line, words: line.firstElementChild }));
-    scenes.push({ node, early: node.classList.contains('is-whole-first'), shots, depth, plan, paint: node.querySelector('.is-panorama img').src, view: node.querySelector('.panorama-view'), captions, at: 0, near: false });
+    scenes.push({ node, early: node.classList.contains('is-whole-first'), shots, depth, plan, paint: node.querySelector('.is-panorama img').src, view: node.querySelector('.panorama-view'), captions, at: 0, near: false, surged: -Infinity });
+    node.addEventListener('surge', surge);
     watcher.observe(node);
   }
   addEventListener('pointermove', lean, { passive: true });
@@ -194,6 +205,7 @@ export function createFilms(root) {
     gsap.killTweensOf(hand);
     for (const scene of scenes) {
       giveBack(scene);
+      scene.node.removeEventListener('surge', surge);
       scene.line?.kill();
       for (const { words } of scene.captions) { words.classList.remove('is-up'); words.style.width = ''; }
     }

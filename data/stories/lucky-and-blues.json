@@ -869,6 +869,11 @@
           "focus": 0.94
          }
         ]
+       },
+       "moment": {
+        "kind": "time",
+        "say": "Catch the coin",
+        "then": "clink"
        }
       },
       "It was gold and plain. There was a woman upon one side of it and an hourglass upon the other. He set it on his thumb and flipped it.",
@@ -924,7 +929,12 @@
          "src": "lucky-and-blues/lycel-hands.webp",
          "width": 426,
          "height": 346,
-         "alt": "Two marked hands upon the strings of a harp."
+         "alt": "Two marked hands upon the strings of a harp.",
+         "moment": {
+          "kind": "time",
+          "say": "Keep the beat",
+          "times": 3
+         }
         }
        ]
       },
@@ -1278,6 +1288,16 @@
           "shade": 0.45,
           "focus": 0.77
          }
+        ]
+       },
+       "moment": {
+        "kind": "swipe",
+        "say": "Unravel the threads",
+        "then": "flood",
+        "ways": [
+         "left",
+         "right",
+         "up"
         ]
        }
       }

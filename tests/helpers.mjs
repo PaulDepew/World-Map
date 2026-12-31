@@ -42,3 +42,33 @@ export async function letFilmsRun(page, width = 420, height = 380) {
   await page.addInitScript(() => { const ask = WebGL2RenderingContext.prototype.getParameter; WebGL2RenderingContext.prototype.getParameter = function parameter(what) { return what === 37446 ? 'A graphics card' : ask.call(this, what); }; });
   await page.setViewportSize({ width, height });
 }
+
+/** Do what a quick moment asks. The timing is done inside the page, so that a busy machine does not spoil it. */
+export async function win(page, hand = 'keys') {
+  await page.waitForFunction(() => { const node = document.querySelector('.quick'); return !node.hidden && node.dataset.phase === 'live'; }, null, { polling: 'raf' });
+  await page.evaluate((by) => new Promise((done) => {
+    const node = document.querySelector('.quick');
+    const ring = node.querySelector('.quick-key');
+    const { kind } = node.dataset;
+    const point = (type, x = 0, y = 0) => ring.dispatchEvent(new PointerEvent(type, { bubbles: true, button: 0, pointerType: 'touch', clientX: 200 + x, clientY: 300 + y }));
+    const key = (type, name = 'e') => document.body.dispatchEvent(new KeyboardEvent(type, { key: name, bubbles: true, cancelable: true }));
+    const tap = () => { if (by === 'keys') key('keydown'); else point('pointerdown'); };
+    const release = () => { if (by === 'keys') key('keyup'); else point('pointerup'); };
+    const size = () => Number(/scale\(([\d.]+)\)/.exec(node.querySelector('.quick-outer').style.transform)[1]);
+    const turned = () => Number(/rotate\((\d+)/.exec(node.querySelector('.quick-glyph').getAttribute('transform'))[1]) / 90;
+    let last = 0;
+    const act = (time) => {
+      if (node.hidden || !ring.isConnected) { release(); done(); return; }
+      if (kind === 'press' || (kind === 'time' && Math.abs(size() - 1) < 0.12)) { tap(); release(); }
+      if (kind === 'hold' && !last) { tap(); last = time; }
+      if (kind === 'mash' && time - last > 110) { tap(); release(); last = time; }
+      if (kind === 'swipe' && time - last > 200) {
+        last = time;
+        if (by === 'keys') key('keydown', 'wdsa'[turned()]);
+        else { const [x, y] = [[0, -60], [60, 0], [0, 60], [-60, 0]][turned()]; point('pointerdown'); point('pointermove', x, y); point('pointerup'); }
+      }
+      requestAnimationFrame(act);
+    };
+    requestAnimationFrame(act);
+  }), hand);
+}

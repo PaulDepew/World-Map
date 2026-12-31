@@ -417,6 +417,11 @@
           "focus": 0.0
          }
         ]
+       },
+       "moment": {
+        "kind": "press",
+        "say": "Throw the light",
+        "then": "flood"
        }
       },
       "There was scarcely moonlight enough to keep her from running face first into the trees. She did not look over her shoulder. Branches tore at her cheeks. She ran until her legs folded beneath her, and she fell at the foot of a great pine and pressed herself against its roots.",
@@ -594,6 +599,11 @@
           "focus": 0.0
          }
         ]
+       },
+       "moment": {
+        "kind": "hold",
+        "say": "Put out your hand",
+        "then": "pulse"
        }
       },
       {
@@ -977,7 +987,11 @@
          "src": "the-wall/anatoli-hand.webp",
          "width": 296,
          "height": 437,
-         "alt": "A long, scarred hand with purple veins reaches up."
+         "alt": "A long, scarred hand with purple veins reaches up.",
+         "moment": {
+          "kind": "mash",
+          "say": "Stay awake"
+         }
         }
        ],
        "hold": 2.5,
@@ -1033,7 +1047,11 @@
          "src": "the-wall/basten-look.webp",
          "width": 326,
          "height": 382,
-         "alt": "Basten Grimm, severe behind round spectacles."
+         "alt": "Basten Grimm, severe behind round spectacles.",
+         "moment": {
+          "kind": "press",
+          "say": "Hide it!"
+         }
         }
        ]
       },
@@ -1542,7 +1560,11 @@
          "src": "the-wall/izula.webp",
          "width": 540,
          "height": 560,
-         "alt": "Izula walks toward you, grinning, his bright cloak held open."
+         "alt": "Izula walks toward you, grinning, his bright cloak held open.",
+         "moment": {
+          "kind": "hold",
+          "say": "Do not let go"
+         }
         }
        ],
        "hold": 2
@@ -2177,6 +2199,11 @@
           "focus": 0.62
          }
         ]
+       },
+       "moment": {
+        "kind": "hold",
+        "say": "Keep him quiet",
+        "then": "tremor"
        }
       },
       "It was not a boy’s voice. It rang through the planes of Tartarus, seized hold of the Father of Lies, and dragged him back to his palace in the City of Glass. Tylus might be cursed to be his avatar. That did not mean that he was his servant.",

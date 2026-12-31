@@ -89,6 +89,27 @@ Any block may also have an `effect`, which happens once as its line reaches the 
 
 Any block may also carry timing for Play, which turns the pages by itself (see `js/reader/play.js`). `"hold": 3` rests there for three seconds longer than the words need, and `"arrive"` is `slow` or `cut`. On a painting, `hold` is the time it has to itself and `rest` is how long the whole of it is seen once its words have gone. Everything in Play is divided by `SPEED` in `js/reader/play.js`, so one number makes all of it faster or slower. Play works without any of this, and it is offered on every story that has drawings.
 
+### Quick moments
+
+While Play runs, and only then, a line that hides a sketch (in `glimpses`) or a painting that fills the window (a `stage`) may ask for something quick. It is written as a `moment` and played in `js/reader/moments.js`.
+
+```json
+"moment": { "kind": "time", "say": "Strike the blade", "times": 3, "then": "clink" }
+```
+
+| `kind` | The reader |
+| --- | --- |
+| `press` | Reacts at once |
+| `time` | Presses as two rings meet, once or as many as `times` (2 to 4) |
+| `hold` | Holds on until the ring is full |
+| `mash` | Presses as fast as possible |
+| `swipe` | Swipes each way in `ways`: `up`, `right`, `down`, `left` |
+| `still` | Leaves everything alone |
+
+`say` is what is asked, in up to 28 letters. By hand it is done on the ring. By keyboard it is E, and W A S D for the ways, because Space and the arrows belong to Play. On a sketch, the drawing blooms beside the words for a few seconds. On a painting, `then` is needed: it is an `effect` from the list above, and the film surges with it.
+
+**Play never waits for a quick moment, and nothing may depend on one.** It only adds something to look at. Every sketch also opens with a plain tap on its words, so never put a fact behind a moment that is told nowhere else. Readers can turn them off in the reading settings, and they are off where Movement is.
+
 Every story has a way back to its beginning. The round arrow in the bar, the first line of the Contents and the last card of the story all go to the cover, which then offers the place that was left. The round arrow in the controls of Play (or the Home key) plays the story again from its first page, and for the next few passages the same button returns to where the reader was.
 
 Drawings go in `assets/stories/<story id>`, cut out on pure white, as WebP. The white takes the color of the page. Every drawing needs alt text and can be used only once, and `npm run check` makes sure of both. A story's `cover` in `stories.json` has a `tone` color, an `ambience` (see `js/reader/ambience.js`), a `mark` that travels along the top as the story is read (see `js/reader/marks.js`), and either `art` or a `sigil`.

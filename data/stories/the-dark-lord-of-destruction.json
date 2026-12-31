@@ -136,7 +136,11 @@
          "src": "the-dark-lord-of-destruction/bord-lost.webp",
          "width": 396,
          "height": 326,
-         "alt": "Bord, looking up, lost."
+         "alt": "Bord, looking up, lost.",
+         "moment": {
+          "kind": "hold",
+          "say": "Hold on to him"
+         }
         }
        ]
       },
@@ -434,6 +438,11 @@
           "focus": 0.55
          }
         ]
+       },
+       "moment": {
+        "kind": "press",
+        "say": "A bite!",
+        "then": "ring"
        }
       },
       "Rupert narrowed his eyes and studied the room beyond the window. The kitchen looked empty, though he could hear someone banging pans in the back. If he was quick, and he only took one…",
@@ -643,6 +652,11 @@
           "focus": 0.12
          }
         ]
+       },
+       "moment": {
+        "kind": "still",
+        "say": "Keep your head down",
+        "then": "dark"
        }
       },
       {
@@ -1698,6 +1712,12 @@
           "focus": 0.86
          }
         ]
+       },
+       "moment": {
+        "kind": "time",
+        "say": "Cast the bolt",
+        "then": "violet",
+        "times": 2
        }
       },
       "“You’re a funny bunny.”",
@@ -2052,6 +2072,11 @@
           "focus": 0.81
          }
         ]
+       },
+       "moment": {
+        "kind": "mash",
+        "say": "Run!",
+        "then": "tremor"
        }
       }
      ]

@@ -226,6 +226,11 @@
           "focus": 0.47
          }
         ]
+       },
+       "moment": {
+        "kind": "mash",
+        "say": "Drive back the dark",
+        "then": "flood"
        }
       },
       {
@@ -1655,6 +1660,12 @@
           "focus": 0.29
          }
         ]
+       },
+       "moment": {
+        "kind": "time",
+        "say": "Strike the blade",
+        "then": "clink",
+        "times": 3
        }
       },
       {
@@ -1850,14 +1861,22 @@
          "src": "ballad/pyrha-rose.webp",
          "width": 381,
          "height": 555,
-         "alt": "Two hands closed around the stem of a rose."
+         "alt": "Two hands closed around the stem of a rose.",
+         "moment": {
+          "kind": "still",
+          "say": "Keep her silence"
+         }
         },
         {
          "on": "their city and their empire",
          "src": "ballad/crown.webp",
          "width": 281,
          "height": 427,
-         "alt": "A crown on a broken ledge, hung with cobwebs."
+         "alt": "A crown on a broken ledge, hung with cobwebs.",
+         "moment": {
+          "kind": "hold",
+          "say": "Hold on to it"
+         }
         }
        ]
       },
@@ -2024,6 +2043,11 @@
           "focus": 0.08
          }
         ]
+       },
+       "moment": {
+        "kind": "hold",
+        "say": "Look up",
+        "then": "ring"
        }
       }
      ]

@@ -38,5 +38,12 @@ export function createEffects(root, preferences) {
     for (const line of root.querySelectorAll('[data-effect]')) watcher.observe(line);
     return watcher;
   }
-  return { node, watch };
+  /** A painting answers the reader: it leans in and brightens once, and its film does so in depth (js/reader/film.js). */
+  function surge(painting, name) {
+    if (!preferences.state.motion) return;
+    painting.dispatchEvent(new CustomEvent('surge'));
+    painting.querySelector('.art').animate([{ transform: 'none', filter: 'none' }, { transform: 'scale(1.045)', filter: 'brightness(1.35)', offset: 0.18 }, { transform: 'none', filter: 'none' }], { duration: 1900, easing: 'ease-out' });
+    play(name);
+  }
+  return { node, watch, surge };
 }

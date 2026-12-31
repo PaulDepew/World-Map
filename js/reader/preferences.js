@@ -15,6 +15,7 @@ export function createPreferences(root) {
     pace: pick('pace'),
     tune: saved?.tune >= 0.55 && saved.tune <= 1.8 ? saved.tune : 1, // what Play has learned of this reader's speed
     scenes: saved?.scenes !== false,
+    moments: saved?.moments !== false,
     motion: typeof saved?.motion === 'boolean' ? saved.motion : !calmMotion(),
   };
   const listeners = [];
@@ -54,6 +55,7 @@ export function createPreferences(root) {
       radios('Letters', 'face', [['book', 'Book'], ['plain', 'Plain']]),
       plays && radios('Pace of Play', 'pace', [['slow', 'Slow'], ['normal', 'Normal'], ['fast', 'Fast']]),
       tick('scenes', 'Scene colors', 'The page darkens and brightens with the story'),
+      plays && tick('moments', 'Quick moments', 'While Play runs, some lines ask for a quick tap, and the page answers. The story never waits for it'),
       tick('motion', 'Movement', 'Weather falls, paintings move, and some lines shake or darken the page'),
     ],
   };

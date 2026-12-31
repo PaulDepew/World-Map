@@ -219,6 +219,14 @@
           "focus": 0.83
          }
         ]
+       },
+       "moment": {
+        "kind": "swipe",
+        "say": "Jump",
+        "then": "tremor",
+        "ways": [
+         "up"
+        ]
        }
       },
       {
@@ -796,7 +804,11 @@
          "src": "the-great-hunt/shade-eyes.webp",
          "width": 549,
          "height": 265,
-         "alt": "Two white eyes in the smoke."
+         "alt": "Two white eyes in the smoke.",
+         "moment": {
+          "kind": "still",
+          "say": "Do not let it notice"
+         }
         }
        ]
       },
@@ -808,7 +820,11 @@
          "src": "the-great-hunt/runner-cry.webp",
          "width": 367,
          "height": 321,
-         "alt": "The heartrunner cries out."
+         "alt": "The heartrunner cries out.",
+         "moment": {
+          "kind": "press",
+          "say": "Look out!"
+         }
         }
        ],
        "hold": 1,
@@ -848,7 +864,12 @@
          "src": "the-great-hunt/star-stand.webp",
          "width": 432,
          "height": 789,
-         "alt": "Joriel standing in full star plate."
+         "alt": "Joriel standing in full star plate.",
+         "moment": {
+          "kind": "time",
+          "say": "Strike the gauntlets",
+          "times": 2
+         }
         }
        ]
       },
@@ -1079,6 +1100,11 @@
           "focus": 0.68
          }
         ]
+       },
+       "moment": {
+        "kind": "time",
+        "say": "Raise the shield",
+        "then": "flood"
        }
       },
       "Strong arms closed around Silvaris’s chest from behind.",
@@ -1469,14 +1495,28 @@
          "src": "the-great-hunt/horned-head.webp",
          "width": 527,
          "height": 503,
-         "alt": "A horned helm that is not a helm."
+         "alt": "A horned helm that is not a helm.",
+         "moment": {
+          "kind": "swipe",
+          "say": "Duck",
+          "ways": [
+           "down"
+          ]
+         }
         },
         {
          "on": "the beaks of carrion birds",
          "src": "the-great-hunt/beaked-head.webp",
          "width": 596,
          "height": 533,
-         "alt": "A beaked head covered in black feathers."
+         "alt": "A beaked head covered in black feathers.",
+         "moment": {
+          "kind": "swipe",
+          "say": "Lean away",
+          "ways": [
+           "left"
+          ]
+         }
         }
        ]
       },
@@ -1519,7 +1559,11 @@
          "src": "the-great-hunt/wretch-head.webp",
          "width": 534,
          "height": 513,
-         "alt": "A wild-eyed, balding rooster’s head."
+         "alt": "A wild-eyed, balding rooster’s head.",
+         "moment": {
+          "kind": "press",
+          "say": "Catch the helm"
+         }
         }
        ]
       },
@@ -1957,6 +2001,11 @@
           "focus": 0.93
          }
         ]
+       },
+       "moment": {
+        "kind": "mash",
+        "say": "Faster",
+        "then": "flood"
        }
       },
       "Silvaris looked back. The birdlike creatures were falling farther and farther behind. He let out a breath of relief and allowed Kudaa to slow. The glow began to fade.",
@@ -2025,7 +2074,11 @@
          "src": "the-great-hunt/green-heart.webp",
          "width": 322,
          "height": 305,
-         "alt": "A golden crystal set in green fur."
+         "alt": "A golden crystal set in green fur.",
+         "moment": {
+          "kind": "mash",
+          "say": "Pull!"
+         }
         }
        ]
       }
@@ -2496,6 +2549,11 @@
           "focus": 0.01
          }
         ]
+       },
+       "moment": {
+        "kind": "hold",
+        "say": "Stand your ground",
+        "then": "pulse"
        }
       },
       "Silvaris struggled to raise his head. The orb was growing. Its strange light turned the alabaster walls of T’Arhriel to a dull grey. The winds shifted and began to pull toward it. The chanting grew louder and louder, and even the trees bent toward the center.",

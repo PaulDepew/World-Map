@@ -373,6 +373,36 @@
 .reader[data-motion="on"] .sketch .art { animation: slip .45s cubic-bezier(.2, .8, .3, 1); }
 @keyframes slip { from { opacity: 0; transform: translateY(-14px) rotate(-4deg); } }
 
+/* A quick moment, while Play runs: a ring asks for something, and the page answers. See js/reader/moments.js */
+.quick { position: fixed; z-index: 6; bottom: 86px; left: 50%; display: flex; align-items: center; gap: 12px; width: max-content; max-width: calc(100vw - 16px); padding: 5px 20px 5px 6px; translate: -50%; background: rgb(7 9 11 / .92); border-radius: 60px; color: #f1eedf; animation: quick-comes .3s cubic-bezier(.2, .8, .3, 1.2); }
+.quick[hidden] { display: none; } .quick.is-frozen { opacity: .45; }
+@keyframes quick-comes { from { opacity: 0; scale: .7; } }
+.quick-key { flex: none; width: 84px; height: 84px; padding: 0; background: none; border: 0; border-radius: 50%; color: #fff; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.quick-key svg { display: block; overflow: visible; width: 84px; height: 84px; fill: none; stroke: currentColor; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.quick-track { stroke: #59645f; } .quick-arc { stroke: var(--yellow); stroke-width: 6; transform: rotate(-90deg); transform-origin: 48px 48px; }
+.quick-outer { stroke: #fff; stroke-width: 3; transform-origin: 48px 48px; filter: drop-shadow(0 0 2px #000); }
+.quick[data-phase="lead"] .quick-glyph { opacity: .5; }
+.quick[data-phase="live"]:is([data-kind="press"], [data-kind="mash"], [data-kind="swipe"]) .quick-glyph { animation: urge .5s ease-in-out infinite alternate; }
+@keyframes urge { from { stroke-width: 4; } to { stroke-width: 7; } }
+.quick-key.is-struck { animation: struck .16s ease-out; } @keyframes struck { from { scale: 1.14; } }
+.quick-key.is-wrong { animation: wrong .3s; } @keyframes wrong { 25% { translate: -9px; } 60% { translate: 7px; } }
+.quick .quick-words { display: grid; gap: 3px; margin: 0; text-align: left; } .quick-words strong { font: 400 1.5rem/1.05 var(--display); } .quick-words span { color: #cfd6cd; font: 400 1.0625rem/1.2 var(--body); }
+.quick:not(.is-high)[data-kind="time"] .quick-key { margin: 0 14px; }
+.quick :focus-visible { outline-color: var(--yellow); }
+/* What it brings: a drawing on a scrap of paper, and a scatter of sparks */
+.bloom { position: fixed; z-index: 5; bottom: 88px; left: 50%; margin: 0; padding: 12px 16px; translate: -50%; background: #ebe4cc; box-shadow: 0 6px 26px rgb(0 0 0 / .5), 0 0 0 1px rgb(60 50 30 / .35); pointer-events: none; }
+.bloom img { display: block; width: auto; max-width: min(240px, 70vw); height: auto; max-height: 104px; mix-blend-mode: multiply; }
+.sparks { position: fixed; z-index: 6; bottom: 134px; left: 50%; pointer-events: none; } .sparks i { position: absolute; width: 9px; height: 9px; margin: -4px; background: var(--yellow); border-radius: 50%; box-shadow: 0 0 9px 2px #ffb52e; }
+.glimpse.is-caught { border-bottom-style: solid; } .glimpse.is-caught::after { content: "✦" / ""; }
+/* Over a painting it stands at the top, clear of the captions. */
+.quick.is-high { top: 70px; right: 14px; bottom: auto; left: auto; translate: none; } .sparks.is-high { top: 118px; right: 100px; bottom: auto; left: auto; }
+/* A wide window has a margin beside the words. */
+@media (min-width: 1180px) {
+  .quick:not(.is-high) { top: 50%; bottom: auto; left: min(50% + 19.4em, 100% - 236px); flex-direction: column; width: 224px; padding: 16px 12px 18px; translate: 0 -50%; border-radius: 26px; } .quick:not(.is-high) .quick-words { text-align: center; } .quick:not(.is-high)[data-kind="time"] .quick-key { margin: 26px 0 22px; }
+  .bloom { top: 50%; bottom: auto; left: min(50% + 19.4em, 100% - 236px); translate: 0 -50%; } .bloom img { max-width: 190px; max-height: 48vh; }
+  .sparks:not(.is-high) { top: 50%; bottom: auto; left: min(50% + 25.4em, 100% - 124px); }
+}
+
 /* Lucky's coin */
 .coin-table { display: grid; place-items: center; height: 190px; margin: 0 0 1em; perspective: 700px; }
 .coin { padding: 8px; background: none; border: 0; border-radius: 50%; }
@@ -426,4 +456,4 @@
   .stanza { text-align: left; } .stanza .line { padding-left: 1.3em; text-indent: -1.3em; }
   .sketchbook ul { grid-template-columns: 1fr 1fr; gap: 22px 14px; } .sketchbook .is-long { grid-column: 1 / -1; }
 }
-@media print { .reader { position: static; overflow: visible; } .reader-bar, .weather, .air, .lantern, .lamp, .glint, .veil, .eyes, .cover-start, .cover-hint, .player { display: none; } .reader .art { mask: none !important; } .panorama-view { position: static; height: auto; } .panorama-lines p { margin: 1em auto !important; } }
+@media print { .reader { position: static; overflow: visible; } .reader-bar, .weather, .air, .lantern, .lamp, .glint, .veil, .eyes, .cover-start, .cover-hint, .player, .quick, .bloom, .sparks { display: none; } .reader .art { mask: none !important; } .panorama-view { position: static; height: auto; } .panorama-lines p { margin: 1em auto !important; } }

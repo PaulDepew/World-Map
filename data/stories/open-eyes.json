@@ -28,7 +28,11 @@
          "src": "open-eyes/skylark-smile.webp",
          "width": 401,
          "height": 573,
-         "alt": "Skylark, smiling in spite of herself."
+         "alt": "Skylark, smiling in spite of herself.",
+         "moment": {
+          "kind": "press",
+          "say": "Catch her smile"
+         }
         }
        ]
       },
@@ -372,7 +376,11 @@
          "src": "open-eyes/krondys-face.webp",
          "width": 515,
          "height": 631,
-         "alt": "Krondys, sweating and frightened."
+         "alt": "Krondys, sweating and frightened.",
+         "moment": {
+          "kind": "mash",
+          "say": "Make him listen"
+         }
         }
        ]
       },
@@ -525,6 +533,11 @@
           "focus": 0.74
          }
         ]
+       },
+       "moment": {
+        "kind": "press",
+        "say": "It moved!",
+        "then": "violet"
        }
       },
       {
@@ -635,7 +648,11 @@
          "src": "open-eyes/sabine.webp",
          "width": 299,
          "height": 1018,
-         "alt": "Sabine, thin and pale in a long shawl."
+         "alt": "Sabine, thin and pale in a long shawl.",
+         "moment": {
+          "kind": "still",
+          "say": "Do not startle her"
+         }
         }
        ]
       },
@@ -808,6 +825,11 @@
           "focus": 0.83
          }
         ]
+       },
+       "moment": {
+        "kind": "hold",
+        "say": "Draw it out",
+        "then": "blue"
        }
       },
       "Curious and desperate, he leaned over it and looked in.",
@@ -1157,7 +1179,11 @@
          "src": "open-eyes/limb.webp",
          "width": 329,
          "height": 234,
-         "alt": "A thin silver arm with a pointing hand."
+         "alt": "A thin silver arm with a pointing hand.",
+         "moment": {
+          "kind": "press",
+          "say": "Look down"
+         }
         }
        ]
       },
@@ -1323,7 +1349,11 @@
          "src": "open-eyes/basten-laugh.webp",
          "width": 589,
          "height": 639,
-         "alt": "Basten laughing, his spectacles pushed up into his hair."
+         "alt": "Basten laughing, his spectacles pushed up into his hair.",
+         "moment": {
+          "kind": "hold",
+          "say": "Remember him"
+         }
         }
        ],
        "hold": 2
@@ -1727,7 +1757,15 @@
          "src": "open-eyes/hairpin.webp",
          "width": 403,
          "height": 337,
-         "alt": "A gloved hand holds a bent hairpin."
+         "alt": "A gloved hand holds a bent hairpin.",
+         "moment": {
+          "kind": "swipe",
+          "say": "Turn it over",
+          "ways": [
+           "left",
+           "right"
+          ]
+         }
         }
        ]
       },
@@ -1919,6 +1957,11 @@
           "focus": 0.16
          }
         ]
+       },
+       "moment": {
+        "kind": "still",
+        "say": "Do not blink",
+        "then": "dark"
        }
       },
       "He watched for a very long time. It did not come again.",
@@ -1930,7 +1973,11 @@
          "src": "open-eyes/skylark-quiet.webp",
          "width": 428,
          "height": 1049,
-         "alt": "Skylark, her head bowed and her eyes closed, still calling."
+         "alt": "Skylark, her head bowed and her eyes closed, still calling.",
+         "moment": {
+          "kind": "still",
+          "say": "Do not answer"
+         }
         }
        ]
       },
