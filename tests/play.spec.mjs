@@ -153,3 +153,38 @@ test('Play stops once the words have gone, to look at the whole of a painting', 
   await expect(page.locator('.panorama.is-silent .panorama-end.is-now')).toHaveCount(1);
   await expect.poll(() => page.locator('.panorama-end.is-now').evaluate((node) => Math.round((100 * (node.getBoundingClientRect().bottom - innerHeight)) / innerHeight))).toBe(79); // in the middle of the hold
 });
+
+test('Play can go back to the beginning, and return from there if that was a mistake', async ({ page }) => {
+  await begin(page, '#/story/open-eyes/2');
+  const saved = () => page.evaluate(() => JSON.parse(localStorage.getItem('aeterno.reading') ?? '{}').tune ?? 1);
+  await page.locator('#part-2').evaluate((node) => node.scrollIntoView());
+  await expect(page.getByRole('button', { name: 'Play on' })).toBeVisible();
+  await page.getByRole('button', { name: 'Play on' }).click();
+  await expect(page.locator('#part-2')).toHaveClass(/is-now/);
+  const tune = await saved();
+  const again = controls(page).getByRole('button', { name: 'Back to the beginning' });
+  await again.click();
+  await expect(page.locator('#part-1')).toHaveClass(/is-now/);
+  await expect(page.locator('#part-1')).toBeInViewport();
+  await expect(page.getByRole('button', { name: 'Pause' })).toBeVisible(); // it plays on by itself
+  await expect(page.locator('.book [data-line]').first()).toHaveClass(/is-now/, { timeout: 9000 });
+  expect(await saved()).toBe(tune); // and it is not taken for a sign that the pace is wrong
+  await controls(page).getByRole('button', { name: 'Return to where you were' }).click();
+  await expect(page.locator('#part-2')).toHaveClass(/is-now/);
+  await expect(page.locator('#part-2')).toBeInViewport();
+  await page.keyboard.press('Home');
+  await expect(page.locator('#part-1')).toHaveClass(/is-now/);
+  for (let turn = 0; turn < 6; turn += 1) await page.keyboard.press('ArrowRight');
+  await expect(again).toBeVisible(); // having read on, the old place is let go
+});
+
+test('the controls of Play fit on the smallest phones', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  await begin(page);
+  for (const button of await controls(page).getByRole('button').all()) {
+    const { x, width, height } = await button.boundingBox();
+    expect(x).toBeGreaterThanOrEqual(0);
+    expect(x + width).toBeLessThanOrEqual(320);
+    expect(Math.min(width, height)).toBeGreaterThanOrEqual(36);
+  }
+});

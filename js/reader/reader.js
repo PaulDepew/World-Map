@@ -6,7 +6,7 @@ import { createAmbience } from './ambience.js';
 import { block, drawing, picture } from './blocks.js';
 import { createEffects } from './effects.js';
 import { eyes, mark as sign } from './marks.js';
-import { createPlayer, playIcon } from './play.js';
+import { againIcon, createPlayer, playIcon } from './play.js';
 import { createPreferences } from './preferences.js';
 
 const icon = (...paths) => svg('svg', { viewBox: '0 0 20 20', 'aria-hidden': 'true' }, ...paths.map((d) => svg('path', { d })));
@@ -38,12 +38,28 @@ export function createReader(atlas, kit) {
   // A drawing, looked at closely.
   const look = (art) => lookAt(picture(art, { loading: 'eager' }), { cutout: art.layout !== 'photo' && art.layout !== 'painting', name: 'Drawing' });
 
+  /** The ways into a story, on its cover: from the first page, or from the place that was kept. */
+  function ways(story, mark) {
+    const first = routeTo({ view: 'story', id: story.id, part: 1 });
+    // The address may already be that of the first part, and then following the link would do nothing.
+    const link = (name, quiet) => h('a', { class: `begin${quiet ? ' is-quiet' : ''}`, href: first, onclick: () => { if (location.hash === first) jump(open.starts[0]); } }, name);
+    return [
+      ...(mark ? [h('button', { type: 'button', class: 'begin', onclick: () => jump(open.lines[mark.at]) }, `Continue from ${Math.round(mark.share * 100)}%`), link('Start again', true)] : [link('Begin')]),
+      story.drawings && h('button', { type: 'button', class: 'begin is-quiet play-switch', 'aria-pressed': 'false', onclick: () => player.toggle(mark ? open.lines[mark.at] : open.starts[0]) }, h('span', {}, playIcon(), 'Play')),
+    ].filter(Boolean);
+  }
+
+  /** Back to the cover, which then offers the place that was left, in case it was pressed by mistake. */
+  function toBeginning(story) {
+    player.turnOff(false);
+    root.querySelector('.cover-start').replaceChildren(...ways(story, bookmark.of(story.id)));
+    root.scrollTop = 0;
+    $('#story-title').focus({ preventScroll: true });
+  }
+
   function cover(story, mark) {
     const { cover: face } = story;
     const canvas = h('canvas', { class: 'weather', 'aria-hidden': 'true' });
-    const start = mark
-      ? [h('button', { type: 'button', class: 'begin', onclick: () => jump(open.lines[mark.at]) }, `Continue from ${Math.round(mark.share * 100)}%`), h('a', { class: 'begin is-quiet', href: routeTo({ view: 'story', id: story.id, part: 1 }) }, 'Start again')]
-      : h('a', { class: 'begin', href: routeTo({ view: 'story', id: story.id, part: 1 }) }, 'Begin');
     const node = h('header', { class: `cover${face.full ? ' is-full' : ''}${face.art ? ' has-art' : ''}` },
       face.art && h('div', { class: 'cover-art' }, picture(face.art, { loading: 'eager', fetchpriority: 'high' })),
       canvas,
@@ -56,8 +72,7 @@ export function createReader(atlas, kit) {
         (story.notes.length > 0 || story.spoiler) && h('div', { class: 'cover-notes' },
           story.notes.length > 0 && h('p', {}, h('strong', {}, 'Contains. '), `${story.notes.map((note, index) => (index ? note[0].toLowerCase() + note.slice(1) : note)).join(', ')}.`),
           story.spoiler && h('p', {}, h('strong', {}, 'Reveals. '), story.spoiler)),
-        h('div', { class: 'cover-start' }, start,
-          story.drawings && h('button', { type: 'button', class: 'begin is-quiet play-switch', 'aria-pressed': 'false', onclick: () => player.toggle(mark ? open.lines[mark.at] : open.starts[0]) }, h('span', {}, playIcon(), 'Play'))),
+        h('div', { class: 'cover-start' }, ways(story, mark)),
         story.drawings && h('p', { class: 'cover-hint' }, 'Play turns the pages for you, at your pace. Tap the page to pause, or scroll to take over.')));
     return { node, canvas };
   }
@@ -113,18 +128,21 @@ export function createReader(atlas, kit) {
         heading('Next'),
         h('nav', { class: 'onward', 'aria-label': 'More stories' },
           h('a', { class: 'link is-story', href: routeTo({ view: 'story', id: next.id }) }, h('strong', {}, next.title), h('span', {}, next.lead)),
-          h('a', { class: 'link', href: '#/stories' }, h('strong', {}, 'All the stories')))));
+          h('a', { class: 'link', href: '#/stories' }, h('strong', {}, 'All the stories')),
+          h('button', { type: 'button', class: 'link is-again', onclick: () => toBeginning(story) }, h('strong', {}, 'Back to the beginning'), h('span', {}, story.title)))));
   }
 
   function bar(story) {
     const where = h('small', {});
     const thread = h('span', { class: 'thread', 'aria-hidden': 'true' });
     const menu = h('div', { id: 'reader-parts', class: 'reader-menu', popover: 'auto' }, h('h2', {}, 'Contents'), h('ol', {},
+      h('li', {}, h('button', { type: 'button', onclick: () => { menu.hidePopover(); toBeginning(story); } }, 'The cover')),
       story.parts.map((title, index) => h('li', {}, h('a', { href: routeTo({ view: 'story', id: story.id, part: index + 1 }), onclick: () => menu.hidePopover() }, title)))));
     const settings = h('div', { id: 'reader-settings', class: 'reader-menu', popover: 'auto' }, preferences.controls(Boolean(story.drawings)).filter(Boolean));
     const node = h('div', { class: 'reader-bar' },
       h('a', { class: 'reader-button', href: '#/stories', 'aria-label': 'Back to Stories' }, icon('M12 4 6 10l6 6'), h('span', {}, 'Stories')),
       h('p', { class: 'reader-title' }, h('span', {}, story.title), where),
+      h('button', { type: 'button', class: 'reader-button reader-again', 'aria-label': 'Back to the beginning', title: 'Back to the beginning', onclick: () => toBeginning(story) }, againIcon()),
       story.drawings && h('button', { type: 'button', class: 'reader-button play-switch', 'aria-label': 'Play the story', 'aria-pressed': 'false', onclick: () => player.toggle() }, playIcon()),
       h('button', { type: 'button', class: 'reader-button', popovertarget: 'reader-parts', 'aria-label': 'Contents' }, icon('M4 5h12M4 10h12M4 15h12')),
       h('button', { type: 'button', class: 'reader-button', popovertarget: 'reader-settings', 'aria-label': 'Reading settings' }, h('span', { class: 'aa', 'aria-hidden': 'true' }, 'Aa')),

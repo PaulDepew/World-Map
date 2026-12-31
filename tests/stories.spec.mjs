@@ -51,6 +51,32 @@ test('the place in a story is kept and offered again', async ({ page }) => {
   await expect(page.locator('.book [data-line]').nth(at)).toBeInViewport();
 });
 
+test('every story can be taken back to its beginning, and the place that was left is still offered', async ({ page }) => {
+  await open(page, '#/story/the-great-hunt/1');
+  const back = page.locator('.reader-bar').getByRole('button', { name: 'Back to the beginning' });
+  const top = () => reader(page).evaluate((node) => node.scrollTop);
+  await page.locator('#part-3').evaluate((node) => node.scrollIntoView());
+  await expect.poll(() => page.evaluate(() => localStorage.getItem('aeterno.bookmarks'))).toContain('the-great-hunt');
+  await reader(page).evaluate((node) => { node.scrollTop += 900; });
+  await page.waitForTimeout(400);
+  await reader(page).evaluate((node) => { node.scrollTop -= 60; }); // the bar comes back
+  await back.click();
+  expect(await top()).toBe(0);
+  await expect(page.locator('#story-title')).toBeFocused();
+  await expect(back).toBeHidden(); // it is no use here
+  await page.getByRole('button', { name: /^Continue from \d+%/ }).click();
+  expect(await top()).toBeGreaterThan(5000);
+  await page.getByRole('button', { name: 'Contents' }).focus();
+  await page.keyboard.press('Enter');
+  await page.getByRole('button', { name: 'The cover' }).click();
+  expect(await top()).toBe(0);
+  await page.getByRole('link', { name: 'Start again' }).click(); // though the address is already that of the first part
+  await expect(page.locator('#part-1')).toBeFocused();
+  await expect(page.locator('#part-1')).toBeInViewport();
+  await page.locator('.onward').getByRole('button', { name: /^Back to the beginning/ }).click();
+  expect(await top()).toBe(0);
+});
+
 test('damaged or blocked storage does no harm', async ({ page }) => {
   await page.addInitScript(() => { localStorage.setItem('aeterno.bookmarks', '{"the-wall":{"at":"<img>","share":9}}'); localStorage.setItem('aeterno.reading', '{"page":"x\\" onload","size":99,"face":7}'); });
   await open(page, '#/story/the-wall');

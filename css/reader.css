@@ -92,12 +92,12 @@
 .reader-title span { overflow: hidden; font: 400 1.25rem/1.15 var(--display); white-space: nowrap; text-overflow: ellipsis; }
 .reader-title small { color: #b9c4c2; font-size: .9375rem; }
 .thread-mark { position: absolute; bottom: -12px; left: clamp(14px, var(--share, 0) * 100%, 100% - 14px); width: 22px; height: 22px; fill: var(--tone); stroke: #0a0d0f; stroke-width: 1.4; paint-order: stroke; translate: -50%; filter: drop-shadow(0 1px 2px rgb(0 0 0 / .5)); pointer-events: none; }
-.reader-bar:not([data-begun]) .thread-mark { display: none; }
+.reader-bar:not([data-begun]) :is(.thread-mark, .reader-again) { display: none; }
 .thread { position: absolute; right: 0; bottom: 0; left: 0; height: 3px; background: var(--tone); transform: scaleX(var(--share, 0)); transform-origin: 0 50%; }
 .reader-menu { position: fixed; inset: 62px 10px auto auto; width: min(330px, calc(100vw - 20px)); max-height: calc(100dvh - 76px); margin: 0; padding: 16px 20px 20px; overflow: auto; background: var(--ink-2); border: 1px solid var(--yellow-dim); color: var(--text); font: 400 1.0625rem/1.4 var(--body); }
 .reader-menu h2 { margin: 0 0 10px; color: var(--yellow); font: 400 1.5rem/1.1 var(--display); }
 .reader-menu ol { margin: 0; padding: 0; list-style: none; }
-.reader-menu li a { display: block; padding: 10px 8px; color: var(--text); border-top: 1px solid var(--line); text-decoration: none; }
+.reader-menu li :is(a, button) { display: block; width: 100%; padding: 10px 8px; background: none; border: 0; border-top: 1px solid var(--line); color: var(--text); font: inherit; text-align: left; text-decoration: none; }
 .reader-menu li a:hover { background: var(--hover); color: var(--yellow); }
 .reader-menu fieldset { margin: 16px 0 0; padding: 0; border: 0; } .reader-menu legend { padding: 0 0 5px; color: var(--sea-light); }
 .choices, .sizer { display: grid; grid-template-columns: 1fr 1fr; }
@@ -145,8 +145,9 @@
 .player[hidden] { display: none; }
 .player button { display: inline-grid; place-items: center; min-width: 48px; height: 48px; padding: 0 8px; background: none; border: 1px solid transparent; color: inherit; font: 400 1.125rem/1 var(--label); letter-spacing: .04em; }
 .player button:hover { border-color: currentColor; color: var(--yellow); } .player :focus-visible { outline-color: var(--yellow); }
-.player svg { width: 20px; height: 20px; fill: currentColor; } .player button:last-child svg { fill: none; stroke: currentColor; stroke-width: 2; }
+.player svg { width: 20px; height: 20px; fill: currentColor; } .player :is(button:last-child svg, svg.is-line) { fill: none; stroke: currentColor; stroke-width: 2; }
 .player .player-main { min-width: 56px; background: var(--tone); color: #0d1012; } .player .player-main:hover { background: #fff; color: #0d1012; }
+.player-again.is-undo { color: var(--yellow); } .player-again.is-undo svg { transform: scaleX(-1); }
 .player-pace { min-width: 78px !important; }
 .player-word { min-width: 58px; padding: 0 4px; color: #b9c4c2; text-align: center; }
 .player-track { position: absolute; top: -4px; right: -1px; left: -1px; height: 4px; overflow: hidden; background: #39423f; }
@@ -396,7 +397,7 @@
 .reader[data-page="night"] .sketchbook figcaption { color: #3f382a; }
 .leaf-out { --yellow: var(--mark); --yellow-dim: var(--mark); --sea-light: var(--mark); --grass: var(--type); --text: var(--type); --muted: var(--soft); --ink-3: color-mix(in srgb, var(--page) 88%, var(--type)); --hover: color-mix(in srgb, var(--page) 78%, var(--type)); max-width: 640px; margin: 0 auto; font: 400 1.0625rem/1.5 var(--body); }
 .leaf-out h3 { margin: 28px 0 10px; padding-bottom: 3px; color: var(--mark); border-bottom: 1px solid var(--edge); font: 400 1.4375rem/1.1 var(--display); }
-.onward { display: grid; gap: 8px; }
+.onward { display: grid; gap: 8px; } .onward button { border-width: 0 0 0 3px; border-style: solid; font: inherit; cursor: pointer; }
 .unopened { min-height: 100%; padding: 20vh 24px; font: 400 1.25rem/1.5 var(--book); text-align: center; } .unopened h1 { color: var(--mark); font: 400 2.5rem/1 var(--display); } .unopened h1:focus { outline: none; } .unopened a { color: var(--mark); }
 .reader .scene :focus-visible { outline-color: var(--mark); }
 
@@ -410,6 +411,12 @@
   .fade { height: 26vh; }
   .reader-title span { font-size: 1.125rem; }
 }
+@media (max-width: 480px) { /* six buttons and a title, and seven in the controls of Play */
+  .reader-bar { gap: 0; padding: 0 4px; } .reader-bar > .reader-button { min-width: 40px; padding: 0 6px; }
+  .player button { min-width: 44px; padding: 0 4px; } .player .player-main { min-width: 50px; } .player-pace { min-width: 66px !important; }
+  .player-word { position: absolute; width: 1px; min-width: 0; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+}
+@media (max-width: 350px) { .player button { min-width: 38px; } }
 @media (max-width: 640px) {
   .art.is-left, .art.is-right { float: none; width: auto; margin: 1.8em auto; }
   .art.is-bust { width: auto; }

@@ -9,6 +9,8 @@ const TOP = 76; // room kept clear above a passage, and below it for the control
 const BOTTOM = 116;
 
 const icon = (d) => svg('svg', { viewBox: '0 0 20 20', 'aria-hidden': 'true' }, svg('path', { d }));
+/** An arrow that goes back round to where it began. Drawn as a line, unlike the others. */
+export const againIcon = () => svg('svg', { class: 'is-line', viewBox: '0 0 20 20', 'aria-hidden': 'true' }, svg('path', { d: 'M4.6 6.2A6.6 6.6 0 1 1 3.4 10.6M4.4 2.4v4.2h4.2' }));
 const SHAPES = { play: 'M6 3.5v13l10.5-6.5z', pause: 'M5 4h3.5v12H5zM11.5 4H15v12h-3.5z', back: 'M15 4v12L7 10zM4.5 4h2v12h-2z', next: 'M5 4v12l8-6zM13.5 4h2v12h-2z', stop: 'M4 4l12 12M16 4 4 16' };
 export const playIcon = () => icon(SHAPES.play);
 
@@ -33,6 +35,7 @@ export function createPlayer(root, preferences) {
   let on = false;
   let playing = false;
   let strayed = false; // the reader has scrolled away since the last stop
+  let left = null; // the passage the reader was at before going back to the beginning, until they have read on for a little
   let wake = null;
 
   const line = h('span', { class: 'player-line' });
@@ -43,9 +46,10 @@ export function createPlayer(root, preferences) {
     preferences.set('pace', names[(names.indexOf(preferences.state.pace) + 1) % names.length]);
   } });
   const button = (label, shape, act) => h('button', { type: 'button', 'aria-label': label, onclick: act }, icon(SHAPES[shape]));
+  const again = h('button', { type: 'button', class: 'player-again', onclick: () => (left === null ? restart() : undo()) }, againIcon());
   const node = h('div', { class: 'player', role: 'group', 'aria-label': 'Play', hidden: true },
     h('span', { class: 'player-track', 'aria-hidden': 'true' }, line),
-    button('Back to the last passage', 'back', back), main, button('On to the next passage', 'next', next), pace, word, button('Turn off Play', 'stop', () => turnOff(true)));
+    again, button('Back to the last passage', 'back', back), main, button('On to the next passage', 'next', next), pace, word, button('Turn off Play', 'stop', () => turnOff(true)));
 
   const speed = () => PACES[preferences.state.pace] * preferences.state.tune;
   const label = () => { const { pace: name } = preferences.state; pace.textContent = name[0].toUpperCase() + name.slice(1); pace.setAttribute('aria-label', `Pace: ${name}. Change it`); };
@@ -141,6 +145,7 @@ export function createPlayer(root, preferences) {
     clock?.cancel();
     clock = null;
     if (from >= items.length) { finish(); return; }
+    if (left !== null && (strayed || past.length > 3)) { left = null; show(); } // they have read on from here, so the old place is let go
     stop = { ...plan(from), view };
     stop.hold /= SPEED;
     // Pictures further on are fetched now, so that they are there when the page arrives.
@@ -178,6 +183,9 @@ export function createPlayer(root, preferences) {
     node.hidden = !on;
     main.replaceChildren(icon(playing ? SHAPES.pause : SHAPES.play));
     main.setAttribute('aria-label', playing ? 'Pause' : 'Play on');
+    again.title = left === null ? 'Back to the beginning' : 'Return to where you were';
+    again.setAttribute('aria-label', again.title);
+    again.classList.toggle('is-undo', left !== null);
     word.textContent = on ? (playing ? 'Playing' : 'Paused') : '';
     for (const each of root.querySelectorAll('.play-switch')) each.setAttribute('aria-pressed', String(on));
   }
@@ -218,9 +226,33 @@ export function createPlayer(root, preferences) {
     if (stop.view > 0) go(stop.from, stop.view - 1); else go(past.pop() ?? Math.max(0, stop.from - 1));
   }
 
+  /** Play again from the first page. It goes there at once, because a whole story rushing past is hard on the eyes. */
+  function restart() {
+    if (!on) return;
+    const from = strayed || !stop ? here() : stop.from;
+    if (from > 0) left = from;
+    leap(0);
+  }
+
+  /** Pressed by mistake: go back to the passage that was left. */
+  function undo() { const from = left; left = null; leap(from); }
+
+  function leap(to) {
+    cancelAnimationFrame(frame);
+    past = [];
+    strayed = false;
+    playing = true;
+    show();
+    stayAwake();
+    root.scrollTop += items[to].getBoundingClientRect().top - TOP;
+    expected = root.scrollTop;
+    go(to);
+  }
+
   function turnOn(from) {
     items = [...root.querySelectorAll('.part-title, .break, .book [data-line], .book .art, .panorama-end, .coin-table, .found p, .found .art')].filter((each) => !each.closest('.sketch') && (preferences.state.motion || !each.matches('.panorama-end')));
     on = true;
+    left = null;
     stop = null;
     past = [];
     strayed = false;
@@ -237,6 +269,7 @@ export function createPlayer(root, preferences) {
     clock?.cancel();
     clock = null;
     stop = null;
+    left = null;
     on = false;
     light([]);
     const inside = node.contains(document.activeElement);
@@ -271,7 +304,7 @@ export function createPlayer(root, preferences) {
   document.addEventListener('visibilitychange', () => { if (document.hidden) pause(); });
   document.addEventListener('keydown', (event) => {
     if (!on || event.altKey || event.ctrlKey || event.metaKey || document.querySelector('dialog[open], [popover]:popover-open')) return;
-    const act = { Escape: () => turnOff(true), ArrowRight: next, ArrowLeft: back, ' ': () => (playing ? pause() : resume()) }[event.key];
+    const act = { Escape: () => turnOff(true), ArrowRight: next, ArrowLeft: back, Home: restart, ' ': () => (playing ? pause() : resume()) }[event.key];
     if (!act || (event.key === ' ' && event.target.closest('button, a, input'))) return;
     event.preventDefault();
     act();

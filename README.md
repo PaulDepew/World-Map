@@ -89,6 +89,8 @@ Any block may also have an `effect`, which happens once as its line reaches the 
 
 Any block may also carry timing for Play, which turns the pages by itself (see `js/reader/play.js`). `"hold": 3` rests there for three seconds longer than the words need, and `"arrive"` is `slow` or `cut`. On a painting, `hold` is the time it has to itself and `rest` is how long the whole of it is seen once its words have gone. Everything in Play is divided by `SPEED` in `js/reader/play.js`, so one number makes all of it faster or slower. Play works without any of this, and it is offered on every story that has drawings.
 
+Every story has a way back to its beginning. The round arrow in the bar, the first line of the Contents and the last card of the story all go to the cover, which then offers the place that was left. The round arrow in the controls of Play (or the Home key) plays the story again from its first page, and for the next few passages the same button returns to where the reader was.
+
 Drawings go in `assets/stories/<story id>`, cut out on pure white, as WebP. The white takes the color of the page. Every drawing needs alt text and can be used only once, and `npm run check` makes sure of both. A story's `cover` in `stories.json` has a `tone` color, an `ambience` (see `js/reader/ambience.js`), a `mark` that travels along the top as the story is read (see `js/reader/marks.js`), and either `art` or a `sigil`.
 
 ## The Sealed Folios
