@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' blob:; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<title>Aeterno: the living map</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore the world of Aeterno on a living 3D table.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loading" role="status"><div><h1>Aeterno</h1><p id="load-text">Unrolling the parchment</p><div class="bar"><i id="load-bar"></i></div></div></div>
+<canvas id="world" tabindex="0" aria-label="3D map of Aeterno. Drag to move, scroll to zoom, right-drag to turn. Use the search box to find places by name."></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header class="bar">
+<h1 class="brand"><button id="whole" title="See the whole world">Aeterno</button></h1>
+<div id="search" role="search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 5 5"/></svg><input id="find" type="text" placeholder="Find a place" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="60" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list" aria-label="Find a place"><ul id="hits" role="listbox" aria-label="Places found" hidden></ul></div>
+<button id="b-lands" aria-expanded="false" aria-controls="lands">Lands <svg viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></button>
+<nav id="lands" aria-label="Lands"></nav>
+</header>
+<p id="voyage" role="status" hidden><span></span><button type="button" class="button">Stop here</button></p>
+
+<div class="tools" role="group" aria-label="Map controls"><button id="in" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14"/></svg></button><button id="out" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14"/></svg></button><button id="fit" aria-label="Show the whole world" title="Show the whole world"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4"/></svg></button><button id="north" aria-label="Face north" title="Face north"><svg viewBox="-12 -12 24 24" aria-hidden="true"><path class="n" d="M0-10 4 0H-4z"/><path class="s" d="M0 10 4 0H-4z"/></svg></button></div>
+
+<aside id="panel" role="dialog" aria-labelledby="panel-title" hidden><button class="close" id="shut" aria-label="Close"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15"/></svg></button><div id="panel-body"></div></aside>
+
+<div id="wonder" role="status" hidden></div>
+<div id="tip" hidden></div>
+
+<footer id="ledge"><div class="side"><button id="b-journal">Wonders <b id="n-found">0</b></button><button id="b-places">Places <b id="n-seen">0</b></button></div><div class="side"><fieldset id="hours"><legend class="sr">Time of day</legend><label><input type="radio" name="hour" value="day" id="h-day" checked><span>Day</span></label><label><input type="radio" name="hour" value="dusk" id="h-dusk"><span>Dusk</span></label><label><input type="radio" name="hour" value="night" id="h-night"><span>Night</span></label></fieldset><button id="b-detail" title="How much detail to draw. Auto fits it to this computer.">Detail <b id="n-detail">Auto</b></button><button id="b-help">How to explore</button></div></footer>
+<p id="small">This map is made for a desktop screen, a mouse and a graphics card. It will open here, but it may be slow and cramped.</p>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

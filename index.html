@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; media-src 'self' blob:; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; frame-src 'self'; media-src 'self' blob:; manifest-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <title>Aeterno: The World Map</title>
   <meta name="description" content="An interactive atlas of Aeterno. Explore the cities, regions, noble houses and histories of the High Kingdom and the lands beyond it.">
@@ -65,6 +65,11 @@
       <button type="button" id="zoom-fit" aria-label="Show the whole world"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4"/></svg></button>
       <button type="button" id="toggle-arms" aria-pressed="true" aria-label="Show coats of arms"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h12v7c0 4-3 6-6 7.5C7 16 4 14 4 10Z"/></svg></button>
       <button type="button" id="toggle-borders" aria-pressed="false" aria-label="Show region borders"><svg viewBox="0 0 20 20" aria-hidden="true"><path stroke-dasharray="3 2.4" d="M3 5l6-2 8 3v9l-7 2-7-3Z"/></svg></button>
+    </div>
+
+    <div id="dimension" class="dimension" role="group" aria-label="Kind of map" hidden>
+      <button type="button" aria-pressed="true">Chart</button>
+      <button type="button" aria-pressed="false">Living 3D</button>
     </div>
 
     <div class="readout" aria-hidden="true"><span id="scale-bar"></span><span id="readout"></span></div>

@@ -1,0 +1,308 @@
+[
+{
+"id": "scarlet-fields",
+"name": "The Scarlet Fields",
+"x": 97.0,
+"z": 96.7,
+"len": 47.6,
+"sea": false,
+"lead": "The central plains and the seat of the High Crown."
+},
+{
+"id": "highwood",
+"name": "The Highwood",
+"x": 149.6,
+"z": 91.7,
+"len": 25.0,
+"sea": false,
+"lead": "An old forest kept for kings."
+},
+{
+"id": "ashpeaks",
+"name": "The Ashpeaks",
+"x": 99.9,
+"z": 114.7,
+"len": 22.2,
+"sea": false,
+"lead": "Smoking mountains with silver under them."
+},
+{
+"id": "stormheath",
+"name": "Stormheath",
+"x": 133.0,
+"z": 109.0,
+"len": 19.6,
+"sea": false,
+"lead": "A high moor under a sky at war."
+},
+{
+"id": "aerie",
+"name": "The Aerie",
+"x": 64.3,
+"z": 103.7,
+"len": 15.7,
+"sea": false,
+"lead": "The Aeriemen's mountains, home of griffons and difficult questions."
+},
+{
+"id": "redhill",
+"name": "Redhill",
+"x": 70.4,
+"z": 130.4,
+"len": 11.4,
+"sea": false,
+"lead": "Rust-red hills around a forge."
+},
+{
+"id": "darkwood",
+"name": "The Darkwood",
+"x": 88.0,
+"z": 140.8,
+"len": 22.5,
+"sea": false,
+"lead": "The dark forest of the southern coast."
+},
+{
+"id": "breakwaters",
+"name": "The Breakwaters",
+"x": 119.3,
+"z": 149.7,
+"len": 20.3,
+"sea": false,
+"lead": "The southeastern shore, facing the Shattered Islands."
+},
+{
+"id": "far-coast",
+"name": "The Far Coast",
+"x": 22.0,
+"z": 124.8,
+"len": 20.0,
+"sea": false,
+"lead": "The kingdom's western shore, where the maps end."
+},
+{
+"id": "grassbelly",
+"name": "The Grassbelly",
+"x": 143.8,
+"z": 62.3,
+"len": 38.6,
+"sea": false,
+"lead": "The kingdom's breadbasket: farms, orchards and very strong opinions about propriety."
+},
+{
+"id": "rivermire",
+"name": "The Rivermire",
+"x": 94.8,
+"z": 79.2,
+"len": 20.1,
+"sea": false,
+"lead": "Waterways, marsh and the shrewdest traders in the kingdom."
+},
+{
+"id": "shattered-isles",
+"name": "The Shattered Islands",
+"x": 155.3,
+"z": 137.1,
+"len": 57.5,
+"sea": false,
+"lead": "A crystal navy at one end, free sailors at the other, and trouble in between."
+},
+{
+"id": "highfast",
+"name": "The Highfast",
+"x": 44.7,
+"z": 58.5,
+"len": 32.6,
+"sea": false,
+"lead": "The frontier. No one owns it, and everyone is on their way to claim it."
+},
+{
+"id": "aelorion",
+"name": "Aelorion",
+"x": 71.1,
+"z": 58.5,
+"len": 18.3,
+"sea": false,
+"lead": "The sealed island of the Aelves, in the sacred Star Lake."
+},
+{
+"id": "wildmoors",
+"name": "The Wildmoors",
+"x": 107.8,
+"z": 28.1,
+"len": 37.8,
+"sea": false,
+"lead": "A dark, untamed wood that has never bent to crown or Church."
+},
+{
+"id": "starfall-mountains",
+"name": "The Starfall Mountains",
+"x": 107.8,
+"z": 46.1,
+"len": 33.5,
+"sea": false,
+"lead": "Sacred peaks where the gods and wyrds are said to live."
+},
+{
+"id": "epros",
+"name": "Epros",
+"x": 224.5,
+"z": 72.1,
+"len": 9.2,
+"sea": false,
+"lead": "The Free Cities, where liberty is the highest virtue and has a price list."
+},
+{
+"id": "mossbacks",
+"name": "The Mossbacks",
+"x": 225.1,
+"z": 58.6,
+"len": 23.2,
+"sea": false,
+"lead": "The mountain wall north and west of Epros."
+},
+{
+"id": "sunveil",
+"name": "The Sunveil",
+"x": 239.2,
+"z": 84.4,
+"len": 19.6,
+"sea": false,
+"lead": "The ridge between the grass and the glass."
+},
+{
+"id": "pillars",
+"name": "The Pillars",
+"x": 279.8,
+"z": 44.5,
+"len": 19.4,
+"sea": false,
+"lead": "Red peaks around a burning mountain."
+},
+{
+"id": "sea-of-glass",
+"name": "The Sea of Glass",
+"x": 252.7,
+"z": 82.6,
+"len": 26.3,
+"sea": false,
+"lead": "A desert that judges the people who cross it."
+},
+{
+"id": "ikhaya-lomoya",
+"name": "Ikhaya Lomoya",
+"x": 241.0,
+"z": 109.6,
+"len": 23.7,
+"sea": false,
+"lead": "The mountains of the Wyrd City."
+},
+{
+"id": "pridelands",
+"name": "The Pridelands",
+"x": 230.1,
+"z": 134.3,
+"len": 39.6,
+"sea": false,
+"lead": "The homeland the Abantu won with their own hands."
+},
+{
+"id": "costa-brava",
+"name": "Costa Brava",
+"x": 196.8,
+"z": 145.1,
+"len": 24.5,
+"sea": false,
+"lead": "The wild southwestern coast."
+},
+{
+"id": "dragon-wall",
+"name": "The Dragon Wall",
+"x": 264.6,
+"z": 102.9,
+"len": 26.9,
+"sea": false,
+"lead": "The mountains that keep the Empire in, and everyone else out."
+},
+{
+"id": "empire-of-dawn",
+"name": "The Empire of Dawn",
+"x": 288.0,
+"z": 111.8,
+"len": 20.0,
+"sea": false,
+"lead": "The old order, waiting for the last dawn."
+},
+{
+"id": "jadestone",
+"name": "Jadestone",
+"x": 295.1,
+"z": 48.0,
+"len": 17.0,
+"sea": false,
+"lead": "The peaks that guard the Empire’s north."
+},
+{
+"id": "lost-coast",
+"name": "The Lost Coast",
+"x": 241.5,
+"z": 25.1,
+"len": 37.2,
+"sea": false,
+"lead": "The far north, where there is room for little but the necessary."
+},
+{
+"id": "endless-ocean",
+"name": "The Endless Ocean",
+"x": 6.0,
+"z": 98.4,
+"len": 69.5,
+"sea": true,
+"lead": "No one has found the far side. Many have gone to look."
+},
+{
+"id": "deep-cut",
+"name": "The Deep Cut",
+"x": 182.0,
+"z": 35.3,
+"len": 27.4,
+"sea": true,
+"lead": "The cold northern strait between the continents."
+},
+{
+"id": "the-crossing",
+"name": "The Crossing",
+"x": 185.3,
+"z": 95.5,
+"len": 27.1,
+"sea": true,
+"lead": "The great sea road between two continents, under Meren's eye."
+},
+{
+"id": "southern-cut",
+"name": "The Southern Cut",
+"x": 176.6,
+"z": 142.1,
+"len": 39.7,
+"sea": true,
+"lead": "The southern strait, beyond the Shattered Islands."
+},
+{
+"id": "sea-of-stars",
+"name": "The Sea of Stars",
+"x": 332.1,
+"z": 92.7,
+"len": 43.4,
+"sea": true,
+"lead": "No imperial chart shows a farther shore."
+},
+{
+"id": "maelstrom",
+"name": "The Maelstrom",
+"x": 307.3,
+"z": 10.5,
+"len": 18.4,
+"sea": true,
+"lead": "A storm that never moves. Sailors call the way past it Roxy's Gambit."
+}
+]

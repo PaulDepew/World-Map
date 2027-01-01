@@ -2,6 +2,7 @@ import { $ } from './core/dom.js';
 import { loadAtlas } from './core/atlas.js';
 import { createCard } from './map/card.js';
 import { createMap } from './map/map.js';
+import { createTable } from './map/table.js';
 import { createPanel } from './ui/panel.js';
 import { createSearch } from './ui/search.js';
 import { whispers } from './ui/whispers.js';
@@ -26,6 +27,7 @@ function fail(error) {
 function start(atlas) {
   const card = createCard(atlas);
   const world = createMap(atlas, card);
+  const table = createTable(world);
   const kit = createKit(atlas);
   const panel = createPanel(createViews(atlas, kit));
   let reader = null; // fetched with the first story, once
@@ -74,6 +76,7 @@ function start(atlas) {
     }
     if (!route.view && ['place', 'region'].includes(last.view)) world.focusTarget(last.view, last.id);
     last = route;
+    table.show();
   }
 
   addEventListener('hashchange', navigate);

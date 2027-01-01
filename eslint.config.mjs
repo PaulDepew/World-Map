@@ -2,7 +2,7 @@ import js from '@eslint/js';
 import globals from 'globals';
 
 export default [
-  { ignores: ['assets/', 'node_modules/', 'playwright-report/', 'test-results/'] },
+  { ignores: ['assets/', 'table/', 'node_modules/', 'playwright-report/', 'test-results/'] },
   js.configs.recommended,
   { rules: { eqeqeq: 'error', 'no-var': 'error', 'prefer-const': 'error', 'no-eval': 'error', 'no-implied-eval': 'error', 'no-restricted-properties': ['error', { property: 'innerHTML', message: 'Build elements with h(), so that text is never parsed as HTML.' }] } },
   { files: ['js/**'], languageOptions: { globals: { ...globals.browser, L: 'readonly' } } },

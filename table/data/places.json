@@ -1,0 +1,1280 @@
+[
+{
+"id": "caervaryn",
+"name": "Caervaryn",
+"x": 116.875,
+"z": 84.375,
+"kind": "capital",
+"realm": "The High Kingdom of Caledon",
+"region": "The Scarlet Fields",
+"reg": "scarlet-fields",
+"lead": "Seat of the High Crown, where every road ends and every ambition begins.",
+"body": [
+"Caervaryn, which many simply call Caledon, stands at the head of a long fjord with the plains of the Crownlands spread around it. White walls climb to a palace where stained glass throws red and gold across the throne room, and the suburbs beyond the gates have grown so thick that the land around them is all but tame.",
+"To live here is to live among the kingdom's heroes and its history. Everyone is jockeying for something: rank, coin, a patron, a place in a song. The games played in the city's halls can prove deadlier than the most remote frontier town."
+],
+"arms": "Three golden crowns and a blazing sword on white and crimson.",
+"fame": "The Days of Triumph, a month of tournaments, feasts and charity marking the defeat of the Dread.",
+"defenses": "The Ashguard, the King's Guard and the city walls that outlasted the Siege of Caervaryn.",
+"sigil": "caervaryn"
+},
+{
+"id": "whitepine-hill",
+"name": "Whitepine Hill",
+"x": 124.9,
+"z": 96.6,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "The Scarlet Fields",
+"reg": "scarlet-fields",
+"lead": "The last stop before the capital, and a small mirror of it.",
+"body": [
+"One of the larger settlements of the Crownlands. Goods and travelers from the southern regions gather here to make themselves presentable before they enter the city.",
+"It has all of the capital's vanities on a smaller stage, with lesser folk competing for influence in the shadow of the nobles up the road."
+],
+"arms": "A white, leafless tree on top of a hill, on a green field.",
+"sigil": "whitepine-hill"
+},
+{
+"id": "kingsreach",
+"name": "Kingsreach",
+"x": 155.968,
+"z": 105.373,
+"kind": "village",
+"realm": "The High Kingdom of Caledon",
+"region": "The Highwood",
+"reg": "highwood",
+"lead": "The High King's hunting village, the only one permitted in the Highwood.",
+"body": [
+"The royal lodge stands here, and the village exists to serve it. Its people are loyal, a little privileged and proud of both, but at heart this is still a frontier hunting village. The regional charts mark it as Oldscar."
+],
+"arms": "A red, bleeding stag on a white field.",
+"sigil": "kingsreach"
+},
+{
+"id": "blackvale",
+"name": "Blackvale",
+"x": 69.4,
+"z": 93.6,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "The Scarlet Fields",
+"reg": "scarlet-fields",
+"lead": "A grey-fogged waystation on the road to the frontier.",
+"body": [
+"The town sits in the foothills at the middle of the Grimm Flats, a hard and rocky scrubland between the Crownlands, the Highfast and the south. Frontier charts name it Grimmsby. Its mines yield a strange, explosive powder, and the workings often leave the streets under a dark grey fog.",
+"It is a place of ideals, personal freedom and people passing through. It is also the last place Basten Grimm, the black mage, was seen."
+],
+"arms": "Black, with quarters of silver crosses.",
+"sigil": "blackvale"
+},
+{
+"id": "oldtower",
+"name": "Oldtower",
+"x": 78.7,
+"z": 80.0,
+"kind": "ruin",
+"realm": "The High Kingdom of Caledon",
+"region": "The Scarlet Fields",
+"reg": "scarlet-fields",
+"arms": "A white tower reaching up to a full moon, on silver-grey.",
+"sigil": "oldtower"
+},
+{
+"id": "silverhold",
+"name": "Silverhold",
+"x": 105.1,
+"z": 114.0,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "The Ashpeaks",
+"reg": "ashpeaks",
+"lead": "The mountain seat of House Silver, whose metal once was the kingdom's money.",
+"body": [
+"House Silver holds its seat in the Ashpeaks under the patronage of the Smith. The family motto is \"Silver Does Not Lie.\"",
+"That boast has begun to sound like a protest. Traders now prefer the gold mark of Valego to the kingdom's silver, and every season the hold's ore buys a little less."
+],
+"arms": "Ten silver coins on grey.",
+"sigil": "silverhold"
+},
+{
+"id": "ashfall",
+"name": "Ashfall",
+"x": 102.0,
+"z": 119.9,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "The Ashpeaks",
+"reg": "ashpeaks",
+"arms": "Black starbursts on yellow.",
+"sigil": "ashfall"
+},
+{
+"id": "redfork",
+"name": "Redfork",
+"x": 81.9,
+"z": 113.5,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "The Ashpeaks",
+"reg": "ashpeaks",
+"arms": "A red, three-forked design on a maroon background.",
+"sigil": "redfork"
+},
+{
+"id": "storms-eye",
+"name": "Storm's Eye",
+"x": 131.4,
+"z": 116.2,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "Stormheath",
+"reg": "stormheath",
+"lead": "The high seat of House Stormcaller, under a sky at war with itself.",
+"body": [
+"Storm's Eye is the one great holding of the Stormheath. Its lords call themselves Stormcallers, and their motto is \"We Call, and It Comes.\"",
+"Of late the storms come uncalled. Those who watch the heights say the birds and the furies are fighting for the sky itself."
+],
+"arms": "A white lance of lightning on a dark blue background.",
+"sigil": "storms-eye"
+},
+{
+"id": "dimans",
+"name": "Dimans",
+"x": 71.8,
+"z": 108.7,
+"kind": "city",
+"realm": "The High Kingdom of Caledon",
+"region": "The Aerie",
+"reg": "aerie",
+"lead": "A city in the sky, reached only by wing or by lift, that asks questions for a living.",
+"body": [
+"Dimans stands on a mountain plateau that no road reaches. Griffon-riders circle above it, and great lifts carry everyone else. It has drawn outcasts, scholars, mages and rebels since its founding, and the fashions of its streets set the courts of other nations scrambling to follow.",
+"The Collegium Arcanum has made its home here since the Church drove it out of the lowlands. Its four Houses and its Alchemical Guild treat Aether as something to be measured, and each year they prove a little more of what the Church calls miracle can be written down."
+],
+"arms": "A double-headed gryphon on black and purple diamonds.",
+"fame": "The Collegium Arcanum, the Great Expedition and aetherball, a sport played at speed in open air.",
+"defenses": "The Thunderstrikers, elite cavalry on bonded griffons, and mercenary companies armed with aetheric weapons.",
+"sigil": "dimans"
+},
+{
+"id": "deepforge",
+"name": "Deepforge",
+"x": 64.8,
+"z": 133.7,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "Redhill",
+"reg": "redhill",
+"arms": "A black iron and hammer on rust red.",
+"sigil": "deepforge"
+},
+{
+"id": "fogs-end",
+"name": "Fog's End",
+"x": 86.0,
+"z": 135.4,
+"kind": "fort",
+"realm": "The High Kingdom of Caledon",
+"region": "The Darkwood",
+"reg": "darkwood",
+"arms": "A white hand on grey.",
+"sigil": "fogs-end"
+},
+{
+"id": "grimfort",
+"name": "Grimfort",
+"x": 98.6,
+"z": 147.5,
+"kind": "fort",
+"realm": "The High Kingdom of Caledon",
+"region": "The Darkwood",
+"reg": "darkwood",
+"lead": "The old seat of an attainted house.",
+"body": [
+"Grimfort was the seat of House Grimm before the Crown struck the family from its rolls. The black wolf still marks the place on the heralds' maps, though in the royal register the shield is drawn upside down."
+],
+"arms": "A black wolf on a dark grey background.",
+"sigil": "grimfort"
+},
+{
+"id": "wytchlight",
+"name": "Wytchlight",
+"x": 66.7,
+"z": 157.2,
+"kind": "fort",
+"realm": "The High Kingdom of Caledon",
+"region": "The Darkwood",
+"reg": "darkwood",
+"arms": "A white lantern with an eye at its center, on dark purple.",
+"sigil": "wytchlight"
+},
+{
+"id": "san-sorellia",
+"name": "San Sorellia",
+"x": 122.495,
+"z": 137.166,
+"kind": "city",
+"realm": "The High Kingdom of Caledon",
+"region": "The Breakwaters",
+"reg": "breakwaters",
+"arms": "Purple flowers on a background of white and pale blue chevrons.",
+"sigil": "san-sorellia"
+},
+{
+"id": "port-artorious",
+"name": "Port Artorious",
+"x": 46.248,
+"z": 130.493,
+"kind": "city",
+"realm": "The High Kingdom of Caledon",
+"region": "The Far Coast",
+"reg": "far-coast",
+"lead": "The kingdom's western harbor, named for its first High King.",
+"body": [
+"The great port of the Far Coast looks west over the Endless Ocean, and its banner is the sun going down into it. Its taverns collect odd company. One hunter still boasts of a rifle mechanism he worked out here over a bottle, with a half-mad tinkerer who had only one ear."
+],
+"arms": "A red sun setting on a white background.",
+"sigil": "port-artorious"
+},
+{
+"id": "fishguts",
+"name": "Fishguts",
+"x": 16.115,
+"z": 109.483,
+"kind": "village",
+"realm": "The High Kingdom of Caledon",
+"region": "The Far Coast",
+"reg": "far-coast",
+"arms": "A bountiful salmon on green and blue.",
+"sigil": "fishguts"
+},
+{
+"id": "fellhaven",
+"name": "Fellhaven",
+"x": 43.3,
+"z": 112.2,
+"kind": "fort",
+"realm": "The High Kingdom of Caledon",
+"region": "The Far Coast",
+"reg": "far-coast",
+"arms": "An orange, laughing fox on green.",
+"sigil": "fellhaven"
+},
+{
+"id": "dunwick-point",
+"name": "Dunwick Point",
+"x": 32.413,
+"z": 135.743,
+"kind": "fort",
+"realm": "The High Kingdom of Caledon",
+"region": "The Far Coast",
+"reg": "far-coast"
+},
+{
+"id": "fivepoints",
+"name": "Fivepoints",
+"x": 147.8,
+"z": 66.6,
+"kind": "city",
+"realm": "The High Kingdom of Caledon",
+"region": "The Grassbelly",
+"reg": "grassbelly",
+"lead": "Five roads, one market and a cathedral, in the greenest valley in the world.",
+"body": [
+"Fivepoints sprawls through verdant fields where five roads meet. It was once home only to Bannermen Broadfeet, and it has grown as merchants and workers have flocked to the kingdom's center of production. The devout have followed, and one of the few cathedrals of the Reverent Mother stands here.",
+"It is always hustling. Gold flows into the coffers of the merchants and of the old families who first managed the town, the Central Committee."
+],
+"arms": "A red rose on white and red houndstooth, a symbol of the Church of the Reverent Mother.",
+"fame": "The spring festival, where the Committee's points are counted and the Lords of the Green are crowned.",
+"defenses": "Local militias, backed by Church knights and kingdom soldiers.",
+"sigil": "fivepoints"
+},
+{
+"id": "appleton",
+"name": "Appleton",
+"x": 136.2,
+"z": 73.6,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "The Grassbelly",
+"reg": "grassbelly",
+"lead": "Orchard country with the capital's road running through it.",
+"body": [
+"Appleton lies among wide orchards on the main road from Fivepoints to Caervaryn. That closer connection has brought it wealth and status, and it is not shy about either."
+],
+"arms": "A red apple on a green field.",
+"sigil": "appleton"
+},
+{
+"id": "persimmon-crossing",
+"name": "Persimmon Crossing",
+"x": 156.4,
+"z": 53.8,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "The Grassbelly",
+"reg": "grassbelly",
+"lead": "An old village at the wood's edge that remembers the Unity Accord.",
+"body": [
+"One of the smaller and older villages of the valley. It sits against the Bramblewood, and life here is harder and more dangerous than it is among the inner farms.",
+"That has bred an independent people who hold closer to their Broadfoot roots than to the rules of the Committee."
+],
+"arms": "A peach blossom on verdant green.",
+"sigil": "persimmon-crossing"
+},
+{
+"id": "sunhold",
+"name": "Sunhold",
+"x": 138.6,
+"z": 56.2,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "The Grassbelly",
+"reg": "grassbelly",
+"lead": "Zealots in yellow hats stand between the farms and the dark.",
+"body": [
+"Sunhold guards the edge of the Bramblewood, where the North Road leaves for Free Camp. Its people have become zealous defenders of the kingdom, and they revere Taelos, god of the sun. Only their devotion to the realm has kept that from being called blasphemy.",
+"The Yellowhat Militia patrols the road against beasts and bandits. They are known for bright headcoverings, for dancing, and for the harshness of the justice they leave out to dry in the sun."
+],
+"arms": "A yellow sun on a golden background.",
+"defenses": "The Yellowhats, also called the Sunhold Legion.",
+"sigil": "sunhold"
+},
+{
+"id": "highwater",
+"name": "Highwater",
+"x": 162.2,
+"z": 80.5,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "The Grassbelly",
+"reg": "grassbelly",
+"lead": "Fishing boats, soft sand and the summer houses of the powerful.",
+"body": [
+"A small fishing village at the mouth of the inlet that leads to Caervaryn. Coastal trade gathers here, and so do travelers bound for the city.",
+"The beaches are mild and blue, and wealthy nobles have built their fine retreats along them."
+],
+"arms": "Deep blue under sand yellow, with a white conch.",
+"sigil": "highwater"
+},
+{
+"id": "fleabite",
+"name": "Fleabite",
+"x": 175.7,
+"z": 63.2,
+"kind": "village",
+"realm": "The High Kingdom of Caledon",
+"region": "The Grassbelly",
+"reg": "grassbelly",
+"lead": "A home for those politely asked to leave everywhere else.",
+"body": [
+"A Broadfoot who loses their pride loses their place in society. Those pushed out by weaponized politeness have made their own home in the Bramblewood, free of the Committee and its rules.",
+"They are called the Ragtails. They trust and support one another, a strange family of misfits, and they try to stay out of reach of judgment."
+],
+"arms": "A torn and soiled white flag.",
+"sigil": "fleabite"
+},
+{
+"id": "dewrun",
+"name": "Dewrun",
+"x": 98.545,
+"z": 66.723,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "The Rivermire",
+"reg": "rivermire",
+"lead": "The Rivermire's port, with a missing lord and a rising treasury.",
+"body": [
+"Dewrun is the port of the Rivermire, two days across the marsh flats from villages that bandits have made a habit of burning. The Byrch family, \"men of the mud and clay,\" have long held it as minor lords.",
+"Lord Gwydion Byrch went to Meren to offer the port to its king and never came home. His widow has since remarried, to a backer of Lord-Captain Mattias. Moorage for Merenese vessels went up by a tenth, and the treasury has swelled."
+],
+"arms": "Three white fish on dark blue.",
+"sigil": "dewrun"
+},
+{
+"id": "rivers-end",
+"name": "River's End",
+"x": 93.4,
+"z": 88.2,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "The Rivermire",
+"reg": "rivermire",
+"arms": "Three cattails on brown.",
+"sigil": "rivers-end"
+},
+{
+"id": "laketown",
+"name": "Laketown",
+"x": 91.005,
+"z": 52.766,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "The Rivermire",
+"reg": "rivermire",
+"arms": "Cut diagonally, dark blue and light blue.",
+"sigil": "laketown"
+},
+{
+"id": "tarliegh-hold",
+"name": "Tarliegh Hold",
+"x": 46.4,
+"z": 67.6,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "The Highfast",
+"reg": "highfast",
+"lead": "An ancient fort with few laws beyond paying your taxes.",
+"body": [
+"Tarliegh Hold was one of the first bastions of men against the Empire of Stars, and the Tarliegh clan has held it ever since. For that they were named wardens of the Highfast, charged with collecting taxes and enforcing the kingdom's law.",
+"Over the generations they have come to see themselves as frontiersmen more than lords."
+],
+"arms": "A lone oak tree on deep green and brown.",
+"defenses": "The Longwatch, elite rangers and pathfinders said to be the best infiltrators in the kingdom.",
+"sigil": "tarliegh-hold"
+},
+{
+"id": "dagger-rock",
+"name": "Dagger Rock",
+"x": 57.728,
+"z": 67.879,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "The Highfast",
+"reg": "highfast",
+"arms": "A dagger through a fish, on blue.",
+"sigil": "dagger-rock"
+},
+{
+"id": "briarhall",
+"name": "Briarhall",
+"x": 44.3,
+"z": 96.1,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "The Highfast",
+"reg": "highfast",
+"arms": "A white boar on forest green.",
+"sigil": "briarhall"
+},
+{
+"id": "greenmouth",
+"name": "Greenmouth",
+"x": 26.327,
+"z": 96.396,
+"kind": "village",
+"realm": "The High Kingdom of Caledon",
+"region": "The Highfast",
+"reg": "highfast"
+},
+{
+"id": "hyaro",
+"name": "Hyaro",
+"x": 15.46,
+"z": 85.735,
+"kind": "village",
+"realm": "The High Kingdom of Caledon",
+"region": "The Highfast",
+"reg": "highfast",
+"arms": "A strange, tentacled fish monster.",
+"sigil": "hyaro"
+},
+{
+"id": "aurikaar",
+"name": "Aurikaar",
+"x": 25.7,
+"z": 66.8,
+"kind": "village",
+"realm": "The High Kingdom of Caledon",
+"region": "The Highfast",
+"reg": "highfast",
+"arms": "A giant frog.",
+"sigil": "aurikaar"
+},
+{
+"id": "hope",
+"name": "Follyhope",
+"x": 40.499,
+"z": 49.311,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "The Highfast",
+"reg": "highfast",
+"arms": "A small sprouted tree, white on green.",
+"sigil": "hope",
+"lead": "A camp that became a promise, and then a town, built by people who should have known better.",
+"body": [
+"When the trouble at Hyaro was over, the travelers who ended it did not go home. They raised a chapel and two roofs on a bay in the east of Tarliegh Hold, on land nobody wanted, and called it a camp. A treesinger from the Finnian League sang the beams into shape. One of their number lay down under the open sky, and in the morning there was a great tree where he had been. The town grew up around it.",
+"Ring the tree with blue toadstools, as a faun once asked them to, and its leaves glow at dusk and the fireflies come. There is a stair among the roots, and at the bottom of it a basin of still water that shows what is far away.",
+"The Ravens Inn faces the tree. Smoke rises from the Ember Hare Glassworks, the library is kept by a scribe who disapproves of everyone, and Mayor Bramblesticks knows all the children by name, and most of the otters. The old man who built the lighthouse on the cliff vanished the week it was finished, so they named it after him.",
+"It has been attacked more than once, most recently by singers. The roofs were mended within the month. Its founders are at sea now, a long way from home, and the lamp is kept lit."
+],
+"fame": "The glowing tree, glass from the Ember Hare, and wine from the inn.",
+"defenses": "A watch of volunteers: an egg-shaped knight, three mice with opinions, and whoever is staying at the inn."
+},
+{
+"id": "oraci",
+"name": "Oraci",
+"x": 52.3,
+"z": 33.3,
+"kind": "village",
+"realm": "The High Kingdom of Caledon",
+"region": "The Highfast",
+"reg": "highfast",
+"arms": "A skin of serpent scales.",
+"sigil": "oraci"
+},
+{
+"id": "the-bend",
+"name": "The Bend",
+"x": 70.7,
+"z": 47.7,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "The Highfast",
+"reg": "highfast",
+"arms": "A dancing otter on dark blue.",
+"sigil": "the-bend"
+},
+{
+"id": "tarhriel",
+"name": "T'Arhriel",
+"x": 76.1,
+"z": 61.5,
+"kind": "ruin",
+"realm": "Beyond the crowns",
+"region": "Aelorion",
+"reg": "aelorion",
+"lead": "The fallen capital of the Empire of Stars, on an island sealed to the world.",
+"body": [
+"Before the fall, white stone rose here among dark pines, and a boulevard of ancient ash trees grew leaves veined with gold. The crown princes of the Aelves were sent out to hunt from its gates, and gifts arrived from every corner of the empire.",
+"Then the heavens turned black. Pillars of black fire came down on the city and began the First Dread War. What is left has lain so long under grass and pine that it could be mistaken for hills. Boats pass the island on either side. No one sets foot on it."
+],
+"arms": "A silver moon joined with a golden sun, on green.",
+"sigil": "tarhriel",
+"shut": true
+},
+{
+"id": "mossrock",
+"name": "Mossrock",
+"x": 92.5,
+"z": 18.1,
+"kind": "landmark",
+"realm": "Beyond the crowns",
+"region": "The Wildmoors",
+"reg": "wildmoors",
+"lead": "A carved stone under blood-red lichen, where the lost and angry young gather.",
+"body": [
+"It was foretold long ago that at a great rock, etched with the sigils of the elders and covered in blood-red lichen and moss, a man would appear. The Huntsman, the Greenman, the Woodsman: he would go by many names, and he would gather the warriors of the wilds for a great hunt.",
+"They are gathering now, unafraid of the shadows. The Hunt Masters and Wytches of the clans do what they can to turn them back."
+],
+"arms": "A mask of the Green Man.",
+"sigil": "mossrock"
+},
+{
+"id": "koliute",
+"name": "Koliute",
+"x": 136.6,
+"z": 23.9,
+"kind": "village",
+"realm": "Beyond the crowns",
+"region": "The Wildmoors",
+"reg": "wildmoors",
+"lead": "A village of ice, said to be the birthplace of a goddess.",
+"body": [
+"Koliute lies far out in the Wildmoors, ringed with ice and snow. It is said to be the birthplace of Skad, the huntress who ascended to become goddess of the hunt and the winter snows.",
+"Its people worship the cold as a purity, a necessary culling that leads to rebirth."
+],
+"arms": "White fur pelts with blue designs.",
+"sigil": "koliute"
+},
+{
+"id": "hirdwell",
+"name": "Hirdwell",
+"x": 111.5,
+"z": 35.3,
+"kind": "landmark",
+"realm": "Beyond the crowns",
+"region": "The Starfall Mountains",
+"reg": "starfall-mountains",
+"lead": "A pure blue lake in the mountains, where the shamans watch for echoes.",
+"body": [
+"High in the Starfall Mountains lies a wide lake of pure blue water. Druids and shamans gather on its shores to glimpse the echoes within, and every echotree is said to be joined to this pool. It is the heart of Hirdmen society, and only those the shamans invite may cross its threshold.",
+"The druids here foretold the Invasion of Dawn and the coming of the High King. When the Church came to scour the moors, it was turned back."
+],
+"arms": "A golden tree of life on green.",
+"fame": "The Visions of Echoes, a rite of water that breaks most of those who drink.",
+"sigil": "hirdwell"
+},
+{
+"id": "fiadh-dearg",
+"name": "Fiadh Dearg",
+"x": 90.2,
+"z": 38.8,
+"kind": "town",
+"realm": "Beyond the crowns",
+"region": "The Wildmoors",
+"reg": "wildmoors",
+"lead": "The horned people of the west wood, who ride elk and wait for spring.",
+"body": [
+"The Redguard, the Horned People, live here in the western wood and worship Kudaa the Greenwalker, source of all nature and life. Their young warriors go out to bond with an elk as partner and mount, and the strongest return with a Heartrunner.",
+"They believe in the return of the Eternal Spring, and they keep the harmony of the Unity Accord in their daily lives."
+],
+"arms": "A red stag.",
+"sigil": "fiadh-dearg"
+},
+{
+"id": "free-camp",
+"name": "Free Camp",
+"x": 133.1,
+"z": 35.3,
+"kind": "town",
+"realm": "Beyond the crowns",
+"region": "The Wildmoors",
+"reg": "wildmoors",
+"lead": "A few tents on the North Road that grew into the edge of chaos.",
+"body": [
+"Free Camp is the first and most open settlement in the Wildmoors, a lawless trading hub for people seeking work or goods from the wilds. It has few rules and fewer who would enforce them.",
+"The men and women who live here have looked the untamed wood in the face and laughed."
+]
+},
+{
+"id": "fardock",
+"name": "Fardock",
+"x": 169.0,
+"z": 33.3,
+"kind": "town",
+"realm": "Beyond the crowns",
+"region": "The Wildmoors",
+"reg": "wildmoors",
+"lead": "An ice-free bay, growing rich on what Meren's customs men never see.",
+"body": [
+"One of the few bays in the north that stays free of ice all year. Fardock has become a hub for fishing and trade, and a landing for anyone who would rather avoid the Merenese navy.",
+"The merchants who control the docks have grown wealthy and turned from the old ways toward something more civilized. Prison ships also sail from here, bound for the exiles' island of Endmonte."
+],
+"arms": "A crown of bones on iron blue.",
+"sigil": "fardock"
+},
+{
+"id": "meren",
+"name": "Meren",
+"x": 187.379,
+"z": 82.932,
+"kind": "city",
+"realm": "The High Kingdom of Caledon",
+"region": "The Shattered Islands",
+"reg": "shattered-isles",
+"lead": "The pearl of the sea, whose kings have never quite forgiven Caledon for ruling them.",
+"body": [
+"The port capital of the Merenese kings lies where the Crossing narrows. By night it is all fog, lanterns and tall old houses of stone and oak. By day it is silk, brocade and brass, for a noble of Meren dresses to be seen, admired and envied.",
+"Its Triton ships run on aether crystal, and a single gun from one can level a harbor. Where so many crystals come from is a question polite society does not ask. Sailors who have been drinking call the answer the Pit."
+],
+"arms": "A jeweled crown on royal blue and gold.",
+"fame": "The Grand Discovery, and the belief that success is measured by the horizon behind you.",
+"defenses": "The Crystal Navy and the Merenese marines, with gem-powered firearms.",
+"sigil": "meren"
+},
+{
+"id": "salarez",
+"name": "Salarez",
+"x": 188.292,
+"z": 74.978,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "The Shattered Islands",
+"reg": "shattered-isles",
+"arms": "A blue and yellow flower on half white and half blue.",
+"sigil": "salarez"
+},
+{
+"id": "saltcross-junction",
+"name": "Saltcross Junction",
+"x": 170.8,
+"z": 96.4,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "The Shattered Islands",
+"reg": "shattered-isles",
+"arms": "Blue crosses on a white background.",
+"sigil": "saltcross-junction"
+},
+{
+"id": "wakesport",
+"name": "Wakesport",
+"x": 161.3,
+"z": 117.3,
+"kind": "town",
+"realm": "The High Kingdom of Caledon",
+"region": "The Shattered Islands",
+"reg": "shattered-isles",
+"lead": "Seat of House Wake, whose footsteps are waves.",
+"body": [
+"House Wake holds its seat here under the patronage of the Watcher. It is the one noble house of the kingdom with its feet planted among the islands."
+],
+"arms": "A golden trident on blue.",
+"sigil": "wakesport"
+},
+{
+"id": "blackstone",
+"name": "Blackstone",
+"x": 162.88,
+"z": 122.555,
+"kind": "fort",
+"realm": "The High Kingdom of Caledon",
+"region": "The Shattered Islands",
+"reg": "shattered-isles",
+"arms": "A man hanged upside down by the ankle.",
+"sigil": "blackstone"
+},
+{
+"id": "undertow",
+"name": "Undertow",
+"x": 149.791,
+"z": 131.612,
+"kind": "village",
+"realm": "Beyond the crowns",
+"region": "The Shattered Islands",
+"reg": "shattered-isles",
+"arms": "Dark blue fading to black.",
+"sigil": "undertow"
+},
+{
+"id": "flotsam",
+"name": "Flotsam",
+"x": 149.647,
+"z": 137.549,
+"kind": "town",
+"realm": "Beyond the crowns",
+"region": "The Shattered Islands",
+"reg": "shattered-isles",
+"arms": "Two white eels on blue.",
+"sigil": "flotsam"
+},
+{
+"id": "jetsam",
+"name": "Jetsam",
+"x": 137.87,
+"z": 149.849,
+"kind": "town",
+"realm": "Beyond the crowns",
+"region": "The Shattered Islands",
+"reg": "shattered-isles",
+"arms": "Two blue eels on white.",
+"sigil": "jetsam"
+},
+{
+"id": "brittletide",
+"name": "Brittletide",
+"x": 166.138,
+"z": 133.789,
+"kind": "town",
+"realm": "Beyond the crowns",
+"region": "The Shattered Islands",
+"reg": "shattered-isles",
+"arms": "An off-white octopus on black.",
+"sigil": "brittletide"
+},
+{
+"id": "sirens-rest",
+"name": "Siren's Rest",
+"x": 150.18,
+"z": 156.126,
+"kind": "town",
+"realm": "Beyond the crowns",
+"region": "The Shattered Islands",
+"reg": "shattered-isles",
+"arms": "A mermaid on a rock, on white.",
+"sigil": "sirens-rest"
+},
+{
+"id": "horizons-end",
+"name": "Horizon's End",
+"x": 125.7,
+"z": 160.0,
+"kind": "town",
+"realm": "Beyond the crowns",
+"region": "The Shattered Islands",
+"reg": "shattered-isles",
+"lead": "The last harbor before the Endless Ocean, named for what lies beyond it.",
+"arms": "A golden coin sinking into blue.",
+"sigil": "horizons-end"
+},
+{
+"id": "cicero",
+"name": "Cicero",
+"x": 216.277,
+"z": 89.79,
+"kind": "city",
+"realm": "The Free Cities of Epros",
+"region": "Epros",
+"reg": "epros",
+"arms": "Three golden swords crossed on yellow.",
+"lead": "A melting pot of cultures, and the crossroads of the world.",
+"sigil": "cicero"
+},
+{
+"id": "mercielo",
+"name": "Mercielo",
+"x": 194.4,
+"z": 110.9,
+"kind": "city",
+"realm": "The Free Cities of Epros",
+"region": "Epros",
+"reg": "epros",
+"arms": "Golden serpents entwined on purple.",
+"sigil": "mercielo"
+},
+{
+"id": "espada",
+"name": "Espada",
+"x": 233.4,
+"z": 78.6,
+"kind": "town",
+"realm": "The Free Cities of Epros",
+"region": "Epros",
+"reg": "epros",
+"arms": "Three crossed rapiers, gold on red.",
+"sigil": "espada"
+},
+{
+"id": "thorngate",
+"name": "Thorngate",
+"x": 201.2,
+"z": 99.8,
+"kind": "fort",
+"realm": "The Free Cities of Epros",
+"region": "Epros",
+"reg": "epros",
+"lead": "A storm-wracked island of black cliffs, where a losing prince took up the thorn.",
+"body": [
+"After the War of Petals, Rhemius Caledon was exiled here instead of executed. The island was a prison of black cliffs and broken towers. He slept on the cliffs, spoke to the wind and wrote scripture in salt and blood.",
+"He came to preach that the Church had already fallen, and that the Paragons were champions of people and not guardians of kings. He named that creed the Thorned Path."
+],
+"arms": "A red rose wrapped in green vines.",
+"sigil": "thorngate"
+},
+{
+"id": "valego",
+"name": "Valego",
+"x": 222.9,
+"z": 57.1,
+"kind": "city",
+"realm": "The Free Cities of Epros",
+"region": "The Mossbacks",
+"reg": "mossbacks",
+"lead": "Home of the gold mark, the most trusted coin on two continents.",
+"body": [
+"Valego sits in a pass of the Mossbacks. Its gold mark has overtaken the kingdom's silver in the purses of traders, even in ports that fly the High King's colors."
+],
+"arms": "A golden horse on black.",
+"sigil": "valego"
+},
+{
+"id": "adad",
+"name": "Adad",
+"x": 240.4,
+"z": 64.9,
+"kind": "city",
+"realm": "The Free Cities of Epros",
+"region": "The Sunveil",
+"reg": "sunveil",
+"lead": "The caravan city, where the desert road begins.",
+"body": [
+"Caravans run to Adad from every side, and it sits where the grasslands give way to the Sea of Glass. A lord from the Rivermire once bought his finest white ostrich feather here and wore it to his ruin."
+],
+"arms": "Three silver coins of fortune on purple.",
+"sigil": "adad"
+},
+{
+"id": "tybus",
+"name": "Tybus",
+"x": 204.7,
+"z": 79.8,
+"kind": "town",
+"realm": "The Free Cities of Epros",
+"region": "The Mossbacks",
+"reg": "mossbacks",
+"arms": "A hand on fire, on yellow.",
+"sigil": "tybus"
+},
+{
+"id": "tikradi",
+"name": "Tikradi",
+"x": 229.0,
+"z": 92.7,
+"kind": "town",
+"realm": "The Free Cities of Epros",
+"region": "The Sunveil",
+"reg": "sunveil",
+"lead": "A desert-edge town with a bazaar worth crossing the world for.",
+"body": [
+"Travelers remember the small bazaar near Tikradi, and above all a boy with an oud whose voice moved in intervals no foreigner could name."
+],
+"arms": "Two golden scorpions on black and blue.",
+"sigil": "tikradi"
+},
+{
+"id": "tiala",
+"name": "Tiala",
+"x": 254.9,
+"z": 52.6,
+"kind": "town",
+"realm": "The Free Cities of Epros",
+"region": "The Pillars",
+"reg": "pillars",
+"arms": "A thunderbird on white.",
+"sigil": "tiala"
+},
+{
+"id": "hamerat",
+"name": "Hamerat",
+"x": 262.7,
+"z": 60.3,
+"kind": "city",
+"realm": "The Free Cities of Epros",
+"region": "The Pillars",
+"reg": "pillars",
+"lead": "A city under the Lady in Red, where a prince of Caledon may have drunk himself to death.",
+"body": [
+"Hamerat stands under the Pillars and flies the image of the Lady in Red, whom the Church calls the Dancer.",
+"Rhodryn Caledon, brother to High King Rhys, renounced his claim and exiled himself from the kingdom. The story goes that he died somewhere near here, years ago, at the bottom of a bottle."
+],
+"arms": "The Lady in Red, goddess of pleasure, on black.",
+"sigil": "hamerat"
+},
+{
+"id": "alhamqaa",
+"name": "Alhamqaa",
+"x": 250.1,
+"z": 90.4,
+"kind": "landmark",
+"realm": "Beyond the crowns",
+"region": "The Sea of Glass",
+"reg": "sea-of-glass",
+"lead": "The City of Fools."
+},
+{
+"id": "marifa",
+"name": "Ma'rifa",
+"x": 245.2,
+"z": 101.5,
+"kind": "landmark",
+"realm": "Beyond the crowns",
+"region": "The Sea of Glass",
+"reg": "sea-of-glass",
+"lead": "The City of Spirits."
+},
+{
+"id": "al-mawta",
+"name": "Al'Mawta",
+"x": 240.0,
+"z": 107.5,
+"kind": "landmark",
+"realm": "Beyond the crowns",
+"region": "Ikhaya Lomoya",
+"reg": "ikhaya-lomoya",
+"lead": "The Wyrd City."
+},
+{
+"id": "shazzael-mabad",
+"name": "Shazza'el'Mabad",
+"x": 233.5,
+"z": 99.3,
+"kind": "landmark",
+"realm": "Beyond the crowns",
+"region": "The Sea of Glass",
+"reg": "sea-of-glass"
+},
+{
+"id": "nyumbani",
+"name": "Nyumbani",
+"x": 236.5,
+"z": 127.2,
+"kind": "city",
+"realm": "Beyond the crowns",
+"region": "The Pridelands",
+"reg": "pridelands",
+"lead": "Heart of the Pridelands, where the clans gather to name a king.",
+"body": [
+"The Abantu broke their chains in the Empire of Dawn and came home to these plains. Nyumbani is the greatest of their gathering places.",
+"The last Ingonyame, King of the Beasts, has died. The clans have called the Challenge, a tournament of survival whose last survivor takes the title. Anyone of the people may enter."
+],
+"arms": "A golden lion.",
+"sigil": "nyumbani"
+},
+{
+"id": "kolkhan",
+"name": "Kolkhan",
+"x": 203.7,
+"z": 142.3,
+"kind": "town",
+"realm": "Beyond the crowns",
+"region": "The Pridelands",
+"reg": "pridelands",
+"arms": "A giant war elephant with a divine bearing.",
+"sigil": "kolkhan"
+},
+{
+"id": "tsengal",
+"name": "Tsengal",
+"x": 262.2,
+"z": 152.9,
+"kind": "town",
+"realm": "Beyond the crowns",
+"region": "The Pridelands",
+"reg": "pridelands",
+"arms": "A many-eyed leopard.",
+"sigil": "tsengal"
+},
+{
+"id": "zypros",
+"name": "Zypros",
+"x": 220.6,
+"z": 158.9,
+"kind": "town",
+"realm": "Beyond the crowns",
+"region": "The Pridelands",
+"reg": "pridelands",
+"arms": "A golden eagle.",
+"sigil": "zypros"
+},
+{
+"id": "freeport",
+"name": "Freeport",
+"x": 186.205,
+"z": 154.574,
+"kind": "town",
+"realm": "Beyond the crowns",
+"region": "Costa Brava",
+"reg": "costa-brava",
+"arms": "A dancing, bleeding skeleton on black.",
+"sigil": "freeport"
+},
+{
+"id": "palace-of-dawn",
+"name": "Palace of Dawn",
+"x": 316.839,
+"z": 101.867,
+"kind": "capital",
+"realm": "The Empire of Dawn",
+"region": "The Empire of Dawn",
+"reg": "empire-of-dawn",
+"lead": "The eastern throne, where eleven princes serve an Emperor who does not speak.",
+"body": [
+"The capital stands on the eastern coast, on the shore of the Sea of Stars, where the sun arrives first. The Dragon Palace rises at its heart, and the city spreads below it in ordered rings. The higher you live, the earlier you see the light.",
+"At the center of the palace, in a hall of red pillars, the Dragon Emperor sits in state. The eleven Imperial Houses govern in his name, each with its own office and its own secrets. Each watches the other ten without blinking.",
+"Here the Dragon Sages are the great gods and the wyrds the lesser ones. Red belongs to the Throne. The Church of the Reverent Mother is outlawed, and its people are killed if they are found."
+],
+"arms": "A great dragon that resembles the sun.",
+"fame": "The prophecy that the dragon ruler will return with the last dawn.",
+"defenses": "The Imperial Army, the Imperial Guard and the Imperial Police, each under a different prince.",
+"sigil": "sun-dragon"
+},
+{
+"id": "the-dawngate",
+"name": "The Dawngate",
+"x": 270.3,
+"z": 60.6,
+"kind": "fort",
+"realm": "The Empire of Dawn",
+"region": "The Dragon Wall",
+"reg": "dragon-wall",
+"lead": "The only way through the Dragon Wall.",
+"body": [
+"The great gate in the Dragon Wall, and the only way through it. Papers are checked three times. Weapons are tied with red cord, and a broken cord is a confession."
+],
+"arms": "The arms of the Palace of Dawn: a great dragon that resembles the sun.",
+"sigil": "sun-dragon"
+},
+{
+"id": "daoshan",
+"name": "Daoshan",
+"x": 268.0,
+"z": 81.6,
+"kind": "fort",
+"realm": "The Empire of Dawn",
+"region": "The Dragon Wall",
+"reg": "dragon-wall",
+"lead": "The high fortress of the Wall, looking west over the glass.",
+"body": [
+"The high fortress of the Wall itself, looking west over the Sea of Glass. A second Daoshan stands at the Wall’s far southern end, and letters go to the wrong one daily."
+],
+"arms": "The arms of the Palace of Dawn: a great dragon that resembles the sun.",
+"sigil": "sun-dragon"
+},
+{
+"id": "gangsan",
+"name": "Gangsan",
+"x": 272.6,
+"z": 98.7,
+"kind": "fort",
+"realm": "The Empire of Dawn",
+"region": "The Dragon Wall",
+"reg": "dragon-wall",
+"lead": "Its people tell the weather by the sound the stone makes.",
+"body": [
+"A mountain-foot city beneath the central Wall. Its people say they can tell the weather by the sound the stone makes."
+],
+"arms": "The arms of the Palace of Dawn: a great dragon that resembles the sun.",
+"sigil": "sun-dragon"
+},
+{
+"id": "haksan",
+"name": "Haksan",
+"x": 275.3,
+"z": 118.8,
+"kind": "fort",
+"realm": "The Empire of Dawn",
+"region": "The Dragon Wall",
+"reg": "dragon-wall",
+"lead": "The southern stronghold, facing the Pridelands.",
+"body": [
+"The southern stronghold of the Wall faces the Pridelands. Its garrison has not been told what to do if the free Abantu ever knock."
+],
+"arms": "The arms of the Palace of Dawn: a great dragon that resembles the sun.",
+"sigil": "sun-dragon"
+},
+{
+"id": "kempo",
+"name": "Kempo",
+"x": 297.3,
+"z": 62.0,
+"kind": "town",
+"realm": "The Empire of Dawn",
+"region": "The Empire of Dawn",
+"reg": "empire-of-dawn",
+"lead": "Where the caravans gather before the long road south.",
+"body": [
+"The northern city of the Empire lies below the Jadestone peaks. Caravans gather here before the long road south."
+],
+"arms": "The arms of the Palace of Dawn: a great dragon that resembles the sun.",
+"sigil": "sun-dragon"
+},
+{
+"id": "jonpo",
+"name": "Jonpo",
+"x": 283.4,
+"z": 93.4,
+"kind": "town",
+"realm": "The Empire of Dawn",
+"region": "The Empire of Dawn",
+"reg": "empire-of-dawn",
+"lead": "Everything for sale in the Empire passes through it.",
+"body": [
+"A crossroads on the inner plain, where the roads from the Wall meet the road to the capital. Everything for sale in the Empire passes through it."
+],
+"arms": "The arms of the Palace of Dawn: a great dragon that resembles the sun.",
+"sigil": "sun-dragon"
+},
+{
+"id": "haesan",
+"name": "Haesan",
+"x": 315.778,
+"z": 78.563,
+"kind": "city",
+"realm": "The Empire of Dawn",
+"region": "The Empire of Dawn",
+"reg": "empire-of-dawn",
+"lead": "A harbor on the Sea of Stars, known abroad for its gem cutters.",
+"body": [
+"Haesan lies on the coast north of the capital. Its fishing fleets leave before dawn, and do not speak until they are out of sight of land.",
+"Long-eared gem cutters in Haesan know how to make an aether gem recover its charge in the space of a breath. At least one hunter from the west has built his life around what one of them taught him."
+],
+"arms": "The arms of the Palace of Dawn: a great dragon that resembles the sun.",
+"sigil": "sun-dragon"
+},
+{
+"id": "squalos",
+"name": "Squalos",
+"x": 199.719,
+"z": 51.742,
+"kind": "town",
+"realm": "Beyond the crowns",
+"region": "The Lost Coast",
+"reg": "lost-coast",
+"arms": "A pair of cats, one light and one dark, curled together.",
+"sigil": "squalos"
+},
+{
+"id": "ebongarde",
+"name": "Ebongarde",
+"x": 206.5,
+"z": 12.3,
+"kind": "landmark",
+"realm": "Beyond the crowns",
+"region": "The Lost Coast",
+"reg": "lost-coast",
+"lead": "A wall with no door, around a school no map agrees on.",
+"body": [
+"A black wall, smooth and strangely warm, curves in a vast circle through the snow. No one has found a gate. No tree beside it ever grows tall enough to see over. The camps of those who could not get in lie around its foot, some fresh and some decades old.",
+"Within is a school for magical freedom founded by Basten Grimm, the Black Mage. Its scholars do not worship the Dread, but they study what the Dread left behind, and more civilized scholars hunt or shun them for it."
+],
+"arms": "A black tower on a black background.",
+"sigil": "ebongarde"
+},
+{
+"id": "chemsk",
+"name": "Chemsk",
+"x": 244.2,
+"z": 5.9,
+"kind": "town",
+"realm": "Beyond the crowns",
+"region": "The Lost Coast",
+"reg": "lost-coast",
+"lead": "The northernmost harbor in the world, with one leaky tavern.",
+"body": [
+"Life in Chemsk leaves room for little but necessities. The tavern leaks. Deserters from the Merenese navy have been known to wash up in it and gamble away the last things they own."
+],
+"arms": "A necklace of bear teeth.",
+"sigil": "chemsk"
+},
+{
+"id": "lotaki",
+"name": "Lotaki",
+"x": 239.6,
+"z": 36.6,
+"kind": "town",
+"realm": "Beyond the crowns",
+"region": "The Lost Coast",
+"reg": "lost-coast",
+"arms": "A drowned mermaid.",
+"sigil": "lotaki"
+},
+{
+"id": "akabus",
+"name": "Akabus",
+"x": 276.076,
+"z": 21.68,
+"kind": "town",
+"realm": "Beyond the crowns",
+"region": "The Lost Coast",
+"reg": "lost-coast",
+"arms": "A woman holding a flower.",
+"sigil": "akabus"
+},
+{
+"id": "jaitan",
+"name": "Jai'tan",
+"x": 299.2,
+"z": 32.0,
+"kind": "town",
+"realm": "Beyond the crowns",
+"region": "The Lost Coast",
+"reg": "lost-coast",
+"arms": "A snake eating itself.",
+"sigil": "jaitan"
+},
+{
+"id": "tsisaqua",
+"name": "Tsisaqua",
+"x": 265.2,
+"z": 48.3,
+"kind": "town",
+"realm": "Beyond the crowns",
+"region": "The Pillars",
+"reg": "pillars",
+"arms": "A braided circle of branches with dangling feathers.",
+"sigil": "tsisaqua"
+}
+]
