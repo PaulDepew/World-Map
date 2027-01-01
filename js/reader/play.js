@@ -1,5 +1,6 @@
 import { h, svg } from '../core/dom.js';
 import { DARK, HOLD } from './hold.js';
+import { voiced } from './narrator.js';
 
 /** Words a minute at each pace. The reader's own habits then nudge it: see `learn`. */
 export const PACES = { slow: 160, normal: 220, fast: 300 };
@@ -14,6 +15,8 @@ const icon = (d) => svg('svg', { viewBox: '0 0 20 20', 'aria-hidden': 'true' }, 
 export const againIcon = () => svg('svg', { class: 'is-line', viewBox: '0 0 20 20', 'aria-hidden': 'true' }, svg('path', { d: 'M4.6 6.2A6.6 6.6 0 1 1 3.4 10.6M4.4 2.4v4.2h4.2' }));
 const SHAPES = { play: 'M6 3.5v13l10.5-6.5z', pause: 'M5 4h3.5v12H5zM11.5 4H15v12h-3.5z', back: 'M15 4v12L7 10zM4.5 4h2v12h-2z', next: 'M5 4v12l8-6zM13.5 4h2v12h-2z', stop: 'M4 4l12 12M16 4 4 16' };
 export const playIcon = () => icon(SHAPES.play);
+/** A horn with sound coming out of it, or with none. */
+export const voiceIcon = (on = true) => svg('svg', { class: 'is-line', viewBox: '0 0 20 20', 'aria-hidden': 'true' }, svg('path', { d: `M3 7.8v4.4h3l4 3.3v-11l-4 3.3z${on ? 'M12.8 7.4q2 2.6 0 5.2M15.2 5.2q3.6 4.8 0 9.6' : 'M13 7.8l4.4 4.4M17.4 7.8L13 12.2'}` }));
 
 const wordsIn = (node) => node.textContent.trim().split(/\s+/).filter(Boolean).length;
 const isLine = (node) => node.matches('p[data-line]');
@@ -23,9 +26,10 @@ const extra = (node) => Number(node.dataset.hold ?? 0) * 1000;
 /**
  * Play turns the pages. It glides to a passage, holds still for as long as that passage takes to read, and glides on.
  * Quick moments (see js/reader/moments.js) are told where it arrives, and it never waits for them.
+ * With the narrator on, the voice is the clock instead: see js/reader/narrator.js.
  * It starts only when asked, stops for any touch of the page, and hands the scroll back the moment the reader takes it.
  */
-export function createPlayer(root, preferences, moments) {
+export function createPlayer(root, preferences, moments, narrator) {
   let items = []; // everything it can stop at, in the order of the page
   let stop = null; // { from, to, view, views, hold }: the passage on show
   let past = []; // where earlier stops began, for going back
@@ -39,6 +43,7 @@ export function createPlayer(root, preferences, moments) {
   let strayed = false; // the reader has scrolled away since the last stop
   let left = null; // the passage the reader was at before going back to the beginning, until they have read on for a little
   let wake = null;
+  let drifting = false; // the page is moving to keep up with the voice, inside one passage
 
   const line = h('span', { class: 'player-line' });
   const word = h('span', { class: 'player-word', role: 'status' });
@@ -49,12 +54,22 @@ export function createPlayer(root, preferences, moments) {
   } });
   const button = (label, shape, act) => h('button', { type: 'button', 'aria-label': label, onclick: act }, icon(SHAPES[shape]));
   const again = h('button', { type: 'button', class: 'player-again', onclick: () => (left === null ? restart() : undo()) }, againIcon());
+  const voice = h('button', { type: 'button', class: 'player-voice', 'aria-label': 'Narrator', hidden: true, onclick: () => { preferences.set('narrate', !preferences.state.narrate); narrator.unlock(); reread(); } });
+  const sound = preferences.volume();
   const node = h('div', { class: 'player', role: 'group', 'aria-label': 'Play', hidden: true },
     h('span', { class: 'player-track', 'aria-hidden': 'true' }, line),
-    again, button('Back to the last passage', 'back', back), main, button('On to the next passage', 'next', next), pace, word, button('Turn off Play', 'stop', () => turnOff(true)));
+    again, button('Back to the last passage', 'back', back), main, button('On to the next passage', 'next', next), pace, voice, sound.slider, word, button('Turn off Play', 'stop', () => turnOff(true)));
 
   const speed = () => PACES[preferences.state.pace] * preferences.state.tune;
-  const label = () => { const { pace: name } = preferences.state; pace.textContent = name[0].toUpperCase() + name.slice(1); pace.setAttribute('aria-label', `Pace: ${name}. Change it`); };
+  const tellVoice = () => {
+    const { narrate } = preferences.state;
+    voice.setAttribute('aria-pressed', String(narrate));
+    voice.title = narrate ? 'Turn the narrator off' : 'Turn the narrator on';
+    voice.replaceChildren(voiceIcon(narrate));
+    sound.show();
+    sound.slider.hidden = voice.hidden || !narrate;
+  };
+  const label = () => { const { pace: name } = preferences.state; pace.textContent = name[0].toUpperCase() + name.slice(1); pace.setAttribute('aria-label', `Pace: ${name}. Change it`); tellVoice(); };
 
   /** Going on early means the pace is too slow for this reader, and going back means it is too fast. */
   function learn(by) { preferences.set('tune', Math.min(1.8, Math.max(0.55, preferences.state.tune * by))); }
@@ -119,15 +134,16 @@ export function createPlayer(root, preferences, moments) {
   }
 
   /** `take` is how long the way there should last, where it is worth watching. */
-  function glide(top, arrive, then, take = 0) {
+  function glide(top, arrive, then, take = 0, haste = 1) {
     cancelAnimationFrame(frame);
+    drifting = false;
     const from = root.scrollTop;
     nudge = 0;
     expected = from;
     tall = root.scrollHeight;
     const far = Math.abs(top - from);
     if (!preferences.state.motion || far < 2) { root.scrollTop = top; expected = root.scrollTop; then(); return; }
-    const lasts = Math.max(arrive === 'cut' ? 340 : Math.min(2600, 520 + far * 0.95) * (arrive === 'slow' ? 1.5 : 1), take) / SPEED;
+    const lasts = Math.max(arrive === 'cut' ? 340 : Math.min(2600, 520 + far * 0.95) * (arrive === 'slow' ? 1.5 : 1), take) * haste / SPEED;
     const began = performance.now();
     const move = (now) => {
       const t = Math.min(1, Math.max(0, (now - began) / lasts));
@@ -158,13 +174,50 @@ export function createPlayer(root, preferences, moments) {
     stop.view = Math.min(view, views - 1);
     strayed = false;
     light(items.slice(stop.from, stop.to + 1));
-    glide(views === 1 ? top : place(stop).top, items[from].dataset.arrive, () => {
-      clock = line.animate([{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }], { duration: stop.length, fill: 'forwards' });
-      clock.onfinish = () => { if (stop.view + 1 < stop.views) go(stop.from, stop.view + 1); else { past.push(stop.from); go(stop.to + 1); } };
+    const aloud = told(stop);
+    stop.aloud = aloud.length > 0;
+    stop.whole = stop.aloud && !(preferences.state.motion && aloud[0].matches('.cue')); // the voice carries the page through a long passage by itself
+    if (stop.whole) stop.view = 0;
+    narrator.ahead([...aloud, ...items.slice(from, stop.to + 7)]);
+    const here = stop;
+    glide(views === 1 ? top : place(stop).top, items[from].dataset.arrive, async () => {
+      if (narrator.isOn()) { await narrator.ready(); if (stop !== here) return; narrator.ahead([...aloud, ...items.slice(from, here.to + 7)]); }
+      clock = stop.aloud ? narrator.read(aloud, { line, rest: quiet(stop, aloud), silent: (each) => ((wordsIn(each) / speed()) * 60 + 0.4) / SPEED, follow, blocked: pause })
+        : line.animate([{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }], { duration: stop.length, fill: 'forwards' });
+      if (stop.aloud) { stop.length = clock.length; if (playing) clock.play(); }
+      clock.onfinish = () => { if (stop.view + 1 < stop.views && !stop.whole) go(stop.from, stop.view + 1); else { past.push(stop.from); go(stop.to + 1); } };
       if (!playing) clock.pause();
       if (stop.view === 0) moments.arrive(items.slice(stop.from, stop.to + 1));
-    }, tail(items[from]));
+    }, tail(items[from]), stop.aloud && view > 0 ? 0.72 : 1);
   }
+
+  /** What the narrator reads at a stop: one caption of a film, or every line that is on show. */
+  function told({ from, to, view }) {
+    if (!narrator.isOn()) return [];
+    const lines = items.slice(from, to + 1).filter((each) => !each.matches('.art, .panorama-end')).flatMap(voiced);
+    return lines[0]?.matches('.cue') && preferences.state.motion ? [lines[Math.min(view, lines.length - 1)]] : lines;
+  }
+  /** The silence after the last word, in seconds. The rests that were set by hand are kept, and a lone line sinks in. */
+  function quiet({ from, to, view, views }, aloud) {
+    if (view + 1 < views && aloud[0].matches('.cue')) return 0;
+    const rests = items.slice(from, to + 1).reduce((sum, each) => sum + extra(each), 0);
+    return (rests * 0.7 + (items[from].matches('.beat, .voice') ? 900 : items[from].matches('.part-title') ? 500 : 0)) / SPEED / 1000;
+  }
+  /** The line being read is the one that is lit, and the page follows the voice through a passage taller than the window. */
+  function follow(each, share) {
+    if (!stop?.whole) return;
+    if (stop.lit !== each) { stop.lit = each; light([each.closest('[data-line]') ?? each, ...items.slice(stop.from, stop.to + 1).filter((other) => other.matches('.art'))]); }
+    if (drifting || strayed || !playing) return;
+    const box = each.getBoundingClientRect();
+    const floor = root.clientHeight - BOTTOM;
+    const at = box.top + box.height * share;
+    const end = items[stop.to].getBoundingClientRect().bottom;
+    if (at < floor - 64 || end <= floor + 4) return;
+    drifting = true;
+    glide(root.scrollTop + Math.min(at - TOP - 40, end - floor), null, () => { drifting = false; });
+  }
+  /** The narrator has been turned on or off: the passage on show begins again. */
+  function reread() { if (on && stop && !strayed) { go(stop.from, stop.view); } }
 
   /** After the words of a film, or where it has none, the camera goes on by itself from shot to shot. */
   function tail(node) {
@@ -203,6 +256,7 @@ export function createPlayer(root, preferences, moments) {
     playing = false;
     moments.freeze(true);
     cancelAnimationFrame(frame);
+    drifting = false;
     clock?.pause();
     letSleep();
     show();
@@ -211,6 +265,7 @@ export function createPlayer(root, preferences, moments) {
   function resume() {
     if (!on || playing) return;
     playing = true;
+    narrator.unlock();
     moments.freeze(false);
     show();
     stayAwake();
@@ -219,15 +274,15 @@ export function createPlayer(root, preferences, moments) {
 
   function next() {
     if (!stop || strayed) { past = []; go(Math.min(here() + 1, items.length - 1)); return; }
-    if (playing && clock && Number(clock.currentTime) < 0.55 * stop.length) learn(1.06);
-    if (stop.view + 1 < stop.views) { go(stop.from, stop.view + 1); return; }
+    if (playing && clock && !stop.aloud && Number(clock.currentTime) < 0.55 * stop.length) learn(1.06);
+    if (stop.view + 1 < stop.views && !stop.whole) { go(stop.from, stop.view + 1); return; }
     past.push(stop.from);
     go(stop.to + 1);
   }
 
   function back() {
     if (!stop || strayed) { past = []; go(Math.max(0, here() - 1)); return; }
-    if (playing) learn(0.94);
+    if (playing && !stop.aloud) learn(0.94);
     if (stop.view > 0) go(stop.from, stop.view - 1); else go(past.pop() ?? Math.max(0, stop.from - 1));
   }
 
@@ -264,6 +319,7 @@ export function createPlayer(root, preferences, moments) {
     past = [];
     strayed = false;
     playing = true;
+    narrator.unlock();
     moments.freeze(false);
     show();
     stayAwake();
@@ -308,13 +364,13 @@ export function createPlayer(root, preferences, moments) {
     expected = root.scrollTop;
     nudge += off;
   }, { passive: true });
-  root.addEventListener('click', ({ target }) => { if (!node.contains(target) && !moments.owns(target) && !target.closest('.play-switch')) pause(); });
+  root.addEventListener('click', (event) => { const { target } = event; if (!event.composedPath().includes(node) && !moments.owns(target) && !target.closest('.play-switch, .listen')) pause(); });
   addEventListener('resize', () => { if (on && stop) { const { from } = stop; if (playing) go(from); else { stop = null; strayed = true; } } });
   document.addEventListener('visibilitychange', () => { if (document.hidden) pause(); });
   document.addEventListener('keydown', (event) => {
     if (!on || event.altKey || event.ctrlKey || event.metaKey || document.querySelector('dialog[open], [popover]:popover-open')) return;
     const act = { Escape: () => turnOff(true), ArrowRight: next, ArrowLeft: back, Home: restart, ' ': () => (playing ? pause() : resume()) }[event.key];
-    if (!act || (event.key === ' ' && event.target.closest('button, a, input'))) return;
+    if (!act || (event.key !== 'Escape' && event.target.closest('input[type="range"]')) || (event.key === ' ' && event.target.closest('button, a, input'))) return;
     event.preventDefault();
     act();
   }, true);
@@ -324,6 +380,10 @@ export function createPlayer(root, preferences, moments) {
   return {
     node,
     turnOff,
+    /** Whether this story has been recorded. */
+    canSpeak(can) { voice.hidden = !can; tellVoice(); },
+    /** Play with the narrator on. */
+    listen(from) { preferences.set('narrate', true); if (on) turnOff(false); turnOn(from); },
     toggle(from) { if (on) turnOff(true); else turnOn(from); },
   };
 }

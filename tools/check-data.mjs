@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { cutLines } from '../js/reader/blocks.js';
 import { KINDS } from '../js/reader/ambience.js';
 import { KINDS as quick, WAYS } from '../js/reader/moments.js';
+import { everyLine } from './narrate/lines.mjs';
 import { indexStories } from './index-stories.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -125,6 +126,19 @@ stories.forEach((story, at) => {
   story.places.forEach((id) => expect(known.place.has(id), `${where}: no place "${id}"`));
   expect(JSON.stringify(story.mentions) === JSON.stringify(indexed[at].mentions), `${where}: its list of mentions is out of date. Run "npm run index"`);
 });
+
+// A line with no recording is only silent, so it is a note and not a fault. A recording that the list names must be there.
+const told = await everyLine();
+for (const { id, narrated } of stories) {
+  if (!narrated) { console.log(`Note: stories/${id} has no narrator`); continue; }
+  const list = `${root}data/voice/${id}.json`;
+  if (!existsSync(list)) { expect(false, `stories/${id}: narrated, and ${list} is missing`); continue; }
+  const made = JSON.parse(readFileSync(list, 'utf8'));
+  const files = new Set(readdirSync(`${root}assets/voice/${id}`).map((name) => name.replace('.mp3', '')));
+  const silent = told[id].filter(({ key }) => !made[key]);
+  for (const key of Object.keys(made)) expect(files.has(key), `voice/${id}: ${key}.mp3 is missing`);
+  if (silent.length) console.log(`Note: stories/${id} has ${silent.length} lines without a recording, such as "${silent[0].text.slice(0, 60)}". See "Narration" in the README`);
+}
 
 for (const place of places) {
   const where = `places/${place.id}`;

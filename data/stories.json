@@ -52,7 +52,8 @@
     "alt": "Selene from behind, dark-haired and cloaked, looks out from a balcony at the moon over a ruined city."
    }
   },
-  "drawings": 65
+  "drawings": 65,
+  "narrated": true
  },
  {
   "id": "the-great-hunt",
@@ -132,7 +133,8 @@
     "alt": "Kudaa, a great red stag streaked with white, stands with his head high."
    }
   },
-  "drawings": 87
+  "drawings": 87,
+  "narrated": true
  },
  {
   "id": "the-weight-of-duty",
@@ -219,7 +221,8 @@
     "alt": "The high crown of Caledon: three bands of gold, woven together and set with lilies."
    }
   },
-  "drawings": 85
+  "drawings": 85,
+  "narrated": true
  },
  {
   "id": "the-dark-lord-of-destruction",
@@ -277,7 +280,8 @@
     "alt": "Tyberius Cottonfluff: a small, furious white rabbit with a black horn, in a wizard’s robe and pointed hat."
    }
   },
-  "drawings": 60
+  "drawings": 60,
+  "narrated": true
  },
  {
   "id": "from-shadows",
@@ -359,7 +363,8 @@
     "alt": "Isen Grimm strolls down the middle of a laid banquet table with his hands in his pockets, his jacket coming apart into shadow."
    }
   },
-  "drawings": 73
+  "drawings": 73,
+  "narrated": true
  },
  {
   "id": "the-wall",
@@ -432,7 +437,8 @@
     "alt": "Soli walks toward you through falling snow in a torn cloak, her head down and her red hair blazing."
    }
   },
-  "drawings": 64
+  "drawings": 64,
+  "narrated": true
  },
  {
   "id": "open-eyes",
@@ -495,7 +501,8 @@
     "alt": "Indigo leans in an alley in the rain, wrapped in blue smoke, a lantern at his belt and a cigarette in his fingers."
    }
   },
-  "drawings": 65
+  "drawings": 65,
+  "narrated": true
  },
  {
   "id": "lucky-and-blues",
@@ -567,7 +574,8 @@
     "alt": "Bodgkin Copperblack, a small Velkin in a ragged cloak, carries a chest as big as himself and holds up a green lantern."
    }
   },
-  "drawings": 62
+  "drawings": 62,
+  "narrated": true
  },
  {
   "id": "a-heart-that-loved-her",
@@ -647,7 +655,8 @@
    },
    "full": true
   },
-  "drawings": 51
+  "drawings": 51,
+  "narrated": true
  },
  {
   "id": "silverroots-and-starlight",
@@ -701,6 +710,7 @@
     "alt": "Five friends from the Soggy Feather stand in a row: a broad man in a stained apron, a thin one with a sword too long for them, a curly-haired giant with folded arms, a grey-haired woman with a golden mug, and a small man standing on a crate."
    }
   },
-  "drawings": 24
+  "drawings": 24,
+  "narrated": true
  }
 ]

@@ -28,7 +28,7 @@ export function aboutViews(atlas, { rule, heading, quizCards, writer }) {
       h('p', {}, 'Three short quizzes for making a character. Each opens on its own site.'), quizCards(),
       heading('Credits'),
       h('p', {}, 'World, lore, stories and map by Paul Depew. Settlement sizes follow the fifth edition rules.'),
-      h('p', {}, 'Heraldic charges are adapted from ', h('a', { href: 'https://game-icons.net', rel: 'noopener noreferrer' }, 'game-icons.net'), ' under the ', h('a', { href: 'https://creativecommons.org/licenses/by/3.0/', rel: 'noopener noreferrer' }, 'CC BY 3.0 license'), '. The map runs on ', h('a', { href: 'https://leafletjs.com', rel: 'noopener noreferrer' }, 'Leaflet'), '.'),
+      h('p', {}, 'Heraldic charges are adapted from ', h('a', { href: 'https://game-icons.net', rel: 'noopener noreferrer' }, 'game-icons.net'), ' under the ', h('a', { href: 'https://creativecommons.org/licenses/by/3.0/', rel: 'noopener noreferrer' }, 'CC BY 3.0 license'), '. The map runs on ', h('a', { href: 'https://leafletjs.com', rel: 'noopener noreferrer' }, 'Leaflet'), '. The narrator of the stories is a computer voice, made with Kokoro.'),
       h('p', {}, 'See also ', w.name('region', atlas.region.get('scarlet-fields')), ', a good place to begin.'),
     ] };
   }

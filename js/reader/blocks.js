@@ -1,4 +1,5 @@
 import { h } from '../core/dom.js';
+import { say, spoken } from './say.js';
 
 const ROOT = 'assets/stories/';
 
@@ -43,7 +44,7 @@ function withGlimpses({ text, glimpses }, look) {
       return [part.slice(0, at), button, part.slice(at + art.on.length)];
     });
   }
-  const line = h('p', { 'data-line': '' }, rest.map((part) => (typeof part === 'string' ? emphasis(part) : part)));
+  const line = h('p', { 'data-line': '', 'data-say': say(text) }, rest.map((part) => (typeof part === 'string' ? emphasis(part) : part)));
   MOMENTS.set(line, due);
   return h('div', { class: 'with-sketch' }, line, sketches);
 }
@@ -83,7 +84,7 @@ function panorama({ stage: art, lines, moment, ambience, camera = 'across', at =
     h('div', { class: 'panorama-view' }, drawing({ ...art, layout: 'panorama' }, look), ambience && h('canvas', { class: 'weather', 'aria-hidden': 'true', 'data-ambience': ambience })),
     h('div', { class: 'panorama-lines' }, lines.map((line, index) => {
       const words = Array.isArray(line) ? verse(line) : emphasis(line);
-      return h('p', { class: Array.isArray(line) ? 'stanza' : null, 'data-line': '' }, film ? cues[index].map((cut) => [h('span', { class: 'cue' }, h('span', { class: 'caption' }, Array.isArray(cut) ? verse(cut) : emphasis(cut))), ' ']) : words);
+      return h('p', { class: Array.isArray(line) ? 'stanza' : null, 'data-line': '', 'data-say': film ? null : say(spoken(line)) }, film ? cues[index].map((cut) => [h('span', { class: 'cue', 'data-say': say(spoken(cut)) }, h('span', { class: 'caption' }, Array.isArray(cut) ? verse(cut) : emphasis(cut))), ' ']) : words);
     })),
     // Where the words have gone and the whole painting is seen. Play rests here.
     h('div', { class: 'panorama-end', 'aria-hidden': 'true', 'data-hold': rest ?? null, 'data-arrive': 'slow' }));
@@ -138,13 +139,13 @@ export function block(each, look) {
 }
 
 function shape(each, look) {
-  if (typeof each === 'string') return h('p', { 'data-line': '' }, emphasis(each));
+  if (typeof each === 'string') return h('p', { 'data-line': '', 'data-say': say(each) }, emphasis(each));
   if (each.art) return drawing(each.art, look);
   if (each.stage) return panorama(each, look);
-  if (each.verse) return h('p', { class: 'stanza', 'data-line': '' }, verse(each.verse));
+  if (each.verse) return h('p', { class: 'stanza', 'data-line': '', 'data-say': say(spoken(each.verse)) }, verse(each.verse));
   if (each.glimpses) return withGlimpses(each, look);
   if (each.pebbles) return pebbles(each.pebbles);
   if (each.coin) return coin(each.coin);
-  if (each.sign) return h('p', { class: 'sign', 'data-line': '' }, h('span', { 'aria-hidden': 'true' }, each.sign), h('span', { class: 'sr' }, each.label));
-  return h('p', { class: ['voice', 'beat', 'shout'].find((way) => each[way]) ?? null, 'data-line': '' }, emphasis(each.text));
+  if (each.sign) return h('p', { class: 'sign', 'data-line': '', 'data-say': say(each.label) }, h('span', { 'aria-hidden': 'true' }, each.sign), h('span', { class: 'sr' }, each.label));
+  return h('p', { class: ['voice', 'beat', 'shout'].find((way) => each[way]) ?? null, 'data-line': '', 'data-say': say(each.text) }, emphasis(each.text));
 }

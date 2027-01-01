@@ -16,6 +16,8 @@ export function createPreferences(root) {
     tune: saved?.tune >= 0.55 && saved.tune <= 1.8 ? saved.tune : 1, // what Play has learned of this reader's speed
     scenes: saved?.scenes !== false,
     moments: saved?.moments !== false,
+    narrate: saved?.narrate === true, // the page never speaks until it is asked to
+    volume: saved?.volume >= 0 && saved.volume <= 1 ? saved.volume : 0.9,
     motion: typeof saved?.motion === 'boolean' ? saved.motion : !calmMotion(),
   };
   const listeners = [];
@@ -44,16 +46,37 @@ export function createPreferences(root) {
     return h('div', { class: 'sizer', role: 'group', 'aria-label': 'Text size' }, step(-1, 'Smaller text', 'A−'), out, step(1, 'Larger text', 'A+'));
   }
 
+  /** How loud the narrator is. There is one in the settings and one in Play, and both show the same. */
+  function volume() {
+    const slider = h('input', { type: 'range', class: 'volume', min: 0, max: 100, step: 5, 'aria-label': 'Narrator volume', oninput: () => set('volume', slider.valueAsNumber / 100) });
+    const show = () => { const now = Math.round(state.volume * 100); if (slider.valueAsNumber !== now) slider.value = now; slider.setAttribute('aria-valuetext', `${now}%`); slider.style.setProperty('--full', `${now}%`); };
+    show();
+    return { slider, show };
+  }
+  /** The switch in the settings follows the one in Play. */
+  let inSettings = null;
+  listeners.push(() => { if (!inSettings) return; inSettings.box.checked = state.narrate; inSettings.sound.show(); inSettings.loud.hidden = !state.narrate; });
+  function narration() {
+    const sound = volume();
+    const loud = h('label', { class: 'loud' }, h('span', {}, 'Volume'), sound.slider);
+    const choice = tick('narrate', 'Narrator', 'A voice reads the story aloud while Play runs');
+    loud.hidden = !state.narrate;
+    inSettings = { box: choice.querySelector('input'), sound, loud };
+    return [choice, loud];
+  }
+
   apply();
   return {
     state,
     set,
+    volume,
     onChange(listen) { listeners.push(listen); },
-    controls: (plays) => [
+    controls: (plays, speaks) => [
       h('h2', {}, 'Reading'), sizer(),
       radios('Page', 'page', [['parchment', 'Parchment'], ['night', 'Night']]),
       radios('Letters', 'face', [['book', 'Book'], ['plain', 'Plain']]),
       plays && radios('Pace of Play', 'pace', [['slow', 'Slow'], ['normal', 'Normal'], ['fast', 'Fast']]),
+      ...(speaks ? narration() : []),
       tick('scenes', 'Scene colors', 'The page darkens and brightens with the story'),
       plays && tick('moments', 'Quick moments', 'While Play runs, some lines ask for a quick tap, and the page answers. The story never waits for it'),
       tick('motion', 'Movement', 'Weather falls, paintings move, and some lines shake or darken the page'),

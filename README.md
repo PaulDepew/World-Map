@@ -114,6 +114,20 @@ Every story has a way back to its beginning. The round arrow in the bar, the fir
 
 Drawings go in `assets/stories/<story id>`, cut out on pure white, as WebP. The white takes the color of the page. Every drawing needs alt text and can be used only once, and `npm run check` makes sure of both. A story's `cover` in `stories.json` has a `tone` color, an `ambience` (see `js/reader/ambience.js`), a `mark` that travels along the top as the story is read (see `js/reader/marks.js`), and either `art` or a `sigil`.
 
+### Narration
+
+Each line has its own recording in `assets/voice`, named after its words, and `data/voice` lists how long each one is. Play glides to a passage, lights the line, has it read, and goes on when the last word has been said. If you change a line, it is read silently until it is recorded again, and `npm run check` says which lines those are.
+
+To record what is missing, which costs nothing and sends nothing anywhere:
+
+```sh
+pip install kokoro-onnx praat-parselmouth numpy    # and install ffmpeg
+# put kokoro-v1.0.onnx and voices-v1.0.bin in a folder: https://github.com/thewh1teagle/kokoro-onnx/releases
+KOKORO=that/folder python3 tools/narrate/record.py
+```
+
+`tools/narrate/names.json` says how each name is pronounced, in the phonetic alphabet. After changing one, delete the recordings of the lines that use it and record again. `"narrated": true` in `data/stories.json` offers the narrator for a story.
+
 ## The Sealed Folios
 
 `#/lore/sealed-folios` shows a chart from `data/stars.json`. A star with a `seal` has a folio beneath it, with its words and pictures encrypted in `assets/sealed`. A reader opens one by typing its true name. The browser does this by itself, and nothing that is typed is sent anywhere.
@@ -136,7 +150,7 @@ An entry may also carry a torn page: `"scrap": { "text", "from", "margin": [], "
 | `js/views` | The sidebar's pages, one file for each kind |
 | `js/reader` | The story reader, fetched only when a story is opened |
 | `css` | `base`, `map`, `panel` and `reader`, matching the folders above |
-| `tools` | Local server, data checks, story index, and the builders of the sigils, the runes and the sealed folios |
+| `tools` | Local server, data checks, story index, the narrator, and the builders of the sigils, the runes and the sealed folios |
 
 ## Sigils
 

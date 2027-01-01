@@ -7,8 +7,10 @@ import { block, drawing, picture } from './blocks.js';
 import { createEffects } from './effects.js';
 import { eyes, mark as sign } from './marks.js';
 import { createMoments } from './moments.js';
-import { againIcon, createPlayer, playIcon } from './play.js';
+import { createNarrator } from './narrator.js';
+import { againIcon, createPlayer, playIcon, voiceIcon } from './play.js';
 import { createPreferences } from './preferences.js';
+import { say } from './say.js';
 
 const icon = (...paths) => svg('svg', { viewBox: '0 0 20 20', 'aria-hidden': 'true' }, ...paths.map((d) => svg('path', { d })));
 
@@ -21,7 +23,8 @@ export function createReader(atlas, kit) {
   const preferences = createPreferences(root);
   const effects = createEffects(root, preferences);
   const moments = createMoments(root, preferences, effects);
-  const player = createPlayer(root, preferences, moments);
+  const narrator = createNarrator(preferences);
+  const player = createPlayer(root, preferences, moments, narrator);
   const { writer, heading, minutes } = kit;
   let open = null; // { id, lines, starts, stop }
 
@@ -48,6 +51,7 @@ export function createReader(atlas, kit) {
     return [
       ...(mark ? [h('button', { type: 'button', class: 'begin', onclick: () => jump(open.lines[mark.at]) }, `Continue from ${Math.round(mark.share * 100)}%`), link('Start again', true)] : [link('Begin')]),
       story.drawings && h('button', { type: 'button', class: 'begin is-quiet play-switch', 'aria-pressed': 'false', onclick: () => player.toggle(mark ? open.lines[mark.at] : open.starts[0]) }, h('span', {}, playIcon(), 'Play')),
+      story.drawings && story.narrated && h('button', { type: 'button', class: 'begin is-quiet listen', onclick: () => player.listen(mark ? open.lines[mark.at] : open.starts[0]) }, h('span', {}, voiceIcon(), 'Listen')),
     ].filter(Boolean);
   }
 
@@ -75,7 +79,7 @@ export function createReader(atlas, kit) {
           story.notes.length > 0 && h('p', {}, h('strong', {}, 'Contains. '), `${story.notes.map((note, index) => (index ? note[0].toLowerCase() + note.slice(1) : note)).join(', ')}.`),
           story.spoiler && h('p', {}, h('strong', {}, 'Reveals. '), story.spoiler)),
         h('div', { class: 'cover-start' }, ways(story, mark)),
-        story.drawings && h('p', { class: 'cover-hint' }, 'Play turns the pages for you, at your pace. Tap the page to pause, or scroll to take over.')));
+        story.drawings && h('p', { class: 'cover-hint' }, `Play turns the pages for you, at your pace.${story.narrated ? ' Listen does the same, and reads the story aloud.' : ''} Tap the page to pause, or scroll to take over.`)));
     return { node, canvas };
   }
 
@@ -97,7 +101,7 @@ export function createReader(atlas, kit) {
         const watchers = scene.watched ? [8, 27, 46, 68, 88].map((top, which) => eyes(which % 2 ? 'left' : 'right', top)) : [];
         if (scene.watched) faded?.append(eyes('left', 62), eyes('right', 38));
         return [faded, h('div', { class: 'scene', 'data-mood': next, 'data-weather': scene.weather ?? null }, watchers,
-          at === 0 && h('h2', { class: 'part-title', id: `part-${number}`, tabindex: '-1' }, part.title),
+          at === 0 && h('h2', { class: 'part-title', id: `part-${number}`, tabindex: '-1', 'data-say': say(part.title) }, part.title),
           at > 0 && !scene.quiet && h('div', { class: 'break', role: 'separator', 'aria-label': 'Scene break' }, h('span', { 'aria-hidden': 'true' }, '✦')),
           h('div', { class: `column${at === 0 ? ' is-first' : ''}` }, scene.blocks.map((each) => block(each, look))))];
       }));
@@ -140,7 +144,7 @@ export function createReader(atlas, kit) {
     const menu = h('div', { id: 'reader-parts', class: 'reader-menu', popover: 'auto' }, h('h2', {}, 'Contents'), h('ol', {},
       h('li', {}, h('button', { type: 'button', onclick: () => { menu.hidePopover(); toBeginning(story); } }, 'The cover')),
       story.parts.map((title, index) => h('li', {}, h('a', { href: routeTo({ view: 'story', id: story.id, part: index + 1 }), onclick: () => menu.hidePopover() }, title)))));
-    const settings = h('div', { id: 'reader-settings', class: 'reader-menu', popover: 'auto' }, preferences.controls(Boolean(story.drawings)).filter(Boolean));
+    const settings = h('div', { id: 'reader-settings', class: 'reader-menu', popover: 'auto' }, preferences.controls(Boolean(story.drawings), Boolean(story.drawings && story.narrated)).filter(Boolean));
     const node = h('div', { class: 'reader-bar' },
       h('a', { class: 'reader-button', href: '#/stories', 'aria-label': 'Back to Stories' }, icon('M12 4 6 10l6 6'), h('span', {}, 'Stories')),
       h('p', { class: 'reader-title' }, h('span', {}, story.title), where),
@@ -236,6 +240,7 @@ export function createReader(atlas, kit) {
   function hide() {
     if (!open) return;
     player.turnOff(false);
+    narrator.forget();
     open.stop();
     open = null;
     root.onscroll = null;
@@ -282,6 +287,8 @@ export function createReader(atlas, kit) {
     const weather = [air(root.querySelector('.air')), createAmbience(face.canvas, story.cover.ambience, preferences.state.motion), ...[...root.querySelectorAll('.panorama .weather')].map((canvas) => createAmbience(canvas, canvas.dataset.ambience, preferences.state.motion))];
     const watchers = [reveal(), effects.watch()];
     open = { id: story.id, weather, lines: [...root.querySelectorAll('.book [data-line]')], starts: [...root.querySelectorAll('.part-title')], stop() { this.films?.stop(); for (const each of weather) each.stop(); for (const each of watchers) each.disconnect(); } };
+    if (story.drawings && story.narrated) narrator.open(story.id);
+    player.canSpeak(Boolean(story.narrated));
     film();
     follow(story, top);
     if (route.film && screen(route.film)) return true;
