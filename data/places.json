@@ -1404,22 +1404,30 @@
   },
   {
     "id": "hope",
-    "name": "Hope",
+    "name": "Follyhope",
     "region": "highfast",
     "x": 524,
     "y": 613,
-    "kind": "village",
+    "kind": "town",
     "alias": [
       "Folly-Hope"
     ],
     "realm": "high-kingdom",
     "arms": "A small sprouted tree, white on green.",
+    "lead": "A camp that became a promise, and then a town, built by people who should have known better.",
+    "body": [
+      "When the trouble at Hyaro was over, the travelers who ended it did not go home. They raised a chapel and two roofs on a bay in the east of Tarliegh Hold, on land nobody wanted, and called it a camp. A treesinger from the Finnian League sang the beams into shape. One of their number lay down under the open sky, and in the morning there was a great tree where he had been. The town grew up around it.",
+      "Ring the tree with blue toadstools, as a faun once asked them to, and its leaves glow at dusk and the fireflies come. There is a stair among the roots, and at the bottom of it a basin of still water that shows what is far away.",
+      "The Ravens Inn faces the tree. Smoke rises from the Ember Hare Glassworks, the library is kept by a scribe who disapproves of everyone, and Mayor Bramblesticks knows all the children by name, and most of the otters. The old man who built the lighthouse on the cliff vanished the week it was finished, so they named it after him.",
+      "It has been attacked more than once, most recently by singers. The roofs were mended within the month. Its founders are at sea now, a long way from home, and the lamp is kept lit."
+    ],
+    "defenses": "A watch of volunteers: an egg-shaped knight, three mice with opinions, and whoever is staying at the inn.",
+    "fame": "The glowing tree, glass from the Ember Hare, and wine from the inn.",
     "sigil": "hope",
     "shield": [
       12,
       -36
-    ],
-    "nolink": true
+    ]
   },
   {
     "id": "oraci",
@@ -1460,15 +1468,14 @@
     "y": 742,
     "kind": "ruin",
     "alias": [
-      "Tarhriel",
-      "Emnas"
+      "Tarhriel"
     ],
     "realm": "none",
     "arms": "A silver moon joined with a golden sun, on green.",
     "lead": "The fallen capital of the Empire of Stars, on an island sealed to the world.",
     "body": [
       "Before the fall, white stone rose here among dark pines, and a boulevard of ancient ash trees grew leaves veined with gold. The crown princes of the Aelves were sent out to hunt from its gates, and gifts arrived from every corner of the empire.",
-      "Then the heavens turned black. Pillars of black fire came down on the city and began the First Dread War. Today only Emnas, the island's one open port, receives anyone at all, and few sailors dare to cross the sacred water to reach it."
+      "Then the heavens turned black. Pillars of black fire came down on the city and began the First Dread War. What is left has lain so long under grass and pine that it could be mistaken for hills. Boats pass the island on either side. No one sets foot on it."
     ],
     "govern": "Closed. The Elenel, the People of the Stars, keep their own counsel.",
     "faith": "The Sun and the Moon, Taelos and Selene.",
