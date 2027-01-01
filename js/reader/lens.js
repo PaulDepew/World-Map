@@ -159,10 +159,10 @@ void main() {
   color = vec4(lit, 1.);
 }`;
 
-export const AIRS = ['none', 'rain', 'dust', 'stars', 'ash', 'mist', 'snow', 'night'];
-export const HUES = ['gold', 'red', 'blue'];
+const AIRS = ['none', 'rain', 'dust', 'stars', 'ash', 'mist', 'snow', 'night'];
+const HUES = ['gold', 'red', 'blue'];
 /** The color of the lamp, by what kind of light it is. */
-export const LAMPS = { fire: [1, 0.72, 0.42], moon: [0.72, 0.82, 1], pale: [0.95, 0.95, 0.9], blood: [1, 0.45, 0.36], wytch: [0.7, 1, 0.62], violet: [0.8, 0.62, 1] };
+const LAMPS = { fire: [1, 0.72, 0.42], moon: [0.72, 0.82, 1], pale: [0.95, 0.95, 0.9], blood: [1, 0.45, 0.36], wytch: [0.7, 1, 0.62], violet: [0.8, 0.62, 1] };
 /** How a painting is lit and what moves in it, from its place in the story's file. */
 const setting = ({ air = 'none', hue = 'gold', light = 'fire', stir = [], paper = false }) => ({
   air: AIRS.indexOf(air), hue: HUES.indexOf(hue), light: LAMPS[light], paper: paper ? 1 : 0,

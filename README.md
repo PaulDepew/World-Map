@@ -22,7 +22,14 @@ This needs [Node.js](https://nodejs.org) 20 or later and nothing else.
 
 On a desktop with a mouse, **Chart / Living 3D** at the top of the map switches between the flat chart and the same world as a 3D table. What is open stays open on both. None of it is downloaded until somebody presses the button, and a browser that cannot draw 3D does not show the switch.
 
-It is a page of its own in `table/`, shown inside the atlas by `js/map/table.js`. **Detail** at the foot of it chooses between Auto, Light and Full; Auto fits itself to the computer. It keeps its own short copy of the places in `table/data/places.json`, so a name or summary changed in `data/` has to be changed there too.
+It is a page of its own in `table/`, shown inside the atlas by `js/map/table.js`. **Detail** at the foot of it chooses between Auto, Light and Full; Auto fits itself to the computer. It keeps its own short copy of the places in `table/data/places.json`, so a name or summary changed in `data/` has to be changed there too. `npm run check` lists the places where the two differ.
+
+| Folder in `table/` | Holds |
+| --- | --- |
+| `js/` | The map itself. `main.js` starts it, `land.js` and `forest.js` draw the ground, `towns.js` lays out the towns, `living.js` runs everything that moves |
+| `models/` | Landmarks, building sets, creatures and scenes, packed by Blender. They are made outside this repository, so do not edit them by hand |
+| `data/`, `tex/` | Places, roads and rivers, and the painted height and ground |
+| `vendor/` | Three.js and the model decoder, unchanged |
 
 ## Add or change lore
 

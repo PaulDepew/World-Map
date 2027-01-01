@@ -3,9 +3,9 @@ import { DARK, HOLD } from './hold.js';
 import { voiced } from './narrator.js';
 
 /** Words a minute at each pace. The reader's own habits then nudge it: see `learn`. */
-export const PACES = { slow: 160, normal: 220, fast: 300 };
+const PACES = { slow: 160, normal: 220, fast: 300 };
 /** How fast all of Play runs: the reading, the rests and the turning of the page. 1 is the unhurried speed they were set at. */
-export const SPEED = 1.5;
+const SPEED = 1.5;
 const TOP = 76; // room kept clear above a passage, and below it for the controls
 const BOTTOM = 116;
 const RING = 104; // and for a quick moment, where it has to stand under the words

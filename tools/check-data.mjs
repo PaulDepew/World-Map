@@ -182,6 +182,19 @@ atlas.kingdom.order.forEach((id) => expect(known.region.has(id) && regions.find(
 const animations = readdirSync(`${root}css`).filter((name) => name.endsWith('.css')).flatMap((name) => [...readFileSync(`${root}css/${name}`, 'utf8').matchAll(/@keyframes ([\w-]+)/g)].map((match) => match[1]));
 animations.forEach((name, at) => expect(animations.indexOf(name) === at, `css: two animations are named "${name}"`));
 
+// The living 3D map keeps its own copy of the places, and a model for every landmark.
+const table = (name) => JSON.parse(readFileSync(`${root}table/${name}.json`, 'utf8'));
+const charted = new Map(table('data/places').map((place) => [place.id, place]));
+for (const id of Object.keys(table('data/landmarks'))) {
+  expect(charted.has(id), `table/landmarks: no place "${id}"`);
+  expect(existsSync(`${root}table/models/${id}.glb`), `table/landmarks: missing model ${id}.glb`);
+}
+for (const id of Object.keys(table('models/creatures/index').names)) expect(existsSync(`${root}table/models/creatures/${id}.bin`), `table/creatures: missing ${id}.bin`);
+for (const { id, lore: page } of charted.values()) expect(!page || known.lore.has(page), `table/${id}: no lore "${page}"`);
+const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+const apart = places.filter((place) => charted.has(place.id) && ['name', 'lead', 'body', 'fame'].some((key) => !same(place[key], charted.get(place.id)[key]))).map(({ id }) => id);
+if (apart.length) console.log(`Note: the 3D map (table/data/places.json) words these places differently: ${apart.join(', ')}`);
+
 const used = new Set([...places, ...houses].map((item) => item.sigil).concat('unrecorded'));
 const unused = readdirSync(`${root}assets/sigils`).map((name) => name.replace('.svg', '')).filter((name) => !used.has(name));
 if (unused.length) console.log(`Note: unused sigils: ${unused.join(', ')}`);
