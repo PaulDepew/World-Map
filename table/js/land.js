@@ -5,17 +5,37 @@ import { WORLD, SUN, U, GLSL, patch, heightAt } from './core.js';
 const CHUNK = 16;
 
 function grid(n) {
-  const g = new THREE.PlaneGeometry(CHUNK, CHUNK, n, n); g.rotateX(-Math.PI / 2); g.translate(CHUNK / 2, 0, CHUNK / 2);
+  const g = new THREE.PlaneGeometry(CHUNK, CHUNK, n, n);
+  g.rotateX(-Math.PI / 2);
+  g.translate(CHUNK / 2, 0, CHUNK / 2);
   // A skirt hides the seams where two levels of detail meet.
-  const p = [...g.attributes.position.array], ix = [...g.index.array], row = n + 1, edge = [];
-  for (let i = 0; i < n; i++) edge.push([i, i + 1], [n * row + i + 1, n * row + i], [(i + 1) * row, i * row], [i * row + n, (i + 1) * row + n]);
-  for (const [a, b] of edge) { const k = p.length / 3; p.push(p[a * 3], -1, p[a * 3 + 2], p[b * 3], -1, p[b * 3 + 2]); ix.push(a, k, b, b, k, k + 1, a, b, k, b, k + 1, k); }
-  const o = new THREE.BufferGeometry(); o.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); o.setAttribute('normal', new THREE.Float32BufferAttribute(new Float32Array(p.length).fill(0).map((_, i) => i % 3 === 1 ? 1 : 0), 3)); o.setIndex(ix); return o;
+  const p = [...g.attributes.position.array];
+  const ix = [...g.index.array];
+  const row = n + 1;
+  const edge = [];
+  for (let i = 0; i < n; i++)
+    edge.push([i, i + 1], [n * row + i + 1, n * row + i], [(i + 1) * row, i * row], [i * row + n, (i + 1) * row + n]);
+  for (const [a, b] of edge) {
+    const k = p.length / 3;
+    p.push(p[a * 3], -1, p[a * 3 + 2], p[b * 3], -1, p[b * 3 + 2]);
+    ix.push(a, k, b, b, k, k + 1, a, b, k, b, k + 1, k);
+  }
+  const o = new THREE.BufferGeometry();
+  o.setAttribute('position', new THREE.Float32BufferAttribute(p, 3));
+  o.setAttribute(
+    'normal',
+    new THREE.Float32BufferAttribute(
+      new Float32Array(p.length).fill(0).map((_, i) => (i % 3 === 1 ? 1 : 0)),
+      3,
+    ),
+  );
+  o.setIndex(ix);
+  return o;
 }
 
 export const TOWNS = { value: Array.from({ length: 5 }, () => new THREE.Vector3(-99, -99, 1)) };
 // The whole of the ground, mixed from some fifty readings of its maps. Too dear to do for every dot of every picture, so it is done once, onto a sheet.
-const PAINT = /* glsl */`
+const PAINT = /* glsl */ `
       vec2 uv=vP/WS; vec2 e=vec2(1.)/vec2(2048.,1048.); float cs=WS.x/2048.;
       float h=rawH(vP), hx=rawH(vP+vec2(cs,0.))-rawH(vP-vec2(cs,0.)), hz=rawH(vP+vec2(0.,cs))-rawH(vP-vec2(0.,cs));
       vec4 n1=texture2D(tNoise,vP*.05), n2=texture2D(tNoise,vP*.21), n3=texture2D(tNoise,vP*.83), n4=texture2D(tNoise,vP*2.6);
@@ -59,63 +79,152 @@ const PAINT = /* glsl */`
       float lee=1.-smoothstep(.34,.62,rocky+(n2.r-.5)*.22), hb=h+(n2.g-.5)*.07; float inl=smoothstep(.5,1.7,(cst.r*2.-1.)*abs(cst.r*2.-1.)*26.24); float beach=lee*(1.-smoothstep(.10,.24,hb))*(1.-marsh)*(1.-inl); float bank=inl*(1.-smoothstep(.02,.085,hb))*(1.-marsh); c=mix(c,mix(dirt*.62,c*.7,.35),bank*.85); float bars=inl*smoothstep(.30,.85,1.-abs(rocky-.5)*2.)*(1.-smoothstep(.07,.19,hb))*(1.-marsh); c=mix(c,mix(sand*.62,vec3(.215,.200,.178)*(.45+1.1*tc.r),.6)*mix(.6,1.,smoothstep(.0,.05,h)),bars); dN=mix(dN,vec3(tc.y,0.,tc.z)*.8,bars); vec3 bs=mix(sand*vec3(1.06,1.06,1.08),vec3(.46,.47,.47),snow*.8); bs*=mix(.52,1.,smoothstep(.0,.055,h)); c=mix(c,bs,beach); dN=mix(dN,vec3(ts.y,0.,ts.z)*.6,beach);
       float crag=(1.-lee)*(1.-smoothstep(.16,.52,hb-slope*.4)); vec3 cr=rock*mix(.42,1.,smoothstep(.02,.16,h)); cr=mix(cr,vec3(.050,.056,.034),smoothstep(.10,.02,h)*.5); c=mix(c,mix(cr,cr*(.6+.8*tc.r),.5*W.y),crag); dN=mix(dN,rn*1.3,crag);
       // Fire in the mountain above Tsisaqua
-      float vd=length(vP-vec2(${(2002 * 1.30396 / 10).toFixed(1)},${(372 * 1.30396 / 10).toFixed(1)}));
+      float vd=length(vP-vec2(${((2002 * 1.30396) / 10).toFixed(1)},${((372 * 1.30396) / 10).toFixed(1)}));
       lava=(1.-smoothstep(.35,.75,vd))+smoothstep(.60,.72,n2.r)*smoothstep(3.6,.8,vd)*.8;
       float close=1.-smoothstep(70.,200.,uFocus.z)*.6; N=normalize(N+dN*.95*close); gN=N; lum=dot(c,vec3(.3,.59,.11)); c=mix(c,lum*vec3(1.06,1.,.90),.14);
 `;
 // Reading the sheet back, with a little grain close to.
 const sheet = { tSheet: { value: null }, tSheetN: { value: null }, uGrain: { value: 1 } };
-const SHEET = /* glsl */`
+const SHEET = /* glsl */ `
       vec2 uv=vP/WS; vec4 sh=texture2D(tSheet,uv), sn_=texture2D(tSheetN,uv), lt=texture2D(tLight,uv); c=sh.rgb*sh.rgb; lava=sh.a*2.; sun=lt.r; ao=lt.g; vec3 N; N.xz=sn_.xy*2.-1.; N.y=sqrt(max(.02,1.-dot(N.xz,N.xz)));
       if(uGrain>.01){ float st=smoothstep(.86,.70,N.y); vec3 g1=tile(vP*.40,0.), g2=tile(vP*.27,1.); float g=mix(g1.r,g2.r,st); c*=mix(1.,.55+.95*g,uGrain); N=normalize(N+mix(vec3(g1.y,0.,g1.z)*.5,vec3(g2.y,0.,g2.z)*.8,st)*uGrain); } gN=N;`;
 /** Paints the ground once. `size` is how wide the sheet is. */
 export function paintGround(renderer, size) {
-  const h = Math.round(size * WORLD.d / WORLD.w), t = new THREE.WebGLRenderTarget(size, h, { count: 2, depthBuffer: false, generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter, anisotropy: 4 }), quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({ glslVersion: THREE.GLSL3, depthTest: false, uniforms: { ...U, uTowns: TOWNS }, vertexShader: `out vec2 vP; void main(){ vP=(position.xy*.5+.5)*vec2(${WORLD.w.toFixed(1)},${WORLD.d.toFixed(1)}); gl_Position=vec4(position.xy,0.,1.); }`, fragmentShader: `${GLSL} in vec2 vP; layout(location=0) out vec4 oC; layout(location=1) out vec4 oN; uniform vec3 uTowns[5]; void main(){ vec3 c,gN; float pan=0.,sun,ao,lava;\n${PAINT}\n oC=vec4(sqrt(max(c,0.)),clamp(lava*.5,0.,1.)); oN=vec4(gN.xz*.5+.5,0.,1.); }` })), scene = new THREE.Scene(), cam = new THREE.Camera(); quad.frustumCulled = false; scene.add(quad);
-  const f = U.uFocus.value.z; U.uFocus.value.z = 40; const auto = renderer.autoClear; renderer.autoClear = false; renderer.setRenderTarget(t); t.scissorTest = true; const rows = 8; for (let i = 0; i < rows; i++) { const a = Math.floor(h * i / rows), b = Math.floor(h * (i + 1) / rows); t.scissor.set(0, a, size, b - a); renderer.setRenderTarget(t); renderer.render(scene, cam); } t.scissorTest = false; renderer.setRenderTarget(null); renderer.autoClear = auto; U.uFocus.value.z = f; sheet.tSheet.value = t.textures[0]; sheet.tSheetN.value = t.textures[1]; quad.material.dispose(); return t;
+  const h = Math.round((size * WORLD.d) / WORLD.w);
+  const t = new THREE.WebGLRenderTarget(size, h, {
+    count: 2,
+    depthBuffer: false,
+    generateMipmaps: true,
+    minFilter: THREE.LinearMipmapLinearFilter,
+    anisotropy: 4,
+  });
+  const quad = new THREE.Mesh(
+    new THREE.PlaneGeometry(2, 2),
+    new THREE.ShaderMaterial({
+      glslVersion: THREE.GLSL3,
+      depthTest: false,
+      uniforms: { ...U, uTowns: TOWNS },
+      vertexShader: `out vec2 vP; void main(){ vP=(position.xy*.5+.5)*vec2(${WORLD.w.toFixed(1)},${WORLD.d.toFixed(1)}); gl_Position=vec4(position.xy,0.,1.); }`,
+      fragmentShader: `${GLSL} in vec2 vP; layout(location=0) out vec4 oC; layout(location=1) out vec4 oN; uniform vec3 uTowns[5]; void main(){ vec3 c,gN; float pan=0.,sun,ao,lava;\n${PAINT}\n oC=vec4(sqrt(max(c,0.)),clamp(lava*.5,0.,1.)); oN=vec4(gN.xz*.5+.5,0.,1.); }`,
+    }),
+  );
+  const scene = new THREE.Scene();
+  const cam = new THREE.Camera();
+  quad.frustumCulled = false;
+  scene.add(quad);
+  const f = U.uFocus.value.z;
+  U.uFocus.value.z = 40;
+  const auto = renderer.autoClear;
+  renderer.autoClear = false;
+  renderer.setRenderTarget(t);
+  t.scissorTest = true;
+  const rows = 8;
+  for (let i = 0; i < rows; i++) {
+    const a = Math.floor((h * i) / rows);
+    const b = Math.floor((h * (i + 1)) / rows);
+    t.scissor.set(0, a, size, b - a);
+    renderer.setRenderTarget(t);
+    renderer.render(scene, cam);
+  }
+  t.scissorTest = false;
+  renderer.setRenderTarget(null);
+  renderer.autoClear = auto;
+  U.uFocus.value.z = f;
+  sheet.tSheet.value = t.textures[0];
+  sheet.tSheetN.value = t.textures[1];
+  quad.material.dispose();
+  return t;
 }
-const landMaterial = (near) => patch(new THREE.MeshLambertMaterial(), (s) => {
-  Object.assign(s.uniforms, sheet);
-  s.uniforms.uTowns = TOWNS;
-  s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying vec2 vP; varying float vR,vH;')
-    .replace('#include <begin_vertex>', /* glsl */`
+const landMaterial = (near) =>
+  patch(new THREE.MeshLambertMaterial(), (s) => {
+    Object.assign(s.uniforms, sheet);
+    s.uniforms.uTowns = TOWNS;
+    s.vertexShader = s.vertexShader
+      .replace('#include <common>', '#include <common>\nvarying vec2 vP; varying float vR,vH;')
+      .replace(
+        '#include <begin_vertex>',
+        /* glsl */ `
       vec3 transformed=position; vP=(modelMatrix*vec4(position,1.)).xz; vR=reveal(vP);
-      vH=rawH(vP); transformed.y=ground(vP,vR)+(position.y<-.5?-.5:0.);`);
-  s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec2 vP; varying float vR,vH; vec3 gBaked; vec3 gN; uniform vec3 uTowns[5]; uniform sampler2D tSheet,tSheetN; uniform float uGrain;')
-    .replace('#include <color_fragment>', `vec3 c; float pan=0.,sun,ao,lava; float R=reveal(vP);
+      vH=rawH(vP); transformed.y=ground(vP,vR)+(position.y<-.5?-.5:0.);`,
+      );
+    s.fragmentShader = s.fragmentShader
+      .replace(
+        '#include <common>',
+        '#include <common>\nvarying vec2 vP; varying float vR,vH; vec3 gBaked; vec3 gN; uniform vec3 uTowns[5]; uniform sampler2D tSheet,tSheetN; uniform float uGrain;',
+      )
+      .replace(
+        '#include <color_fragment>',
+        `vec3 c; float pan=0.,sun,ao,lava; float R=reveal(vP);
 ${near ? PAINT : SHEET}
-      gBaked=vec3(sun*cloudShade(vP),ao,lava); diffuseColor.rgb=c;`)
-    .replace('#include <normal_fragment_begin>', 'vec3 normal=normalize((viewMatrix*vec4(gN,0.)).xyz); vec3 nonPerturbedNormal=normal;')
-    .replace('#include <aomap_fragment>', /* glsl */`
+      gBaked=vec3(sun*cloudShade(vP),ao,lava); diffuseColor.rgb=c;`,
+      )
+      .replace(
+        '#include <normal_fragment_begin>',
+        'vec3 normal=normalize((viewMatrix*vec4(gN,0.)).xyz); vec3 nonPerturbedNormal=normal;',
+      )
+      .replace(
+        '#include <aomap_fragment>',
+        /* glsl */ `
       reflectedLight.directDiffuse*=gBaked.x; reflectedLight.indirectDiffuse*=mix(.35,1.,gBaked.y); reflectedLight.directDiffuse*=mix(.7,1.,gBaked.y);
       vec3 V=normalize(cameraPosition-vec3(vP.x,vH,vP.y)); vec3 Hh=normalize(V+vec3(${SUN.x.toFixed(3)},${SUN.y.toFixed(3)},${SUN.z.toFixed(3)}));
       reflectedLight.directDiffuse+=vec3(1.,.85,.6)*pow(max(dot(gN,Hh),0.),90.)*pan*1.2*gBaked.x*(1.-uNight*.7);
-      totalEmissiveRadiance+=vec3(3.2,.62,.08)*gBaked.z*(.75+.25*sin(uTime*1.7+vP.x*3.));`)
-    .replace('#include <opaque_fragment>', /* glsl */`
+      totalEmissiveRadiance+=vec3(3.2,.62,.08)*gBaked.z*(.75+.25*sin(uTime*1.7+vP.x*3.));`,
+      )
+      .replace(
+        '#include <opaque_fragment>',
+        /* glsl */ `
       outgoingLight=edgeSmoke(outgoingLight,lampParch(parchment(vP)),R,vP);
-      #include <opaque_fragment>`);
-});
+      #include <opaque_fragment>`,
+      );
+  });
 
 export function makeLand(scene) {
-  const levels = [grid(96), grid(40), grid(20), grid(10)], fine = landMaterial(true), mat = landMaterial(false), chunks = [], group = new THREE.Group();
-  for (let z = 0; z < WORLD.d; z += CHUNK) for (let x = 0; x < WORLD.w; x += CHUNK) {
-    const m = new THREE.Mesh(levels[3], mat); m.position.set(x, 0, z); m.receiveShadow = true; m.frustumCulled = false; m.matrixAutoUpdate = false; m.updateMatrix(); m.updateMatrixWorld();
-    m.userData.box = new THREE.Box3(new THREE.Vector3(x, -2, z), new THREE.Vector3(x + CHUNK, 14, z + CHUNK)); chunks.push(m); group.add(m);
-  }
-  scene.add(group); const f = new THREE.Frustum(), pv = new THREE.Matrix4();
+  const levels = [grid(96), grid(40), grid(20), grid(10)];
+  const fine = landMaterial(true);
+  const mat = landMaterial(false);
+  const chunks = [];
+  const group = new THREE.Group();
+  for (let z = 0; z < WORLD.d; z += CHUNK)
+    for (let x = 0; x < WORLD.w; x += CHUNK) {
+      const m = new THREE.Mesh(levels[3], mat);
+      m.position.set(x, 0, z);
+      m.receiveShadow = true;
+      m.frustumCulled = false;
+      m.matrixAutoUpdate = false;
+      m.updateMatrix();
+      m.updateMatrixWorld();
+      m.userData.box = new THREE.Box3(new THREE.Vector3(x, -2, z), new THREE.Vector3(x + CHUNK, 14, z + CHUNK));
+      chunks.push(m);
+      group.add(m);
+    }
+  scene.add(group);
+  const f = new THREE.Frustum();
+  const pv = new THREE.Matrix4();
   return (camera, dist, tier) => {
     sheet.uGrain.value = 1 - THREE.MathUtils.smoothstep(dist, 30, 90);
     f.setFromProjectionMatrix(pv.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse));
-    for (const m of chunks) { m.visible = f.intersectsBox(m.userData.box); if (!m.visible) continue; const d = m.userData.box.distanceToPoint(camera.position); const k = [.5, .8, 1][tier]; m.geometry = levels[d < 24 * k ? 0 : d < 75 * k ? 1 : d < 170 * k ? 2 : 3]; m.material = tier > 1 && d < 26 ? fine : mat; }
+    for (const m of chunks) {
+      m.visible = f.intersectsBox(m.userData.box);
+      if (!m.visible) continue;
+      const d = m.userData.box.distanceToPoint(camera.position);
+      const k = [0.5, 0.8, 1][tier];
+      m.geometry = levels[d < 24 * k ? 0 : d < 75 * k ? 1 : d < 170 * k ? 2 : 3];
+      m.material = tier > 1 && d < 26 ? fine : mat;
+    }
   };
 }
 
-export const MAELSTROM = [309.3, 11.6];
+const MAELSTROM = [309.3, 11.6];
 
 export function makeSea(scene) {
-  const g = new THREE.PlaneGeometry(WORLD.w, WORLD.d, 150, 76); g.rotateX(-Math.PI / 2); g.translate(WORLD.w / 2, 0, WORLD.d / 2);
-  const mat = new THREE.ShaderMaterial({ uniforms: { ...U, uSun: { value: SUN } }, vertexShader: `${GLSL} varying vec3 vW; varying float vM; void main(){vec3 p=position; float r=reveal(p.xz); vM=length(p.xz-vec2(${MAELSTROM}));
+  const g = new THREE.PlaneGeometry(WORLD.w, WORLD.d, 150, 76);
+  g.rotateX(-Math.PI / 2);
+  g.translate(WORLD.w / 2, 0, WORLD.d / 2);
+  const mat = new THREE.ShaderMaterial({
+    uniforms: { ...U, uSun: { value: SUN } },
+    vertexShader: `${GLSL} varying vec3 vW; varying float vM; void main(){vec3 p=position; float r=reveal(p.xz); vM=length(p.xz-vec2(${MAELSTROM}));
       p.y-=1.45*pow(clamp(1.-vM/7.,0.,1.),1.7)*r; vW=p; gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);}`,
-    fragmentShader: /* glsl */`${GLSL} uniform vec3 uSun; varying vec3 vW; varying float vM;
+    fragmentShader: /* glsl */ `${GLSL} uniform vec3 uSun; varying vec3 vW; varying float vM;
     void main(){ vec2 p=vW.xz; float R=reveal(p); vec3 parch=lampParch(parchment(p));
       if(R<.004){gl_FragColor=vec4(parch,1.);return;}
       vec4 cst=texture2D(tCoast,p/WS); float c=cst.r*2.-1.; float sd=c*c*sign(c)*26.24; float rocky=cst.b; float h=rawH(p); float dep=max(-h*2.8,0.)+max(-sd-1.5,0.)*.55;
@@ -138,17 +247,26 @@ export function makeSea(scene) {
       surf+=smoothstep(mix(.10,.42,rocky),.02,dep)*mix(.45,.95,rocky)*smoothstep(.34,.62,f.r*.7+d.g*.45+sin(t*.9+a.r*9.)*.07*rocky)*mix(.35,1.,step(sd,.6));
       surf+=smoothstep(.45,.95,arm)*g*smoothstep(.35,.6,d.g+.12)*smoothstep(.2,1.4,vM)*.8; surf+=smoothstep(.60,.95,d.r*.5+b.g*.55)*.07;
       lit=mix(lit,vec3(.80,.86,.86)*mix(vec3(1.),vec3(.28,.36,.55),uNight)*mix(vec3(1.),vec3(1.1,.8,.66),uDusk),clamp(surf,0.,1.)*.60);
-      gl_FragColor=vec4(edgeSmoke(lit,parch,R,p),1.); }` });
-  const m = new THREE.Mesh(g, mat); m.frustumCulled = false; scene.add(m);
+      gl_FragColor=vec4(edgeSmoke(lit,parch,R,p),1.); }`,
+  });
+  const m = new THREE.Mesh(g, mat);
+  m.frustumCulled = false;
+  scene.add(m);
   return m;
 }
 
 /** Hirdwell's lake, high in the mountains: still, very blue, and with something moving in it that is not a reflection. */
-export const LAKE = { x: 112.95, z: 36.45, rx: 1.22, rz: .96, y: 4.98 };
+export const LAKE = { x: 112.95, z: 36.45, rx: 1.22, rz: 0.96, y: 4.98 };
 export function makeLake(scene) {
-  const { x, z, rx, rz, y } = LAKE, g = new THREE.CircleGeometry(1, 40); g.rotateX(-Math.PI / 2); g.scale(rx * 1.22, 1, rz * 1.22); g.translate(x, 0, z);
-  const mat = new THREE.ShaderMaterial({ uniforms: { ...U, uSun: { value: SUN } }, vertexShader: `${GLSL} varying vec3 vW; varying float vR; void main(){vec3 p=position; vR=reveal(p.xz); p.y=${y.toFixed(3)}*smoothstep(.12,1.,vR); vW=p; gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);}`,
-    fragmentShader: /* glsl */`${GLSL} uniform vec3 uSun; varying vec3 vW; varying float vR;
+  const { x, z, rx, rz, y } = LAKE;
+  const g = new THREE.CircleGeometry(1, 40);
+  g.rotateX(-Math.PI / 2);
+  g.scale(rx * 1.22, 1, rz * 1.22);
+  g.translate(x, 0, z);
+  const mat = new THREE.ShaderMaterial({
+    uniforms: { ...U, uSun: { value: SUN } },
+    vertexShader: `${GLSL} varying vec3 vW; varying float vR; void main(){vec3 p=position; vR=reveal(p.xz); p.y=${y.toFixed(3)}*smoothstep(.12,1.,vR); vW=p; gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);}`,
+    fragmentShader: /* glsl */ `${GLSL} uniform vec3 uSun; varying vec3 vW; varying float vR;
     void main(){ vec2 p=vW.xz; float dep=(${y.toFixed(3)}-rawH(p))*2.4; if(vR<.55||dep<0.) discard; float t=uTime;
       vec4 a=texture2D(tNoise,p*.23+vec2(t*.008,-t*.005)), b=texture2D(tNoise,p*.71-vec2(t*.013,t*.009)), d=texture2D(tNoise,p*1.9+vec2(-t*.02,t*.016));
       vec3 N=normalize(vec3((b.r-.5)*.34+(d.r-.5)*.20,1.,(b.g-.5)*.34+(d.g-.5)*.20)), V=normalize(cameraPosition-vW); float fr=pow(clamp(1.-dot(N,V),0.,1.),4.);
@@ -157,25 +275,57 @@ export function makeLake(scene) {
       vec3 lit=col*(.62+.70*max(dot(N,uSun),0.))*mix(1.,.42,uNight)*mix(vec3(1.),vec3(1.05,.85,.78),uDusk)+sky*fr*.7;
       float sp=clamp(dot(reflect(-uSun,N),V),1e-4,1.); lit+=sunc*(pow(sp,60.)*.22+pow(sp,420.)*1.6);
       float echo=smoothstep(.60,.80,a.g*.62+b.b*.30+.13*sin(t*.35+p.x*2.1+a.r*7.))*smoothstep(.15,.7,dep); lit+=vec3(.10,.42,.62)*echo*(.30+.75*uNight+.35*uDusk);
-      lit=mix(lit,vec3(.72,.84,.90)*mix(1.,.35,uNight),smoothstep(.085,.0,dep)*.45); gl_FragColor=vec4(lit,smoothstep(0.,.07,dep)*.96); }`, transparent: true, depthWrite: false });
-  const m = new THREE.Mesh(g, mat); g.computeBoundingSphere(); g.boundingSphere.center.y = y; scene.add(m); return m;
+      lit=mix(lit,vec3(.72,.84,.90)*mix(1.,.35,uNight),smoothstep(.085,.0,dep)*.45); gl_FragColor=vec4(lit,smoothstep(0.,.07,dep)*.96); }`,
+    transparent: true,
+    depthWrite: false,
+  });
+  const m = new THREE.Mesh(g, mat);
+  g.computeBoundingSphere();
+  g.boundingSphere.center.y = y;
+  scene.add(m);
+  return m;
 }
 
 /** The dark table and the bronze frame around the map. */
 export function makeTable(scene) {
-  const g = new THREE.PlaneGeometry(1400, 1100); g.rotateX(-Math.PI / 2); g.translate(WORLD.w / 2, -1.9, WORLD.d / 2);
-  const mat = new THREE.ShaderMaterial({ uniforms: U, vertexShader: `${GLSL} varying vec2 vP; void main(){vP=position.xz; gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);}`,
+  const g = new THREE.PlaneGeometry(1400, 1100);
+  g.rotateX(-Math.PI / 2);
+  g.translate(WORLD.w / 2, -1.9, WORLD.d / 2);
+  const mat = new THREE.ShaderMaterial({
+    uniforms: U,
+    vertexShader: `${GLSL} varying vec2 vP; void main(){vP=position.xz; gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);}`,
     fragmentShader: `${GLSL} varying vec2 vP; void main(){ vec2 e=max(-vP,vP-WS); float d=max(e.x,e.y); vec4 g=texture2D(tNoise,vP.yx*vec2(.004,.02)), k=texture2D(tNoise,vP*.05);
-      float plank=smoothstep(.0,.012,abs(fract(vP.y/26.)-.5)-.0); vec3 c=mix(vec3(.022,.015,.011),vec3(.065,.04,.025),g.b*.8+k.b*.3)*mix(.4,1.,plank); c*=smoothstep(130.,10.,d)*.95+.05; c*=smoothstep(0.,14.,d)*.8+.2; gl_FragColor=vec4(lampParch(c),1.);}` });
+      float plank=smoothstep(.0,.012,abs(fract(vP.y/26.)-.5)-.0); vec3 c=mix(vec3(.022,.015,.011),vec3(.065,.04,.025),g.b*.8+k.b*.3)*mix(.4,1.,plank); c*=smoothstep(130.,10.,d)*.95+.05; c*=smoothstep(0.,14.,d)*.8+.2; gl_FragColor=vec4(lampParch(c),1.);}`,
+  });
   scene.add(new THREE.Mesh(g, mat));
-  const bronze = new THREE.MeshStandardMaterial({ color: 0x6b5230, metalness: .75, roughness: .42 }), dark = new THREE.MeshStandardMaterial({ color: 0x17120e, metalness: .3, roughness: .7 });
-  const bar = (w, h, d, x, y, z, m) => { const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); scene.add(b); };
+  const bronze = new THREE.MeshStandardMaterial({ color: 0x6b5230, metalness: 0.75, roughness: 0.42 });
+  const dark = new THREE.MeshStandardMaterial({ color: 0x17120e, metalness: 0.3, roughness: 0.7 });
+  const bar = (w, h, d, x, y, z, m) => {
+    const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m);
+    b.position.set(x, y, z);
+    scene.add(b);
+  };
   const { w, d } = WORLD;
   for (const s of [0, 1]) {
-    bar(w + 14, 2.4, 6, w / 2, -.7, s ? d + 3 : -3, dark); bar(6, 2.4, d + 12, s ? w + 3 : -3, -.7, d / 2, dark);
-    for (const o of [.5, 5.6]) { bar(w + o * 2 + .5, .5, .5, w / 2, .6, s ? d + o : -o, bronze); bar(.5, .5, d + o * 2, s ? w + o : -o, .6, d / 2, bronze); }
+    bar(w + 14, 2.4, 6, w / 2, -0.7, s ? d + 3 : -3, dark);
+    bar(6, 2.4, d + 12, s ? w + 3 : -3, -0.7, d / 2, dark);
+    for (const o of [0.5, 5.6]) {
+      bar(w + o * 2 + 0.5, 0.5, 0.5, w / 2, 0.6, s ? d + o : -o, bronze);
+      bar(0.5, 0.5, d + o * 2, s ? w + o : -o, 0.6, d / 2, bronze);
+    }
   }
   const stud = new THREE.CylinderGeometry(3.6, 4, 1.4, 8);
-  for (const x of [-3, w + 3]) for (const z of [-3, d + 3]) { const b = new THREE.Mesh(stud, bronze); b.position.set(x, .6, z); scene.add(b); const j = new THREE.Mesh(new THREE.OctahedronGeometry(1.7), new THREE.MeshStandardMaterial({ color: 0x4aa3b8, emissive: 0x1a6a80, emissiveIntensity: 1.2, roughness: .2 })); j.position.set(x, 1.6, z); scene.add(j); }
+  for (const x of [-3, w + 3])
+    for (const z of [-3, d + 3]) {
+      const b = new THREE.Mesh(stud, bronze);
+      b.position.set(x, 0.6, z);
+      scene.add(b);
+      const j = new THREE.Mesh(
+        new THREE.OctahedronGeometry(1.7),
+        new THREE.MeshStandardMaterial({ color: 0x4aa3b8, emissive: 0x1a6a80, emissiveIntensity: 1.2, roughness: 0.2 }),
+      );
+      j.position.set(x, 1.6, z);
+      scene.add(j);
+    }
 }
 export { heightAt };
