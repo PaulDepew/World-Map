@@ -29,7 +29,23 @@
 <div id="wonder" role="status" hidden></div>
 <div id="tip" hidden></div>
 
-<footer id="ledge"><div class="side"><button id="b-journal">Wonders <b id="n-found">0</b></button><button id="b-places">Places <b id="n-seen">0</b></button></div><div class="side"><fieldset id="hours"><legend class="sr">Time of day</legend><label><input type="radio" name="hour" value="day" id="h-day" checked><span>Day</span></label><label><input type="radio" name="hour" value="dusk" id="h-dusk"><span>Dusk</span></label><label><input type="radio" name="hour" value="night" id="h-night"><span>Night</span></label></fieldset><button id="b-detail" title="How much detail to draw. Auto fits it to this computer.">Detail <b id="n-detail">Auto</b></button><button id="b-help">How to explore</button></div></footer>
+<footer id="ledge"><div class="side"><button id="b-journal">Wonders <b id="n-found">0</b></button><button id="b-maker">Traveler <b id="n-maker">Make one</b></button><button id="b-places">Places <b id="n-seen">0</b></button></div><div class="side"><fieldset id="hours"><legend class="sr">Time of day</legend><label><input type="radio" name="hour" value="day" id="h-day" checked><span>Day</span></label><label><input type="radio" name="hour" value="dusk" id="h-dusk"><span>Dusk</span></label><label><input type="radio" name="hour" value="night" id="h-night"><span>Night</span></label></fieldset><button id="b-detail" title="How much detail to draw. Auto fits it to this computer.">Detail <b id="n-detail">Auto</b></button><button id="b-help">How to explore</button></div></footer>
+<dialog id="maker" aria-labelledby="mk-title">
+<section aria-label="Your traveler"><div id="mk-view" tabindex="0" role="img" aria-label="3D view of your traveler. Drag to turn, scroll to move closer, or use the arrow keys."></div><div id="mk-plate"><h3 id="mk-name"></h3><p id="mk-line"></p></div><p id="mk-busy" role="status">Calling them in</p><div id="mk-acts"><button type="button" class="button" id="mk-walk" aria-pressed="false">Walk</button><button type="button" class="button" id="mk-face" aria-pressed="false">See the face</button><button type="button" class="button" id="mk-any">Surprise me</button></div></section>
+<div id="mk-side"><div id="mk-body">
+<h2 id="mk-title" tabindex="-1" autofocus>Make your traveler</h2>
+<p>Bring a character from the quizzes, or choose one here. They will walk the roads of the map for you.</p>
+<label class="f">Quiz link<input type="text" id="mk-link" autocomplete="off" spellcheck="false" placeholder="Paste the link from your character report"></label>
+<p id="mk-said" role="status"></p>
+<div class="acts"><a class="button" target="_blank" rel="noopener" href="https://pauldepew.github.io/Aether-Affinity/">Find your affinity</a><a class="button" target="_blank" rel="noopener" href="https://pauldepew.github.io/Suggested-Culture-Aeterno/">Find your people</a><a class="button" target="_blank" rel="noopener" href="https://pauldepew.github.io/Faiths-of-Aeterno/">Find your faith</a></div>
+<label class="f">Name<input type="text" id="mk-who" maxlength="60" autocomplete="off"></label>
+<h3>People</h3><div class="faces" id="mk-people" role="radiogroup" aria-label="People"></div>
+<h3>Aether affinity</h3><div class="chips" id="mk-aether" role="radiogroup" aria-label="Aether affinity"></div>
+<h3>Faith</h3><label class="f">Faith<select id="mk-faith"></select></label><label class="f">Who answers<select id="mk-patron"></select></label><label class="f">How they keep it<select id="mk-hold"></select></label><p id="mk-keep"></p>
+<h3>Looks</h3><div id="mk-looks"></div>
+<h3>Their line</h3><p>This short line is the whole character. Paste it into Quiz link on another computer to bring them there.</p><code id="mk-code"></code>
+</div><p id="mk-foot"><button type="button" class="button main" id="mk-go">Travel the map</button></p></div>
+</dialog>
 <p id="small">This map is made for a desktop screen, a mouse and a graphics card. It will open here, but it may be slow and cramped.</p>
 <script type="module" src="js/main.js"></script>
 </body>

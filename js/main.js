@@ -43,7 +43,16 @@ function start(atlas) {
     return last === route && reader.show(route, () => last === route);
   }
 
+  // #/travel/… carries a character from the quizzes. It is taken out of the address at once, so that it only arrives once.
+  function welcome() {
+    const line = location.hash.match(/^#\/travel\/([^/#]{1,900})$/)?.[1];
+    if (!line) return;
+    history.replaceState(null, '', `${location.pathname}${location.search}#/`);
+    table.travel(line);
+  }
+
   function navigate() {
+    welcome();
     const route = parseRoute();
     // Drop anything in the address that does not name something real.
     if (NAMED.includes(route.view) && !atlas.get(route.view, route.id)) { route.view = route.aside ? 'chronicle' : null; route.id = null; }

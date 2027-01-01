@@ -191,6 +191,13 @@ for (const id of Object.keys(table('data/landmarks'))) {
 }
 for (const id of Object.keys(table('models/creatures/index').names)) expect(existsSync(`${root}table/models/creatures/${id}.bin`), `table/creatures: missing ${id}.bin`);
 for (const { id, lore: page } of charted.values()) expect(!page || known.lore.has(page), `table/${id}: no lore "${page}"`);
+// A traveler is built from the quizzes: a body and a face for every people, and a token for every faith.
+const quiz = table('data/quiz');
+for (const { k } of quiz.people) for (const file of [`models/people/${k}.bin`, `art/${k}.webp`]) expect(existsSync(`${root}table/${file}`), `table/quiz: missing ${file}`);
+for (const { k } of quiz.faith) {
+  expect(existsSync(`${root}table/models/people/keep_${k}.bin`), `table/quiz: missing models/people/keep_${k}.bin`);
+  expect(quiz.patrons[k]?.length, `table/quiz: no patrons for "${k}"`);
+}
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 const apart = places.filter((place) => charted.has(place.id) && ['name', 'lead', 'body', 'fame'].some((key) => !same(place[key], charted.get(place.id)[key]))).map(({ id }) => id);
 if (apart.length) console.log(`Note: the 3D map (table/data/places.json) words these places differently: ${apart.join(', ')}`);

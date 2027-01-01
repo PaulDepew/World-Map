@@ -2,7 +2,7 @@
 
 An interactive atlas of Aeterno. Point at a city or region for a summary, select it for the full entry, and open its histories and lore in a page that unfolds beside it. An encyclopedia and ten illustrated stories are linked to the map and to each other.
 
-**Live site:** https://pauldepew.github.io/World-Map/
+**Live site:** https://lostamongpines.com/
 
 ## Publish it
 
@@ -24,10 +24,14 @@ On a desktop with a mouse, **Chart / Living 3D** at the top of the map switches 
 
 It is a page of its own in `table/`, shown inside the atlas by `js/map/table.js`. **Detail** at the foot of it chooses between Auto, Light and Full; Auto fits itself to the computer. It keeps its own short copy of the places in `table/data/places.json`, so a name or summary changed in `data/` has to be changed there too. `npm run check` lists the places where the two differ.
 
+**Traveler** at the foot of it opens *Make your traveler*. A character is made of the answers to the three quizzes (people, Aether affinity, faith and patron) and walks the roads of the map. The quizzes send one over with a link to `#/travel/…`, which holds the whole character in one short line; `table/js/person.js` reads and writes it. It is kept in the visitor's own browser. On a phone, the link offers itself for a computer instead. The effect of a person's element shows only when the camera is close, and the ring under their feet always.
+
+`table/data/quiz.json` lists the peoples, elements, faiths and patrons under the same short names that the quizzes use. A new people there needs a body in `models/people/` and a face in `art/`, and `npm run check` says so when one is missing.
+
 | Folder in `table/` | Holds |
 | --- | --- |
-| `js/` | The map itself. `main.js` starts it, `land.js` and `forest.js` draw the ground, `towns.js` lays out the towns, `living.js` runs everything that moves |
-| `models/` | Landmarks, building sets, creatures and scenes, packed by Blender. They are made outside this repository, so do not edit them by hand |
+| `js/` | The map itself. `main.js` starts it, `land.js` and `forest.js` draw the ground, `towns.js` lays out the towns, `living.js` runs everything that moves, `person.js`, `avatar.js`, `aether.js` and `maker.js` make the travelers |
+| `models/`, `art/` | Landmarks, building sets, creatures, scenes and peoples, and the peoples' faces, packed by Blender. They are made outside this repository, so do not edit them by hand |
 | `data/`, `tex/` | Places, roads and rivers, and the painted height and ground |
 | `vendor/` | Three.js and the model decoder, unchanged |
 

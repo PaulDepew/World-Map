@@ -12,6 +12,8 @@ import { makeView, FAR } from './view.js';
 import { loadSculpts, tendSculpts } from './sculpt.js';
 import { makeTraveler } from './traveler.js';
 import { makeUI } from './ui.js';
+import { makeMaker } from './maker.js';
+import { openBook, recall, whole, unpack } from './person.js';
 import { makeFolk } from './folk.js';
 import { makeBridge } from './bridge.js';
 
@@ -41,6 +43,7 @@ async function start() {
     get('rivers'),
     get('sigils'),
     loadSculpts(),
+    openBook(),
     loadWorld((v) => say('Unrolling the parchment', 0.04 + v * 0.3)),
   ]);
   const TIER = { capital: 1, city: 1, town: 2, fort: 2, ruin: 2, landmark: 2, village: 3 };
@@ -414,11 +417,43 @@ async function start() {
     halt() {
       journey?.end(true);
     },
+    make() {
+      actions.close();
+      ui.hide();
+      maker.begin(mine);
+    },
+  };
+  // Your own character, if you have made one
+  let mine = recall();
+  const wear = () => {
+    ui.traveler(mine?.who);
+    traveler.wear(mine).catch((e) => console.warn('Your traveler could not be drawn', e));
+  };
+  const maker = makeMaker({
+    renderer,
+    onSave(c) {
+      mine = c;
+      wear();
+      const p = byId.get(here);
+      if (!journey) view.go(p.nx + 0.95, p.nz + 0.1, 9);
+      last = performance.now();
+    },
+  });
+  /** A quiz has sent somebody. If they are already on the table, they keep the looks they were given there. */
+  const arrive = (line) => {
+    const c = unpack(line);
+    if (!c) return;
+    const same = mine && ['who', 'people'].every((k) => (c[k] || '') === (mine[k] || ''));
+    const next = whole({ ...c, look: { ...(same ? mine.look : {}), ...c.look } });
+    actions.close();
+    ui.hide();
+    maker.begin(next, `${next.who || 'Your character'} has come from the quizzes.`);
   };
   let bad = 3;
   const ui = makeUI({ places, regions, tales: TALES, found, seen, actions, medal: (id) => byId.get(id) });
   paint();
   ui.count(seen.size, found.size);
+  wear();
 
   // ---- Pointing -----------------------------------------------------------------------------
   const v = new THREE.Vector3();
@@ -503,7 +538,7 @@ async function start() {
       .lerp(moon, night * 0.6);
     journey?.step(dt);
     view.step(dt);
-    traveler.step(dt, view.dist, shown);
+    traveler.step(dt, view.dist, shown, !tier);
     const R = reach();
     U.uFocus.value.set(view.pos.x, view.pos.z, R);
     roads.setDist(view.dist);
@@ -628,6 +663,7 @@ async function start() {
   bridge.on('look', ({ x, z, d }) => {
     if ([x, z, d].every(Number.isFinite)) view.jump(x, z, clamp(d, 12, FAR));
   });
+  bridge.on('traveler', ({ line }) => arrive(`c=${String(line)}`));
   bridge.on('rest', ({ on }) => {
     resting = !!on;
     last = performance.now();
@@ -651,6 +687,10 @@ async function start() {
     drawn = t;
     const ms = t - last;
     last = t;
+    if (maker.open) {
+      maker.frame(clamp(ms / 1000, 0.001, 0.06));
+      return;
+    }
     frame(clamp(ms / 1000, 0.001, 0.06));
     if (ms < 400) {
       since++;
@@ -705,6 +745,9 @@ async function start() {
     living,
     actions,
     frame,
+    maker,
+    traveler,
+    arrive,
     renderer,
     U,
     woods,

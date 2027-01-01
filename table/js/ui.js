@@ -3,9 +3,7 @@ import { heightAt, smooth } from './core.js';
 
 const $ = (id) => document.getElementById(id);
 const SITE =
-  window.parent !== window && new URLSearchParams(location.search).has('atlas')
-    ? '../'
-    : 'https://pauldepew.github.io/World-Map/';
+  window.parent !== window && new URLSearchParams(location.search).has('atlas') ? '../' : 'https://lostamongpines.com/';
 const el = (tag, props = {}, ...kids) => {
   const n = document.createElement(tag);
   for (const [k, v] of Object.entries(props))
@@ -104,6 +102,7 @@ export function makeUI({ places, regions, tales, found, seen, actions }) {
   $('b-detail').onclick = () => {
     $('n-detail').textContent = actions.detail(true);
   };
+  $('b-maker').onclick = actions.make;
   const lore = (t) =>
     el('a', {
       href: `${SITE}#/lore/${t.lore}`,
@@ -136,6 +135,11 @@ export function makeUI({ places, regions, tales, found, seen, actions }) {
       el('p', {
         textContent:
           'Gold medallions are places. They turn blue once you have been there. Gold dashes are roads, and pale dashes are sea lanes.',
+      }),
+      el('h3', { textContent: 'Your traveler' }),
+      el('p', {
+        textContent:
+          'Press Traveler below to make the character who walks the roads for you, or send one over from the three quizzes. Lean in close to see their element stir.',
       }),
       el('h3', { textContent: 'Small lights' }),
       el('p', {
@@ -338,6 +342,9 @@ export function makeUI({ places, regions, tales, found, seen, actions }) {
       );
     },
     hide,
+    traveler(name) {
+      $('n-maker').textContent = name || 'Make one';
+    },
     count(a, b) {
       $('n-seen').textContent = `${a}/${places.length}`;
       $('n-found').textContent = `${b}/${total}`;

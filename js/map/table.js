@@ -1,6 +1,6 @@
 // The living table: the same world in three dimensions. It is a page of its own in table/, and nothing of it
 // is fetched until somebody asks for it. The two maps share one address, so whatever is open stays open.
-import { $ } from '../core/dom.js';
+import { $, h } from '../core/dom.js';
 import { IMAGE } from '../core/atlas.js';
 import { parseRoute, routeTo } from '../core/router.js';
 
@@ -18,6 +18,7 @@ export function createTable({ map }) {
   let frame = null;
   let ready = false;
   let on = false;
+  let guest = null; // a traveler from the quizzes, waiting for the table to open
 
   const tell = (table, more = {}) => { if (ready) frame.contentWindow.postMessage({ table, ...more }, location.origin); };
   const room = () => tell('room', { right: panel.hidden ? 0 : panel.offsetWidth });
@@ -32,6 +33,26 @@ export function createTable({ map }) {
     const { view, id } = parseRoute();
     room();
     tell('show', ['place', 'region'].includes(view) ? { view, id } : { view: null });
+  }
+
+  const usher = () => { if (guest !== null && ready) { tell('traveler', { line: guest }); guest = null; } };
+
+  /** Somebody has come from a quiz with their character. Where the table cannot be drawn, they are given a link for a computer that can. */
+  function travel(line) {
+    if (canDraw() && suits.matches) { guest = line; turn(true); usher(); return; }
+    const address = `${location.origin}${location.pathname}#/travel/${line}`;
+    const said = h('p', { role: 'status' });
+    const copy = async () => {
+      try { await navigator.clipboard.writeText(address); said.textContent = 'Link copied.'; } catch { said.textContent = 'This browser did not allow copying. Press and hold the link to copy it.'; }
+    };
+    const dialog = h('dialog', { class: 'guest', 'aria-labelledby': 'guest-title', onclose: () => dialog.remove() },
+      h('h2', { id: 'guest-title' }, 'Your traveler needs a bigger table'),
+      h('p', {}, 'The living 3D map is made for a computer with a mouse and 3D graphics. Open this link on one, and your character will be waiting there.'),
+      h('p', { class: 'guest-link' }, h('a', { href: address }, 'Your traveler’s link')),
+      h('div', { class: 'guest-acts' }, h('button', { type: 'button', class: 'button', onclick: copy }, 'Copy the link'), h('button', { type: 'button', class: 'button', onclick: () => dialog.close() }, 'Explore the chart')),
+      said);
+    document.body.append(dialog);
+    dialog.showModal();
   }
 
   function turn(next) {
@@ -55,7 +76,7 @@ export function createTable({ map }) {
 
   addEventListener('message', ({ source, origin, data }) => {
     if (!frame || source !== frame.contentWindow || origin !== location.origin) return;
-    if (data?.table === 'ready') { ready = true; tell('rest', { on: !on }); look(); show(); }
+    if (data?.table === 'ready') { ready = true; tell('rest', { on: !on }); look(); show(); usher(); }
     if (data?.table === 'open' && on) location.hash = routeTo({ view: 'place', id: String(data.id) });
     if (data?.table === 'close' && on && ['place', 'region'].includes(parseRoute().view)) location.hash = routeTo();
   });
@@ -63,5 +84,5 @@ export function createTable({ map }) {
   deep.addEventListener('click', () => turn(true));
   suits.addEventListener('change', offer);
   if (canDraw()) offer();
-  return { show };
+  return { show, travel };
 }
