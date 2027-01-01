@@ -157,5 +157,5 @@ test('the narrator is turned on and off while Play runs, with its own volume, an
   await expect(page.getByRole('checkbox', { name: /Narrator/ })).toBeChecked();
   await expect(page.locator('.reader-menu').getByRole('slider', { name: 'Narrator volume' })).toHaveValue(isMobile ? '90' : '45');
   await page.getByRole('checkbox', { name: /Narrator/ }).uncheck();
-  await expect(page.locator('.reader-menu .volume')).toBeHidden();
+  await expect(page.locator('.reader-menu .loudness')).toBeHidden();
 });

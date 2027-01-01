@@ -381,3 +381,21 @@ test('a long line is read a phrase at a time, with every word kept and never two
     await expect(cues.nth(at).locator('.caption')).toHaveCSS('opacity', '1');
   }
 });
+
+test('the books on the shelf stand apart, each with its cover and its words in full', async ({ page }) => {
+  await page.goto('/#/stories');
+  const books = page.locator('.bookshelf > li');
+  await expect(books).not.toHaveCount(0);
+  const boxes = await books.evaluateAll((all) => all.map((li) => {
+    const book = li.querySelector('a').getBoundingClientRect();
+    const cover = li.querySelector('.volume-face').getBoundingClientRect();
+    const words = li.querySelector('small').getBoundingClientRect();
+    return { left: book.left, right: book.right, top: book.top, bottom: book.bottom, wide: li.clientWidth, cover: cover.width, words: words.bottom };
+  }));
+  for (const box of boxes) {
+    expect(box.cover).toBeGreaterThan(box.wide * 0.95);
+    expect(box.words).toBeLessThanOrEqual(box.bottom + 1);
+  }
+  const clash = boxes.some((a, i) => boxes.some((b, j) => j > i && a.left < b.right - 1 && b.left < a.right - 1 && a.top < b.bottom - 1 && b.top < a.bottom - 1));
+  expect(clash).toBe(false);
+});

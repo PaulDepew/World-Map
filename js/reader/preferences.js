@@ -48,7 +48,7 @@ export function createPreferences(root) {
 
   /** How loud the narrator is. There is one in the settings and one in Play, and both show the same. */
   function volume() {
-    const slider = h('input', { type: 'range', class: 'volume', min: 0, max: 100, step: 5, 'aria-label': 'Narrator volume', oninput: () => set('volume', slider.valueAsNumber / 100) });
+    const slider = h('input', { type: 'range', class: 'loudness', min: 0, max: 100, step: 5, 'aria-label': 'Narrator volume', oninput: () => set('volume', slider.valueAsNumber / 100) });
     const show = () => { const now = Math.round(state.volume * 100); if (slider.valueAsNumber !== now) slider.value = now; slider.setAttribute('aria-valuetext', `${now}%`); slider.style.setProperty('--full', `${now}%`); };
     show();
     return { slider, show };

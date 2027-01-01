@@ -149,12 +149,12 @@
 .player .player-main { min-width: 56px; background: var(--tone); color: #0d1012; } .player .player-main:hover { background: #fff; color: #0d1012; }
 .player-again.is-undo { color: var(--yellow); } .player-again.is-undo svg { transform: scaleX(-1); }
 .player-pace { min-width: 78px !important; }
-.player-voice[aria-pressed="true"] { color: var(--yellow); } .player-voice[hidden], .volume[hidden] { display: none !important; }
-.volume { --full: 90%; width: 92px; height: 32px; margin: 0 8px 0 2px; background: none; appearance: none; cursor: pointer; }
-.volume::-webkit-slider-runnable-track { height: 4px; background: linear-gradient(90deg, var(--yellow) var(--full), #7d8a87 var(--full)); } .volume::-webkit-slider-thumb { width: 18px; height: 18px; margin-top: -7px; background: var(--yellow); border: 2px solid #0d1012; border-radius: 50%; appearance: none; }
-.volume::-moz-range-track { height: 4px; background: #7d8a87; } .volume::-moz-range-progress { height: 4px; background: var(--yellow); } .volume::-moz-range-thumb { width: 14px; height: 14px; background: var(--yellow); border: 2px solid #0d1012; border-radius: 50%; }
-.loud { display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: center; margin: 8px 0 0 34px; } .loud[hidden] { display: none; } .loud .volume { width: 100%; margin: 0; }
-@media (max-width: 720px) { .player .volume { display: none; } } /* a phone has its own buttons for it, and there is one in the settings */
+.player-voice[aria-pressed="true"] { color: var(--yellow); } .player-voice[hidden], .loudness[hidden] { display: none !important; }
+.loudness { --full: 90%; width: 92px; height: 32px; margin: 0 8px 0 2px; background: none; appearance: none; cursor: pointer; }
+.loudness::-webkit-slider-runnable-track { height: 4px; background: linear-gradient(90deg, var(--yellow) var(--full), #7d8a87 var(--full)); } .loudness::-webkit-slider-thumb { width: 18px; height: 18px; margin-top: -7px; background: var(--yellow); border: 2px solid #0d1012; border-radius: 50%; appearance: none; }
+.loudness::-moz-range-track { height: 4px; background: #7d8a87; } .loudness::-moz-range-progress { height: 4px; background: var(--yellow); } .loudness::-moz-range-thumb { width: 14px; height: 14px; background: var(--yellow); border: 2px solid #0d1012; border-radius: 50%; }
+.loud { display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: center; margin: 8px 0 0 34px; } .loud[hidden] { display: none; } .loud .loudness { width: 100%; margin: 0; }
+@media (max-width: 720px) { .player .loudness { display: none; } } /* a phone has its own buttons for it, and there is one in the settings */
 .player-word { min-width: 58px; padding: 0 4px; color: #b9c4c2; text-align: center; }
 .player-track { position: absolute; top: -4px; right: -1px; left: -1px; height: 4px; overflow: hidden; background: #39423f; }
 .player-line { display: block; height: 100%; background: var(--tone); transform: scaleX(0); transform-origin: 0 50%; }
